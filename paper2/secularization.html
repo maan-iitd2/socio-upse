@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Secularization in India – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Secularization in India</h1>
+<div class="def-box"><div class="label">Definition</div>Secularization is the process by which sectors of society and culture are removed from domination of religious institutions.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Srinivas</b></td><td>Secularization of caste in public sphere</td></tr><tr><td><b>T.N. Madan</b></td><td>Secularism is 'impotent' in South Asia</td></tr><tr><td><b>Ashis Nandy</b></td><td>Traditional tolerance > modern state secularism</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Sarva Dharma Sambhava</span><span class="kw">Communalism</span><span class="kw">Fundamentalism</span><span class="kw">Secularism vs Secularization</span><span class="kw">Madan</span><span class="kw">Nandy</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>State secularism = political opportunism</li><li>Fails to codify Uniform Civil Code</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU2 (pp. 128–136)</div><div class="src-excerpt">128 
+Topic-08: Religion and Society 
+Previous year questions 
+(a) Religious communities in India. 
+(b) Problems of religious minorities. 
+• 
+Write short note: Pattern of secularism in India.                                                            
+• 
+Write short note: Communal tensions in India.                                                              
+• 
+constitutional safeguards for religious minorities&amp; account for increasing religious 
+fundamentalism 
+• 
+Write short note on Secularism.                                                                                   
+• 
+Define religious minority. Discuss the problems of religious minorities in India.             
+• 
+Write short note on Religious fundamentalism.                                                             
+• 
+Explain the concept of secular state and discuss the problems of India as a secular state.  
+• 
+Write short note on Inequality among Brahmins.                                                           
+• 
+Write short note on Problems of Hindu minority in Kashmir.                                          
+• 
+Is Secularism a weak Ideology? Critically analyze the reasons for anti-secular trends in India. 
+• 
+Socio-economic factors responsible for communal tensions in India. What suggestions? 
+• 
+Write short note on Role of religion in civil society 
+• 
+Write short note on Religious fundamentalism 
+• 
+Indicators of secularism. Is it being practiced in letter and spirit in present day Indian 
+society? 
+• 
+Write short note on Problems of religious minorities 
+• 
+Major problems of religious fundamentalism in contemporary India. Give suggestions to 
+tackle these 
+• 
+Can religion form a sufficient basis of forming cultural identity in India? 
+• 
+Distinguish b/w secularism and secularization Analyse nature and extent of secularization 
+in India.       
+Religious communities in India 
+• 
+India birth place of Hinduism, Buddhism, Jianism and Sikhism-  
+• 
+Religious diversity and religious tolerance established by law. 
+• 
+Diversity- religious assimilation- invaders- merchants- conquerors-traders and travellers. 
+• 
+Less inter religious marriages- Communal clashes. 
+Minorities:  
+• 
+In the International Encyclopaedia of the Social Science, Arnold Rose has defined minority 
+without 
+any 
+quantitative 
+connotations. 
+He 
+defines 
+it 
+as 
+‘a 
+group 
+of 
+peopledifferentiatedfromothers in the same society by race, nationality, religion or 
+language, who think of themselves as differentiated group and are thought of by others as 
+a differentiated group with negative connotations. 
+• 
+JagnathPathy  has also listed out the defining properties of minority group.  
+o subordinate in someway to the majority, 
+o distinguishable from the majority on the basis of physical or cultural features, 
+
+129 
+o collectively being regarded &amp;treated as different&amp; inferior on the basis of these 
+features,  
+o excluded from the full participation in the life of the society. 
+• 
+The Constitution of India uses the term minority but does not defines it anywhere. The 
+Supreme Court and various High Courts have so far depended onthe statistical criterion 
+Problems of Religious minorities 
+• 
+Religious minorities- Linguistic minorities and ethnic minorities(tribe)- fear of loss of 
+identity hence blockade- e.g. Delhi Punjabi living in Punjabi Bagh. 
+• 
+Kerala 3 types of christians- Syrian Christian- Latin Christians- New Christians 
+(untouchables)- Christianity indianised. 
+• 
+Northeast- missionary activity- christianity- modern education e.g Mizoram- ethnic identity- 
+conflict among them.; Threat to christian minorities- right wing fundamentalism- organised 
+terror. 
+Approaches to minority problems 
+• 
+Assimilation: bringing homogeneity. The assimilation of heterogenous groups through 
+coercion is not so bluntlyadopted, states now prefer adopting indirect methods. 
+Discrimination isone such method. 
+• 
+Discrimination and Annihilation: While the minority groups are allowed to preserve their 
+distinct characteristicsthey are also subjected to a great deal of discrimination. The 
+discrimination may be in the form fewer government funds for minority educational 
+institutionsetc. Very often they are discriminated in their social life. They are subjected 
+toridicule and segregation which further compels them to stay away from themajority. 
+• 
+Tolerance and Equality: The policy of tolerance and fair treatment is adopted by many 
+states when dealing with minority community. A great deal of leeway is given for 
+thepreservation and persuance of the minority social and cultural life. Though thestate may 
+have in mind the assimilation of various minority groups as the finalgoal. It will nevertheless 
+adopt a tolerant attitude towards minority groups aslong as the minority communities do 
+not cause any destabilizing effect on thenation state. 
+Problems of Muslims in India 
+• 
+Around 12% of population- educated highly placed muslims very less- major educated 
+migrate to western- middle class community is very less- poor section is large. 
+• 
+Communal disturbances- inequality and poverty and exploitation by priestly community 
+i.eMullas- foreign interference. 
+• 
+John stuart Mill the worst of the tyrannies is the tyranny of the majority- it doesnt mean 
+majority deliberately tries to humiliate- i.esensitive minority complex is a natural 
+phenomena. 
+• 
+Role of politicians- Anti-social elements- bitter memories of past. 
+• 
+Why northbelthindu revivalist groups are active there and bitter memories of partition-
+politics over communal clashes- parties tend to handle the situation a balanced manner- 
+things goes out of control. 
+• 
+South India and MH- Communal clashes are less. 
+• 
+Theoritically-Islam no caste system- since they are converts- hence caste system. 
+
+130 
+• 
+Sachar Committee Report admin services less representation- 4% muslim students complete 
+class x- 2% class XII- 1.2% graduation- on an avg 249 communal clashed in each year- 
+• 
+Deepak Mehta Minority psychosis- dharavi slum example-easy trigger. 
+• 
+Educational problems- school curriculum in hindi or english-less about islamic culture or 
+society-less interesting for muslim students; islamic culture no encouragement for co-
+eduction; no special school for muslim girls in country as well; Many state govts promoting 
+Madrasa- no promotion of secular education- religious education-little attention to rational 
+knowledge for livelihood- huge gap between hindus and muslims-vote bank politics so major 
+reforms for their education-policy of appeasement. 
+• 
+ZoyaHasan- backward ness of muslim women- religious orthodox leaders and state- 
+uniform civil code which could have empowered muslim women was rejected- 
+• 
+Randhirsinghislamophobia- vertical division of society- religious fundementalism- 
+questioning the secular credentials of India. 
+• 
+Govts steps: PMs 15 point programme- Anti-communal violence bill- Commission for 
+Minorities- National minorities development and finance corporation(NMDFC)-Sachar 
+committee-wakf board property protection bill. 
+Religion background- from socio-1 
+Sharma points out ethnicity has two dimensions, dormant and salient. In its dormant form, ethnicity 
+represents an innocent mode of identification based on certain relatively distinct cultural 
+attributes. In its salient form, ethnicity signifies an urge for political power based on a sense of 
+cultural distinction' 
+The majority group invariably controls power in most of these societies while the minorities tend 
+be the victims of prejudice and discrimination. This obviously leads to a relation of inequality and 
+social stratification among the ethnic groups, a powerful and dominant majority and several 
+subordinate ethnic minorities. 
+According to Giddens a minority group has the following features. 
+• 
+Its members are disadvantaged. Discrimination exists when rights and opportunities open 
+to one set or people are denied to another group. Eg an upper caste Hindu landlord may 
+refuse to rent a room to someone because she or he is a Muslim or a tribal. 
+• 
+Members of a minority have some sense of group solidarity. Experience of being the subject 
+of prejudice and discrimination usually heightens feeling of common loyalty and interest. 
+Members of a minority group often tend to see themselves as 'a people apart' from the 
+majority. 
+• 
+Minority groups are usually physically or socially isolated from the larger community. They 
+tend to be concentrated in certain neighbourhoods, cities or regions of a country. There is 
+little intermarriage between those in the majority and members of the minority groups. 
+• 
+ Members- minority groups attempt hard to maintain their ethnic and cultural 
+distinctiveness 
+An ethnic group can be described to be a minority only when it fulfils the above mentioned 
+sociological criteria. Numerical criteria is not very important. 
+Over a period of time certain groups that were well integrated in the power structure could develop 
+a distinct identity &amp; begin to experience prejudice &amp; discrimination. This process is called 
+minoritization. 
+
+131 
+Sikh Militancy: 
+• 
+Akalishad initially started mobilizing the Sikh peasants for Punjab in the early 1980s on the 
+question of the distributionof irrigation water of the rivers that passed through the state. 
+• 
+Even Communist Party of India (Marxist) was one of their allies in this struggle. 
+• 
+Gradually the Akalis shifted the focus of their struggle towards the demand for greater 
+autonomy the states within the framework of a resolution passed in 1974 at a meeting of 
+some Sikh organizations in a town called Anandpur Sahib. "The Anandpur Sahib Resolution" 
+• 
+It asked the Central Government to keep only the critical areas of governance. 
+• 
+However. the central government saw suggestions of secessionism 
+• 
+The rise of Bhindranwale could be traced to a religious struggle b/w the followers of the 
+Bhindranwale and those of the NirankariPanth, a reformist religious sect of the Hindus and 
+Sikhs. 
+• 
+Some Congress politicians also patronized him who. they thought, would emerge as an 
+alternative to the Akalis in the Sikh religious politics 
+• 
+Demand for Khalistan indiscriminate killings Indira Gandhi realized things out of hand 
+operation Blue Star. Acc to estimate 700 military men and 5000 civilians died in temple. 
+• 
+Army actions angered many Sikhs and post Blue Star violence was even more gore. 
+Conditions under which ethnicity becomes basis of stratification: 
+• 
+Nature of political regime: If democracy- unlikely that systematic discrimination will happen 
+• 
+Demographic structure: Many religious communities Vs one huge majority 
+• 
+Relationship b/w religion and economy: if members of particular community control means 
+• 
+Cultural and historical factors:if society encourages tolerance &amp; mutual respect or not. 
+Religious pluralism in India- Facts only (don’t memorize- quote as examples) 
+• 
+Religious pluralism is thus, keynote of Indian culture and religious tolerance is the very 
+foundation of Indian secularism. Religious secularism is based on the belief that all religions 
+are equally good and that they all lead to the same goal of realisation of God. According to 
+S.R. Bhatt religious pluralism leading to secularism stands for a complex interpretative 
+process in which there is transcendence of religion and yet there is a unification of multiple 
+religions 
+• 
+India comprises the world's most important religions comprising its people. Moreover, it has 
+on its land a diversity of religious communities settled over very periods of time. For 
+instance, Islam came to India as far back as 650 A.D. and spread to the Western parts of 
+India. It began to take hold in India after 1000 A.D. and expanded considerably under the 
+successive Muslim dynasties. Similarly, Christianity came to India many centuries prior to the 
+coming of the British or the Portuguese. An off-shot of the Mesapotamian Christian church 
+existed in India's South-Westem part even as early as the 3rd century, and was later on 
+spread by the Portuguese during the 16th century. The Parsis or Zoroastrians migrated to 
+India after Persia was conquered by the followers of lslamThey settled down in Gujarat and 
+came to be known in India as "Parsis". Jews are a very small group in india- About 25000 in 
+population. "Judiasm", the religion of the Jews has a long history. In India we find two kinds 
+of Jews (i) the Cochin Jews, and (ii) the Bene Israel Jews. Both these kinds are further 
+divided into 'Black" Jews and the "White" Jews. Legend, as believed by the Jews in India, has 
+it that their earliest ancestors arrived in India after the destruction of the second Temple of 
+Jerusalem during the time of King Solomon. 
+• 
+Different sects History of intermixing 
+• 
+Caste within different religions etc 
+
+132 
+• 
+Among the Indian religions Islam, Christianity, Sikhism have a strong communitarian 
+emphasis. 
+• 
+Hinduism,Buddhism, Jainism, Christianity and Sikhism share the values of non-violence and 
+humanism in common. Islam places great emphasis on just and human values. 
+• 
+Religions, therefore, share certain universal values in common irrespective of theirinternal 
+differences. This enriches pluralism 
+• 
+Thirdly, religion in its day-to-day expression maintains closer relationships withexistential 
+(life-related) problems of human beings. like birth, death diseases, survivaland physical 
+sustenance are existential issues which no religion can treat as marginal 
+Fundamentalism: 
+• 
+Fundamentalism is an organised all-encompassingmovement which aims at promotion of 
+societal goals specifically in the light ofreligious enshrinements 
+• 
+TN Madan characteristics of Fundamentalism (from Paper-I) 
+• 
+Fundamentalism thus separates a certain community from the mainstream 
+• 
+Thus afundamental movement is one which takes infallibility of a scripture as a basic 
+issueand as a guide to life.This often amounts tointolerance of any form of disagreement or 
+dissent. Thus there is anapprehension that fundamentalists are narrow minded, and bigoted. 
+• 
+Thus Maududi characterised thepresent Muslim way of life as 'ignorant' and Bhindranwale 
+talked of the 'fallen'Sikhs who shave off their beards, cut their hair and do not observe the 
+traditionalSikh way of life. Thus fundamental movements are not only about religious 
+beliefs, but lifestyles generally 
+• 
+However these movements also perform a role in modem society which cannot be 
+ignored. 
+Communalism: 
+• 
+It is asectarian exploitation of social traditions asa medium of political mobilization 
+• 
+The ideology of communalism in India was, and still is, that the different communities in 
+India cannot co-exist to their mutual benefit, that the minorities will become victims of 
+Hindu subjugation and that the historically created situation nor culture will allow 
+cooperation. 
+• 
+CliffordGeertz, an American anthropologist ,wrote, "When we speak of communalism in 
+India we refer to religious contrasts, when we speak of it in Malaya we are mainly 
+concerned with racial ones, and in the Congo with tribal ones". Here the significant link is 
+between communal and political loyalties 
+• 
+Communalism arose in India during its colonial phase. The bogey of communalism is being 
+kept alive not for checking national disintegration but with a view that minority vote bank 
+does not dissipate itself into the larger Indian ethos. 
+• 
+It arises out of a belief system &amp;assumes great solidarity within acommunity which is not 
+always true 
+• 
+T.K. Oommen has suggested six dimensions of communalism assimilationist, welfarist, 
+retreatist, retaliatory, separatist, and secessionist. 
+• 
+Assimilationist 
+communalism 
+is 
+one 
+in 
+which 
+small 
+religious 
+groups 
+are 
+assimilated/integrated into a big religious group. Such communalism claims that Scheduled 
+Tribes are Hindus, or that Jains, Sikhs and Bud-dhists are Hindus and they should be covered 
+by the Hindu Marriage Act. 
+• 
+Welfarist communalism aims at the welfare of a particular community, say, improving living 
+standard and providing for education and health of Christians by the Christian associations, 
+or Parsi associations working for the uplift of the Parsis. Such communal mobilisation aims at 
+working only for members of one’s own community. Retreatist communalism is one in which 
+
+133 
+a small religious community keeps itself away from politics: for example, Bahai community, 
+which forbids its members from partici-pating in political activities. 
+• 
+Retaliatory communalism attempts to harm, hurt, and injure the members of other religious 
+communities. Separatist com-munalism is one in which one religious or a cultural group 
+wants to maintain its cultural specificity and demands a separate territorial state within the 
+country, for example, the demand of Mizos and Nagas in North-East India or Bodos in 
+Assam, or of Jharkhand tribals in Bihar, or of Gorkhas for Gorakhaland in West Bengal, or of 
+hill people for Uttrakhand in Uttar Pradesh, or of Vidharbha in Maharashtra. 
+• 
+Lastly, secessionist communalism is one in which a religious community wants a separate 
+political identity and demands an independent state. A very small militant section of Sikh 
+population demanding Khalistan or some Muslim militants demanding independent Kashmir 
+were engaged in practising this type of communalism. Of these six types of communalism, 
+the last three create problems engendering agitations, communal riots, terrorism and 
+insurgency. 
+Communal riots: 
+• 
+Communalism arises when one or two characteristics of anethnic identity e.g. religious 
+beliefs are taken and emotionally surcharged.Communal movements are often brief and 
+exist in a dyad, comprising anopposing force or ideology which has to be countered. Unlike 
+fundamentalism,communalism can only exist dyadically (in presence of other, needs atleast 
+1 more religion) 
+• 
+Ghosh: Hindu-Muslims riots reflected the religious fears and socio-economic aspirations 
+ofthe Hindus and Muslims. Sometimes these riots occur for very minor reasons such as 
+quarrels between Muslim and Hindu shopkeepers 
+• 
+A few Hindu and Muslim fanatics, to whom religion provides a smokescreen for their 
+nefarious deeds, hold society to ransom. 
+• 
+The important point is that these are not isolated acts but often deliberate mechanizations 
+of various socio-religious organisations 
+• 
+Recurrent collisionswere engineered on festivals by stopping them and various religious 
+occasions byinterfering in their process. - done to inflame communal passions 
+andbitterness. 
+• 
+Ghosh- Thus Independence was erected on the corpses of many thousands of people. 
+• 
+Patel:He feels that those resortingto it are neither true Hindus or true Muslims. Religion 
+does not preach enmity. However the causes which are often given for communal violence 
+are hurt religioussentiments. The causes are flimsy such as playing music before a mosque, 
+insultingthe Prophet or the Holy Quran. This is sufficient to provoke violence among some of 
+the Muslims. So also disturbing by Muslims of a religious yam is enough to rouseHindu ire. 
+Reasons for communal riots: 
+• 
+Ghosh points out that: riots are part of progress in an under developed country. The class 
+struggle isconverted into a communal struggle weakening the solidarity of the 
+proletariatclass.Economic conflicts lead to riots as in Bihar Sharif and Bhiwandi. 
+• 
+Electoral politics determine the objectives and direction of communal violence. Eg Delhi, 
+1986 
+• 
+A "cause" is often espoused: Eg in 1969 handbills have a call for dharmayudha by the Hindu 
+militants 
+• 
+Economic competitiveness: Earlier, There was an interdependencebetween Hindu 
+employers and Muslim artisans. However, in recent time economic Competitiveness come 
+from Muslims and has turned into a religiousthreat to Hindus. 
+
+134 
+• 
+Grassroot politics is another approach mooted for the eradication of communalismalong 
+with ademocratic rights approach 
+• 
+Gandhi's idea that religious cleavages which could be handled by using religiousloyalties and 
+thus lead to nationhood proved wrong. The idea of orthodox pluralismheightened rather 
+than reduced the rift between different religious communities 
+• 
+Historical Causes 
+• 
+Psychological Causes 
+• 
+Negative Impact of Mass Media 
+• 
+It has been observed that The possibility of recurrence of communal riots in a town where 
+communal riots have already taken place b4 is stronger than in a town in which riots have 
+never occurred. 
+Solutions to communal riots: 
+• 
+Verma-religion should be separated from politics and communal bodies should be banned. 
+• 
+Communalism needs to be denounced by political leaders and all leadingcitizens.  
+• 
+Thus communalism has an ugly aspect and goes against national integration. Religionshould 
+not become the whipping boy of political ambitions 
+• 
+Abolition of Communal Parties: 
+• 
+Public Opinion 
+• 
+Transmission of the Past Heritage 
+• 
+Inter-religious Marriage 
+• 
+approach religion in a secular view. Firstly we should not dismissany religions or pronounce 
+them to be false. Second we should try to locate the democratic and the secular in the social 
+basis of religion. Thirdly the irrationalitiesof religion should be exposed and a rational 
+approach taken. 
+Secularism 
+• 
+‘Secularism’ is the belief/ideology that religion and religious considera-tions should be 
+deliberately kept out from temporal affairs. It speaks of neutrality. 
+• 
+Luthera contends that Indian State is not secular since it does not clearly demarcate 
+between the State and the Church in the manner in which, for example, the United States of 
+America does. 
+• 
+Religious fundamentalism has been indicative of a ‘breakdown’ of secularisation process in 
+India. It has brought escalation of ethno-religious conflicts and national disintegration. 
+• 
+The conceptual construct of secularism is adopted in India by way of a solution tothe 
+problems, posed by fundamentalism and communalism. 
+• 
+Ideally speaking, it denotesa situation where there is a clear distinction of religion from such 
+spheres of lifeas political and economic systems.Each religion is to be respected and 
+practicedin private. 
+• 
+Process of secularization: This is the process by whichvarious sectors of society are removed 
+from the domination of religious symbolsand also the domination of religious institutions. 
+Finally the idea of secularism has been transferred from 'the dialectic of modem science and 
+protestantism in the west to South Asian societies.  
+• 
+Through the judicious use of philosophy of secularism fundamentalism &amp; communalism can 
+be curbed. 
+• 
+Some of important factors which have impeded growth of normal secularism in India : 
+o Problem of Uniform Civil Code 
+o Politics and Religion 
+o Failure of the Government in Evolving a Just Economic Order 
+
+135 
+o Cultural Symbols and Secularism: Of late an attempt has been made by a sizeable 
+section of the Indian society to equate Hindu cultural symbols as national culture. 
+This-is possibly the expression of what has been called the “Hindu backlash”. Such 
+insensitivity to the feelings of the minorities destroys the credibility of the secular 
+professions of the State.In societies where such distinctions are emphasized, groups 
+and communities remain distanced from one another. 
+o Minority Group Perceptions: administrative machinery of the State does not 
+operate impartially at the time of communal riots. loyalties- particularistic rather 
+than universalistic. 
+o The Defective Educational System failed to inculcate secular ideas in the minds  
+Cult (add in socio-1) 
+The social reality of the Cult is essentially rooted in the 'cultic act'. This act is a system of worship - a 
+complex of feelings and attitudes, symbols (gestures, words, ritcs and rituals) and primarily a 
+relationship with sacred object and the world beyond. It involves co-activity and a socid boundary. In 
+it the relationship between the laity and clergy is not negligible but secondary. 
+New Religious movements in India: In India, some of the new religious and spiritual movements 
+in India include the International Society for Krishna Consciousness (ISKON), Transcendental 
+Meditation, The Art of Living Movement, the Osho Rajneesh Movement, and so on. 
+Kashmiri Pandits issue: 
+J&amp;K has 95% muslim population. Every Kashmiri Hindu, with the exception of Khatri shopkeepers of 
+Srinagar, who are known as Bohras, is called a Pandit or learned Brahman. Though not all learned, 
+they are all Brahmins, and chiefly the followers of Shiva, the Lord of the Mountain and the God of 
+the hill people. 
+Given the large numbers involved and the relatively short time frame in which most of the 
+departures of the Kashmiri Pandits happened, the more accurate term would have to be an 
+"exodus". 
+In 2010, the Government of Jammu and Kashmir noted that 808 Pandit families, comprising 3,445 
+people, were still living in the Valley and that financial and other incentives put in place to encourage 
+others to return there had been unsuccessful. 219 members of the community had been killed in the 
+region between 1989 and 2004 but none thereafter. Controversy over numbers of exodus, whether 
+state sponsored? If genocide etc 
+• 
+uprooting from their homeland has been a traumatic experience for most Kashmiri Pandits. 
+• 
+Accounts from Pandits living in miserable conditions of deprivation in camps suggest a 
+variety of tolls taken on them as a community that range from the decline in their birth-
+rates, since the accommodation in these camps allow so little privacy, to large numbers 
+suffering from mental illnesses, such as depression and paranoia. 
+• 
+The mental toll has also taken the form of extreme insecurity. For many of them the 
+experience of living in exile has been a humiliating one of being reduced to the status of 
+refugees, a term that has connotations of mendicancy and social dishonour. 
+• 
+Many Pandits have also expressed the very real fear of losing their specific cultural identity 
+through assimilation in the wider Indian environment; the loss of their language, of their 
+regionally specific religious traditions and indeed even of their numbers through their 
+younger members marrying outside the community. 
+Secularism and Secularisation: 
+• 
+Social thinkers have used the word secularisation to indicate a process whereby the 
+religious institutions and religious conceptions and understanding have lost control in 
+worldly matters - econohy, polity, justice, health, family, and so on. Instead, there emerged 
+
+136 
+empirical &amp; rational procedures. Though India has  long history of secular tradition, process 
+of secularisation started during British rule.But the process of secularisation took its course 
+unlike Western Europe renaissance and reformation in the fifteenth and sixteenth centuries. 
+o ‘Secularisation’, in the words of Peter Berger, refers to ‘the process by which sectors 
+of society and culture are removed from the domination of religious institutions and 
+symbols. 
+• 
+In India, the term secularism implies that the state will not identify with any one religion but 
+is tolerant of all religious practices. As Nehru declared in 1950, "the Government of a 
+country like India with many religions that have secured great and devoted following for 
+generations, can never function satisfactorily in the modem age except on a secular 
+basis".Indian secularism has been inadequately defined ‘attitude’ of goodwill towards all 
+religions, “SarvadharmaSadbhava’. In a narrower formulation it has been a negative or a 
+defensive policy of religious neutrality on the part of the State. 
+o The secular idea was adopted during the freedom struggle to unite the 
+bsariouscommunities against the colonial power. Although the Indian constitution 
+speaks against any principleof religious discrimination, it cannot prevent the state to 
+legislate in favour of any oppressed community which includes the minority 
+community. This inbuilt contradiction in our polity makes it very difficult for the 
+secular ideal tobe practiced in reality 
+Indicators and causes of secularization:  
+• 
+Decline in the Concept of Purity and Pollution 
+• 
+Decline in the Rituals of Life Cycles 
+• 
+Modern Education 
+• 
+Development of the Means of Transport and Communication 
+• 
+Social and Religious Reform Movements 
+• 
+Urbanization 
+• 
+Legislation 
+• 
+The Indian Constitution 
+Functions of religion: 
+S.C. Dube has identified nine functions of religion: 
+• 
+Explanatory function (explains why, what, etc., relating to the mysteri-ous), 
+• 
+Integrative function (provides support amid uncertainty and consolation amid failure and 
+frustration), 
+• 
+Identity function (provides a basis of maintenance of relationship for security and iden-tity), 
+• 
+Validating function (provides moral justification and powerful sanctions to all basic 
+institutions), 
+• 
+Control function (holds in check di-vergent forms of deviance), 
+• 
+Expressive function (provides for satisfaction of painful drives), 
+• 
+Prophetic function (expressed in protest against established conditions), 
+• 
+Maturation function (providing rec-ognition to critical turns in an individual’s life history) 
+• 
+Wish-fulfillment function (covering both latent and mani-fest wishes). 
+Many of traditional functions of religion are taken care of by secular institutions. </div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Secularization in India</div><div class="hchain"><div class="step">Sarva Dharma Sambhava</div><span class="arr">→</span><div class="step">Communalism</div><span class="arr">→</span><div class="step">Fundamentalism</div><span class="arr">→</span><div class="step">Secularism vs Secularization</div><span class="arr">→</span><div class="step">Madan</div><span class="arr">→</span><div class="step">Nandy</div></div></div>
+</div></div></body></html>

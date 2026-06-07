@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Tribal Communities – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Tribal Communities in India</h1>
+<div class="def-box"><div class="label">Definition</div>Tribal issues encompass the socio-economic, political, and cultural challenges faced by Scheduled Tribes (Adivasis), constituting 8.6% of India's population.</div>
+
+<h2>1. The Great Debate: Ghurye vs Elwin vs Nehru</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>G.S. Ghurye</th><th>Verrier Elwin</th><th>Jawaharlal Nehru</th></tr><tr><td><b>Approach</b></td><td>Assimilation</td><td>Isolation</td><td>Integration (Panchsheel)</td></tr><tr><td><b>View of Tribes</b></td><td>'Backward Hindus'</td><td>Distinct indigenous cultures</td><td>People with their own genius</td></tr><tr><td><b>Policy</b></td><td>Merge into mainstream Hindu society</td><td>'National Parks' for tribal preservation</td><td>Develop along own lines; avoid over-admin</td></tr><tr><td><b>Risk</b></td><td>Cultural erasure, loss of identity</td><td>Perpetuating backwardness</td><td>Paternalism, slow progress</td></tr></table></div>
+
+<h2>2. Core Issues – Visual Tree</h2>
+<div class="tree"><span class="root">TRIBAL ISSUES</span><ul><li><span class="branch">Land Alienation</span><ul><li><span class="leaf">Displacement by dams, mines, industries</span></li><li><span class="leaf">Forest Rights Act 2006 (partial protection)</span></li><li><span class="leaf">Niyamgiri struggle (Dongria Kondh vs Vedanta)</span></li></ul></li><li><span class="branch">Identity & Culture</span><ul><li><span class="leaf">Language erosion, loss of oral traditions</span></li><li><span class="leaf">Tribe-Caste continuum debate</span></li><li><span class="leaf">Fifth & Sixth Schedule protections</span></li></ul></li><li><span class="branch">Movements</span><ul><li><span class="leaf">Jharkhand Movement (separate statehood)</span></li><li><span class="leaf">Birsa Munda's Ulgulan (1899)</span></li><li><span class="leaf">Pathalgadi Movement (constitutional rights assertion)</span></li><li><span class="leaf">Naxalism in Red Corridor</span></li></ul></li><li><span class="branch">Constitutional Safeguards</span><ul><li><span class="leaf">PESA Act 1996 (Panchayat extension)</span></li><li><span class="leaf">Forest Rights Act 2006</span></li><li><span class="leaf">Scheduled Areas (Fifth Schedule)</span></li><li><span class="leaf">Autonomous Councils (Sixth Schedule)</span></li></ul></li></ul></div>
+
+<h2>3. PYQ & Revision</h2>
+<div class="kw-row"><span class="kw">Backward Hindus</span><span class="kw">National Parks</span><span class="kw">Panchsheel</span><span class="kw">Land Alienation</span><span class="kw">PESA</span><span class="kw">FRA</span><span class="kw">Niyamgiri</span><span class="kw">Jharkhand</span><span class="kw">Pathalgadi</span><span class="kw">Tribe-Caste Continuum</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Tribal Communities</div>
+<div class="hchain"><div class="step">Ghurye: Assimilate</div><span class="arr">→</span><div class="step">vs</div><span class="arr">→</span><div class="step">Elwin: Isolate</div><span class="arr">→</span><div class="step">vs</div><span class="arr">→</span><div class="step green">Nehru: Integrate</div></div>
+<b>Core Crisis:</b> Development-induced displacement + cultural erosion + Naxalism<br>
+<b>Legal:</b> Fifth/Sixth Schedules, PESA, Forest Rights Act 2006
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU2 (pp. 97–107)</div><div class="src-excerpt">97 
+TOPIC 05- Tribal communities in India: 
+Definitional problems 
+• 
+Write short note on Issues of tribal identity 
+• 
+distinctive features of tribal communities in India. Discuss the factors affecting tribal identity 
+• 
+Term tribe is derived from the Latin word ‘tribus’. Earlier Romans - to designate divisions in 
+society. 
+• 
+British socialanthropologists like Radcliffe-Brown, Evans-Pritchard,-Tribals- relatively 
+isolated - closed groups, forming homogeneousunits of produ’n &amp; consum’n. 
+• 
+In Ancient and Medieval Periods, - known by specific names such as the Gond, the Santhal, 
+the Bhil. Some like the Gond in Central India, the Ahom in North-East India,had large 
+kingdoms. 
+• 
+During the British Rule- not sure howto classify the people, who were neither Hindu nor 
+Muslim. Their confusion - used to classify tribal populations in their decennialcensuses. In 
+different censuses - used were animists, hill and forest tribe,primitive tribes, &amp; tribe..policies 
+- under colonial policy 
+• 
+The Constitution, does not provide a definition of a tribe.The people - listed in Constitution 
+and mentioned in successive presidential orders are called scheduled tribes. 1950-212 
+names, 2003-533 
+• 
+Bailey- only solution to the problemof definition of tribes - to conceive of a continuum of 
+which at one end are tribes and at the other are castes.The tribes have segmentary, 
+egalitarian system and are not mutually inter-dependent, - castes in a system of organic 
+solidarity. They have direct access to land and no intermediary is involved between them 
+and land. 
+• 
+Sinha- brings concept of civilization For him, the tribe is ideally defined in terms of its 
+isolation from the networks of social relations and cultural communications of the centres 
+of civilisation 
+• 
+D.N. Majumdar-except for Eastern India, everywhere else ethnic strains -crisscrossed  
+• 
+Betille relates to 'that they all stand more orless outside Hindu civilization. 
+• 
+SC Roy: Book Janas and Jatis: janas and jatis co-existing &amp; interacting –time immemorial 
+• 
+Srinivas-sanskritized- For example similar sounding- 
+o Gaur- Brahmins 
+o Gauriyas-nagpur- nomadic people (fightin for ST rights) 
+o Gurvas- Odisha- milkmen- yadav fold 
+o Gowda- Karnataka 
+• 
+SC Dubey classified- 1) purest of pure tribes 2) Partailly accultured tribes 3) Substanitially 
+accultured tribes 4) Fully accultured tribes 5) Aristocratic tribes 
+• 
+Hoffman- Tribal- technological (hunting, pastoral, skinning etc) caste- institutional 
+• 
+Not homogenous- Muslims-lakshwadeep, Hindus- Central, Christians- NE, Buddhists – Ar P 
+• 
+Problem- differences in level of integration plus, difference in occupations too: 
+o Food Gatherers and Hunters:Cholanaicken of Kerala 
+o Shifting Cultivators:Khasi of Meghalaya 
+o Settled Agriculture: majority 
+o Artisans:The Kota of the Nilgiris 
+
+98 
+o The Pastoralists and Cattle Herders:Bakarwal and Gaddi in Himachal Pradesh 
+o The Folk Artists: Pradhan tribe of MP 
+o Wage labourers:Santhal in coal mines of Bihar 
+• 
+On the scholarly level the distinguishing features of tribes are emphasized in comparison to 
+caste. It is assumed that tribes and castes present hvo different kinds of social organisations, 
+attributes like hereditary, division of labour, hierarchy, principle of purity and pollution, civic, 
+and religious disabilities, regulating castes; while tribes function purged of these factors. 
+Other notes: 
+• 
+Tribal problem- Given identity 
+• 
+Linked with negative identities throughout history- i.e. what they are not. 
+• 
+Some studied tribes- AR Radcliffe Brown- Andaman Islanders 
+• 
+Problem- trying to homogenize tribes and bring them under one definition 
+Geographical spread 
+• 
+Write short note on Migration and tribal communities 
+Considering the widespread distribution of tribes all over the country it is necessary to group them 
+into broad geographical regions. On the basis of ecology, it is possible to group them into five 
+distinct regions namely, 
+• 
+Himalayan region (with tribes like the Gaddi, the Jaunsari, the Naga etc.),  
+• 
+Middle India (with tribes like the Munda, the Santal etc.),  
+• 
+Western India (with tribes like the Bhil, the Grasia),  
+• 
+South Indian Region (with tribes like the Toda, the Chenchu etc,) and  
+• 
+Islands Region (with tribes like the Onge in Bay of Bengal, the Minicoyans in Arabian Sea). 
+On the basis of racial features, Guha  considers that they belong to the following three races. 
+• 
+The Proto-Australoids:  dark skin colour, sunken nose and lower forehead. Gond, Munda, Ho 
+• 
+The Mongoloids: light skin colour; head and face are broad; the nosebridge is very low and 
+their eyes are slanting with a fold on the upper eye lid- Bhotia, Naga, Khasi, Wanchu 
+• 
+The Negrito:dark skin colour roundhead, broad nose and frizzle hair- Onge, Jarawa 
+Linguistically the situation is far more complex. According to a recent estimate the tribal people 
+speak 105 different languages and 225 subsidiary languages- Austro-Asiatic family, Tibeto-Chinese 
+family, Indo-European family, Dravidian family 
+The Great Andamanese number only in two digits the Toda are in three digits; Hill Miri (Arunachal 
+Pradesh) are in four digits; there are Chenchu in five digits; Saora constitute a population of six 
+digits; the Gond are more than 4 million, and so are the Santal and Bhil. 
+However, the tribal population of the North-East displays a great deal of heterogeneity and diversity. 
+There are more than 100 tribal groups with different language, religions and cultural patterns 
+
+99 
+Colonial policies and tribes 
+• 
+Write short note on Isolation approach in tribal policy 
+The areas, which were relatively secluded but rich in natural resources, experienced entry of a new 
+variety of people, namely forest contractors, labourers, officials, neo-settlers, moneylenders etc. 
+British thought of protecting the indigenous populations by bringing a regulation in 1833. In 1874, 
+the British passed Scheduled Area Regulation Act and in due course the idea of a distinct and special 
+arrangement in such areas got accepted. 
+The Tribals and the British Policy 
+• 
+The British policy towards the tribals had two major elements.  
+o Firstly, it favoured isolation of the tribal areas from the mainstream 
+(Chowdhary).Thus was given the concept of ‘excluded’ and/or ‘partially excluded 
+areas’.Because the British tribal policy was political and colonial, the British 
+administratorsfeared, that if these tribals (bow-and-arrow armed tribals were often 
+labelled asmilitant, unruly and junglee) were to have contact with mainstream of 
+Indiansociety, freedom movements would gain further strength. 
+o Secondly, at the level of reform, the British administration was interested 
+in‘civilising’ these people. In an ethno-centric assessment, the tribals were viewedat 
+par with stage of bestiality.In the words of Sir E.B. Tylor, these people inhabiting the 
+hilly orforested terrain with sparse population and difficult communication were 
+‘social fossils’ 
+• 
+The neo-converts not only became a partof the Great Tradition of Christianity, but were also 
+linked to the Great Tradition of the Western culture, English language, Western dress, 
+mannerism and medicines, being ineluctable components of the rulers, culture, flourished as 
+far superior and ‘advanced’ to the local culture. Spread of the Christianity and mission 
+education gave the tribals a distinctive sense of identity and made them apprehensive about 
+their future in independent India 
+• 
+Influence of the second world war as theatres of war came close to their habitat in the 
+North-East 
+• 
+Elwin suggested policy of isolationism: The Baiga tribe of Madhya Pradesh Elwin, suggested 
+one of the first, most controversial approaches to the tribal problem. According to him, since 
+the genesis of tribal problem lay in their contact with the non-tribal exploiters, the tribes 
+should be The basic issues behind this movement were land and forest alienation, training 
+and job deprivation due to influx of outsiders, cultural submergence&amp; imbalanced 
+development isolated in ‘tribal reserve area’, 
+• 
+3 divisions- Protected, Reserved, Community 
+Tribal Movements 
+• 
+Numerous uprisings and movements among the tribes especially in Bihar had occurred as 
+early as in 1772. Some of the important movements among the tribes in British India were 
+Mizos (1810), Kols (1795 &amp; 1831), Mundas (1899)-On Christmas Eve, 1899, Birsa proclaimed 
+a rebellion to establish Munda rule in the land and encouraged ‘the killing of thikadars and 
+jagirdars and Rajas and Hakims (rulers) and Christians.’ Sai-yug would be established in place 
+of the present-day Kalyug., Santhals (1853), Muria Gonds (1886) and so forth 
+
+100 
+• 
+The Tana Bhagat movement, for example, derived its name from the ritual of‘expelling from 
+the Oraon land foreign spirits, nefarious powers and ghosts 
+• 
+The Kukis in Manipur revolted against the British in 1917- 19 in response to the alien 
+intervention in the traditional pattern of and way of life of the tribal people 
+• 
+The Zeliangrong movement was started by three tribal groups the Zenlei, Liangmei and the 
+Rongmei who together were called the Zeliangrong. This movement began essentially as a 
+social reform movement and was led by a young Rongmei Naga Jadonang and his cousin 
+Rani Gaidinliu. They formed the Heraka cult which sought to abolish some colonial customs, 
+and to reform and revive the traditional religion, as a response to Hinduism and impact of 
+Christianity. 
+Issues of integration and autonomy 
+• 
+Write short note on Tribal integration 
+• 
+changes have taken place in the tribal social stratification pattern in recent times? Factors? 
+• 
+socio-cultural consequences of tribals’ contacts with the non-tribals. What measures would 
+you suggest to bring the tribals in the national mainstream?                                                                
+• 
+Analyze critically the Government of India’s tribal policy 
+• 
+Write short note on Emergence of classes among tribes 
+• 
+problems of tribals in India and impact of tribal development efforts after Independence.                                    
+• 
+Unity and diversity among the tries in India                                                                 
+• 
+Analyze the changing nexus between caste and tribe                                                    
+ Following Independence of the country, the structural differentiation among most of the 
+tribals has become incontrovertible. The inequality among almost all tribes in the country is 
+striking in tenure of land control, occupational distribution, income employment of labour, 
+spread of education and urbanization, intensity of outside contact, access to productive 
+resources, life style and so on. 
+ Tribes in India are characterised by extreme heterogeneity, being placed at different levels 
+of social and economic development. Each one has reacted differently to the forces of 
+modernisation 
+ Some have become devastated as they came into contact with highly developed societies. In 
+contrast, there are some who have richly benefited from the gains of modernisation. 
+Because of differential impact the tribals have received, it is hazardous to generalise, 
+although some of the basic trends of modernisation and change may be conveniently 
+outlined. 
+Contacts of the Tribal Societies with Other Tribal and Non-tribal Social Groups 
+In anthropology, a tribe was conceptualised as a relatively isolated or semi-isolated community. Such 
+a community had its own cultural system being defined by self sufficiency, political autonomy, a 
+well-demarcated territory, a common dialect, folklore and deities. A large number of examples were 
+offered to show that a tribe was never completely isolated 
+
+101 
+ inter-tribal relations, the tribal settlements close to caste Hindu villages had exchange 
+relations on the pattern of jajmani with other patron andoccupational castes (Dumont) 
+1. Thinkers on tribes 
+Even the most isolated groups were part of a wider network of economic relations. Some like the 
+Gond in Central India, the Ahom in North-East India,had large kingdoms 
+• 
+Ghurye calls the tribal populations of India as imperfectly integrated segment of the 
+Hindus. 
+• 
+The Role of Bridge and Buffer: Because of their location of international borders, many of 
+these tribal communities played the role of bridge and buffer communities and so had 
+developed bonds with certain groups across the borders 
+2. Recent Economic changes: 
+• 
+Forest resources have dwindled and forests have been increasingly broughtunder 
+reservation 
+• 
+lostlot of land to experienced agriculturists/industries, for big projects like hydro-electric 
+reservoirs 
+• 
+displaced by such projects and,on the other, they have been given employment as wage 
+labourers 
+• 
+Penetration of market economy resulted in the tribals producing for market 
+• 
+Development measures are designed to promote settled agriculture and intensive 
+cultivation 
+3. Constitutional Provisions: 
+• 
+Article 19(5): state to impose restriction on freedom of movement or of residence in the 
+benefit of ST 
+• 
+Article 164: special minister for tribal welfare in MP, Bihar, Chhatisgarh, jharkhand and 
+Orrisa. 
+• 
+The Panchayat Raj (extension to the Scheduled Areas) Act, 1996 though still excludes tribal 
+areas in the North-East and tribals innon - scheduled areas and urban areas, does provide for 
+consultation with the Gram Sabha(village Council) before making acquisition of land for 
+development projects 
+• 
+The North-East India, beyond the present-day Assam, was always protected fromthe entry of 
+the outsiders by the Inner Line Policy. Even today, Indians from otherstates have to seek 
+Inner Line permit to enter certain states of the North-East likeNagaland, Mizoram, Arunachal 
+Pradesh 
+Other welfare schemes, laws, mechanisms, bodies and institutions 
+• 
+Scheduled Tribes live in contiguous areas . It is, therefore, much simpler to have anarea-
+approach for development activities and also regulatory provisions to protect their interests 
+• 
+Fifth Schedule and Sixth Schedule 
+• 
+Tribal Sub-Plan (TSP):  
+o part of the overall plan of a State/UT or a Central Ministry/Department 
+o TSP strategy isbeing implemented through  
+ 
+Integrated Tribal Development Projects (ITDPs)/ Agencies (ITDAs),  
+
+102 
+ 
+259 Modified Area Development Approach (MADA) and  
+ 
+82 Clusters 
+• 
+Special Central Assistance for Tribal Sub-Plan 
+• 
+National Scheduled Tribes Finance and Development Corporation 
+• 
+Special Schemes 
+o Adivasi Mahila Sashaktikaran Yojana (AMSY) 
+o Micro-credit scheme – launch of a new scheme 
+• 
+Tribal Cooperative Marketing Development Federation of India Ltd. (TRIFED) 
+4. Approaches to tribal development: 
+• 
+Hutton and others condemned too much of isolation and also of completeassimilation of 
+tribals. 
+• 
+V. Elwin wanted a revivalist policy to be adopted. Hisscheme of “National parks” pleaded 
+for the complete non-interference of the British rule and its withdrawal from the tribal 
+areas 
+• 
+G.S. Ghurye, a senior sociologist, made case for complete assimilation of tribals with rest of 
+people 
+• 
+D.N. Majumdar opines - best policy for tribes - controlled (planned) &amp; limited assimilation 
+• 
+Nehru’s Tribal panchsheel:  
+o People should develop along the lines of their own genius and - avoid imposing 
+anything  
+o Tribal rights in land and forests should be respected. 
+o try to train and build upteam of their own people- work of administration and 
+development 
+o not over-administer these areas or overwhelm them with multiplicity of schemes.  
+o We should judge results by the quality of human character that is evolved. 
+• 
+Vidyarthi- 3 kinds – 1) All tribes (macro development) 2) Targetted tribes (victims of dev 
+displacement 3) those on verge of extinction- (isolate, health indicators, rehabilitation etc) 
+5. Tribal movements since independence: 
+Since independence, the tribal movements have become more diverse. Despite their heterogeneity 
+at large, the common grievances of tribals is their dispossession and indignity, and aspirations form a 
+common platform with some subjugated non-tribals andthereby. consolidate pan-regional Ioyalties 
+and consciousness. 
+Yet, almost all tribal movements organized so far have been intrinsically associated with the 
+ethnic or nationality question 
+Tribal Elites: Being a late comer, the tribal elites are not able to competeequal terms with the non-
+tribal elites and this, tend to be an integral part of their community system. Tribal elites thus, cannot 
+fully separate from their own people 
+Naga movement:A large number of factors acted as catalysts for the Naga Movement. These were: 
+ fear of the losing special privileges bestowed upon them by the British 
+ the danger of erosion cultural autonomy and district 'ethnic identity' 
+ fear of losing the custonrary ownership of the hills. 
+ The spread of Christianity 
+ Developnlent of format education in the Naga Hills. 
+ Reaction to the fornlation of complex political structures 
+
+103 
+Tripura:surrounded by east Pakistan on all (except one) sides, socio-political developments there, 
+particularly communal riots, had a tremendous effect on the state particularly in terms of theintlux 
+of the Bengali refugees 
+Manipur:The Meitei State Conunittee was formed in 1967 in protest at Manipur's merger with the 
+India Union. This organisation gradually became a revolutionary body seeking an independent 
+Manipur governed on the lines of a Socialist ideology developed by Irabot Singh. The movement 
+weakened and the committee surrendered in  
+Motives for struggle:  
+• 
+The tribal struggles are essentially rooted in three interrelated motive forces namely, the 
+epistemology of individualism, statist ideology and capitalist model of development. The 
+movements are, therefore, for recognition of collective rights over the survival resources. 
+and internal self-determination in the legitimate cultural, linguistic spheres as well as 
+dynamic strategy for sustainable development. 
+• 
+Nearly 85 % of the tribal families remain below the poverty line as against national average 
+of 38 %. 
+• 
+Sixty per cent of them are nutritionally deficient 
+• 
+With thereservation of forests, came closures of areas for military and national security 
+purposes, large scale immigration of non-tribal population, extraction of mineral, 
+hydrological, andenvironmental resources, they have been loosing their land and land based 
+endowments,and facing de-culturalization. 
+• 
+Much has been said about the expenditure on tribal welfare. But actual expenditure 
+hadremained less than one per cent of the plan outlay till the end of the Fourth Five Year 
+Plan.Since then, it did increase to about three per cent but largely due to the inclusion of 
+infrastructural and administrative costs. 
+6. Tribes and education: 
+• 
+One of the basic problems plaguing the tribals is their economic, deprivation 
+andbackwardness. 
+• 
+The medium of instruction is another hindrance for promotion of education] 
+• 
+Apa Tani have made tremendous progress in the direction of modernisation. Despitethe 
+literacy rate of 14.04 per cent in Arunachal Pradesh , they have done extremely well in 
+seeking modern education. Many of them were studying in the universities of Guwahati, 
+Dibrugarh, Shillong and Delhi 
+• 
+In Kohima district, for example, both English and Angami are equally strong; in Meghalaya, 
+both English and Khasi have been developed, among the Toda, Tamil and English equally 
+accepted. 
+7. Tribals and emergent social stratification 
+• 
+Some sociologists have even called the tribes as backward Hindus. Historical and contextual 
+evidence rarely supports the thesis of the trend of transformation of tribes into castes as 
+such. For a couple a of decades, emulation of the dominant culture through sanskritization 
+swayed the tribal people. But as these attempts hardly improved their status of material 
+conditions of life, most have retrieved their unique ethnic identity. 
+• 
+Characterization of tribal peasant society varied from more or less undifferentiated 
+communities of peasants to stratified groups and further as a class society. -motive forces of 
+change - exogenous, endogenous or both - remain -unexplored arena in tribal research. 
+
+104 
+• 
+processes of economic liberalization and globalization have further accentuated class and 
+community divisions albeit regional and sectoral inequalities. This is the process of the 
+intensification of marginalization of tribal masses. 
+8. Tribes and modernisation 
+1. Santhal Tribe in Transition: 
+ The first exposure of the Santal to exogenously introduced changes was when the outsiders 
+ Santal Uprising (also called Santal Rebellion) 1855-1857 took place 
+ The building of steel mill and company city at Jamshedpur had an important bearing on the 
+Santal, where both the educated and illiterate could find suitable work. 
+ Having close interaction with caste Hindus, the Santal, especially of upper classes, imbibed 
+Hindu religion, caste practices, and claimed the status of Kshatriya 
+ As a result of the revival movement, mainly to save the Santal from a steady loss of land, 
+exploitative and oppressive interests of the outsiders, the Santal leaders rejected the Hindu 
+model 
+ With Jharkhanda Party, the Santal acquired an important political organ formobilising their 
+interests 
+2. Different aspects of modernisation in relation to the tribal societies 
+ Industrialisation: During the last four decades and particularly during the Plan periods, there 
+has been an acceleration of mining and manufacturing industries. Forest resources have 
+been gradually exploited, leading eventually to deforestation, in the hilly and forested belts 
+of tribal India. 
+ Education: The missionaries have played an outstanding role in spreading Western 
+education. Literacy rate for STs was lowest in Andhra Pradesh (17.16 percent) and highest 
+was in Mizoram (82 percent).Ashram schools, meant for tribal children living in remote and 
+isolated villages, have been opened up 
+ Certainly there has been an increase in tribal literacy. But the number of students continuing 
+to stay in schools till higher classes and then entering the portals of colleges very low. 
+Dropout rate, as said earlier, is very high, and for girls, it is much higher 
+ There are several reasons accounting for high dropout rate. The curriculum in most cases is 
+not relevant to the conditions in which the tribals live. They find education a kind of onerous 
+burden. Low standard of teaching and facilities in tribal schools is another factor. 
+ Adverse Effects of Modernity: construction of dams and launching of development plans in 
+tribal zones has necessitated displacement of the local population 
+ The tribals not fully conversant with cash economy squandered the money on various 
+attractions that were available in nearby industrial towns. Eventually they were 
+proletarianised. 
+ Modern diseases unknown to tribals have been introduced with the entry of outsiders in 
+tribal areas. Measles and influenza, the killer diseases for those who had not developed any 
+resistance to them, played havoc with the Andaman tribals. Similarly, at the time of 
+Independence, the Toda population had fallen to unde r500. The chief cause of their decline 
+was the prevalence of venereal diseases 
+
+105 
+ As a response to modernity, and the fact that traditional institutions of the people 
+disintegrate under its impact, there have been conscious attempts to revive traditional ways 
+of living 
+ One of the best studied cases is of Jharkhanda movement. The Jharkhanda Party,founded 
+by Jai Pal Singh, an Oxford educatedChristian of the Munda tribe, demanded carving out of 
+a new state, 
+ The basic issues behind this movement were land and forest alienation, training and job 
+deprivation due to influx of the outsiders, cultural submergence, and imbalanced 
+development 
+ Madhu Sarin- “The impoverishment and alienation of forest dependent villagers resulted in 
+widespread forest destruction &amp; state forest deptt being in perpetual conflict with forest 
+communities. 
+ Garrett Hardin in his ‘The Tragedy of the Commons’ discusses the impossibility of sustaining 
+commons under conditions of rapid  . Understanding is that the ‘commons’ is natural 
+resource shared by the local community that decides who uses it and how. There is another 
+side to this phenomenon namely; more often than not those who suffer are not responsible 
+for the problem. Shifting cultivation is sustainable because it defines relations to land and 
+forest in terms of individual rights and collective responsibility. Any family will move from 
+one clearing to another once in two years, over at least 24 clearings. The internal logic of the 
+system is that a clearing is husbanded for one year and fallow for forty-eight years. In these 
+forty-eight years the clearing is re-forested 
+ There are no technical solutions to this problem, that is to say no technology or technique 
+can measure it. This makes it the commons. The commons are indispensable and for this 
+reason people have a relationship with it. Their recovery is thus not confined to the 
+restoration of community ownership. 
+ Vidyarthi book- Nature Man Spirit complex- De-tribalization is a product of deforestation 
+ AR Desai- British- systematic destitution. 
+Miscellaneous: 
+1. Caste versus tribe 
+• 
+Bailey- only solution to the problem of definition of tribes - to conceive of a continuum of 
+which at one end are tribes and at the other are castes. The tribes have segmentary, 
+egalitarian system and are not mutually inter-dependent, - castes in a system of organic 
+solidarity. - direct access to land and no intermediary is involved  
+2. The pastoralist and polyandrous: the toda 
+• 
+practice adelphic polyandry- a woman on her marriageautomatically becomes the wife of all 
+brothers  
+• 
+only tribe who claims to bevegetarians. Their subsistence is dependent on their buffaloes- 
+dairy 
+• 
+According to the Toda tradition no woman can be aroundtheir dairy or buffalo pen; and no 
+Toda man who has not been properly ordainedcan enter into their dairy 
+• 
+Biological paternity - no importance. Paternity for socialpurpose is recognised when a man 
+performs bow and arrow ceremony in theseventh month of the pregnancy of his wife. 
+
+106 
+Thereafter, all the children born ofthat woman would be considered his unit until someone, 
+usually his brother wouldperform another bow and arrow ceremony.  
+Tribe and caste 
+• 
+Castes - regulated by the hereditary division of labour, hierarchy, principle of purity and 
+pollution, etc.  
+• 
+Tribes on other hand -seen as one characterized by the absence of features attributed to the 
+caste. 
+• 
+Said: kinship govern the tribal society. Each individual is hence considered to be equal to 
+others; in contrast inequality, dependency and subordination is an integral feature of caste 
+society; tribes: maintain similar forms, practices and behaviour pattern for both function of 
+the religion; also shown to be different in respect of the psychological disposition of its 
+members (said to take direct, unalloyed satisfaction in pleasures of the senses whether in 
+food, drink, sex, dance or song 
+• 
+Assumptions misleading In India , hardly any tribes which show all of these characteristics. 
+May be relatively homogenous as compared to castes but not devoid of inequalities &amp; 
+differences. 
+• 
+The only thing in common is, as Beteille puts it, - they all stand more / less outside Hindu 
+civilization. 
+• 
+Transformation to castes 
+o Sinha- tribes-dimension of little tradition - cannot be adequately understood unless 
+seen in relation to the great tradition. Thus, viewed in constant change &amp;tribals not 
+static group. 
+o Large no. of anthropological works of post independence era-&gt; study phenomena 
+of tribe being assimilated by Hindu caste system 
+ 
+Kosambi has referred to tribal elements being fused into the general society 
+ 
+Roy Burman classified tribes as (1) those incorporated in Hindu society (HS), 
+(2) positively oriented to HS, (3) negatively oriented and (4) those indifferent 
+to HS. 
+ 
+Elwin even wrote - whole problem was - how to enable tribesmen of first 
+and second classes to advance direct into fourth class without having to 
+suffer despair and degradation of third. 
+o Sanskritisation is also seen as a method through which tribes- absorbed into Hindu 
+society 
+o other significant method - what Sinha calls as the state formation. 
+o At times anthropologists – terms as Kshatriyisation &amp; Rajputisation instead 
+Sanskritisation. 
+o Hinduization is more closely linked to Tribals- though scholars argue- not possible 
+to be hindu without being engulfed in caste stratification-but that not empirical 
+reality- Theoretically it is possible to become Hindu in sense of embracing a form of 
+Hindu faith and practices w/o becoming part of HS in the sense of Hindu social 
+organization viz. caste. 
+o Paradox of hinduization of tribes- not whole groups - in sections. So,Same tribe 
+both sides 
+
+107 
+o Bhagat movement-tribes even when they have been hinduized do not describe 
+themselves as Hindus but as Bhagats. It is outsiders who describe them as ‘Hindus’. 
+o Similarly language-not possible -into caste society without first - into linguistic 
+community 
+• 
+Basis for misconstruction Elsewhere in the world where tribes are not linked with the 
+civilization complex, such problems does not arise as studied in own rights &amp; against the 
+backdrop of process. 
+o tribes have not been studied in their own right but only in relation to the general 
+Indian society, which was marked by overriding features of caste, peasant and social 
+differentiation. 
+• 
+tribal studies are not to be categories as caste, peasant or social heterogeneity but groups or 
+communities such as those of the regional communities- the Bengalis, Assamese, Gujratis, 
+etc. The counterparts of tribes are not as case so far but communities or societies 
+incorporating castes. 
+• 
+Till today scholars - not arrived at a systematically worked out criterion towards 
+distinguishing tribe from caste </div></div></div></body></html>

@@ -1,0 +1,2310 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Karl Marx – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Karl Marx (1818–1883)</h1>
+
+<div class="rev-strip"><b>Core Formula:</b> Material Conditions → Mode of Production → Class Polarisation → Alienation → Revolution → Classless Society</div>
+
+<h2>1. Conceptual Architecture</h2>
+<div class="vflow"><div class="node">Historical Materialism</div><div class="arrow">▼</div><div class="node alt">Mode of Production = Forces + Relations</div><div class="arrow">▼</div><div class="node neutral">Base (Economy) determines Superstructure</div><div class="arrow">▼</div><div class="node warn">Class Struggle: Bourgeoisie vs Proletariat</div><div class="arrow">▼</div><div class="node">Revolution → Dictatorship of Proletariat</div><div class="arrow">▼</div><div class="node">Classless Communist Society</div></div>
+
+<h2>2. Core Concepts – Visual Map</h2>
+<div class="tree"><span class="root">KARL MARX</span><ul><li><span class="branch">Historical Materialism</span><ul><li><span class="leaf">Primitive Communism → Ancient → Feudal → Capitalist → Socialist</span></li><li><span class="leaf">Dialectical method: Thesis → Antithesis → Synthesis</span></li></ul></li><li><span class="branch">Class Analysis</span><ul><li><span class="leaf">Bourgeoisie (owns means of production)</span></li><li><span class="leaf">Proletariat (sells labour power)</span></li><li><span class="leaf">Class-in-itself → Class-for-itself (consciousness)</span></li><li><span class="leaf">Lumpenproletariat (non-revolutionary underclass)</span></li></ul></li><li><span class="branch">Alienation</span><ul><li><span class="leaf">From Product – worker doesn't own output</span></li><li><span class="leaf">From Process – work is repetitive, forced</span></li><li><span class="leaf">From Species-Being – loss of creative essence</span></li><li><span class="leaf">From Fellow Workers – competition replaces solidarity</span></li></ul></li><li><span class="branch">Surplus Value</span><ul><li><span class="leaf">Labour creates value > wages received</span></li><li><span class="leaf">Difference = Surplus Value = Capitalist profit</span></li><li><span class="leaf">Rate of exploitation = S/V (surplus / variable capital)</span></li></ul></li></ul></div>
+
+<h2>3. Key Thinker Quotes</h2>
+<div class="card-grid"><div class="card"><div class="card-title">On History</div><ul><li>'The history of all hitherto existing society is the history of class struggles.'</li></ul></div><div class="card"><div class="card-title">On Consciousness</div><ul><li>'It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.'</li></ul></div><div class="card"><div class="card-title">On Ruling Ideas</div><ul><li>'The ruling ideas of each age have ever been the ideas of its ruling class.'</li></ul></div><div class="card"><div class="card-title">On Religion</div><ul><li>'Religion is the opium of the people – the sigh of the oppressed creature.'</li></ul></div></div>
+
+<h2>4. Base-Superstructure Model</h2>
+<div class="vflow"><div class="node alt">SUPERSTRUCTURE: Law, Politics, Religion, Culture, Media, Education</div><div class="arrow">▼</div><div class="node neutral">← shaped by →</div><div class="arrow">▼</div><div class="node">BASE (Economic Infrastructure)</div><div class="arrow">▼</div><div class="node">Forces of Production (tech, labour, raw materials)</div><div class="arrow">▼</div><div class="node">Relations of Production (ownership patterns, class relations)</div></div>
+
+<h2>5. Comparison: Marx vs Weber vs Durkheim</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Marx</th><th>Weber</th><th>Durkheim</th></tr><tr><td><b>Core Focus</b></td><td>Class conflict & exploitation</td><td>Subjective meaning & rationalization</td><td>Social solidarity & integration</td></tr><tr><td><b>Stratification</b></td><td>Unidimensional (Economic class)</td><td>Multidimensional (Class, Status, Party)</td><td>Division of labour → solidarity</td></tr><tr><td><b>Religion</b></td><td>Ideological opium</td><td>Source of social change (Protestant Ethic)</td><td>Sacred glue binding community</td></tr><tr><td><b>Method</b></td><td>Historical materialism (macro)</td><td>Verstehen / Ideal Types (micro-macro)</td><td>Positivism / Social Facts (macro)</td></tr><tr><td><b>Change Driver</b></td><td>Class struggle & contradictions</td><td>Ideas, charisma, rationalization</td><td>Anomie, moral regulation, density</td></tr><tr><td><b>Vision of Modernity</b></td><td>Exploitation → revolution</td><td>Iron cage of bureaucracy</td><td>Anomie → organic solidarity</td></tr></table></div>
+
+<h2>6. Alienation – Process Flow</h2>
+<div class="hchain"><div class="step">Capitalism</div><span class="arr">→</span><div class="step">Private Property</div><span class="arr">→</span><div class="step">Wage Labour</div><span class="arr">→</span><div class="step red">Surplus Extraction</div><span class="arr">→</span><div class="step red">Loss of Control</div><span class="arr">→</span><div class="step red">ALIENATION</div></div>
+<h3>Four Dimensions of Alienation</h3>
+<div class="card-grid"><div class="card"><div class="card-title">From Product</div><ul><li>Worker creates commodity</li><li>Does not own or control it</li><li>Product becomes alien force</li></ul></div><div class="card"><div class="card-title">From Process</div><ul><li>Work is externally imposed</li><li>No creativity or autonomy</li><li>Activity belongs to another</li></ul></div><div class="card"><div class="card-title">From Species-Being</div><ul><li>Humans are creative beings</li><li>Capitalism reduces to mechanical labour</li><li>Loss of essential human nature</li></ul></div><div class="card"><div class="card-title">From Fellow Workers</div><ul><li>Competition replaces solidarity</li><li>Atomisation of workforce</li><li>Class against class</li></ul></div></div>
+
+<h2>7. PYQ Keywords & Answer Map</h2>
+<div class="kw-row"><span class="kw">Historical Materialism</span><span class="kw">Base-Superstructure</span><span class="kw">Alienation</span><span class="kw">Surplus Value</span><span class="kw">Class Consciousness</span><span class="kw">Mode of Production</span><span class="kw">Dialectics</span><span class="kw">Ideology</span><span class="kw">Commodity Fetishism</span><span class="kw">False Consciousness</span></div>
+<div class="pyq-box"><div class="label">UPSC PYQ Angles</div>
+<ul>
+<li><b>2023:</b> Explain Marx's analysis of capitalism.</li>
+<li><b>2021:</b> Examine Karl Marx's concept of alienation.</li>
+<li><b>2019:</b> Explain the base-superstructure model.</li>
+<li><b>2017:</b> Critically examine historical materialism.</li>
+</ul></div>
+
+<h2>8. Indian Application</h2>
+<div class="tree"><span class="root">Marx in Indian Sociology</span><ul><li><span class="branch">A.R. Desai</span><ul><li><span class="leaf">Social Background of Indian Nationalism</span></li><li><span class="leaf">Colonial capitalism → Indian bourgeoisie → National Movement</span></li></ul></li><li><span class="branch">D.D. Kosambi</span><ul><li><span class="leaf">Marxist historiography of ancient India</span></li><li><span class="leaf">Economic basis of caste system</span></li></ul></li><li><span class="branch">Gail Omvedt</span><ul><li><span class="leaf">Caste as mechanism of class exploitation</span></li><li><span class="leaf">Dalit movements as class resistance</span></li></ul></li><li><span class="branch">Contemporary</span><ul><li><span class="leaf">Gig economy alienation (Zomato/Swiggy workers)</span></li><li><span class="leaf">Agrarian distress → farmer suicides</span></li><li><span class="leaf">Naxalite movement in Red Corridor</span></li></ul></li></ul></div>
+
+<h2>9. Answer Framework</h2>
+<div class="fw-box"><div class="label">20-Mark Answer Template</div>
+<b>Intro (40 words):</b> Define key concept + locate in Marx's wider project<br>
+<b>Para 1 (80 words):</b> Core theoretical mechanism with quotes<br>
+<b>Para 2 (80 words):</b> Counter-perspectives (Weber, Dahrendorf, Feminist critique)<br>
+<b>Para 3 (50 words):</b> Indian application (Desai, Omvedt, contemporary examples)<br>
+<b>Conclusion (30 words):</b> Balanced synthesis – relevance in late capitalism
+</div>
+
+<h2>10. 30-Second Revision</h2>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Karl Marx</div>
+<div class="hchain"><div class="step">Material Base</div><span class="arr">→</span><div class="step">Shapes Superstructure</div><span class="arr">→</span><div class="step">Class Polarisation</div><span class="arr">→</span><div class="step red">Alienation</div><span class="arr">→</span><div class="step green">Revolution</div><span class="arr">→</span><div class="step green">Communism</div></div>
+<b>Quote:</b> "The ruling ideas of each age have ever been the ideas of its ruling class."<br>
+<b>Criticism:</b> Economic determinism, failed prediction of Western revolution, ignored middle class growth<br>
+<b>Indian Link:</b> A.R. Desai, D.D. Kosambi, Naxalite movements, Gig economy alienation
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 70–82)</div><div class="src-excerpt">70 
+TOPIC-04- Sociological Thinkers: 
+KARL MARX 
+. KARL MARX and HISTORICAL MATERIALISM 
+Historical materialismis the scientific core of Marx’s sociological thought. 
+Before that, Marx’s views on human society and human nature. 
+• 
+Society as an Interrelated Whole 
+• 
+Changeable Nature of Society 
+• 
+Human Nature and Social Relationships: Human will is not a passive reflectionof events, but 
+contains the power to rebel against circumstances in the prevailing limitations of ‘human 
+nature’.It is not that people produce out of material greed or the greed to 
+accumulatewealth. But the act of producing the essentials of life engages people into social 
+relationships that may be independent of their will. In most of humanhistory, according to 
+Marx, these relationships are class relationships thatcreate class struggle. 
+HM- meaning: 
+• 
+HM best understood as Marx’s sociological theory of human progress. 
+• 
+Material conditions or economic factors affect the structure &amp;development of society.  
+• 
+His theory is that material conditions essentiallycomprise technological means of production 
+and human societyis formedby the forces and relations of production. 
+• 
+It is historical because Marx has traced the evolution of human societies from one stage to 
+another.Materialism simply means that it ismatter or material reality, which is the basis for 
+any change. 
+• 
+He says that new developments of productive forces of society come inconflict with 
+existing relations of production. When people becomeconscious of the state of conflict, 
+they wish to bring an end to it.Thisperiod of history is called by Marx the period of social 
+revolution. Therevolution brings about resolution of conflict.  
+• 
+The earlier view that of Hegel, was that ideas were the cause of change. Marx opposedthis 
+view and instead argued that ideas were a result of objective reality. 
+• 
+LikeHegel, Marx recognised that the history of mankind was simply a singleand non-
+repetitive process. 
+• 
+Marx repudiated Hegelianand Post-Hegelian speculative philosophy and  built on 
+Feuerbach’santhropological naturalism 
+
+71 
+The motivating force in history, according to Marx, is the manner in which human beings act upon 
+nature in order to obtain their basic survival needs.The production of material life is the first 
+historical act, in Marx’s view.Even after meeting survival or primary needs, human beings remain 
+dissatisfied. This is because new or secondary needs arise as soon as primary ones are fulfilled. 
+• 
+Social Relations, Over and Above Individuals 
+• 
+Infrastructure and Superstructure: Social relations are defined in terms of material 
+conditionswhich he calls infrastructure.  
+• 
+Forces and Relations of Production 
+• 
+Social Change in Terms of Social Classes: ForMarx, social change displays a regular pattern. 
+Marx constructs, in broadterms, a historical sequence of the main types of society, 
+proceeding fromthe simple, undifferentiated society of ‘primitive communism’ to the 
+complexclass society of modern capitalism. He provides an explanation of the greathistorical 
+transformations which demolish old forms of society and createnew ones. Each period of 
+contradiction between theforces and the relations of production is seen by Marx as a period 
+ofrevolution.(primitive 
+communism 
+ancient 
+societyfeudal 
+societycapitalismcomunism.) 
+• 
+Dialectical Relationship between the Forces and Relations ofProduction 
+In the effort to satisfy primary and secondary needs, human beings enter into social relationships 
+with each other.As material life becomes more complex, social.relationshiptoo undergo a change. 
+It is the economic “‘infrastructure” that shapes or moulds/the rest of society. It is the particular 
+mode of production from which emanate the relations of production on which the whole cultural 
+superstructure rests. Law, polity, cultural formations and so on cannot beseparated from the 
+economic basis in which they are embedded.  
+This is a very important methodological contribution. Marx stresses on the study of human societies 
+as wholes or systems in which social groups, institutions, beliefs and doctrines are interrelated. They 
+cannot be studied in isolation, rather they should be studied in their interrelations. 
+HISTORICAL MATERIALISM IS NOT ECONOMIC DETERMINISM 
+Marx recognised that without culture there can be no production possible. For him, mode of 
+production includes social relations of production which are relations of dominationand 
+subordination into which men and women are born or involuntarily enter.Class is a category that 
+describes people in relationships over time, and the ways in which they become conscious of these 
+relationships.Class is an ‘economic’ and also a ‘cultural’ formation. It is impossible to reduce class 
+into a pure economic category. 
+
+72 
+Conclusion 
+Historical materialism introduced into sociology a new method of inquiry, new concepts, and a 
+number of bold hypotheses to explain the rise, development, and decline of particular forms of 
+society. Also, originality of historical materialism was in its immense effort to synthesise in a critical 
+way, the entire legacy of social knowledge since Aristotle. Marx’s purpose was to achieve a better 
+understanding of the conditions of human development. 
+LAW OF DIALECTICS: 
+Marx rejected Hegel’s faith in Idealism but adopted and adapted Hegel’s use of the dialectical 
+methodology. According to Hegel, each thesis has its antithesis. The thesis represents the positive 
+view and the antithesis represents the opposite or negative view. It means that each statement of 
+truth has its opposite statement.The antithesis or the opposite statement is also true.  
+In course of time, the thesis and antithesis are reconciled in the form of synthesis. The synthesis is 
+the composite view. As history progresses, the synthesis becomes a new thesis. The new thesis then 
+has an antithesis, with eventual prospect of turning into a synthesis. And thus goes on the process of 
+dialectics. 
+While Hegel applied this understanding of the process of dialectics to the progress of ideas in 
+history, Marx accepted the concept of dialectics but did not, like Hegel, perceive truth in the 
+progress of ideas. He said that matter is the realm of truth and tried to reach the truth via 
+materialism. This is why Marx’s theory is known as historicalmaterialism while Hegel’s system is 
+called dialectical idealism. 
+In brief, we can say that Marx’s theory of historical materialism states that all objects, whether living 
+or inanimate, are subject to continuous change. The rate of this change is determined by the laws of 
+dialectics. In other words, there are forces which bring about the change. You can call it the stage of 
+antithesis. The actual nature of change, i.e., the stage of synthesis, will be, according to Marx, 
+determined by the interaction of these two types of forces. 
+Social Reality and Consciousness: 
+For Marx, reality is not determined by human consciousness. According to him, social reality 
+determines human consciousness. This results in an overall conception of the ways of human 
+thinking that must be explained in terms of social relations of which they are a part. 
+
+73 
+Marx - Modes of Production 
+For Karl Marx, the history of human societies is the story of how people relate to one another in 
+their efforts to make a living. He said, “The first historical act is…the production of material life. He 
+considers that forces of production along with relations of production form the basis of economic 
+and social history of every society. 
+The concept of mode of production has been described by Marx as comprising of firstly, the forces of 
+production and secondly, the relations of production. The crucial element in defining mode of 
+production is ‘the way in which the surplus is produced and its use controlled”.The forces of 
+production consist of such items as, the capital, the tools and machinery, raw material, and so on. 
+The relations of production are the relationships between the owners of the means of production 
+and the labourers who sell their labour for wages in the labour-market. 
+According to Marx, the development of society undergoes different phases in history from primitive, 
+ancient, asiatic, feudal, capitalistic and socialistic to ultimately communist type. In Marx’s writing, 
+stages of social history are differentiated not by what human beings produce but by how, or by what 
+means, they produce the material goods for subsistence.With these phases of historical 
+development coincides the development of the different modes of economy. Primitive society had 
+primitive mode of production, and ancient society had slave mode of production. Asiatic society had 
+asiatic mode of production based on agriculture and irrigation. Feudal society had feudal mode of 
+production based on the division of the landlords and serfs. In the capitalist society we have the 
+capitalist mode of production in which the classes of capitalists and workers exist. 
+This description, given by Marx, of the historical development of societies and the consecutive 
+changes in the mode of production is called historical and dialectical materialism. Each stage follows 
+logically from the previous one. This is because each stage contains certain inner contradictions or 
+tensions. These contradictions eventually break the system down and a new stage emerges from the 
+womb of the old. 
+Four modes of production: 
+1. Primitive Communal system: 
+The primitive-communal system was the first and the lowest form of organisation of people and it 
+existed for thousands of years. In this system of very low level of forces of production, the relations 
+of production were based on common ownership of the means of production. In such a situation, 
+exploitation of humans by humans did not exist because of two reasons. Firstly, the tools used 
+(namely, means of production) were so simple that they could be reproduced by anyone. These 
+were implements like spear, stick, bow and arrow etc. Hence no person or group of people had the 
+monopoly of ownership over the tools. Secondly, production was at a low-scale. The people existed 
+more or less on a subsistence level. 
+2. Asiatic Mode of Production: 
+• 
+A characteristic of primitive communities in which ownership of land is communal. 
+• 
+These communities are still partly organised on the basis of kinship relations. 
+
+74 
+• 
+State power, which expresses the real or imaginary unity of these communities, controls the 
+use of essential economic resources, and directly appropriates part of the labour and 
+production of the community. 
+• 
+This mode of production constitutes one of the possible forms of transition from classless to 
+class societies 
+3. Ancient Mode of Production: 
+• 
+precede capitalist production 
+• 
+Master has the right of ownership over the slave and appropriates the products of the 
+slave’s labour. 
+• 
+The master’s profit is constituted by the difference between what the slaves produce and 
+what they consume. 
+• 
+The possibility of accumulation comes about through the multiplication of slaves 
+independently of growth in the productivity of labour. 
+4. Feudal Mode of Production: 
+• 
+Just as capitalists exploited the workers or the ‘proletariat’, so did the feudal lords exploit 
+their tenants or ‘serfs’. 
+• 
+Feudal rent whether in the form of services or taxes was an important component of the 
+feudal mode of production. 
+5. Capitalism- A stage in human history 
+The stage of capitalism, according to the Marxist interpretation of history, is a natural outcome of 
+the contradictions within the feudal system. The feudal order was marked by the oppression of 
+‘serfs’ by the feudal lords. The tensions within the system lead to the breakdown of feudalism 
+freeing large numbers of tenants from the feudal lands. The growing towns absorbed these people. 
+A labour force thus became available for product manufacture. The development of new machines, 
+the birth of the factory system and the mass production of goods consolidated the new economic 
+system called ‘capitalism’. It is a stage that will generate its own contradictions too. 
+As a mode of production, capitalism is characterised by the following features. 
+1. 
+Production for sale rather than for self-use 
+2. 
+The existence of a market where labour-power is bought and sold 
+3. 
+Exchange takes place through money 
+4. 
+The capitalist controls the production process 
+5. 
+The capitalist controls financial decisions 
+6. 
+Competition 
+6. Socialism: 
+7. Communism:  
+
+75 
+Marx discussed communism as a form of society. In the Economic and Philosophical Manuscripts 
+(1844) he wrote that ‘Communism is thepositive abolition of private property, of human self-
+alienation, and thusthe real appropriation of human nature, through and for man’. He concluded 
+that a transitory stage of Proletarian democracy must normally and inevitably culminate in 
+communism. 
+In communist society where nobody has one exclusive sphere of activity but each can become 
+accomplished in any branch he wishes, society regulates the general production and thus makes it 
+possible for me to do one thing today and another tomorrow, to hunt in the morning, fish in the 
+afternoon, rear cattle in the evening, criticize after dinner, just as I have a mind, without ever 
+becoming hunter, fisherman, herdsman or critic 
+Capitalism and Class Conflict 
+The very foundations on which capitalism survives, namely, the existence of private property, mass 
+production of commodities under the factory system for profit and the existence of a working class 
+that is forced to sell its labour-power in the market, leads to polarisation of classes. 
+As capitalism progresses, these class divisions become wider. The interests of the bourgeoisie and 
+proletariat become more and more separate. The proletariat becomes unified. After all, they share 
+the same problems and begin to seek the same solutions. A ‘class in itself’ becomes a ‘class for 
+itself’. 
+Forces of production: 
+The forces of production express the degree to which human beings control nature. The more 
+advanced the productive forces are, greater is their control over the nature and vice versa. You can 
+say the forces of production are the ways in which material goods are produced. They include the 
+technological know-how, the types of equipment in use and goods being produced for example, 
+tools, machinery, labour and the levels of technology are all considered to be the forces of 
+production. 
+Relations of production: 
+Relations of production are the social relations found among the people involved in the process of 
+production. Relation of production is not merely the ownership of means of production. The 
+employer’s relation to the worker is one of domination and the worker’srelation with co-workers is 
+one of cooperation. 
+Mode of production: 
+A mode of production is the relationship between the relations of production and the forces of 
+production 
+Class and class conflict: Class in itself and class for itself 
+Marx recognised class as a unique feature of capitalist societies. This is one reason why he did not 
+analyse the class structure and class relations in other forms of society. 
+A social class has two major criteria: (i) objective criteria (ii) subjective criteria. 
+1. Objective Criteria: People sharing the same relationship to the means of production comprise a 
+class. For example – all labourers have a similar relationship with the landowners. This is he calls 
+
+76 
+‘class in itself’. According to him it is not sufficient for class to be ‘class in itself’ but it should also be 
+class for itself i.e. the subjective criteria. 
+2.Subjective Criteria: A similar consciousness of a class serves as the basis for uniting its members 
+for organising social action. Here this similar class consciousness towards acting together for their 
+common interests is what Marx calls – “Class for itself”. 
+In his work The Poverty of Philosophy, Marx obverses that the working class which exists in this 
+manner is only a mass of individuals and is a mere class in itself. When it unites in its struggle against 
+capital it "forms itself into a class for itself. The interest it defends becomes class interests." 
+The strength of Marx’s class concept lies in the fact that he sees the two classes, as being linked with 
+each other in terms of an exploitative relationship. The haves have power over the have-nots by 
+virtue of its ownership of the means of production. When the have-nots become aware of their 
+exploited condition, they form a class for-itself. 
+Class Conflict: 
+Marx said that the class antagonism and subsequently the class conflict in the capitalist system will 
+usher in socialism in place of capitalism through a revolution. The contradiction between the forces 
+and the relations of production is the basis of this antagonism. Classes originated in society due to 
+number of reasons. Some of the important ones being : 
+i) Expansion of productive forces beyond the level needed for subsistence. 
+ii) The extension of division of labour outside the family 
+iii) The accumulation of surplus wealth 
+iv) The emergence of private ownership of resources. 
+The stark and wide disparities between the bourgeoisie and proletariat create some tiny islands of 
+prosperity in a vast ocean of poverty and misery. This contradiction, according to Marx, will 
+eventually produce a revolutionary crisis. The proletariat, which constitutes and will increasingly 
+constitute the vast majority of the population, will become a class, that is, a social entity aspiring for 
+the seizure of power and transformation of social relations. He had no love for emotionalism and 
+humanitarianism and appeal to idealism etc. He conceived of the class conflict on every front and 
+proposed the formation of a political party which would eventually gain victory and be the 
+conquering class. 
+Dictatorship of proletariat: 
+All the revolutions of the past were accomplished by minorities for the benefit of minorities. The 
+revolution of the proletariat will be accomplished by the vast majority for the benefit of all. The 
+proletarian revolution will, therefore, mark the end of classes and of the antagonistic character of 
+capitalist society. This would mean that the private ownership of property will be abolished. The 
+proletariat will jointly own means of production and distribute the produce according to the needs 
+of the members of the society. This stage is called the stage of dictatorship of proletariat. This stage 
+is called the stage of dictatorship of proletariat. This stage will later on convert into a stateless 
+society where the communist system will finally be established in the society. This will also end all 
+
+77 
+kinds of social classes and of all kinds of class conflicts for future. This will also mean de-alienation of 
+the proletariat. 
+MARX and SOCIAL CHANGE: 
+For Marx, it is not enough to describe the world. He has a plan for changing it. Thus, his sociological 
+thinking largely concerns the mechanism of change. To understand social change, he has derived its 
+phases from the philosophical ideas of Hegel, the German philosopher. 
+Change from one phase to the next was viewed by them as a state of revolution brought about by 
+conflicts between old institutions and new productive forces. He named  the French and American 
+revolutions as bourgeois revolutions 
+Marx’s concept of socialist revolution presupposes an era of shift from capitalism to socialism. He 
+explained bourgeois revolution as a defeat of the aristocracy. This defeat came at the end of a long 
+period of growth of capitalism. The overthrow of the bourgeoisie is, on the other hand, only the first 
+phase of the revolutionary change from capitalism to socialism. 
+In fact, Marx conceived intensification of class antagonism in capitalism, because the new forces of 
+production do not correspond to the relations of production. There will be increasing gap between 
+the levels of distribution of gains between the two classes. This shall leave the have-nots extremely 
+alienated and conscious of their class interests. 
+ The socialist revolution according to Marx would be qualitatively different from all the revolutions 
+of the past as it would for the first time, after the beginning of history of inequality and exploitation, 
+usher in a stage of classless society with a hope for all members of society. 
+
+78 
+KARL MARX and ALIENATION 
+Alienation literally means “separation from”.The concept alienation describes the estrangement of 
+individuals from one another, or from a specific situation or process.Marx has conceived of 
+alienation as a phenomenon related to the structure of those societies in which the producer is 
+divorced from the means of production and in which “dead labour” (capital) dominates “living 
+labour” (the worker). 
+In Marx’s analysis of bourgeois society, there are two directly related but partially separable sources 
+of alienation rooted in the capitalist mode of production. The first of these is alienation in the 
+labour-process, in the productive activity of the worker. The second is the alienation of the worker 
+from his product, that is, from control of the result of the labour process. For the sake of 
+convenience, Giddens refers to the former as ‘technological alienation’ and latter as ‘market 
+alienation’. 
+In his Economic and Philosophical Manuscripts (EPM) published in 1844, Marx analyses various 
+aspects of alienation. 
+1) Firstly, the worker is alienated from the product of his labour. The product in which he expresses 
+and realises himself does not belong to him. It is appropriated by the capitalists and sold on the 
+market. With realisation of surplus-value capital grows, and with capital the alien power which 
+controls and dominates the life of the worker. The more he works, the better he produces, the 
+stronger becomes this alien power of capital. 
+2) Under the capitalist conditions the worker is alienated from the act of producing itself. The most 
+human activity does no longer belong to the producer himself. It has become a commodity sold and 
+bought on the market, the commodity of labour power. The buyer of this commodity, the capitalist, 
+determines what the worker does and how he has to do it.In handicrafts and manufacture, the 
+workman makes use of a tool, in the factory, the machine makes use of him. 
+3) Capitalist production alienates the worker from his being a member of the human species and 
+from his humanity, as being a fellow being withother human beings. His social activity, production 
+turns into a meansfor his individual existence, for earning a wage. This implies his alienationfrom 
+other human beings with whom he competes for scarce jobs. 
+De-Humanisation of Labour: in process of production: 
+Theory of surplus value: Following Adam Smith, Marx distinguished in a commodity, two aspects: 
+they have a use-value and an exchange value.commodity is an article, which can satisfy one or the 
+other human need, is a use value. The exchange-value or simply the value, as distinguished from the 
+use-value, consists of the abstract labour incorporated in the commodity. The measure is not the 
+time which the individual labourer may have spent which may be above or below average, but the 
+average time needed on a given level of productivity, what Marx calls the “socially necessary labour-
+time”. 
+For the worker his labour power has only an exchange value. He cannot use it for his own purposes, 
+because he has no means of production. But he can sell it in order to make a living. The exchange 
+value is determined as in the case of every other commodity by the labour-time necessary for its 
+production or reproduction; that means, in this case by the cast of the “means of subsistence” 
+needed to maintain the worker and his children, the future workers. 
+
+79 
+The wage covers only what is needed to maintain the labourer, his value. But what he produces is 
+more than that. The difference is called the surplus-value. The capitalist appropriates the surplus. 
+The capitalist tries to increase the rate of surplus value, which can be achieved in two ways: absolute 
+and relative surplus value. Absolute surplus value is produced by “prolongation of the working day”. 
+By such prolongation the time of surplus-labor is expanded. This method is especially applied in the 
+earlier stages of capitalism. We find it still in the unorganised sector of industry in India.Relative 
+surplus value arises from the “curtailment of the necessary labourtime,in other words from the 
+increase of productivity. 
+Labour-power is treated as a commodity in exchange for which workers may satisfy some of their 
+most immediate needs. But for Marx labour itself is the most essential characteristic of human life. 
+Without it, human kind not only cannot survive, it even cannot become human. Human labour is 
+imaginative, it is conscious and not instinctual.Human labour is social. It is self-realisation through 
+the production forothers and with others. Isolated individuals cannot survive on their own. 
+Productive interaction with nature requires co-operation, division of labour and exchange. 
+But the activity of the workers does not belong to himself, but to the capitalist. His life starts only 
+when the work is over. He works only for getting the means of life, not for life itself. That is what 
+Marx calls Alienation. 
+Alienation is an objective condition inherent in the social and economic arrangement of 
+capitalism.For Marx, the history of mankind is not only a history of class struggle but also of the 
+increasing alienation of man. 
+De-alienation: 
+Mere criticism of alienation was not the intention of Marx. His aim was to clear the path for a radical 
+revolution and for accomplishing communism understood as “the re-integration of one’s return to 
+oneself, the supersession of one’s self-alienation”. 
+This situation of the worker,or the producer does not alter by transforming private property into stat 
+property.Some forms of alienation in capitalist production have their roots in the nature of the 
+means of production and the related division of social labour, so that they cannot be eliminated by a 
+mere change in the form of managing production. 
+Far from being an eternal fact of social life, the division of society into mutually interdependent and 
+conflicting spheres (economy, politics, laws, arts, morals, religion, etc.), and the predominance of the 
+economic sphere, are, according to Marx, characteristics of a self-alienated society. The 
+dealienationof society is therefore impossible without the abolition of the alienation of different 
+human activities from each other. 
+
+80 
+MARX and Division of Labour 
+Marx pin-points two types of division of labour: 
+1. 
+Social division of labour: This exists in all societies. It is a process that is bound to exist in 
+order that members of a society may successfully undertake the tasks that are necessary to maintain 
+social and economic life. It is a complex system of dividing all the useful forms of labour in a society. 
+For instance, some individuals produce food, some produce handicrafts, weapons and so on. Such 
+exchanges spur on or provide an impetus to specialisation. 
+2. 
+Division of labour in industry or manufacture: This is a process, which is prevalent in 
+industrial societies where capitalism and the factory system exist. In this process, manufacture of a 
+commodity is broken into a number of processes. Each worker is limited to performing or engaging 
+in a small process like work in an assembly line.  
+Implications of Division of Labour in Manufacture: 
+1.  
+Profits accrue to the capitalist 
+2. 
+Workers lose control over what they produce 
+3. 
+Dehumanisation of the Working Class: The worker’s individual personality needs and 
+desires mean nothing to the capitalist. It is only the worker’s labour-power which is sold to 
+the capitalist in exchange for wages that concerns the capitalist. 
+4. 
+Alienation 
+Difference between Marx’s DOL and Durkheim’s DOL: 
+1. 
+Causes of Division of Labour: 
+Durkheim explains division of labour in industrial societies as a consequence of increased material 
+and moral density.Durkheim says the causes of division of labour lie in the fact that individuals need 
+to cooperate and do a variety of tasks in order that industrial society may survive. According to 
+Marx, division of labour is imposed on workers so that the capitalists may benefit. Durkheim stresses 
+cooperation, whilst Marx stresses exploitation and conflict. 
+2.  
+Consequences of Division of Labour: 
+Durkheim sees division of labour as a process that can be the basis of integration. Marx sees it as a 
+process bringing about dehumanisation and alienation, separating the creators from their creation. 
+The workers become slaves of the system of which they should have been the masters. 
+3. 
+Solutions to the Problems Related to Division of Labour: 
+Anomie according to Durkheim can be handled by making workers conscious of their role in society. 
+By making them feel organically linked and involved with the life of society. Meaninglessness will 
+then be changed into an awareness of the significance of their productive roles.According to Marx, 
+capitalism itself is the problem.The way out is through revolution, through which workers gain 
+control over the means of production. 
+4. Durkheim’s ‘Functional Model’ of Society and Marx’s ‘Conflict Model’: 
+Durkheim’s study of division of labour brings out his functional model of society. Durkheim sees 
+society as a system held together by the integrative contributions of its various institutions. Marx 
+sees history as a series of struggles between the ‘haves’ and ‘have-nots’. This leads to conflict and 
+change. This is the main difference in their approaches. 
+
+81 
+Marx and his Criticism: 
+While making a critical review of the Marxian approach, we must keep in view the following two 
+aspects of Marxism: 
+• 
+Marxism as a theory, 
+• 
+Marxism as a practice. 
+1. 
+Over-emphasis on historical materialism and conflict:As regards the first aspect, Marxian 
+approach has over emphasised the role of material forces and conflict. It has over-simplified the 
+class structure of the capitalist society–ignoring the importance of new occupation, professions, and 
+the middle class. 
+2. 
+Communism- a figment of imagination: In practice, the Marxist utopia could not be 
+achieved by the Communist Statesin the former Soviet Union and the Eastern Europe. The social 
+inequality and exploitation remained in communist States also. The Communist States were 
+characterised by dictatorship, police state, inefficiency and corruption. As a result not only the 
+Communist States collapsed but even the dream of Marxism was shattered in the Soviet Union and 
+the Eastern Europe. 
+3. 
+Growing middle class: Marx predicted that finally the intermediate strata, i.e., the middle 
+class woulddisappear and there would be only two classes, i.e., capitalist and the working class. But 
+a reverse process is visible whereby increasing numbers of affluent manual workers were entering 
+the middle stratum and becoming middle-class. Hence, polarization of classes is not happening in 
+the way Marx had envisaged. A middle mass society is emerging where the mass of the population is 
+middle rather than the working class. This process is visible in both capitalist and communist 
+societies.Goldthorpe and Lockwood, studied class mobility and inferred that in all capitalist societies 
+upward mobility is higher than downward mobility and people tend to be satisfied with their 
+positions. Thus, polarisation and revolution seem a very dim probability even centuries after 
+industrial revolution. 
+4. 
+One-cause explanation: With an increasing emphasis upon multi-casual explanation of social 
+problems, it has become difficult to provide an analysis by one cause alone, the economic, as Marx 
+propounded in his economic determinism. 
+5. 
+Common denominator: He assumes that all the complex, combined and variably skilled 
+labour tasks that characterize work under capitalism can be calculated in terms of their `common 
+denominator', simple average labour time. The counter-argument is that this equation just cannot 
+be computed, and that there is no independent reason for its plausibility. 
+6. 
+Teleological inevitabilism:  Commentators can be found on all sides, from the interpretation 
+of Marx as a `teleological' inevitabilist propounding a God's-eye view of history's inner meaning, to 
+his imaging as someone who believed, to the contrary, that history has no logic in itself, but is rather 
+constructed and reconstructed according to present political needs and struggles. 
+7. 
+Socialism, qualitatively similar to capitalism: Raymond Aaron in his work ’Eighteen 
+lectures on Industrial society’ has argued that there is not much difference between socialism and 
+
+82 
+capitalism as both are industrial societies founded on mass production. Both, export goods, thus 
+both are surplus societies. Hence, there is no qualitative difference between the two, but only 
+quantitative difference, where in capitalist state there are many bourgeois, whereas in socialist 
+state, there’s just one bourgeois i.e. the state.   
+8. 
+Classes are present in every society: Ossowski argues that if class means having identical 
+control over means of production, it is present in socialist countries too in the form of ruling class. 
+Ruling class here comprises of Bureaucracy, Army and members of politburo. Similar argument has 
+been put forward by Rosa Luxemburg and Elitist theorists like Schmpeter. Louis Althusser, in his 
+book ‘For Marx’says that ruling class dominates every society, first by ‘ideological state apparatus’ 
+and then by ‘repressive state apparatus’. 
+9. 
+Conflict in every society: Ralf Dahrendorf, in his book ‘class and class conflict in industrial 
+societies’ argues that power in socialism, stifles the choices of people, hence conflict is visible in 
+socialist countries too. 
+10. 
+Inter class conflict: Pierre Bourdieu, argues that capital is not with industrial capitalists but is 
+also possessed by intellectuals and politicians in form of cultural and symbolic capitals respectively. 
+Since, different kinds of capitalists are present, inter bourgeois conflict is also a possibility which 
+Marx failed to recognize.  
+11. 
+Different forms of protest: Different scholars have argued that protests need not just me 
+violent as Marx had propounded, but, different societies and groups manifest protests in different 
+ways. For example, hip hop music was born as a protest against oppression. Similarly, Gandhi’s 
+satyagrah was a form of protest. 
+12.  
+Multiple inequalities: Critical theorists, Post modernists and feminists have also added their 
+angles to critique of Marx for missing many aspects which were ignored by him, exaggerating the 
+role of mode of production as a basis for inequalities present in society. 
+ECMODTQCCIPI 
+Acronym- CITIQ MODE PC (Critique mode of production) 
+C- Conflict, I- inequalities, T- Teleological inevitabilism, I- inter class conflict, Q- Qualitatively diff, M- 
+middle class, O-one-cause explanation, D-Common Denominator, E-exaggeration &amp; overemphasis on 
+conflict and materialism, P-protests of diff forms, C- communism didn’t see light of the day. 
+Conclusion: 
+Marx is back, and for good reason. But Marx is not `back' in any straightforward way. For one thing, 
+it is Marx rather than Marxism whose strengths are being appreciated anew inhis diagnosis of 
+ceaseless capitalist dynamism and instability and his prescient sketches of globalization and 
+colonialism; </div><div class="src-title">Source: LEVELUP (pp. 53–82)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Sociology Foundation 3.0 (2023-24) 
+Handout – 05 
+Karl Marx  
+04. SOCIOLOGICAL THINKERS 
+a) KARL MARX (1818-1883) 
+‘Philosopher have so far only interpreted the world; the point is to change it.’- 
+Karl Marx 
+Intellectual background 
+The writings and thinking of Karl Marx are heavily borrowed from the writings of the 
+above great scholars. Let’s look into their ideas one by one. 
+Idealist Interpretation of History 
+Idealism starts by assuming the existence of super-natural and divine forces. 
+Idealism imagines things, presupposes the existence of spirits, “Idealises” everything, but doesn’t 
+offer proofs for what it proposes. Hegel, Comte, &amp; Weber (you will read him later) are regarded as 
+philosophers of Idealism. However, what differentiates Hegel from the other two is that 
+Hegel explained evolution of Ideas through Dialectical process. 
+G.W.F. HEGEL 
+Hegel’s major contribution was his unique way of understanding/looking at the history. 
+In his book Philosophy of History (1830), Hegel, a German Enlightenment thinker, explained 
+that neither progress in history is linear nor accidental.  
+Karl Marx. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+DIALECTICAL IDEALISM 
+ History follows pattern of progress in a dialectical fashion in 
+which the original idea (thesis)  
+o 
+contains within itself a contradiction,  
+o 
+is then challenged by an antithesis 
+o 
+the interaction of both (thesis-antithesis) produces a 
+“synthesis”. This is DIALECTICAL IDEALISM (humanity 
+evolving through the dialectic of ideas or ideological 
+conflict.) 
+1. Society keeps evolving through conflict between ideas 
+until we reach an Absolute idea. He believed that such a 
+pattern is constantly observable in history.  
+2. Absolute idea would be reached as part of the cosmic plan and therefore ultimately 
+justifiable. There seemed no need for any revolutionary change. Hegel's idea was of great 
+comfort to the Prussian state, who adopted him as official philosopher. 
+3. History is progression towards equality, freedom and establishment of rational 
+state. 
+4. Consciousness determines the being: it means that Idea comes first, and then the 
+material manifestation appears. The institutions of society (culture, religion, education, 
+politics, law, media, economy, and art) are manifestations of those ideas.  
+EXAMPLES: 
+Human development – said Hegel – had gone through constant evolution, starting with primitive 
+oriental despotism, in which only one person was free (the Tryant), and next the Graeco – Roman 
+aristocratic system in which many more were free. Later still, slavery and serfdom disappeared, 
+and even more people were free… after the holy Roman – German Empire, Feudalism, Monarchy, 
+the French revolution, and finally with the Prussian State humanity reaches (According to Hegel, 
+anyway) ABSOLUTE LIBERTY.. 
+Prussia had an Emperor, an Army, a very rich church and some big landowners. Thee people 
+worked for them, without being slaves maybe, but oppressed enough. Hegel didn’t notice this 
+oppression. He imagined absolute liberty existed just because slavery was abolished… 
+Thesis 
+AntiThesis 
+Synthesis 
+Ancient Athenians’s idea 
+of individual liberty 
+Persian idea of collective 
+discipline &amp; organization 
+Roman: 
+correct 
+synthesis 
+between liberty &amp; discipline 
+Monarchy of Louis XVI 
+(Tyranny) 
+Reign of Terror: Absolute 
+Freedom 
+Rise of Napoleon Modern 
+constitution: an attempt to 
+synthesize 
+order 
+of 
+monarchy with freedom of 
+the mob. 
+Religious society 
+Humanism 
+Political Liberalism 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Political context: In Hegel’s own era, the stifling and unfair 18th century system of Monarchy 
+(Thesis) had been abolished by the French Revolution (Antithesis).  But what should have been 
+the peaceful birth of representative government ended up in the anarchy and chaos of the terror 
+(Synthesis/a new thesis). This led to the emergence of Napoleon who restored order but became 
+a military brute trampling on the liberty. Basically, History gave birth to Napoleon (World 
+historical figure). Only after 40 years and bloodshed, did the modern balance constitution emerge 
+(an arrangement which balanced up popular representation with the rights of minorities). In 
+1806, Hegel claimed that Napoleon’s victory at Jena marked the end of history. The victory 
+represented the universalization of the principles of French revolution Liberty, equality, and 
+fraternity. As such, there was no more room for the improvement of these principles. This is why 
+he called it End of the History. 
+He was right when he said the law of dialectics governs the development of spirit(mind). But he 
+didn’t go far enough and apply it to nature and society..! 
+AUGUSTE COMTE 
+Similarly, for Auguste Comte (if you remember class lecture), the driving force of history is the 
+transformation of ideas (the shift from religious explanation towards scientific thinking). 
+Therefore, both Hegel and Comte are regarded as Idealists (important).  
+Materialist Interpretation of History 
+Materialism considers that there is nothing beyond natural things. Materialism, instead, doesn’t 
+idealise, but seeks the scientific explanations of things – including even religion. Marx &amp; 
+Feuerbach are regarded as philosphers of Materialism. 
+Feuerbach, a young Hegelian, challenged Hegel’s argument of evolution of ideas as the 
+ultimate force behind evolution of society and focused on religion to show how the idea of God 
+(absolute idea) is a product of real human beings only. Basically, he abandoned idea of 
+idealism because he believed that ideas are nothing but projection of wishes &amp; needs of the 
+physical being. God was invented as representation of the values (loving &amp; caring) individuals 
+aspire to possess. Hegel, gave up Hegelian idealism to switch over to Materialism, but of a 
+Metaphysical brand, because he saw nature (and society too) sunk in sleep, motive-and-
+motionless, with no immediate chance for change THAT IS: It was up to Marx to re-shuffle the 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+deck: to amalgamate the best of this one and that one and come up with his own famous, unique 
+variety of DIALECTICAL MATERIALISM. 
+Marx rejected Hegel’s idealism, acknowledged Hegel’s Dialectics and Feuerbach’s 
+materialism.  He felt that Feuerbach focused mainly on the religious world, whereas it was the 
+entire social world, and economy, in particular, that had to be analyzed. He argued that it is not 
+the changes in ideas per se, rather the changes in the economic relations and material world 
+which are the driving force of history, and these changes in the material world changed the way 
+we live and our ideas as well. Marx criticized Hegel since Hegel gave teleological/metaphysical 
+explanation to human problems through religion. E.g. 
+ 
+Hegel could explain poverty as a punishment from God. Marx considered it as a real 
+concrete phenomenon which developed as a consequence of the process of capitalism.  
+ 
+Hegel explained inequality as a result of some people having higher reasoning and 
+consciousness as a result of which less powerful in terms of reasoning are dominated. 
+Marx calls his theory as Praxis. Praxis means action based on theory and theory leading to 
+action. Hence Marx argued that, ‘the point of philosophy is not to interpret the world, but 
+to change it.’ 
+Finally, revolutionary theory has its origin in French revolutionary thought. Saint Simon 
+argued we must create a new society based on cooperation between classes (fair and equal 
+distribution of income among all members of society), not conflict. Marx was heavily influenced by 
+this idea. 
+LAW OF DIALECTICS: were postulated by Engels to explain how nature, history, or even 
+society evolves in a scientific fashion. 
+Dialectics simply means the process of conflict and contradictions.  
+Law of dialectics: 
+1) Law of Transformation from quantity to quality and vice versa. 
+This law holds that change occurs gradually-quantitatively- to a certain point after which a 
+sudden qualitative change occurs. In the natural world, the process of ageing in human beings 
+does not stop even for a fraction of a second. We keep getting older (quantitative change) and 
+finally we meet the qualitative change i.e. death (sudden). Seed’s transformation to sprout, 
+water’s transformation to air, and similarly in social world we have sudden transformations. 
+Marxists call these as Revolutions. 
+2. Law of union &amp; conflict of opposites  
+Many things in the world exist in opposition but they 
+form union outside of which neither can exist. In 
+mechanics, 
+we 
+have 
+action 
+and 
+reaction. 
+In 
+Mathematics, we have differentials and integrals. In 
+chemistry, we have fusion and fission. Neither can exist 
+without other. Similarly, we have class struggle in 
+society. One class cannot exist without the other. 
+Property owner needs workers to work, workers need 
+wage to sustain themselves. However, The unity, the 
+equal effect of opposites, is temporary and relative, whereas their conflict is eternal. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+3. Law of negation of negation.  
+Bohn’s theory of atom negated Dalton’s molecular theory or Darwin’s theory negated earlier 
+speculations about human evolution. Any thesis contains within itself certain problems 
+(contradictions) which will bring about its downfall. The good things are retained, but the 
+problems are negated by antithesis which again has its own problems exposed by synthesis. 
+Capitalism has its own set of contradictions (overproduction of goods and exploitation of 
+workers). Socialism will negate the problems within capitalism but will retain the advanced 
+technology. Thus, Socialism is negation of negation. Marx identified this process operating 
+in history. 
+Marx wrote, “In no sphere can one undergo a development without negating one’s previous mode 
+of existence.” In the realm of knowledge and science also, each new scientific theory negates the 
+old theories. Raymond Aron (1965) puts it, capitalism is the negation of feudal society, and 
+socialism would be the negation of capitalism i.e. negation of negation. 
+Historical Materialism Book: German Ideology (1845-6)  
+laws of dialectical materialism hold good for nature, world and society alike. When these laws 
+are applied to the history of society they take the shape of historical materialism. Just as Darwin 
+discovered the laws of development of organic nature, Marx discovered the laws of 
+development of human history 
+Basic assumptions: 
+ 
+Societies consist of Social institutions like 
+economy, political system, family, religion, 
+&amp; education to meet human needs. 
+ 
+One institution- the economy- dominates 
+all the others and defines the character of 
+the 
+entire 
+society. 
+Other 
+institutions 
+operate in a way that supports society’s 
+economy. 
+ 
+Human societies evolve through inherent 
+contradictions 
+in 
+material 
+(economic) 
+conditions. 
+ 
+Human Nature: a working, laboring, 
+productive, and a constructive being 
+(Homo Faber). Work gives human being his 
+dignity and differentiates him from the animal. Therefore, if we want to understand man’s 
+experience across history, we must understand man’s experience in economy. The 
+dynamics of history are to be found in the economic system. 
+To Marx, it is the changes in the means of production, and not ideas, which drive history. 
+MATERIALISM = Materialism contends that everything, that exists, is matter. 
+● 
+The first historical act is….’the production of material life itself’. 
+● 
+The primary need of human beings is survival. In order to survive, they must have food, 
+clothing, and shelter before they could pursue politics, science, art, and religion. But 
+these are not available ready-made. Nature provides humans only with raw materials 
+which are transformed into tools and technologies by labor (productive force).  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+● 
+It means it is inevitable to enter into social relations of production (social relations 
+between those involved in production process) independent of their will to address 
+their survival needs. In early human history, people worked together in a cooperative 
+‘primitive communism’.  
+● 
+Secondary needs: When basic needs have been met, this leads to creation of secondary 
+needs. 
+● 
+To satisfy the secondary needs, new means of production are developed (First Law of 
+dialectics). The means of production, that way, can be termed capacity of society to 
+produce. For Marx, human history is an account of development and consequences of 
+new forces of material production. 
+● 
+Some gained control (ownership) over means of production entirely, which gave rise 
+to new social classes and changed the relations of production (from symmetrical to 
+asymmetrical) (Second law of Dialectics). It means that new means of production take 
+roots and give rise to new relations of production.  
+● 
+With the changes in relations of production, superstructure institutions or ideas 
+(Religion, law, state, monarchy, education etc.) emerged which justified the conditions 
+present in the economic base. For example, Religion was used to justify Master-slave 
+relation.  
+● 
+The engine of history rests in the internal contradictions in the system of material 
+production (things we do to produce what we need for survival). 
+● 
+For Marx, each economic system or mode of production in human history contained 
+within it a contradiction that eventually led to its demise and replacement by another, 
+more advanced stage of economic life (Third law of Dialectics). 
+● 
+The development of means of production leads to a growing incompatibility or 
+contradiction with the relations of production. In fact, the contradictions between the 
+two aspects of production ‘act as the motor of history’ 
+Basically, how technological changes (changes in means of production) leads to changes in 
+production relation, and how these changes are justified with new ideas in superstructure. 
+Purpose of HM is to show us that history is made by man, not by destiny or God. Humanity did 
+not rely on ‘outside’ help to invent tools. No heavenly creatures taught man to construct tools such 
+as wheels. History reveals different stages of MOP by which mankind got power over nature. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Dialectical Idealism 
+Dialectical Materialism 
+Ideas 
+are 
+primary 
+(Consciousness 
+determines the being) 
+Matter is primary (Being determines the 
+consciousness) 
+Every 
+idea 
+contains 
+within 
+itself 
+a 
+contradiction due to which another idea 
+develops to counter it. 
+Matter consists of contradiction within itself  
+history is an account of development and 
+consequences 
+of 
+new 
+ideas/forms 
+of 
+consciousness 
+history is an account of development and 
+consequences of new means of production. 
+History is the result of conflict between 
+ideas 
+History is the result of conflict between 
+classes over resources. 
+Dialectics as metaphysical or spiritual 
+process 
+Dialectic as material process 
+State embodies supreme values  
+State embodies interest of dominant classes. 
+MODE OF PRODUCTION 
+Mode of Production:  
+ 
+refers to the way society is organized to produce goods and services. Social and political 
+institutions, ideas, norms, values, and achievements of any society are ultimately derived 
+from its mode of production.  
+ 
+Marx viewed every historical period as characterized by a system of production that gave 
+rise to specific types of class conflicts. 
+ 
+MOP consists of an economic base. Superstructure rests on this economic base. 
+MOP (Mode of production) has two aspects : mop (means of production) and rop(relations of 
+production).  
+ 
+MEANS OF PRODUCTION: Instruments or tools with 
+which material goods are produced; also persons who 
+use these productive tools and manufacture material 
+goods. E.g. factories, infrastructure to run them, 
+machines, raw material, and labor. 
+ 
+RELATIONS OF PRODUCTION: relations that people 
+enter into in order to produce and survive their means of 
+life or, Relation between social classes. 
+SUPERSTRUCTURE = Ways of thinking, values, and ideas 
+(forms of social consciousness like religion, family, education, 
+Media and state). 
+MODE OF PRODUCTION: is organization of economic 
+production. For example, modern society is based on capitalist 
+mode of production (capitalism). 
+Mode of production can influence human behavior and may as well be influenced by the 
+human behavior. E.g. increased pay and desirable working conditions may cause people to 
+accept the goals of the organization as their own goals. Secondly, people may start believing that 
+unemployment is acceptable and just since it was an outcome of person’s own efforts. People’s 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+behavior may also influence Mode of production. E.g. they may decide to make more money and 
+undergo training for that. Also, if they become aware that unemployment is due to economic 
+shortcoming of society, they may initiate political action and change the mode of production. 
+Marx discussed four types of MOPs. 
+1) Primitive communism 
+2) Ancient Mode of Production 
+3) Feudal Mode of Production 
+4) Capitalist Mode of Production 
+Primitive communism:  
+The first &amp; lowest form of Mode of production. 
+To Marx, early hunters and gatherers formed primitive communist societies. Communism is a 
+system in which people commonly own and equally share food &amp; other things they produce. In 
+addition, because everyone does the same kind of work, there are no class differences and thus 
+little chance of social conflict. 
+ 
+Means of Production: Land, tools &amp; instruments, resources (water, forest, mineral). 
+There was no private ownership of land or resources, instead there was communal 
+ownership 
+ 
+ 
+Relations of Production: ROP were based on cooperation &amp; mutual help due to 
+communal ownership of means of production. Societies with primitive communism had no 
+hierarchical social class structures or capital accumulation. 
+ 
+The most significant development was the transition to metal tools (new means of 
+production). With the growth of productivity, the communal structure of society started 
+breaking into families. Private property arose and the family started becoming the owner 
+of the means of production. Here the contradiction between the communal relations of 
+production and the owner of private property led to the qualitative change i.e. transition 
+into ancient mode of production. 
+ 
+There was conflict of opposites within the system which led to the negation of 
+primitive-communal system. Consequently, a new stage of slavery appeared. The 
+slavery system can be described as the negation of primitive communal system 
+Ancient Mode of Production (found in Italy during Roman empire and Athens) 
+With technological advance comes social inequality. Among Horticultural, pastoral and early 
+agrarian societies- which Marx lumped together as the ‘ancient world’-warfare was frequent, and 
+the victors turned their captives into slaves. This was the first time in human history that human 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+beings were converted into private properties or institutions of production through which revenue 
+was extracted. Slavery system was the first stage where relations of production were based on 
+domination and exploitation of the slave class by the master/slave-owner class. 
+ 
+Means of production: humans (slaves), 
+large 
+scale 
+agriculture, 
+livestock 
+raising, mines, plantation houses, and 
+handicrafts developed. 
+ 
+Relations of Production: slave-owner 
+had absolute ownership of both the 
+land and the slaves themselves and 
+their produce.  
+ 
+Superstructure: Religion, law &amp; norms 
+justified master’s ownership of slaves 
+and the compliance of slave to the 
+master. E.g. When European explorers 
+first encountered African people, they 
+regarded them as godless savages, and 
+they justified the slave trade by arguing 
+that slaves were being converted to Christian way of life. Christianity thus legitimated the 
+system of slavery in the eyes of the slave owners and allowed them to see themselves as 
+good people, despite their enslavement of other human beings.Master would use the 
+argument that in the Bible it says, ‘servants, obey your masters’. 
+ 
+Inherent Contradiction:  
+o 
+Slaves wanted freedom, and masters wanted more profit. This is Inherent 
+contradiction 
+o 
+Class antagonism developed between Masters and Slaves. For example, Haitian 
+Revolution, German coast uprising, Spartacus revolt, 1842 slave revolt in 
+Cherokee nation. 
+o 
+When the mature conditions were reached the struggle of these contradictions led to 
+the qualitative change i.e. the negation of slave-owning society by way of its transition 
+into feudal society. Feudalism developed from the ruin of ancient society. Land 
+that was used for plantation was now used for agricultural purposes. Masters became 
+landlords and used free laborers, semi-free and unfree laborers to undertake 
+agricultural activity.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Feudal Mode of production – was a dominant system 
+in the 10th-16th century medieval Europe.  
+ 
+feudalism as a social and economic system in 
+which land is owned by a small group of people 
+(the nobility) and worked by a larger group of 
+people (the peasants) who are dependent on the 
+nobility for protection and support.  
+ 
+Serfs were not considered property but rather 
+tied to the land they worked. They had some 
+legal rights, including the right to live on and 
+cultivate a piece of land in exchange for 
+providing labor and a portion of their produce to 
+the lord. 
+ 
+Serfs were deprived of property rights and were 
+obliged to surrender the product of their 
+Labour, over and above what was needed for 
+family subsistence. It was called feudal rent. 
+ 
+Means of production: Land, Labor, Tools &amp; 
+equipments (Plows, hoes, scythes, craft tools), Animals like horses &amp; Oxen used for 
+ploughing fields, Buildings like Manor houses, Granaries, &amp; Mills (wind mill). 
+ 
+Relations of production: Agrarian nobles and serfs were bound by traditions and 
+mutual obligations. 
+ 
+Superstructure: State supported the feudal system (in which the elite or nobility had all 
+the power), assisted by the church, which claimed that this arrangement reflected the 
+will of god. This is why Marx thought that feudalism was simply “exploitation, veiled by 
+religious and political illusions”. 
+Decline of feudalism was due to both internal and external reasons: 
+ 
+Internal factors: Growing needs of revenue vs limited productive capacities of 
+agriculture. The conflict of opposites within the feudal system namely, that of landless 
+serfs against feudal lords, reached its maturity E.g. Indigo revolt, Moplah rebellion, 
+and Deccan revolt. 
+ 
+External factors: New discoveries were made and forces of production underwent 
+change with Industrial Revolution. The feudal system, which consisted of a hierarchy 
+of privileged nobles, who were responsible for and served by a lower stratum of serfs, was 
+breaking down. Cities were growing larger as more people moved from rural areas to take 
+part in the new forms of industry that were emerging there. As International trade steadily 
+increased, the commerce and manufacture began to flourish, and merchants and skilled 
+craftworkers formed the new capitalist class or bourgeoisie.The bourgeoisie controlled 
+factories, becoming richer and richer &amp; soon rivaled the ancient landowning nobility. For 
+their part, the nobles looked down their noses at this upstart “commercial” class, but in 
+time, these capitalists took control of European societies &amp; overthrew the old agrarian 
+elite. Bourgeois revolution is a revolution under which merchants and manufacturers 
+in the growing towns seized power from the aristocracy. 
+ 
+With Industrialisation,  
+o 
+landlords began to perceive themselves as businessmen, thus striving for higher 
+economic returns.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+o 
+The English landowners converted fields once ploughed by serfs into grazing land 
+for sheep to produce wool for textile mills. This was called enclosure movement 
+(The Enclosure Movement was a push in the 18th and 19th centuries to take 
+land that had formerly been owned in common by all members of a village, 
+or at least available to the public for grazing animals and growing food, 
+and change it to privately owned land, usually with walls, fences or hedges 
+around it.) Feudalism evolved into capitalism through processes like enclosure, 
+which transformed communal land into private property, and the rise of merchant 
+capitalism. 
+o 
+millions of serfs ran away from feudal estates, migrated to cities and had little 
+choice but to pursue jobs in factories. This led to formation of proletariat class.  
+Comparison between Feudalism and Slavery 
+Slavery 
+Feudalism 
+In slavery, there was no reciprocal 
+relationship between Master &amp; Slaves. 
+In feudalism, the relationship between 
+lords and peasants was one of mutual 
+obligations.  
+Slaves typically worked on plantations or 
+in households without any personal gain 
+or reciprocal obligations. 
+Serfs worked on a piece of land in 
+exchange for protection and a share of 
+the produce. 
+Slaves were considered personal property 
+of masters. They could be bought, sold, 
+and treated as commodities.  
+Serfs did not belong to any individual. 
+They were tied to the land and owed 
+labor services to the landowner. 
+In slavery, slaves had no control over 
+their labor or the fruits of their labor. 
+Their 
+work 
+entirely 
+benefited 
+their 
+owners. 
+In feudalism, peasants retained some 
+control over their labor and the products 
+they produced, even though they had 
+obligations to the lord. 
+Slaves had no mobility or personal 
+autonomy. They were entirely subject to 
+their owners' whims and could be moved 
+or sold at will. 
+While serfs were tied to the land, they 
+often had some degree of mobility 
+within the manor. They could not be sold 
+or transferred like slaves. 
+Slavery, especially in the Americas, 
+played 
+a 
+significant 
+role 
+in 
+the 
+accumulation of wealth that contributed 
+to 
+the 
+development 
+of 
+capitalist 
+economies. 
+Feudalism 
+evolved 
+into 
+capitalism 
+through processes like enclosure, which 
+transformed communal land into private 
+property, and the rise of merchant 
+capitalism. 
+Marx believed that both feudalism and slavery were systems of exploitation, where the labor of 
+the lower classes was appropriated by the ruling class, the workers (peasants or slaves) were 
+alienated from the products of their labor and were often subjected to harsh conditions. 
+CAPITALIST MODE OF PRODUCTION (CAPITALISM) 
+As discussed before, any society is a product of inherent contradiction in the previous society. 
+Feudalism too decayed and was replaced by the current dominant mode of production: 
+Capitalism.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Capitalism is a mode of production in which the means of production of goods &amp; services 
+are privately owned &amp; operated for a profit.  
+The Industrial Revolution was a time of rapid 
+social change, when large numbers of people were 
+moving from an agricultural life in rural areas to 
+manufacturing in urban areas. Technological 
+advances &amp; wage-based economy promised an 
+age of prosperity and abundance, but they 
+created new kinds of contradictions:  
+ 
+poverty, crime, inequality, &amp; slums. 
+ 
+Riches produced by this new technology 
+ended up in the hands of only a few 
+people. 
+ 
+Handful of aristocrats and industrialists 
+enjoyed lives of luxury and privilege, living 
+in fabulous mansions staffed by many servants, whereas, most people lived in slums and 
+labored long hours for low wages. Some even slept in the streets, where they were likely to 
+die young from diseases brought on by cold and poor nutrition. 
+Marx believed that most of these problems were a result of capitalism, the emerging economic 
+system based on the private for-profit operation of Industry.  
+ 
+Means of Production: money, land, factory, machinery, labor power (collectively called 
+Capital). 
+ 
+Relations of production: Industrial capitalism dissolved those ties so that loyalty and 
+honor were replaced by “naked self-interest”. Now the worker isn’t the slave of a feudal 
+lord. He is a free citizen (i.e. free to sell himself to the highest bidder).  
+Basically, Major changes in history have been the replacement of one form of private 
+property by another and of one type of production technique by another: capitalism involved 
+the replacement of privately owned land and an agricultural economy by privately owned 
+capital and an industrial economy. This stage will generate its own contradictions 
+too. 
+Inherent Contradictions within Capitalism (Laws of Motion of Capitalism):   
+1. Profit, not human needs are at the centre: Capitalism is driven by the search for 
+profits, neglecting human needs. In a capitalist economy, most goods are produced as 
+commodities for exchange value over their use value (A good produced for profit and not 
+to fulfil needs) through marketing. This can lead to several consequences: 
+a. Overproduction &amp; underconsumption: Capitalist producers may produce more 
+of a commodity than society actually needs or consume because capitalists are 
+driven by the pursuit of profit. This can result in surpluses and waste. 
+b. Alienation: Work is degraded, workers are dehumanized by their jobs (repetitive 
+factory or in the past and processing orders on a computer today), they are unable 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+to benefit from the fruits of their labor, and 
+workers 
+feel 
+unable 
+to 
+improve 
+their 
+situation.  
+c. Fetishism of commodities 
+2. Capitalists 
+expropriate 
+what 
+the 
+workers 
+produce: 
+individual 
+capitalist 
+appropriates 
+to 
+himself what which was produced socially by many 
+workers. Production is ‘socialised’, whereas “what 
+is to be produced, how much to produce, and profit” 
+is centralized /privatized.  
+3. Workers could not afford to buy the products of 
+their labor. 
+4. Conflict of interest: Capitalist concerned with maximization of profits and proletariats 
+want higher wages.  
+5. Periodic Crises, homogenization, falling rate of profit, expansion of Industrial 
+reserve army: In the process of constant effort to increase efficiency and the volume of 
+profit, labor saving machinery is introduced &amp; lowest-cost workers are employed. This 
+leads to obliteration of differences between skilled, semi-skilled and unskilled labor 
+(homogenization). This leads to rise in the organic composition of capital (C/V). With 
+unemployment, the rate of profit will also fall. The reason this occurs is that only living 
+human labour produces new value or surplus value and, with relatively less human 
+labour involved in the production process, there is not as much self-expansion of capital 
+in this process.   As mechanization proceeds, more and more people are put out of work 
+and fall from the proletariat to the ‘Industrial Reserve army’. So basically, Marx saw 
+the expansion of reserve army of labor as an inevitable outcome of capital 
+accumulation. With unemployment, purchasing power lowers, and the rate of profit will 
+also fall. This brings recession in economy. These periodic downturns are a regulating 
+mechanism for capitalist and capital, bringing prices back in line with values and 
+restoring some equilibrium.  But they cause great human suffering, they are inevitable, 
+occur regularly, and are irrational, destroying capital and people. This shows that only 
+living human labour produces new value or surplus value and, with relatively less human 
+labour involved in the production process, there is not as much self-expansion of capital 
+in this process. This is why Marx said profit ultimately derives from living labor (variable 
+capital) and not machines (fixed capital).  
+6. Depression of intermediate strata, co-existence of centralization (monopolization) 
+&amp; competition: Falling rate of profit will force a concentration of capital as some 
+capitalist enterprise will try to buyout or merge with small businesses. Smaller 
+enterprises will go out of business and will rejoin the proletariat. Raymond Aron has 
+termed this process as ‘Proletarianization’. The contradiction here is between 
+competition on the one side, and concentration on the other side.  Both tendencies exist, 
+and much of the progressive side of capitalism emerges from concentration.  But capital 
+also has the tendency to form monopolies, thus undercutting competition. This 
+prediction has turned out to be true. A steel industry that once had 100s of 
+companies became dominated by 6, soft drink industry once had 100s of companies 
+became dominated by 2. Etc. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+7. Falling Rate of Profit: to counter this, capitalism 
+attempts to  
+a. increase the productivity of labour,  
+b. find new sources of cheaper raw materials,  
+c. increase the rate of exploitation (increasing the 
+length of working day),  
+d. promote technological advance (finding ways to 
+reduce value of constant capital). E.g. use of 
+cheap petroleum products, computers, AI helped 
+reduce the value of constant capital in the recent 
+past. 
+e. start wars (Well, most of the wars are fought over resources).  
+8. Increasing misery &amp; Birth of gravedigger (class for itself): The ultimate contradiction 
+is that the accumulation of capital and the expansion of the capitalist form of organization 
+produces a working class that can abolish the system. A crisis point will arrive when this 
+cannot continue and revolution must occur. Marx believed that a socialist or 
+communist society would prioritize use value over exchange value, with production 
+organized to directly fulfill human needs. The working class would help bring about a 
+socialist revolution and usher in the new qualitative change i.e. the communist socio-
+economic formation. 
+A capitalist society thus crumbles by its own weight-that is the contradiction of a capitalist 
+society. He said,’ the expropriation of the masses by the capitalists would be replaced by the 
+expropriation of a few usurpers by the mass of the people…the capitalists are producing their 
+own grave diggers’. In Conclusion, Marx did not say that capitalism will collapse because 
+it was immoral or inefficient, rather it will collapse because of inherent contradictions. 
+MISCELLANEOUS CONCEPTS 
+Fetishism of commodities: A fetish is 
+attribution of religious or mystical qualities 
+to inanimate objects. Fetishism imparts to 
+the objects an objective reality external to, and 
+coercive of, the actor.  
+Marx 
+believed 
+that 
+in 
+capitalism, 
+the 
+commodities 
+are 
+endowed 
+with 
+special 
+qualities (like power, status, popularity, 
+happiness, beauty, success). We might think 
+a brand of sneakers will make us cooler or a fancy car will make us more successful, even though 
+they're just objects. People assume that the value comes from the natural properties of the things 
+themselves. In reality, it's the work of the people which imparts value to these, but in capitalism, 
+we often focus too much on the things themselves.  
+Marx would argue that the fetishism of commodities occurs when people attribute more 
+significance or power to the objects themselves (the commodities) than to the human labor and 
+social relationships involved in producing and using those objects. This can lead to consumerism 
+and a focus on material possessions as a source of identity and satisfaction in a capitalist society. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Examples: 
+a. Smartphones: People might upgrade to the latest smartphone model, not just because 
+of its improved features, but because they want to be seen as up-to-date and modern by 
+others. 
+b. Advertising: Companies often use advertising to create a sense of desire or importance 
+around their products. For example, a simple soda can be marketed as a symbol of 
+happiness and fun through advertising, making people feel like they need that specific 
+brand to be happy. 
+c. Luxury Watches: Some individuals purchase luxury watches not only to tell time but 
+because they associate them with status and success. They believe that wearing an 
+expensive watch makes them seem more prestigious. 
+d. Designer Clothing: People might buy expensive designer clothes, not just because they 
+are well-made, but because they carry a designer label. They believe that wearing these 
+brands will make them more fashionable or important. 
+Dead labor dominates living labor power. Hence Marx argues,’ Capitalism is an inverted 
+world’. This Concept is limited to the economic domain. However, If we extend this phenomenon 
+to social relationships and social structures, it becomes Reification.   
+Reification (Georgy Lukacs): If we reify social structures, that simply means that we have 
+come to believe that all these structures exist independent of us.  E.g. Just like we treat objects 
+having independent value, we start assuming that family system, education, religion, norms &amp; 
+values have as real meaning as the objects.  
+Industrial Reserve army/Relative surplus population  
+● 
+Refers to the pool of unemployed/underemployed in the capitalist society. These 
+are individuals who are not currently employed in regular, full-time jobs. They may be 
+temporarily out of work, looking for work, or in part-time or precarious employment. 
+● 
+Forms of Industrial Reserve Army 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+● 
+Marx saw the expansion of Reserve army of labor as an inevitable outcome of the  
+o 
+process of capital accumulation.  
+o 
+technological progress that replaces labour with machines. 
+o 
+Market fluctuations: Booms and busts 
+● 
+Because Capitalism is an irrational system, it is subject to market fluctuations: boom 
+and bust. It is the reserve army of labor which bears the cost of this irrationality since it 
+consists fraction of those who can be called into and excluded from workforce easily. 
+While Marx did note that certain workers- pauperized lumpen-proletariat-might bear 
+the brunt of unemployment, he firmly believed that capitalism would inevitably draw 
+more and more people into a labor reserve of marginal employment. 
+● 
+Existence of the Reserve army help the capitalists keep the bargaining power of the 
+workers low.  
+o 
+When there is a surplus of available labor, it can discourage workers from 
+demanding higher wages or better working conditions because they fear losing their 
+jobs to others in the reserve army. Workers know that if they complain, or form a 
+union, they can be fired and replaced by a member of IRA. 
+o 
+Reserve army helps capitalists to keep the wages low: The unorganised sector acts 
+as a reserve army of labour keeping wages low in the organised sector also. 
+● 
+During the period of economic crises, the Reserve army expands (disposable), and during 
+periods of economic boom, it declines. 
+● 
+Membership of the Reserve army is generally enforced upon socially marginal groups like 
+women, ethnic minorities, blacks or Asians because all of them provide ready and cheap 
+labor. 
+● 
+However, Marx did not consider women as a group in his reserve army of labor model. 
+In summary, the proletariat class consists of wage laborers who are actively engaged in productive 
+work, while the industrial reserve army is a broader concept encompassing unemployed and 
+underemployed individuals who are potential future members of the proletariat. 
+Form of operation of reserve army in India: Indian reserve army consists of unemployed, partially 
+employed and mainly unorganized sector workers. Access to education differs according to caste, 
+community and gender, and poorer families cannot afford to keep their children in school for 
+long. So, the pool of those available for skilled work is restricted to upper caste upper class 
+men. 
+Floating form
+Workers who are 
+regularly displaced 
+due to cyclical 
+fluctuations, 
+bankruptcy, 
+failure of firm, &amp; 
+technological 
+innovations
+Stagnant form
+Workers whose 
+employment is 
+irregular and 
+seasonal
+Latent form
+Workers displaced 
+from agricultural 
+sector due to 
+capitalist 
+development. E.g. 
+slum dwellers and 
+housewives.
+Paupers
+Those who leave 
+the reserve army 
+and form 
+dangerous classes 
+of vagabonds, 
+criminals, 
+prostitutes. They 
+are called 
+Lumpen-
+proletariat.
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Feminist Critique of Reserve Army of Labor: 
+ 
+Bland &amp; Beechey: In the modern world it is mainly the women who fill the ranks of the 
+reserve army. Women are more likely to be in low paid jobs with less job security than 
+men. It is also a fact that women disproportionally work in the five C’s (cleaning, 
+clerical, caring, cashiering service and catering). Women are therefore a key element 
+of the precariat.  
+o 
+Women, burdened with housework, tend to enter the labour force in larger 
+numbers in situations of distress such as drought (precisely when employment is 
+scarcer); when the household’s economic situation slightly improves, women tend 
+to exit the labour force, focusing on household work and subsistence (non-market) 
+activities (Mehrotra 2015). 
+ 
+Irene Bruegel: questioned women as a reserve army. She argued that women’s 
+employment opportunities has expanded due to expansion of service sector. Thus, women 
+have been protected from the worst effects of crises by the continued expansion of service 
+work. 
+What is the source of profit? How can a capitalist purchase all inputs and sell all outputs 
+at competitive prices and yet make a profit? 
+Labor theory of Value: labor theory of value (LTV) states that the value of economic goods 
+derives from the amount of socially necessary labor to produce them. 
+These economic commodities have a dual nature. They have both use and exchange value. 
+ 
+Use-value: represents fulfillment of human needs. E.g. When I use shoes to walk, 
+toothbrush to brush my teeth, these are use values of commodity. 
+ 
+Exchange value: represents the value of commodity in relation to another commodity. 
+In modern societies, the exchange value is expressed in monetary terms. E.g. When I sell 
+my shoes for 200 $ (exchange value). 
+In capitalism, the profit motive turns all useful activities and goods into commodities with 
+exchange value. It means goods are produced not to meet human needs (Use values) but to 
+make profit (exchange value).  
+Law of Value of Commodities 
+ 
+Constant capital (C) (machines and tools): Capital invested in tools and machines. It 
+is owned by the capitalist. 
+ 
+Variable Capital (V) is the capital invested in the wages/purchase of labor power): 
+Worker sell his Labor power to the capitalist in exchange for a Wage (let’s say Rs 
+5000/day).  
+ 
+But during the working day the worker produce goods worth Rs 10000. It means 
+Labor power is a unique commodity, since it has capacity to produce more than its 
+own value (5000rs) when consumed.  
+ 
+Value of commodity (shoe)=Constant capital(C) + Variable capital (V)+ Surplus 
+value(S). Constant capital remains constant and does not bring any surplus value into 
+the product. It is the Labor power which gives the commodity the surplus value. In the 
+production process, the workers produce a value equal to their wages (V) plus an 
+additional surplus value (S).  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+This extra surplus value is created as a result of surplus labor (unpaid labor) and this 
+represents exploitation. The working class does not receive total value of the goods that 
+their labour produces, but only the cost of subsistence-keeping them alive. The Value of 
+a product wins over the value of a worker. Dead labor (Labor embodied in 
+commodities) assumes greater importance than living labor.  
+The more wealth worker generates 
+above the cost of their labor, the 
+more exploited they are and 
+greater the rate of exploitation. 
+Rate of Exploitation= Surplus Labor/Unpaid Labor 
+                                    Value of Labor Power/Paid Labor 
+Two modes of exploitation:  
+● 
+ABSOLUTE SURPLUS VALUE: When the surplus value is generated by increasing the 
+length of the working day, limiting breaks, thus increasing the surplus labor time. 
+Suppose if a laborer produces in 4 hours the value of a day’s wage, then the remaining 
+hours worked are Surplus labor within which surplus value is created.    However, since 
+today there are physical and legal limits to the length of the working day, capitalists 
+increase surplus value by increasing Relative surplus value. 
+● 
+RELATIVE SURPLUS VALUE:  When the surplus value is generated by increasing the 
+productivity of labor such that what was done in 6 hours would now be done in 4 hours. 
+This involves both introduction of better machinery &amp; better organization of the 
+workplace, thus reducing workers necessary labor time.  
+In spite of the fact that surplus value derives from the exploitation of labour, capitalists have 
+an irrational belief that profits come from the capital goods (Constant capital) they employ 
+in their firms. This increases their expenses but not their profits because only labor can generate 
+profits.  
+George Lukacs (Marxist) talks about false consciousness of Bourgeoisie: Bourg is unaware 
+of the inherent contradictions of capitalism, and the fact that their actions(heightened 
+exploitation) are causing the demise of the system. Capitalists have false consciousness that 
+profits come from the fixed capital (machines and tools) they employ in their firms. But 
+Bourg can never transform their false consciousness into true one, this is possible only for 
+the proletariat. In Marx’s view, the proletariat occupies this privileged position because its 
+lack of property is the model of the future in which all will have no property (or all property 
+will be owned collectively). 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Circulation of capital:  
+o 
+Circuit C1-C2: C1-C2 is a feature of primitive communism.  
+o 
+Circuit C1-M-C2: CMC is the second historical circulation of commodities and a feature 
+of the commercial economy. CMC is a fisherman selling his catch(C), gets money (M), to 
+buy bread (C). Consumption, the satisfaction of wants, in one word, use-value, is its end 
+and aim.  
+o 
+Circuit M1-C-M2: Birth of the above circuit led to the circulation of commodities under 
+capitalism M1-C-M2. Capitalist circuit in the words of Marx is referred to as ‘buying in 
+order to sell’. For example, fisherman, instead of buying bread, buys new nets with his 
+profits to increase future profits. Means end of this circuit is not consumption, as it 
+is in simple circulation of commodities. The end is more money. 
+CLASS STRUGGLE/CLASS CONFLICT/CLASS WARFARE 
+Opening lines of ‘Communist Manifesto’ declare that ‘History of all societies up to the present 
+is the history of class struggle.’ Marx believed class struggle is the motor of history/social 
+change. The evolution of society from Primitive communism to Capitalism is characterized by 
+conflict between oppressor and the oppressed (Master and slave, Lord and serf, Bourgeoisie and 
+Proletariat).  
+CLASS IN ITSELF AND CLASS FOR ITSELF 
+For Marx, class is both objective reality and a Subjective experience. 
+ 
+Class as an Objective reality: When large numbers of workers share similar position to 
+the means of production. This is Class-in-itself. Class in itself in Marxian understanding 
+is simply an economic category which does not have any class consciousness 
+ 
+Class as a Subjective experience: When the class attains consciousness that there is 
+another opposite class with exploitative interests, it creates common interests and 
+solidarity and unify them as a class against the exploitation by the dominant class. 
+Finally, when they realize that only by collective struggle can they overthrow the ruling 
+class, they are believed to have achieved class consciousness. This would be ‘class for 
+itself’. For Marx, a social group really becomes a class when it becomes a class for itself. 
+Essential prerequisites for proletariats to develop into a class for itself 
+● 
+Contradiction within capitalism: homogenization, monopolization and depression of 
+intermediate strata into the proletariat, and pauperization. Marx believed that the 
+inherent contradictions of capitalism were sufficient to transform the proletarian class-
+in-itself into class-for-itself and bring about the downfall of bourgeoisie. 
+1. Homogenization: the increasing use of machines will obliterate the differences 
+between skilled, semi-skilled, and unskilled workers and members of the 
+proletariat will become increasingly similar (homogeneous working class) 
+2. Pauperisation: As the accumulation of capital proceeds, proletariats will become 
+poorer in relation to the bourgeoisie.  
+3. Depression of intermediate strata (petty bourgeoisie) into the proletariat 
+4. Critical thinking: workers are living in false consciousness because they are 
+unable to see their alleged exploitation. According to Marx, true consciousness 
+among workers is prevented by superstructural institutions. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+False consciousness: When interests of the few are understood falsely to promote the general 
+interest (common good), Marx calls it false consciousness. Workers who possess FC act against 
+their own interest. 
+What are the forces impeding true class consciousness? 
+Critical School is concerned a lot with cultural superstructure (media &amp; knowledge industry) 
+rather than with economic base. 
+ 
+Superstructural institutions: such as 
+family, education system, religion, legal 
+system, and mass media, all operate in 
+such a way as to support the inequality 
+caused by the economic system.  
+o 
+The family teaches you to work 
+hard and accept authority,  
+o 
+religion teaches you to accept your 
+situation and look forward to 
+rewards in the next life,  
+o 
+legal 
+system 
+focuses 
+on 
+the 
+protection of property rights,  
+o 
+and the mass media diverts your 
+attention away from inequality that is going on and seduces you into trivial 
+concerns about football, soap operas, fashion, celebrity etc.  
+o 
+Nationalism prevents workers from uniting &amp; recognizing their common 
+exploitation. People go through a socialization process that teaches them that 
+inequality is acceptable &amp; legitimate.  
+o 
+They are not protesting because they are taught that they can do better if they 
+work hard, and if they don’t succeed it must be their own fault.  
+● 
+Hegemony (Gramsci) :Media represents the dominant ideology and attempts to make it 
+common sense for the masses. E.g. Ideology of patriotism and Nationalism, to work hard 
+and become successful (earn money), idea of marrying a girl/boy and leading a happy 
+family (heterosexual).These ideologies work to ensure working class remain happy with 
+the status quo despite inherent unfairness of the system. E.g. Nationalism discourse in 
+India presently is used to gain power and maintain status quo. 
+● 
+Critical Theory/Cultural Marxism/Neo-Marxism/Frankfurt School: Adorno &amp; 
+Horkheimer in their work Dialectic of enlightenment: Enlightenment as Mass 
+deception saw culture industry as one of the reasons for the non-occurrence of 
+Revolution in advanced capitalist societies. They believed Marx underestimated power of 
+culture.  They drew on Marx + Freud to understand why Revolution didn’t take place. 
+Critical school focus primarily on one form of formal rationality-modern technology. 
+● 
+Cultural Industry exhibit ‘assembly line’ character. Culture industry operate in the same 
+way as other manufacturing industries: Increasing uniformity and standardization of 
+mass culture (with only an appearance of diversity- Pseudo-Individuality). Cultural 
+industry allows people to become masses. Individuals are made from ‘I think therefore 
+I’m to I shop, therefore I’m”. Culture industry (films, sports, tourism, advertisement, 
+radio, magazines, Netflix and popular music)operate in the same way as assembly line of 
+the manufacturing industry ,products are standardized and repetitive, pseudo-
+individualism created around them, desire is manufactured for the commodities that 
+are products of capitalism, turns people into ‘masses’ ready to buy the dreams sold by 
+media, stifles people’s creativity, imagination and undermined people’s ability to think 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+critically about the social conditions of their society, prevents the development of 
+autonomous independent individuals who can judge &amp; decide for themselves. Pleasure 
+makes us forget reality. Misery &amp; violence seen as individual not structural issues, 
+and desire for political change stifled. The main reason why Marx’s revolution didn’t 
+happen is that the masses have been pacified by pleasant and shallow entertainment. 
+● 
+Remember! Marx did not always criticize capitalism, He had few reasons to 
+appreciate Capitalism. 
+MARX has appreciated CAPITALISM for three reasons: 
+1) It was due to Bourgeoisies that men got liberation from rural life. 
+2) people could question the monarchical state, traditional values, customs and norms 
+because success of an individual was not determined in terms of moral grounds but by 
+his success in the market. Basically, Bourgeoisie redefined the meaning of success. 
+3) Bourgeoisie helped to bring changes in technological level, urban centers and industrial 
+level, and created job opportunities. 
+ALIENATION 
+What makes us distinctively human is our capacity for intelligent and creative work-
+ingenuity - Marx 
+We have seen how, throughout history, the natural process (the process of working 
+together in primitive society to produce what they need to survive) has been subverted. 
+Alienation, therefore, simply means the breakdown of the natural interconnection 
+between people, and between people and what they produce. 
+However, it is in capitalist society that this breakdown is most acute; Instead of naturally 
+producing for themselves (which they used to do in primitive communism), people produce 
+unnaturally in capitalist society for a small group of capitalists. Marx argued that in 
+capitalist mode of production, both capitalists and proletarians feel alienated, but alienation of 
+the proletariat is of highest degree in extreme form. 
+Capitalist does not produce what he wants or what is needed by others but those commodities 
+which can procure him more profit. He is enslaved to market forces and his enjoyment is mere 
+satisfaction of capital accumulation. In simple words, capitalists don’t produce to satisfy his 
+creative instinct but for exchange. 
+In simple words, Alienation is a situation in which the creation of humanity appears to humans 
+as alien objects. People create their own society, but fail to recognize that society and its 
+institutions are their own creation, and therefore assign an independent existence to objects, 
+ideas and institutions and be controlled by them.  
+Marx categorized Proletarian Alienation into four types: what he makes is not decided by 
+him, what he makes does not belong to him, 
+1. Alienation from species-being (human potential/human essence): Worker’s creative 
+expression and potential becomes subjugated to the demands of capitalists. (imagine you 
+wanting to be dancer, guitarist, fishermen, but you ended up becoming software engineer 
+working on coding). 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+2. Alienation from the product of their labor: He experience his own product as 
+something alien. Products of his labor belong to the capitalists. He would not be able to 
+afford one of the TVs that he is making. This creates fetishism of commodities 
+3. Alienation from productive process: Although Division of labor made it possible to 
+produce things faster and cheaper, it reduced the activity of the individual worker to 
+simple, endlessly repeated motions. He no longer finds meaning in the work, and the only 
+thing he cares about is pay-checque. 
+4. Alienation from production relations (fellow workers): sociability which was part of the 
+production process does not exist anymore. They lose the sense that they as a collective 
+are responsible for the stream of product that leaves the factory. They do not know one 
+another. 
+They do not feel any kind of sympathy/loyalty to the factory or to its products and no sense of 
+solidarity with one another. They are completely individualized. In the modern factory with its 
+fragmentation of labor (jobs that most people can learn in few hours) where craftsmanship 
+is not valued anymore, the workers are not interested in what capitalists are doing. 
+Solution to Alienation:  
+ 
+Regulation of working hours (12-16 hours to 8-10 hours)-thereby providing leisure time 
+to workers. 
+ 
+Making working conditions humane  
+ 
+Complete elimination is possible only through the establishment of communist mode 
+of production. It will restore human potential, self- actualization and species being. 
+SOCIALISM (NOT SO IMPORTANT FOR THE EXAM) 
+There have been many response to classical Liberalism. The Laissez Faire capitalism/Liberalism 
+was concerned with industrial efficiency, private ownership of property and the accumulation of 
+wealth. Workers were seen merely as component of production. 
+Opposition to Liberalism: 
+Utopian Socialism 
+• 
+Aimed to reform rather than eliminate economic, political, &amp; social systems. 
+• 
+Thomas Moore (Britain- Book name Utopia) R. Owen (Britain), Fourier and Simon 
+(France), Horace Greely: Wished to modify classical liberalism, not overturn the systems 
+that supported it. They largely focused on humanitarianism. Believed that universal 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+education, decent housing, cooperatives will eradicate evils of liberalism and lead to ‘ideal’ 
+society, and appealed to the capitalist to express concern for working class. 
+Scientific Socialism (Marxism) 
+• 
+Radical Socialism viewed capitalism as incapable of reforms and believed that violent 
+class struggle will inevitably lead to destruction of capitalism, thereby restructuring the 
+society in favor of collective over individuals. 
+Reaction by Liberals:  
+ 
+Welfare Capitalism(Restriction on Laissez Faire capitalism): integration of classical 
+liberalism with government that makes labor laws to protect their working conditions. 
+E.g. Limited working hours, minimum wage, pension and medical insurance. E.g. Britain 
+passed series of Factory act 1810, minimum wage laws, Safety laws, law against child 
+labor. 
+ 
+Welfare State(1932) : The move from Welfare Capitalism to Welfare State  was  motivated  
+by Great Depression and Keynesian Economics (Demand side economics) -Government 
+regulating consumer demands. Franklin Roosevelt was the first to convert to Keyne’s 
+theories and put them into national practice. This represented the beginning of a shift to 
+welfare state and a mixed economy (capitalism with government intervention) in many 
+western democracies.  By 1960, Most N.America and Europe had semblance of mixed 
+economy.  
+ 
+Decline of Welfare state: Writing 100 years after Marx, they started seeing decline of 
+welfare state and reemergence of neoliberal government. Why market economy returned 
+after 70s? See, After World war 2, a necessity was felt to address unemployment and  to 
+make freedom from poverty a right. Beveridge report published in 1942 by labor party-
+resulted in national health society and national insurance. But by 1975, The number 
+of people living off government exceeded the number of taxpayers who finance the 
+government, gap between income distribution kept rising, burden on tax payer also 
+rose, unemployment and inflation rose, public expenditure shot up to 60% of GDP. 
+All due to administrative failure. Welfare state declined and there was a return to non-
+interventionist role of govt. Govt was now limited to financier and regulator of services 
+only, and no more provider. Economic history of other countries like Sweden and 
+Denmark with large welfare programmes shows that growth slows down after the fiscal 
+burden of the government is increased.  Historically, states have pulled back from this 
+model. 
+He argued that in Socialism, industries run by cooperatives and supervised by the State would 
+appear &amp; people will be engaged in production of socially useful goods &amp; not in generating profit. 
+Everybody will have access to the same kind of consumption items (Housing for all, education 
+for all, etc.). No inequality. In Socialism, Dictatorship of the Proletariat’ will be established. 
+Bourgeoisie who have been overthrown and whose wealth has been seized may come back to 
+power. Hence, to keep a check on Bourgeoisie, proletariats must capture state power. Proletariats 
+will make law, govern police and army and industries. Equality will be established and workers 
+will work according to their capacity. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+COMMUNISM (END OF HISTORY) 
+In this society, nobody owns anything but everybody owns everything. Each individual 
+contributes according to his ability and receives according to his needs. The communist society 
+that would replace capitalism would contain no contradictions, no conflict of interest, and would 
+therefore be unchanging. However, certain changes were necessary before the dawning of this 
+utopia; the most important being the introduction of Socialism. 
+CRITIQUE OF HISTORICAL MATERIALISM (IMPORTANT) 
+● 
+Model is economic determinist: Marx argues that economic base determines 
+superstructure. What he meant was that causes of development and changes in human 
+history are rooted in economic base. Critics claim that the influences of ideology, religion, 
+and state (Institutions of SS) in the making of society are just as important as economic 
+base. Marxism was accused of economic determinism for this reason. 
+● 
+Francis Fukuyama believed that liberal democracy, with its emphasis on individual 
+rights, political freedoms, and capitalism, had proven to be the best way to organize 
+societies. Other ideologies, like communism or fascism, had largely failed or fallen out of 
+favor. 
+● 
+Karl Popper in book “Poverty of historicism”: criticized the idea that there are historical 
+laws (Comte, Spengler, Toynbee, and Marx) which social science can discover. There is a 
+difference between law and unique occurrence, Extrapolation from trend is the weakest 
+form of prediction. He was against inductive reasoning. 
+● 
+Jurgen Habermass : He was intrigued by the fact that despite a series of extraordinary 
+events like the Wall street crash of 1929, Great depression, rise and fall of fascist 
+movements in Europe, World war 2, Cold war, and Subprime crisis, capitalism still 
+exists. He said this is because societies have become welfare-centric and unlike earlier 
+capitalism, today we have state-regulated late capitalism. Therefore, any economic 
+crises suddenly transforms into political crises, people start questioning the authority 
+through demonstrations and protests, and it becomes increasingly difficult for the 
+state to balance welfare rights and the requirements of the market economy. He 
+called it the Legitimation crisis. 
+● 
+Anthony Giddens: in his book Contemporary critique of Historical materialism concludes 
+There exists no necessary overall mechanism of social change, no universal motor of 
+history such as class conflict. 
+● 
+E.Laclau &amp; C.Mouffe: Marx predicted that capitalism would over time inevitably result 
+in working class revolution, yet it did not occur in capitalist countries.  
+o 
+They believed Antagnoism can indeed arise through class but with increasing 
+social complexity and diversity, and degenerating classes, it is as likely to arise 
+through gender, ethnicity, sexual orientation, age, locality.  
+o 
+Thirdly, social change can’t happen without discourse or an activist that could 
+mobilize people around the discourse. E.g. inequality of power between men and 
+women has for most part of the history not been considered unjust. It is only when 
+the idea emerges that humans are equal that a struggle for gender equality, or 
+struggle for a race, age, sexual etcetera equality becomes possible. Basically, 
+struggle is not inevitanle. Discourse had to be created and mobilized around. 
+o 
+Discourse can be created only if democratic revolution exists to support it. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+CRITICISM AGAINST THE PROMISE OF SOCIALISM AND COMMUNISM (NOT IMPORTANT) 
+Raymond Aron in his book ‘18 lectures on Industrial society argued that ’Socialism was 
+supposed to produce goods having socially useful value. But from the ‘30s onward, Russia has 
+mostly engaged in manufacturing strategic commodities like weapons and warheads for the 
+International market. Russian economy mostly runs on petrochemicals like oil, and the recent 
+attempt to annex Crimea also reflects its capitalist enterprise in Black sea (Black sea is Russia’s 
+most direct link to sea trade). 
+Socialist state has gone for capitalist adventures. Also, Bureaucracy in Russia, much like in the 
+USA, directs the economy for their own benefit. The mass population is seen to have little 
+opportunity to participate in or control the state administration (Goes against Marx’s vision of 
+Socialism). 
+China became a communist country (People’s republic of China) in 1949 when Mao Zedong took 
+over. In 2004, the country's constitution was changed to recognize private property. 
+Lynette Ong: “China is a capitalist country with a socialist facade. Adam Smith wearing 
+Karl Marx’s suit.” First of all, it is to be noted that Marx envisioned a communist society 
+which means a stateless society. What we have today in world politics are communist 
+states. A communist state is a socialist state ruled by a communist party. e.g. USSR, a socialist 
+state, was ruled by communist party but the party never said USSR is communist. China is a 
+socialist state ruled by communist party (CPC).   
+MAX WEBER: Socialism/Socialist movement is more likely to produce a ‘dictatorship of the 
+official’ than a ’dictatorship of the proletariat’. 
+Overall, be it Socialism or Communism, it is the state headed by few ruling elites who are ruling 
+over masses. J.K. Galbraith once said,’ Under Capitalism, man exploits man, under 
+communism, it is just the opposite’. 
+China is Socialist 
+Why China isn’t socialist? 
+The government sets a grand development plan 
+every five years and directly owns companies in the 
+most strategic sectors(energy, rail, telecom and 
+banking). 
+State owns Means of production.  
+Socialism is not only about ownership of the means 
+of production, it is equally about what the 
+owners do with that ownership. Wealth &amp; power 
+are not redistributed (CPC is absolute power). 
+Public goods: Poor education, health, high drop 
+out, and huge levels of poverty. Profit pocketed by 
+the state is used for production of warheads and 
+the expansion of army to make its presence felt in 
+the International politics (South china sea politics). 
+Socially useful goods are not produced. 
+Randall Collins rightly argues: Both socialism and 
+capitalism are engaged in Industrial MOP. The only 
+difference is that Industry in capitalism is 
+controlled by private individuals, whereas in 
+Socialism it is controlled by state. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+CRITICISM OF CLASS CONFLICT (IMPORTANT) 
+MAX WEBER  
+● 
+Distribution of power and authority can also be the basis of social conflict.Sectional 
+interest can’t be limited to economic interest. E.g. Political parties have interest to wield 
+power. 
+● 
+The conflict between status-groups and between the political associations (nation-state) 
+are equally important in the development of civilizations. 
+RALF DAHRENDORF:  
+Despite Marx’s prediction, capitalism is still thriving. Why have industrial workers not 
+overthrown capitalism? Dahrendorf suggested 4 reasons: 
+ 
+Fragmentation of the capitalist class: Today, million of stockholders, rather than single 
+families, own most large companies. Day-to-day corporate operations are in the hands of 
+a large class of managers, who may or may not be major stockholders. With stock widely 
+held-about half of households in the US own stocks-more and more people have a direct 
+stake in the capitalist system. 
+ 
+A higher standard of living: most workers were in factories or on farms employed in blue-
+collar occupations, lower prestige jobs that involve mostly manual labour. Today, most 
+workers are engaged in white-collar occupations, higher-prestige jobs that involve mostly 
+mental activity. These jobs are in sales, customer support, management.  White collar 
+workers do not think of themselves as an “industrial proletariat”.  Average income in US 
+rose almost tenfold over the course of 20th century. For that reason, even in tough 
+economic times, most of today’s workers are better off than workers were a century ago. 
+Overall result of the rising standard of living is that more people are content with the 
+status quo and less likely to press for change.  
+o 
+CLARK KERR AND SM LIPSET: Shift from manufacturing to services, and from 
+unskilled laboring to the new knowledge-based occupations-created created high 
+levels of class mobility, and led to shrinkage of the working class. Western 
+societies are becoming more middle class. EMBOURGEOISEMENT is the process 
+by which bourgeois aspirations and standard of life become institutionalized 
+among the working class. This undermines working class consciousness. Also, in 
+Britain 70% of people own their own homes and see these homes (our private 
+property) as ‘economic assets’ so many of us are, in a sense, petit-capitalists. 
+ 
+More worker organizations: Workers today have the right to form labor unions, to make 
+demands of management, and to back up their demands with threats of work slowdowns 
+and strikes. As a result, labour disputes are settled without threatening the capitalist 
+system. 
+ 
+Greater legal protection: Over the past century, the government passed laws to make 
+workplaces safer. In addition, unemployment insurance, disability protection, and social 
+security now provide workers with greater financial security. 
+Erik Olin Wright: Talks about Contradictory class location by which he means that Workers 
+today are owners of the capital as well to some extent. Stock market (finance capitalism) has 
+emerged which gives opportunities to everyone to be an owner. 
+However, they can’t be called pure Bourgeoisie nor pure Proletariat. Contradictory class location 
+is the idea that people can occupy locations in the class structure that fall between the two ‘pure’ 
+classes defined by Marx.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+PIERRE BOURDIEU: Marx saw economic capital (ownership of means of production) giving 
+advantage to capitalists over subordinate workers. But for Bourdieu, economic capital is just one 
+of the several forms of capital used by individuals and groups to gain advantages over other 
+groups. 
+● Social Capital: refers to contacts, 
+network, membership of elite groups. 
+Some people possess this capital and 
+they know some elite officers, politicians 
+and Bureaucrats very well. 
+● Cultural capital: education, knowledge, 
+skills, and qualifications etc. Some 
+people who have higher qualifications 
+possess this capital. 
+● Symbolic capital: refers to prestige, honor, esteem and status which enables them to 
+dominate those with lower status. Some people like Bureaucrats, politicians and Professors 
+possess this capital. 
+● He argued that these forms of capital can be exchanged (convertibility of capital) with one 
+another, and are reproduced in society (transmitted from one generation to another).  
+● Examples for convertibility of capital: Those with high cultural capital (knowledge and 
+education) may trade it for economic capital (higher education may give you higher wealth). 
+Basically, all capitals can be exchanged for one another. 
+● Examples for Reproduction of capital: A son of elite family (IAS) would get cultural capital 
+in heritage, and they would be well educated. He would be good in education not because of 
+his intelligence, but because he got this cultural capital from his family.  
+MN Srinivas: in his 1986 essay ‘On living in a Revolution’ writes that the most depressing 
+scenario for future could be relations between dominant landowning caste and SCs. It will be 
+primary arena for struggle for equality in India. 
+FEMINIST VIEW 
+SHULASMITH FIRESTONE: in her book The Dialectics of Sex argues that Sexual oppression 
+(and not economic oppression by haves on have nots) was the first and most fundamental form 
+of oppression. Marx and Engels, in her view, focused only on economic production and economic 
+classes and ignored biological reproduction and sexual classes: Men and women. 
+WOMEN AND/ AS commodities (Nancy Hartsock) 
+Women are commodities as they possess both use value and exchange value:  
+ 
+Use value of women: consumed physically by enforced childbearing, caring labor 
+(expressive role). Like commodities, they don’t control their destinies and do not decide 
+goals and purposes and interests other than those dictated by custom.  
+ 
+Exchange Value: Worldwide trafficking of girls, bride price, dowries, and trophy wife 
+(young wife as status symbol of aged man). Trophy wife is a young woman whose 
+exchange value depends on her beauty, figure and age. 
+Commodity Feminism: Femvertising/ using Feminism to sell the commodities. Feminist ideas 
+and icons are appropriated for commercial purposes. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+While initially conflict theory described class conflicts specifically, it has lent itself to studies of 
+how other kinds of conflicts like those premised on race, gender, sexuality, religion, culture, and 
+nationality are part of contemporary social structures, and how they affect our lives. Overall, 
+Class Conflict in Sociology is having multiple dimensions &amp; is not only uni-dimensional 
+(the way Marx thought it to be) 
+CRITICISM OF CLASS IN ITSELF AND CLASS FOR ITSELF (NOT IMPORTANT) 
+● 
+Lenin: believed that without organization, individual actions woudn’t move in a unified 
+direction towards the achievement of revolutionary goals. One of the foundation to do so 
+was All Russia political newspaper to disseminate political education and form 
+organiztion. The Communist Party, in Lenin's argument, represents a suitable 
+mechanism for imparting such revolutionary consciousness to the proletariat; but for 
+Lukacs the proletariat must acquire this consciousness about its class position without 
+any outside help. 
+Marx argued that Class in itself becomes a class for itself when its members are fully conscious 
+of the true nature of their situation (that all of them are poor), when they are fully aware of their 
+common interests and common enemy etc. Basically, Marx assumed that for true consciousness 
+to prevail among class, the experience of poverty is a prerequisite.  
+CRITICISM OF ALIENATION (IMPORTANT) 
+Max Weber: men will be progressively alienated with the rationalization of society. Bureaucracy 
+expects its member to act in ‘formalistic impersonal’ manner i.e. without passion and hatred. The 
+bureaucrats act like a machine loosing human nature, hence alienated. 
+C.W. Mills: Talks about White Collar workers Alienation. Marx talks about Manual workers 
+Alienation, and this explanation is limited to Non-manual workers working in the tertiary sector 
+of economy (service sector like airlines, reception, and hotel industry etc.). Workers sell pieces of 
+their personalities (how good you smile, express, convince with your body language, posture etc.) 
+which makes them alienated from their true selves. A market value is attached to personality 
+characteristics, and as a result people sell pieces of their personality. Men and women prostitute 
+their personalities in pursuit of personal gains. For example, sales girl at Malls keep smiling, 
+Airhostess who keeps smiling, Uber drivers who ask for ratings, Swiggy delivery executives ask 
+for ratings. We rate their personalities. 
+Andre Gorz and Herbert Marcuse: During the Marxian era, workers had to work for 12-16 hours 
+a day, with no or little time left for leisure. In contemporary society, there are regulations on working 
+hours (maximum hours fixed) giving more time for leisure activities. However, Marxists argue that 
+leisure/self-fulfillment has still not been realized. Leisure activities, just like working days, have 
+also been shaped by Capitalism. Workers tend to find leisure in ‘false needs’ imposed by 
+media controlled by capitalism. Basically, Workers tend to spend their leisure hours in 
+consumption of products of manufacturing and entertainment industries. Hence labor remains 
+deprived of true self-fulfillment, hence alienated during leisure time too. Marcuse in his book 
+One Dimensional Man argues Members of society no longer seek fulfilment in themselves and 
+in their relationships with others, rather they find their souls in commodities like Cars, hi-fi sets, 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+PlayStation 5, iphone, TV, HotStar and shows etc.  Such ‘False needs’ simply coats the bitter pill 
+with sugar. At one and the same time ‘false needs’ provide a highly motivated labor force 
+which works for the money to consume, and a ready market for the products of Industry. 
+Circle is complete. Industrial man is alienated from every sphere. 
+Goldthorpe &amp; Lockwood: Marx and Marxists tend to ignore the meanings held by members of 
+society. 
+Robert Blauner: Alienation is a relative concept 
+and not an absolute one. Alienation varies from one 
+Industry to another, and is not constant. consider 
+workers attitude as a valid measure of the level 
+of alienation. If workers express satisfaction 
+with their work, they are not alienated.  
+Blauner developed ways of measuring these 
+different types of alienation incorporating the 
+subjective perceptions of the workers themselves, 
+&amp; conducted job attitude survey workers in four 
+different industries ((Textile, Craft Printing, Car 
+automobile assembly line and Chemicals)  
+He identified 4 dimensions of Alienation 
+ 
+Powerlessness 
+ 
+Meaninglessness 
+ 
+Isolation 
+ 
+Self-estrangement 
+Alienation is greatest when person is powerless, lacks control over his work, when role is 
+so specializes that work loses meaning and he becomes mere cog in large machine, and 
+when he lacks involvement in work. Alienation was relatively low in the craft industries, higher 
+in machine tending textile industry, and highest on automobile assembly line. 
+Relevance of Marxism Today( 
+Surveillance Capitalism:  
+Technology’s 
+impact 
+on 
+contemporary 
+society: 
+Technological advancement extract our data and robs 
+of our free will. Technology monitors and controls our 
+preferences, shopping, our choice of partners, and 
+search history. All these are recorded, processed, 
+analyzed bought up, packaged and sold. Self-driving 
+cars, 
+artificial 
+intelligence, 
+messaging, 
+camera 
+startups, delivery services, you name it, they do it. 
+The big five (Apple, Amazon, Facebook, Google, 
+Microsoft) control the internet.  Big data is Big business. This form of capitalism is as 
+undemocratic as it is exploitative 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+iCapitalism; Ursula Huws Cybertariats. 
+The fantasy that we will do fishing in the morning, hunting in the afternoon, read Shakespeare 
+in the evening is today met with a wry smile. Marx told us not to believe in fairytales, and 
+unfortunately his post capitalist communism in itself has become a fairy tale to believe 
+in. Thank you ! 
+Benzene</div></div></div></body></html>

@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Functionalism & Social Systems – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Functionalism & Social Systems</h1>
+<div class="def-box"><div class="label">Definition</div>Functionalism views society as a complex system whose parts work together to promote solidarity and stability.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Spencer</b></td><td>Organic analogy, evolution</td></tr><tr><td><b>Durkheim</b></td><td>Division of labour → solidarity</td></tr><tr><td><b>Parsons</b></td><td>AGIL schema, social system</td></tr><tr><td><b>Merton</b></td><td>Manifest/latent functions, dysfunction</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Organic Analogy</span><span class="kw">Equilibrium</span><span class="kw">Value Consensus</span><span class="kw">AGIL</span><span class="kw">Manifest Function</span><span class="kw">Latent Function</span><span class="kw">Dysfunction</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Conservative bias (justifies inequality)</li><li>Unable to explain conflict & change</li><li>Circular / tautological reasoning</li><li>Ignores gendered division of labour</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU1 (pp. 115–126)</div><div class="src-excerpt">115 
+TALCOTT PARSONS 
+Talcott Parsons and Pattern Variable 
+Parsons studies variability in patterns of actions of people in different situations. This perspective is 
+derived from Max Weber’s concept of “ideal type” which was later systematised by Talcott 
+Parson.The AGIL paradigm is part of Parsons's larger action theory, outlined in his notable book The 
+Structure of Social Action, in The Social System and in later works, which aims to construct a unified 
+map of all action systems, and ultimately "living systems." 
+Since role is the basic unit of social system and depends on role expectations of the alter, an actor 
+faces dilemma of choice between motivational and value orientation. Though such dilemma seems 
+dichotomous, it happens in continua. For simplicity, Parsons identifies five pattern variables which 
+represent extremes of choices with the actor: 
+Types 
+These pattern variables are:  
+1. 
+Affectivity versus affective neutrality 
+Affectivity versus affective neutrality concerns the dilemma of role performance where evaluation is 
+involved in relation to a situation. How much should a situation be evaluated in emotional terms or 
+with a degree of emotional neutrality?This poses a difficult choice in most roles that we are 
+expected to perform in society. Take for example the mother-child relationship. It has high degree of 
+affective orientation, but discipline is also required. So on many occasions a mother would have to 
+exercise affective-neutral role in relation to her child’s socialisation. But mother-child relationship is 
+essentially dominated by affectivity. In comparison, doctor-patient relationship brings out the aspect 
+of affective neutrality that characterises a doctor’s role. 
+2. 
+Self Orientation versus Collective Orientation 
+The moral standard arises from the fact that actor has to make a choice between his or her own 
+gratification and its deferment for the good of a larger number of people, a collectivity. Some form 
+of altruism and selfsacrificeis involved. The dilemma of this pattern variable has always been present 
+in human life from primitive mode of economy and society to modern civilisation.Parsons has rightly 
+pointed out,institutionalisation of such values is always fragile. This is because the response to the 
+situation by the actor is always in the form of a dilemma. 
+
+116 
+3. 
+Universalism versus Particularism 
+Universalism versus particularism is a pattern variable which defines the role situation where the 
+actor’s dilemma is between the cognitive versus the cathective (or emotional standards) evaluation. 
+A very good example of roles adhering to universalistic standards of human behaviour are role 
+performances which go strictly by legal norms and legal sanctions. It one abides by the rule of law 
+irrespective of personal, kinship or friendship considerations, then that would be an example of the 
+universalistic mode of role performance. If oneviolates legal norms only because the personinvolved 
+is a kin or a friend, then particularistic considerations would be said to be operating. 
+4. 
+Ascription versus Achievement 
+The actor’s dilemma in the ascription versus achievement pattern variable is based on whether or 
+not the actor defines the objects of his or her role either in terms of quality or performance. In India 
+a very good example of this pattern variable is the role performance governed by the caste system. 
+In the caste system, the statuses of persons are determined not on the basis of their personal 
+achievement or personal skills or knowledge but on the basis of their birth. Ascription is based on 
+assigning certain quality to a person either by birth, or age, or sex or kinship or race. Achievement is 
+based on personal acquisition of skills and levels of performance in society. 
+5. 
+Specificity versus Diffuseness 
+The specificity versus diffuseness pattern variable concerns the scope of the object of role 
+performance.Some social interactions, such as between doctors and patients or between buyers and 
+sellers of goods in the market, have a very specific scope.On the contrary, some role relationships 
+are very general and encompassing in nature. Such roles involve several aspects of the object of 
+interaction. Some examples of such role relationships are friendship, conjugal relationship between 
+husband and wife, relationships between kin of various degrees. 
+The pattern variables, according to Parsons, not only define the nature of role interaction and role 
+expectations in social system but provide in addition, the overall direction in which most members 
+of a social system choose their roles. It also gives us an idea about the nature of the social system. 
+For instance, take the family as a social system: the role expectations within the family amongst its 
+members can be said to be affective, largely collectivity oriented, particularistic, ascriptive and 
+diffuse. On the contrary, take the example of your membership in a medical association or bar 
+association, or student association, here role expectations and standards of role performance would 
+largely be oriented towards pattern variables of affective neutrality, self-orientation (due to 
+
+117 
+competition), universalism, achievement and specificity. But these are extreme examples. In real life 
+the dilemma of choices in terms of pattern variables are much more precarious and full of strain 
+than we find in the examples we have mentioned. 
+Functional Pre-requisites-AGIL 
+Parsons thinks all systems such as the family, the economy or the polity have a boundary which 
+they maintain in order to subsist. This self-maintenance of systems is possible because human 
+actors as social beings are socialised in society and their motivational and value orientations 
+accordingly are patterned.  In order to maintain itself, social systems have to perform some 
+indispensable adjustment between its internal organisation and outer environment. These 
+adjustments are like the adjustment that the human body has to make with the outside 
+environment through breathing, blood circulation and through the maintenance of a steady 
+temperature within itself.This Parsons calls moving equilibrium. There are certain functions without 
+which a social system cannot subsist.These are called ‘functional prerequisites’ by Talcott Parsons. 
+There are four such functional prerequisites. 
+• 
+adaptation 
+• 
+goal attainment 
+• 
+integration 
+• 
+latency 
+The scope of functioning of these functional prerequisites is further defined in terms of whether 
+they deal with processes external or internal to thesystem. 
+1. 
+Adaptation: Adaptation as a functional prerequisite implies generation and acquisition of 
+resources from outside the system, its external environment and to effect its distribution in the 
+system. External environment in this case means land,water, etc. As an example we can mention the 
+economic system, which involves resource utilisation, production and distribution in the society. 
+Adaptation is oriented to factors external to the system and it has an instrumental 
+character.According to him, this basic function is fulfilled by the economy 
+2. 
+Goal Attainment: Goal-Attainment is that functional prerequisite which involves, firstly, the 
+determination of goals, secondly, the motivating of members of the system to attain these goals, 
+and thirdly, the mobilising of the members and of their energies for the achievement of these goals. 
+Its processes are consummatory in character although it does involve external interaction.This 
+function is fulfilled by the polity. 
+
+118 
+3. 
+Integration: Integration is that functional prerequisite which helps to maintain coherence, 
+solidarity and coordination in the system. In the social system this function is mainly performed by 
+culture and values. Therefore, the cultural system and its associated institutions and practices 
+constitute elements of integration.This functional prerequisite is internal to the system and has a 
+consummatorycharacter. 
+4. 
+Latency: Latency is that functional prerequisite of the social system which stores, organises 
+and maintains the motivational energy of elements in the social system. Its main functions are 
+pattern maintenance and tension management within the system. 
+Adaptation and Integration are external whereas goal attainment and latency are internal. 
+Functions are unchangeable and each sector has to go for self sufficiency, else it wont contribute to 
+sustainability to larger social system. 
+Other terms to remember in Parson’s context:  
+• 
+Sectorization Theory (Pg 523&amp; 526) – AGIL in social system, based on reductional analysis 
+• 
+Input 
+output 
+theory/hierarachy 
+of 
+control/ 
+moving 
+equilibrium/status-quoist 
+theory/Media of exchanges: DesiresDemandsDecisionsChange; Hierarchy; Inputs 
+through filters. 
+Types of social structures: 
+Parsons made a distinction between the concept of social system and social structure. Social system 
+ismanifested through the totality of the principles through which roles and related elements of 
+social interaction are organised. Social structure, on the other hand, reflects the specific manner in 
+Cultural
+Social
+Personality
+Organismic
+
+119 
+which these roles in an interaction situation are configurated or composed together. For instance, 
+family is a social system but its social structure can be seen in the empirical clustering of kinship 
+roles. 
+Similarly, the economic system can be treated as another example of a social system, but its social 
+structure is characterised by roles related to production, marketing, management, etc. Pattern 
+variables illustrate in a precise manner the principal types of clusterings of social structures. Parsons 
+mentions four such types 
+i) Universalistic-achievement pattern: It is a type of structure of social system in whose roles those 
+value orientations are dominant which encourage achievement based on legal rational methods 
+among members of a society. It exemplifies modern industrial societies where the governing values 
+are those of equality, democracy, freedom of enterprise, rational management and openness in 
+social interactions. 
+ii) Universalistic-ascription pattern: It is yet another type of configuration of roles which makes a 
+kind of social system in which values of legal rationality are encouraged in performance of roles but 
+the distribution of authority is not on the basis of equality or democracy. Modern principles of 
+science and technology are employed in work and occupation, in industry and communication but 
+the distribution of these takes place onascriptive principles, such as membership to a particular 
+ideological association, or party, or cult. Parsons believes that Nazi Germany is an example of one 
+such society. 
+iii) Particularistic-achievement pattern: This type of social structure, according to Parsons, is best 
+seen in the classical Chinese society. This society was dominated by values of ‘familism’. By 
+‘familism’ we mean the notion of continuity with ancestors (ancestor worship), strong ties of kinship, 
+but where the female line of descent was undermined in favour of the male. But at the same time, 
+the society also emphasised achievement and a “code of propriety” in the conduct of roles which 
+was equivalent to legal rationality (universalistic principle). All these features were contained in 
+Confucianism which was the official ethic in classical China. 
+iv) Particularistic-ascription pattern: Overwhelming emphasis, in this kind of society, is placed on 
+expressive or artistic orientations. Society is traditionalistic as there is no incentive to disturb 
+tradition and a strong vested interest exists in favour of stability. In Parsons’ view the “Spanish 
+Americans” in the USA exemplify this type of social structure. 
+
+120 
+Essence of Parsons theory: Every instiactorsrolesbefitting status, values, normscontribute 
+to AGILsustainability 
+Talcott parsons- social system  
+Social Structure 
+Talcott Parsons defines social structure as a natural persistent system which maintains its continuity 
+despite internal changes from time to time, in the same way as the organism does in reality. By 
+natural persistent system, we mean that it has a life of its own. For him, social system is a much 
+wider concept, including both the functional and structural aspect than just social structure. 
+Social System- review of literature 
+Parsons’ concept of the social system is developed in the nature of a general sociological theory, 
+which can be applied for the study of both the simple primitive societies as well as the complex 
+modern industrial societies. 
+Parsons reviewed positivistic, idealist and utilitarian theories and concluded that the utilitarian 
+approach treated social systems as products of rational impulses of human beings (individuals) to 
+integrate their needs and urges as orderly systems. It doesn’t take values into consideration. 
+Idealism places too much emphasis on values and ideas and not enough on social practice.According 
+to Talcott Parsons both the idealist and the utilitarian notions of the social system assume certain 
+characteristics in human impulses in an apriori manner. By apriori we mean that which is already 
+given or assumed.The positivists go to the other extreme and insist that true human action is born 
+out of full information of the situation. There is thus a finality and inflexibility in their scheme for 
+there is only one way to act: the correct way. Consequently there is no room for values, error and 
+variations in social action. But Parsons borrows reductional approach from positivists in his study of 
+social systems. 
+Parson’s action approach 
+Parson’s sought to develop a grand theory which will explain all actions and not consider them vast 
+like Weber. From Weberian perspective, he wanted to create one ideal type which completely 
+explains all actions of human beings across societies and situations. The concept of action, according 
+to Parsons, is derived from behaviour of human beings as living organism. As living organisms they 
+interact (orientate) with outside reality as well as within their own mind. Behaviour becomes action 
+when four conditions are present. 
+• 
+it is oriented to attainment of ends or goals or other anticipated affairs 
+• 
+it occurs in situations 
+• 
+it is regulated by norms and values of society 
+
+121 
+• 
+it involves an investment of ‘energy’ or motivation or effort 
+Orientation of action can therefore be divided into two components, the motivational orientation 
+and the value orientation. Motivational orientation refers to a situation in which action takes place 
+taking into account needs, external appearances and plans. The second form of orientation is value 
+orientation, which is based on considerations of standards of values, aesthetics, morality and of 
+thinking.Parsons believes that actions donot occur in isolation but in constellations. These 
+constellations of action constitute systems. These systems of action have three modes of 
+organisation, which Parsons describes as the personality system, the cultural system and the social 
+system. The personality system refers to those aspects of the human personality, which affect the 
+individual’s social functioning. The cultural system encompasses instead, the actual beliefs, concrete 
+systems of values and symbolic means of communication. The social system, in this context, refers 
+to the forms and modes of interaction between individuals and its organisation. 
+The Motivational Orientation 
+Weber gives a passing reference to motives but Parson’s places lot of emphasis on motive of action. 
+The range of motivational orientations are three. These are the cognitive,the cathectic and the 
+evaluative orientations. 
+• 
+The cognitive orientation makes actors see their environment or object in relation to their 
+need dispositions as a mental object. They, i.e. the actors, attempt to understand the 
+objectivity of the subject matter of observation. 
+• 
+The cathectic orientation involves emotional attitude of actors towards their object.  
+• 
+The evaluative orientation leads the actors to organise their effort in realisation of their 
+object with optimum efficiency.  
+Take for examplethe behaviour of a housewife going to the market to purchase vegetables. The 
+cognitive orientation enables her to judge the quality of vegetables in relation to her need and need 
+in relation to its prices, the cathectic orientation would determine as to which vegetable shelikes 
+more than the others, and the evaluative orientation would make it possible for her to make a 
+choice of a vegetable which gives her maximum satisfaction. 
+A social system, according to Parsons, has the following characteristics. 
+• 
+It involves an interaction between two or more actors, and the interaction process is its 
+main focus. It has reciprocity. 
+• 
+Interaction takes place in a situation, which implies other actors or alters. These alters are 
+objects of emotion and value judgement and through them goals and means of action are 
+achieved. 
+
+122 
+• 
+There exists in a social system collective goal orientation or common values and a consensus 
+on expectations in normative and cognitive (intellectual) senses. 
+The Value Orientation 
+The range of value orientations also comprises three parts. These are the cognitive, the appreciative 
+and the moral. 
+• 
+The cognitive orientation is one, which relates to the issue of validity of judgement. 
+• 
+The appreciative orientation is that which makes it possible for actors to judge their 
+emotional response to object, its appropriateness or consistency. 
+• 
+The moral orientation is one, which refers to value commitment of an actor towards his or 
+her objects. 
+Thus, the motivational orientation involves only the motives or psychological aspects of the 
+individual while the value orientation involves the cultural system. Both, the psychological and the 
+cultural aspects of individual behaviour are, however, interlinked and interdependent. 
+According to Parsons, all actions in time and space can fit into this matrix: 
+Motive                                   +
+Value                                    =
+Action
+Cognitive
+Cognitive
+Instrumental
+Cathetic
+Appreciative
+Expressive
+Evaluative
+Moral
+Moral
+Basic unit of social system: ROLE and Institutionalisation of Roles in a Social System 
+The social system has a mode of organisation of action, which is calledrole. It is the basic conceptual 
+unit of the social system and it incorporates the individual actor’s total system of action. It is also a 
+point of intersection between the system of action of an individual actor and the social system.The 
+primary element of role, according to Parsons is role-expectation. Itimplies reciprocity between the 
+actor and his/her alter (the other persons),and is governed by a range of motivational and value 
+orientations.Role being the most vital element of the social system, its performance generates 
+forces of strain or tension. The extent of strain depends on the way role-expectations are 
+institutionalised in society and also on the degree to which the values of role-expectations are 
+internalised by social actors. 
+In a social system roles are institutionalised. Institutionalisation means that expectations from a 
+specific role, its values and motivational orientations are integrated within the culture of a society. 
+
+123 
+Society sets common standards for role expectations from its members, and when an actor imbibes 
+these standards common to society in the orientations and performance of his/ her roles, the roles 
+are said to have been institutionalised. 
+Social order and Value consensus 
+As Durkhiem’s major concern is ‘social solidarity’, similarly, the emphasis of Parsons is on social 
+order which he has developed in his book ‘Social System’. He observes that social life is 
+characterised by ‘mutual advantage and peaceful co-operation rather than mutual hostility and 
+destruction’. Parsons believes that only commitment to common value provides a basis for order 
+in society. 
+According to Parsons, there are two main ways in which social equilibrium (the various parts of the 
+system being in a state of balance) is maintained: 
+• 
+The first involves socialisation by means of which values are transmittedfrom one generation 
+to the next and internalised to form an integral ofindividual personalities. The family and 
+education system in the WesternSociety are the major institutions concerned with this 
+function. Socialisation is done at three levels: 
+o Cultural Socialisation:Culture, norms, symbols, behaviour, language etc 
+o Social Socialisation: play right role in right situation, understanding position &amp; role 
+o Psychic socialisation: controls anxiety, apprehensions,, tensions etc 
+• 
+Secondly, it is also maintained by the various mechanism of social controlwhich discourage 
+deviance and so maintain order in the system. Thus,the processes of socialisation and social 
+control are fundamental to theequilibrium of the system and therefore to the order in 
+society. Social control can be also done at three levels: 
+o Formal mechanism of control: Rules, laws etc 
+o Informal mechanism of control: Friends, family, relatives etc. 
+o Coercive mechanism of control: Army, police etc. 
+According to Parsons, adaptation, goal attainment, integration and pattern maintenance are the 
+functional pre-requisites. These are essential preconditions for the survival of society. It may be 
+summed up that social problems are indicated by the lack of order and value-consensus which are 
+the result of the lack of socialisation, social control, adaptation, goal attainment, and pattern 
+maintenance. The weakening or absence of these conditions ultimately disturb the ‘social 
+equilibrium’ leading to disorganisation, crime, delinquency and other social problems. 
+
+124 
+Moving equilibrium: 
+According to Parsons social changes in past did not come about smoothly but almost invariably 
+through the need for re-establishing equilibrium in the system. This re-establishing of equilibrium 
+was required due to strains in relationships between past and present patterns of relationship, 
+values and interests. Parsons says, “change is never just alteration of pattern but alteration by the 
+overcoming of resistance”. By overcoming of resistance, Parsons meant the resolution of strain or 
+conflict in the social system.The fact of social strain, however, represents a point of social 
+development at which the older balance of interaction systems, institutions and structures of the 
+system (roles, statuses, occupations etc.) is destabilised and the tendency towards a new equilibrium 
+begins.This self-maintenance of systems is possible because human actors as social beings are 
+socialised in society and their motivational and value orientations accordingly are patterned.  In 
+order to maintain itself, social systems have to perform some indispensable adjustment between its 
+internal organisation and outer environment. These adjustments are like the adjustment that the 
+human body has to make with the outside environment through breathing, blood circulation and 
+through the maintenance of a steady temperature within itself.These adjustment processes which 
+maintain the social system internally and through its boundary conditions are called functions. 
+Functions are processes of system’s self-maintenance.This Parsons calls moving equilibrium. 
+Parsons recognizes this, stating that he treats "the structure of the system as problematic and 
+subject to change," and that his concept of the tendency towards equilibrium "does not imply the 
+empirical dominance of stability over change." He does, however, believe that these changes occur 
+in a relatively smooth way. 
+Individuals in interaction with changing situations adapt through a process of "role bargaining."Once 
+the roles are established, they create norms that guide further action and are thus institutionalised, 
+creating stability across social interactions. Where the adaptation process cannot adjust, due to 
+sharp shocks or immediate radical change, structural dissolution occurs and either new structures 
+(or therefore a new system) are formed, or society dies.This model of social change has been 
+described as a "moving equilibrium,"and emphasises a desire for social order. 
+Cybernetic hierarchy of control 
+The AGIL system is considered a cybernetic hierarchy and has generally the following order L-I-G-A, 
+when the order is viewed from an "informational" point of view; this imply that the L function could 
+"control" or define the I function (and the I the G and so on) approximately in the way in which a 
+computer-game-program "defines" the game. In this way, Parsons would say that culture would not 
+determine the social system but it would "define it." The AGIL system had also an energy side (or a 
+"conditional" side), which would go A-G-I-L. So that the Adaptive level would be on the highest level 
+
+125 
+of the cybernetic hierarchy from the energy or "conditional" point of view. However, within these 
+two reverse sequences of the hierarchy Parsons maintained that in the long historical perspective, a 
+system which was high in information (that is, a system that followed the L-I-G-A sequence) would 
+tend to prevail over system which was high in energy. For example in the human body, the DNA is 
+the informational code which will tend to control "the body" which is high in energy. Within the 
+action system, Parsons would maintain that it was culture which was highest in information and 
+which in his way was in cybernetic control over other components of the action system, as well as 
+the social system. Also it is important to highlight that the AGIL system does not "guarantee" any 
+historical system survival; they rather specify the minimum conditions for whether societies or 
+action systems in principle can survive.  
+Criticism of Parsons 
+1. 
+Coercive injection of values: Habermas argues that values are coercively injected into minds 
+of individuals through education, family, mass media which are known as cultural industries directly 
+or indirectly controlled by state. Thus, value consensus is not voluntaristic as envisaged by Parsons. 
+2. 
+Revolutions: Bryan Turner argues that Parsons makes no distinction between Nazi Germany, 
+Fascist Italy, Communist China and Democratic America. For him all these are social systems where 
+AGIL is present. He fails to recognize revolutionary changes that are brought about in society and 
+how few dominate other social structures. 
+3. 
+Conflict management: Parsons, according to Ralf Dahrendorf , puts disproportionate 
+emphasis on consensus model. He says that conflict is endemic to every society and society is largely 
+involved in conflict resolution. Therefore, consensus never gives rise to continuity of system but 
+conflict management does. 
+4. 
+Ends and Values:Alvin Gouldner states that while stressing the importance of ends and 
+values that men pursue, Parsons never asks whose ends and values these are. Few functionalists 
+accept the possibility that some groups in society, acting in terms of their own interests, dominate 
+others. 
+5. 
+Teleological and Tautological- C.W. mills casts scorn on Parsons theory by calling it 
+teleological i.e. A view which mistakenly regards an effect as a cause or function as purpose. It is the 
+explanation for the existence of a process or institution or any object or idea in terms of the purpose 
+it fulfils. Thus, according to this explanation the effect is treated as the cause. This is the principal 
+objection to the functionalist theory.Tautologicalon the other hand means repetition of same sense 
+in different words. 
+
+6. 
+Manifest roles: Accord
+functions. Therefore, he sees 
+dysfunctional or non-functional 
+Order for writing Parson in e
+ding to RK Merton- Parsons misunderstands
+only the functional aspect of different fac
+side. 
+exam: 
+126 
+s manifest role for 
+ctors and not their </div><div class="src-title">Source: LEVELUP (pp. 137–150)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+4. SOCIOLOGICAL THINKERS 
+d) TALCOTT PARSONS (1902-1979) 
+His Research Question was: Much like Durkheim, 
+“Parson’s primary concern throughout his life was the 
+problem of order in society, that is “how, if individuals 
+were really pursuing self-interest, there could by any 
+cooperation/social integration (order). For Parsons, this 
+comes from the values of society and of social actors. 
+The basis of social action can be termed voluntarism. 
+Their actions are constrained by values which are the 
+basis of social order in society. 
+Background 
+Parsons tried to integrate two different schools of 
+thought (Positivism and Interactionism). Sociology at 
+that time was divided into Micro and Macro schools, 
+and Parsons attempted to create Grand theory that 
+would explain both Macro and Micro aspects of reality. 
+Voluntaristic theory of Action:  
+Parsons argues that each form of scientific 
+analysis 
+begins 
+with 
+some 
+unit 
+– 
+the 
+molecule, the metre, etc.  For sociology, or the 
+scientific study of social action, the basic unit 
+in a social system is the unit act.   
+The unit act for Parsons, then, is one where 
+there is an active, conscious agent, with 
+particular ends, a range of choices, an 
+environment exercising various constraints, 
+and a normative orientation. 
+He argued that action is rational, but it is not 
+only determined by objective factors. The 
+frame of reference in which action takes place 
+is highly subjective. In order to explain Unit act holistically, he tried to integrate 
+Utilitarianism, Idealism, and Positivism. He called this theory Voluntaristic theory of action. 
+Parsons was aware of Weber’s ideal types of Social action, but develops a different 
+approach to studying social action, while building on the general approach of Weber: 
+For Parsons, social action has following characteristics: 
+ 
+Social action is voluntaristic: the social actor acts in a voluntary manner and has 
+choices concerning the particular action he or she will take. 
+ 
+Choice of means and goals are constrained by normative and situational 
+conditions (limited income, geographic location, time, capabilities). 
+ 
+Actor has not control over normative &amp; situational conditions but he does 
+have some control over means( he may control/change the means).For example, 
+an actor who is a worker in a particular workplace (the situation).  Given the extent 
+of flexibility the worker has in the workplace, the worker as actor may have no 
+control over hours of work or structure of the business (situational &amp; 
+normative), but may be able to have means of action about how the work is 
+conducted.  In a service industry, there may be some discretion concerning how 
+customers, subordinates, and superiors are dealt with.  Managerial workers 
+LevelUP IAS
+Benzene
+Sociology 
+Foundation 3.0 (2023-24) 
+Handout#08
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+undoubtedly have much greater means of action than do their subordinates, 
+although both face constraints in the form of conditions of action. 
+ 
+Basically, Parsons explains that social action is not just oriented to other actors, it 
+is equally oriented to normative and situational constraints. 
+ 
+Parsons developed Pattern variable theory to explain the dilemma that the actor is 
+going to face between the available means. In every action situation, human beings 
+suffer from confusion as to which path to follow. Pattern Variables are Ideal types 
+that can be used to study the course of action of individuals.   
+How is Parsons Theory on Social action different from Weber? 
+ 
+Parsons attempted to provide a fuller explanation of social action than provided by 
+earlier theories, in that he considered the actor to have goals, choose between 
+alternatives, and to act within the context of norms and values.   
+ 
+At the same time, social action is within a social system and the social action itself 
+helps to define, create, and maintain the social system.  Parsons thus referred to 
+these as the patterns of action systems. 
+ 
+The theory begins with the  unit act and progresses to a model of social action and 
+interaction of many actors.  Action according to Parsons does not occur in isolation 
+but occurs in constellations. These constellations of action constitute systems. 
+Together these social actions and interactions create and constitute the institutions 
+and structures of society, or the social system as a whole.    
+How is Parsons Theory built on earlier theorists like Weber &amp; Durkheim? 
+ 
+Similarity to Weber: Parsons argues that a sociologist should conduct an analysis 
+“from the point of view of the actor whose action is being analyzed and considered” 
+(Unit Act); while subjective, this is scientific in that it concerns a study of “the minds 
+of persons.”  This aspect of his approach is very similar to that of Weber, who 
+emphasizes 
+the 
+need 
+for 
+sociologists 
+to 
+exercise 
+a 
+sympathetic 
+understanding, verstehen, of social actors.  
+ 
+Similarity to Durkheim: At the same time, Parsons argues that such action is 
+oriented to, or with a framework of, norms and values – a “normative orientation” for 
+action (Unit Act).  Reminiscent of the approach of Durkheim, the actor or agent of 
+Parsons works within a framework of values.   “Society supplies ultimate values to 
+social actors” and “provides actors with a normative set of rules for concrete 
+behavior”. 
+ 
+Parsons integrates ideas from the action theory of Weber with Durkheim’s 
+organic solidarity, although ignoring Marxian approaches. 
+Problem of Order? 
+With diverse forms of social action and with many individual social actors, each selecting 
+different means of action and having different ends, how is it possible that there can be 
+social order in society?   Parsons argues that, for the most part, society tends to be 
+integrated and in equilibrium, with value consensus and strong forces creating social 
+order.   
+The two important Questions then arise are: 
+ 
+How are ultimate ends determined?  
+ 
+Even if ends are agreed upon, if there is competition for scarce resources, why does 
+this not create chaos and disorder?  
+Parsons argued that social order was mainly achieved not through the rule of force, but 
+through institutions promoting Value Consensus – which is agreement around shared 
+values. The commitment to common values is the basis for order in society. Two of the most 
+important institutions which do this are the nuclear family and school .Both of them help in 
+socializing the young into value consensus of the society. He believed people are conformists 
+as they are socialized to internalize the normative values of society through process of 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+socialization and mechanism of social control.Basically, Parsons believed that actors 
+are usually passive recipients in the socialization For Parsons, there are various 
+mechanisms that create this social order. 
+ 
+One guiding principle is modes of orientation associated with the pattern 
+variables.  The two modes of orientation (expressive and instrumental) have 
+appropriate place and are necessary in particular institutions like family, school and 
+businesses. 
+ 
+A second aspect is the various systems and subsystems of Parsons’s model, where 
+each of the subsystems are inter-related with others.  
+ 
+Third, there are sanctions associated with violation of norms – social approval 
+and disapproval.  Where these are insufficient, there are stronger sanctions such as 
+penalties or punishment associated with the legal system. A punishment could be 
+informal, like a snigger or gossip, or more formalised, through institutions such as 
+prisons and mental homes. If these two processes were perfect, society would become 
+static and unchanging, and in reality this is unlikely to occur for long. Parsons 
+recognises this, stating that he treats "the structure of the system as problematic and 
+subject to change in a relatively smooth way and that his concept of the tendency 
+towards equilibrium "does not imply the empirical dominance of stability over change." 
+Critique to Structure of Social action: 
+ 
+Means may become ends, especially in a capitalist society where money and 
+exchange provide the means by which ultimate ends often must be pursued.  In this 
+context, the means appear to exercise considerable strength of their own, and may 
+become ends.  These take on a power of their own, creating great inequalities, over 
+which there may be no consensus.    
+ 
+Whether the unit act, and the chains of action, are as conscious, calculated, and 
+oriented as Parsons claimed?  Enacted conduct is not explained well, and habit, 
+tradition, emotions, and impulses do not form part of the analysis. Interactionist 
+approaches, which we will examine later in the semester, address this issue. 
+PATTERN VARIABLE (VERY IMPORTANT)  
+Mentioned in book : Structure of social action. 
+Parsons constructed a set of variables that can be used to analyze the modes of orientation, 
+role expectations, social action and social systems &amp; to classify different societies 
+(traditional or modern). PV provided an ideal type conceptual scheme that allowed 
+analysis of various systems or parts of systems. 
+The mode of orientation refers to the way individuals and groups in society orient 
+themselves toward certain values and norms. These values and norms serve as a kind of 
+moral compass that helps individuals and groups determine what is right and wrong, 
+appropriate and inappropriate in a given social context. 
+ 
+Expressive aspects: In this mode, individuals and groups prioritize emotional 
+expression, personal relationships, and the satisfaction of individual desires and 
+needs. This orientation is often associated with the private sphere of life, such as 
+family and personal relationships. In expressive orientation, individuals seek to 
+fulfill their emotional and personal needs, and they often prioritize love, affection, 
+and personal well-being. 
+ 
+Instrumental characteristics: In contrast, the instrumental mode of orientation 
+emphasizes achieving goals, fulfilling duties and responsibilities, and adhering to 
+societal norms and rules. It is often associated with the public sphere of life, such as 
+work and other formal institutions. In instrumental orientation, individuals are 
+focused on accomplishing tasks, following rules, and contributing to the functioning 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+of society.These tasks are often associated with male roles, public activities, the 
+economy, or politics.  
+ 
+These can also be used to refer to the type of society. Social action in 
+traditional society was characterised by expressive characteristics. In contrast, 
+in modern societies, with a more complex DOL and differentiation of statuses 
+and roles, social action is characterized by instrumental characteristics. 
+ 
+Parsons regards PV A as the EXPRESSIVE TYPE OF CHARACTERISTICS and PV B 
+as INSTRUMENTAL TYPES OF CHARACTERISTICS. 
+Parsons talks about 2 kinds of PV: PV A and PV B.  
+ 
+PV A are typical of simple societies; and  
+ 
+PV B are typical of advanced industrial society.  
+Social change requires a movement towards adoption of pattern variables B. If a society 
+fails to do this, it will stagnate, for pattern variables A stop a society from developing. For 
+example, caste system prevented the most able individuals from filling the most important 
+social roles due to which society was not running efficiently and social progress was held 
+back. 
+PATTERN VARIABLES 
+A (Traditional 
+society) 
+PATTERN 
+VARIABLES B 
+(MODERN SOCIETY) 
+Range of treatment 
+of the actor 
+Ascription:  defining people on 
+the basis of sex, ethnicity, race, 
+age. 
+An ascription orientation might 
+prioritize 
+hiring 
+individuals 
+based on their social status, 
+family 
+background, 
+or 
+other 
+inherent 
+characteristics, 
+regardless of qualifications. 
+Achievement: defining people on 
+the basis of people’s abilities. 
+An achievement-oriented leader 
+would 
+rise 
+to 
+leadership 
+through 
+demonstrated 
+skills, 
+qualifications, 
+and 
+accomplishments. 
+In a hiring process for a job, an 
+achievement orientation would 
+prioritize 
+hiring 
+individuals 
+based on their qualifications, 
+skills, and accomplishments. 
+In modern society, ideal goal is 
+that each individual should be 
+provided 
+an 
+opportunity 
+to 
+achieve what they are capable 
+of achieving, else it is called 
+discrimination. 
+range of obligations 
+of a social actor. 
+Diffuseness. when we enter into 
+relationships to satisfy large 
+range of needs. E.g. mother-
+child, close friends etc. share 
+diffusive relations.  
+ 
+In a family setting, a 
+diffuse 
+role 
+structure 
+might 
+involve 
+family 
+members 
+taking 
+on 
+multiple roles, such as 
+parents 
+also 
+being 
+teachers and caregivers. 
+ 
+In 
+a 
+sports 
+team, 
+a 
+diffuse 
+role 
+structure 
+might 
+involve 
+players 
+Specificity: When we enter into 
+relationships to satisfy specific 
+needs. e.g. relation between 
+customer and shopkeeper, hotel 
+and client etc. 
+ 
+A specific role structure 
+would have distinct and 
+narrowly defined roles, 
+such as a clear division 
+of labor between parents 
+and children. 
+ 
+A specific role structure 
+would 
+assign 
+distinct 
+roles, like a goalkeeper 
+having a specific and 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+taking on multiple roles, 
+such as team captain 
+also being a mentor to 
+younger players.  
+ 
+Within 
+a 
+religious 
+community, a diffuse role 
+structure 
+might 
+allow 
+clergy members to take 
+on multiple roles, such 
+as 
+spiritual 
+leaders, 
+counselors, 
+and 
+educators. 
+specialized 
+responsibility. 
+ 
+A specific role structure 
+might 
+define 
+distinct 
+roles 
+for 
+clergy 
+members, such as a 
+pastor, 
+priest, 
+or 
+teacher. 
+Range of standards 
+involved in a social 
+action 
+Particularism: 
+Refers to standards determined 
+by actor’s particular relations 
+with a particular person. It 
+involves 
+giving 
+preferential 
+treatment to individuals with 
+influential connections or those 
+in positions of power. 
+ 
+If a teacher is favoring 
+his son or a friend who 
+happens to be in the 
+same 
+class, 
+he 
+is 
+behaving 
+particularistically, for he 
+is 
+treating 
+people 
+differently on the basis of 
+their 
+particular 
+relationship to him. 
+Universalism.  
+Refers to value standards which 
+are highly generalized. 
+E.g.  
+ 
+a 
+bureaucracy 
+is 
+characterized 
+by 
+universal 
+forms 
+of 
+relationships, 
+where 
+everyone is to be treated 
+impartially 
+and 
+according to the same 
+procedures or rules.  In 
+such parts of modern 
+society, the ideal is that 
+there 
+is 
+to 
+be 
+no 
+particularism 
+or 
+favoritism 
+is 
+to 
+be 
+extended 
+to 
+anyone, 
+even to a close friend or 
+family member.  
+ 
+Think about a university 
+admissions 
+process. 
+Universalism 
+would 
+mean that admissions 
+decisions 
+are 
+made 
+solely based on objective 
+criteria like grades and 
+test 
+scores, 
+without 
+considering 
+any 
+personal connections or 
+special circumstances.  
+Range of emotion in 
+an interaction 
+Affectivity: 
+the 
+pattern 
+is 
+affective when an actor tries to 
+avoid 
+pain 
+and 
+maximise 
+pleasure 
+ 
+Imagine 
+a 
+romantic 
+relationship. 
+In 
+this 
+context, 
+an 
+affective 
+orientation 
+would 
+prioritize 
+emotional 
+intimacy, expressions of 
+love, and affection 
+Affective-neutrality: the pattern 
+is affective neutral when it 
+involves 
+deferment 
+of 
+some 
+gratifications in favor of other 
+interests.  
+ 
+Soldiers are expected to 
+ignore 
+immediate 
+gratification 
+and 
+be 
+affectively 
+neutral 
+in 
+their line of duty even if 
+it involves risking their 
+lives. 
+ 
+An 
+affective-neutral 
+orientation, 
+might 
+prioritize maintaining a 
+more 
+formal 
+or 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+business-like 
+relationship with limited 
+emotional expression. 
+Range of orientation 
+Collective orientation :  
+Where 
+individuals 
+pursue 
+a 
+collective form of action, then 
+the interests of the collectivity 
+may take precedence over that of 
+the individual, for example, in 
+Durkheim’s traditional society, 
+mechanical solidarity, or even in 
+contemporary 
+family 
+activities.  Various 
+forms 
+of 
+action such as altruism, charity, 
+self-sacrifice (in wartime) also fit 
+this variable.  
+ 
+a 
+collective-interest 
+orientation 
+would 
+prioritize 
+the 
+organization's 
+mission 
+and the well-being of the 
+community it serves 
+ 
+When 
+addressing 
+environmental concerns, 
+a 
+collective-interest 
+approach 
+would 
+emphasize 
+cooperation 
+and collective action to 
+protect the environment 
+for the benefit of society 
+as a whole. 
+Self-orientation: A self-interest 
+orientation 
+might 
+involve 
+individuals 
+seeking 
+personal 
+gain or advancement within the 
+organization. It might prioritize 
+individual 
+convenience 
+and 
+economic 
+interests 
+over 
+environmental conservation. 
+Significance of PV: 
+ 
+PV can be used to refer to either the type of social action or the type of 
+society. Social action in the earlier forms of societies was more likely to be 
+characterized by expressive characteristics. In contrast, in modern societies, with a 
+more complex DOL and differentiation of statuses and roles, much of social action is 
+characterized by instrumental characteristics. 
+ 
+PV defines the nature of role performance, role expectation, and how we 
+choose our roles in the social system. 
+ 
+PV gives us an idea about the direction of society, and to what extent social 
+change has taken place. 
+ 
+PV gives us an idea about the nature of social system. For example, Take the 
+family as a social system: the role expectations within the family amongst its 
+members can be said to be affective, largely collectivity oriented, particularistic, 
+ascriptive and diffuse. Parsons accepted that PV A will not disappear completely 
+even in the most advanced industrial societies. They are retained within the family 
+because they provide the emotional security necessary for the successful 
+socialization of children.On the contrary, take the Bureaucracy as a social system: 
+the role expectations within the bureaucracy and standards of role performance 
+would be said to be affective neutrality, self-orientated (due to competition), 
+universalism, achievement and specificity. 
+The PVs are constructed as polar opposites that give the range of possible decisions and 
+mode of orientation for a social actor. They can be analyzed as ideal types of social action 
+that, for Parsons, provided a conceptual scheme for analyzing action within systems. In 
+practice, individual choice is unlikely to be so starkly divided between the polar 
+opposites and the social action of an individual may be a combination of the two. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ACTION SYSTEMS 
+Parson discussed 3 systems in his book “Structure of social action”. 
+A system is one which has interdependent parts, order or equilibrium, and a tendency to 
+maintain itself. What are those systems? Society as a whole, institutions within a society 
+(economy, religion, &amp; law), or even smaller subsystems (family or individual) can be a 
+system. 
+He said the different parts of society are usually in equilibrium, moving toward equilibrium, 
+with consensus rather than conflict governing the inter-relationship of the various parts. 
+ 
+When conflict arises in any part, other parts negotiate with it to move toward a new 
+equilibrium.  
+ 
+This change tends to be orderly and evolutionary, rather than revolutionary or with 
+structural breaks.   
+ 
+As change occurs, the various parts of society become more differentiated, with 
+these parts adapting to new needs and problems. 
+Societies become more complex, with new institutions developing that perform new 
+functions required to make society operate smoothly (Quiet similar to Durkheim’s view of 
+how the DOL develops). 
+SOCIAL SYSTEM AND FUNCTIONAL PRE-REQUISITES: Social System: is defined as 
+plurality of actors interacting with each other according to shared cultural norms and 
+meanings. Parsons believed that societies had certain functional prerequisites. Functional 
+pre-requisites are things that societies need in order to survive. For example, a society must 
+produce and distribute resources such as food and shelter; there has to be some kind of 
+organization that resolves conflicts, and others that socialize the young. According to 
+Parsons a social system/society has four needs (Functional prerequisites) which must be 
+met for continued survival – These are adaptation, goal attainment, integration and 
+latency.  In advanced industrial society, these needs are met through specialized sub 
+systems. 
+ 
+Adaptation 
+(production 
+of 
+goods 
+&amp; 
+services for survival): is taken care of by 
+Economic system. This subsystem solves the 
+problem of survival; organising people into work 
+based relations to produce the things necessary 
+for 
+survival. 
+Even 
+in 
+family, 
+adaptation 
+is 
+performed with the help of earning source to support 
+the family. At the level of society as a whole, the 
+major 
+economic 
+institutions 
+like 
+Agriculture, 
+Industry, and services serve the function of allowing 
+the system to survive and provide goods and services 
+required for society as a whole. Organization 
+oriented to economic production like Business firms. 
+ 
+Goal-attainment (setting &amp; implementing goals): is taken care by Political 
+sub-system. This sub-system solve the problem of setting and implementing 
+societal-goals, and mobilizing actors and resources to that end. E.g. The state 
+bureaucracy and other organization (business and non profit) all help to 
+achieve these goals. E.g. Within a business, there will be marketing, production, 
+and finance positions that attempt to make profits for the business. Within the 
+family, husband and wife, parents and children try to meet family goals. Similarly, 
+University has a goal of teaching, research, and placement. 
+ 
+Integration (coordination and regulation of relationships) : is taken care by 
+Societal sub-system. This sub-system solves the problem of maintaining 
+coordination, solidarity, resolving conflict among the subunits of the system 
+to keep the system functioning. At the level of society as a whole, there are 
+multiple Integrative organizations that do this. Religion, Education, Media, Legal 
+structures-police and courts- all play a role in disseminating and reinforcing the 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+shared culture. Sporting events could be seen in this light - anthems, rules of the game, 
+common allegiances, etc.   Where strains are great, there may be a need for social control, 
+formal and informal sanctions, or discipline to enforce order.  
+ 
+Latency or Pattern maintenance (P): is taken care of by Cultural sub-system. 
+This sub-system solves the problem of socialization, transmitting culture to 
+actors and Parsons call them Fiduciary system since they are founded on trust 
+(schools, family, and religion). These organization play important function of leisure, 
+affection, love, sex, and friendship.The process of socialization 
+helps in internalization of the symbols, values, tastes and habits 
+among the members of the system: deals with internal tensions 
+and strains of an actor. In Parson’s view,’ the values of society 
+are rooted in religion’. 
+In a healthy society, all of these parts work together to produce 
+a stable state called dynamic equilibrium (Parsons, 1961). 
+Parsons was a key figure in systematizing Durkheim’s views in 
+the 1940s and 1950s. He argued that a sociological approach to 
+social phenomena must emphasize the systematic nature of 
+society at all levels of social existence: the relation of definable 
+“structures” to their “functions” in relation to the needs or 
+“maintenance” of the system.  
+Parsons's analysis of the family 
+In traditional societies, where families were the basis for social organization, many of the 
+societal functions (AGIL) were carried out in the family or in kinship-based groupings.  Even 
+in medieval times, there was little distinction between public and private, and the family 
+and household served the function of producer, consumer and reproducer.  As the division 
+of labour developed in modern times, many of the functions formerly carried out in the 
+family began to be performed in other institutions.  The producer role generally became part 
+of the economic structures of society and were detached from the household.  Later, some 
+of the socialization function became detached from the family and moved to educational 
+institutions – or the socialization and education functions became separated.  While some 
+analysts have looked on this as indicating a decline in the family, Parsons argued that 
+social evolution and change has led to a change in the functions of the family.  This is part 
+of the separation of the AGIL functions from each other, so that separate structures, 
+institutions, and statuses become responsible for carrying out each of these four 
+functions.  Parsons views this functional differentiation positively, arguing that specialized 
+roles mean that functions can be better carried out.  While this specialization may create 
+problems of integration, there will also be new values, rules, and norms that lead to new 
+forms of integration in a more complex and more productive society. 
+In the family, the public (jobs) and private (home) have become separated, with “the 
+invention of romantic love and the development of the division of labour inside families 
+along sex lines aids this separation.  Economic organizations have to develop an authority 
+system independent of kinship” (Knapp, p. 205).  For Parsons, the family serves two 
+essential functions in modern society, (a) the socialization of children, and (b) “stabilization 
+of the adult personalities of the population of the society” (Morgan, p. 27).  These can be 
+considered to be essential functions of society – primarily integrative (I) and latent (L) – that 
+create problems for society if they are not carried out.  Too often the earlier, classical 
+theorists had taken these for granted, and considered them to be outside the scope of 
+sociological analysis. 
+For example, a tribal system of hunter-gatherers needs to gather food from the external 
+world by hunting animals and gathering other goods. They need to have a set of goals and a 
+system to make decisions about such things as when to migrate to better hunting grounds. 
+The tribe also needs to have a common belief system that enforces actions and decisions as 
+the community sees fit. Finally there needs to be some kind of educational system to pass 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+on hunting and gathering skills and the common belief system. If these prerequisites are 
+met, the tribal society can sustain its existence. 
+Similarly, a University, LevelupIAS, Village, Market, Family or a political party all are social 
+systems. Parsons argued that parts/social systems of society should be understood in 
+terms of what they contribute to the maintenance of the whole, or in terms of functions they 
+perform in the AGIL. Ok. So far we have understood how the larger social system is 
+maintained by each sub-system, but the question is how these sub-systems are 
+maintained? AGIL operates within each of them (FUNCTIONAL SECTORIZATION 
+THEORY). This is Parsons’ AGIL– scheme. Social systems that develop institutions 
+capable of performing all four AGIL functions enjoy an evolutionary advantage over 
+their rivals. 
+Cognitive Consonance between AGIL and Pattern Variable 
+Cognitive consonance simply stands for interrelationship between Pattern Variable and 
+Social system. The AGIL-scheme and the patterns variables are interrelated. To take an 
+example, subsystems like the economy, where adaptation is the functional prerequisite, are 
+characterized by universalism, performance, specificity and affective neutrality. On the 
+other hand, subsystems like Family, where latency is the functional prerequisite, are 
+characterized by particularism, quality, diffuseness and affectivity. 
+SOCIAL CHANGE, MOVING EQUILIBRIUM and CYBERNETIC 
+HIERARCHY OF CONTROL 
+The AGIL system is considered a cybernetic 
+hierarchy and has generally the following order 
+L-I-G-A, when the order is viewed from an 
+"informational" point of view; this implies that 
+the L function could "control" or define the I 
+function (and the I control and define the G and 
+so on) approximately in the way in which a 
+computer-game-program "defines" the game. 
+Parsons developed this cybernetic theory to 
+explain the relations among the subsystems 
+of the social system. 
+ 
+The basic idea is that the system high in information such as cultural system 
+provides regulation and control for system lower in information &amp; higher in energy. 
+ 
+Conversely, the system higher in energy provides the conditions and energy 
+resources for systems higher in information. 
+This system helps us explaining dynamics of social world. 
+He believed that excess of energy and information or insufficient supply of energy or 
+information is prime reason of change. 
+CHANGES WITHIN THE SOCIAL SYSTEM 
+Factors causing strain towards change  
+The vital functions of human body have the purpose of maintaining the survival .It is called 
+homeostasis. Functionalism implies resemblance of human body with society, and therefore 
+similar process happens in society. 
+Parsons mentioned several factors, which contribute towards the building up of strain in 
+social systems, which bring about the need to establish a new equilibrium. Some of these 
+factors are 
+ 
+Changes in the demographic character of population through migration, racial 
+intermixture (intermarriages), as well as changes in the mortality and fertility rates 
+of the population.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Changes in the physical environment, such as exhaustion of physical resources 
+(soil, water, weather conditions etc.) may also contribute to strain and change in the 
+social system.  
+ 
+Changes in population resulting from increased productivity of food and availability 
+of resources for members within a social system.  
+ 
+Changes in technology and application of scientific knowledge for the advancement 
+of society, and finally  
+ 
+Development of new “cultural configuration” such as new religious ideas, or the 
+integration of religious values with science and technology might also trigger 
+changes in the social system.  
+The impingement of the new upon the old elements of the social organization generates 
+strains and conflicts with established vested interests. The strain contributes to 
+disturbances in the older mode of equilibrium and to its replacement by a new 
+equilibrium in the social system. Parsons does not place the responsibility for causing 
+social strain on any one factor; there is no ‘prime mover’ as such in the making of 
+social change. Between these two points of time (disturbance of old equilibrium and 
+establishment of new) a long drawn process of adaptation takes place in social systems by 
+which new ideas, new ways of doing things are made acceptable to people. Thus, the 
+adaptive upgrading is the essential aspect of Parsons’ evolutionary paradigm. The 
+movement from old to new equilibrium is regarded as moving equilibrium.  
+For example  
+ 
+if a society has rising unemployment, government policy could be to extend the school 
+leaving age to 18 or to create new jobs through programs like Make in India.  
+ 
+Similarly, if Naxalist revolutionary tendencies arise for the radical change, system 
+would resort to multiple strategies in order to diffuse the tension. E.g. Land reform 
+programme, Education system, police or army. 
+ 
+Food production is a primary example of Talcott Parsons’ function of adaptation: how 
+human systems adapt to environmental systems. In this regard the structural-
+functionalist would be interested in the potential for disequilibrium in the 
+human/environment relationship that has resulted from increases in population and 
+the intensification of agricultural production — from the early days of manual-labour 
+farming to modern mechanized agribusiness. In many respects the concerns of 
+environmentalists and others, with respect to the destructive relationship between 
+industrial agriculture and the ecosystem, are the results of a dysfunctional system of 
+adaptation. The concept of sustainable agriculture, promoted by Michael Pollan (2006) 
+and others, points to the changes needed to return the interface between humans and 
+the natural environment to a state of dynamic equilibrium. 
+He regarded changes in adaptation as a major driving force of social evolution. Social 
+change from simple to complex represents an increase in the ‘the general adaptive capacity 
+of society’. While economic changes might provide an initial stimulus, Parsons 
+believed that, in the long run, 
+cultural 
+changes- 
+that 
+is, 
+changes in values- determine the 
+‘broadest patterns of change’. For 
+this reason, he is often called as 
+cultural determinist. For example, 
+Technological 
+front: 
+When 
+technology progresses and scientific 
+innovation takes place, some people 
+resist 
+these 
+changes. 
+They 
+are 
+known as Luddites. Today, AI is 
+resisted by the people who fear it 
+might create unemployment, GM 
+crop is resisted who fear it might 
+degrade 
+the 
+soil 
+and 
+cause 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+environmental damage. Similarly, when industrial revolution happened, people resisted 
+those technological changes. 
+In traditional societies, many of the societal functions (AGIL) were carried by the Family &amp; 
+Church. Extended Family was the primary site of production, consumption and 
+reproduction. There was little differentiation. The schools, the mass media, peer groups, 
+hospitals, voluntary associations, etc., have taken over functions formerly performed by the 
+family. The family has therefore become a much more specialized group, and it now 
+concentrates its functions on the socialization of the child and the emotional support and 
+affection that is exchanged among its members, and certain patterns of behavior within the 
+family reflect the basic American value of "instrumental activism”. This process is called 
+structural differentiation of Family. This developed in an evolutionary fashion much like 
+Durkheim’s “natural” development of the division of labor. 
+While some analysts looked at it as a decline of family and church, Parsons argued that 
+social evolution and change has led to a structural differentiation meaning they are 
+playing specialized roles. The isolated nuclear family suits modern industrial 
+society. It is functional fit.  
+Religion performs specialized functions like:  
+ 
+forming the basis of morality and legal system 
+ 
+help people deal with death and social contradictions. 
+In Conclusion, Talcott Parsons’s equilibrium model recognized that gradual change is 
+desirable and ordinarily stems from such things as population growth and technological 
+advances, but that any sudden social change disrupts society’s equilibrium. evolutionary 
+social change occurs in a four step process of structural differentiation, adaptive 
+upgradation, integration, and generalization of values.  
+ 
+Differentiation: As society becomes more complex, its social institutions become 
+more numerous and distinct (differentiation).  
+ 
+This means that each differentiated subsystem has more adaptive capacity 
+compared to the non-differentiated system out of which it emerged. 
+ 
+These new institutions must work the others (integration) to ensure stability is 
+maintained.  
+ 
+Finally, a differentiated society needs to deploy a value system that incorporates and 
+regulates the different subsystems. This is made possible through ‘value 
+generalization’: the values are pitched at a higher level in order to direct activities 
+and functions in various subsystems.’ 
+Functional Theory of Social Change (Recap) 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+CHANGE OF THE SOCIAL SYSTEM 
+Parsons’ main contributions relate to studies of changes within the social systems in 
+varying specific situations, but he had also attempted to analyze changes of whole social 
+systems with the help of the concept of “evolutionary universals” which he formulated later 
+in his books Societies: Evolutionary and Comparative Perspectives (1966), The Sociological 
+Theory and Modern Sociology (1967), The System of Modern Societies (1971) and The 
+Evolution of Societies (1977). His approach to social change, however, remained primarily 
+functional, that is, he still considered all processes of change emanating from strains 
+towards differentiation and adaptation to be system maintaining in the longer time scale. 
+However, he laid emphasis on historical and comparative analysis of major types of 
+evolutionary stages of social systems at a global level. Through this exercise he offered a 
+comparative treatment of societies ranging from the primitive to the modern industrial 
+society. 
+He distinguished 3 broad evolutionary universals: primitive, intermediate, and 
+modern. By Evolutionary universal, Parsons meant general directions of evolution through 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+which societies tend to evolve. Parsons main reason for turning to evolutionary theory was 
+that he was accused of being unable to deal with social change.  
+Primitive or Archaic society: 
+Following subsystems are required for functioning of Primitive society 
+ 
+Primitive economy working for survival of the system (hunting, gathering, 
+husbandry, and cultivation). 
+ 
+The primitive or tribal society is without division between classes or castes. 
+ 
+Primitive technology for production of food, shelter 
+ 
+Means of communication to establish solidarity. 
+ 
+Belief systems (Animism, animatism, magic) 
+ 
+Primitive political system( tribal chiefdoms or gerontocracy) 
+Pre-Industrial/Intermediate society: 
+ 
+Increase in Population - division of human settlements on binary lines between 
+town and village-occupational differentiation new classes 
+ 
+Urbanization: Growth of towns and cities also brings into existence new classes of 
+people who control surpluses of wealth, have more power and social status. 
+ 
+Feudal Monarchical polity. 
+ 
+The examples of these types of societies according to Parsons are China, India, the 
+Islamic empires and the Roman empire. 
+Modern society: development of the modern stage of society is an entirely Western 
+contribution since the 3 revolutions (Industrial, French, and Educational) happened only in 
+west. 
+ 
+Industrial revolution happened because of revolution in technology through 
+invention of steam engine. 
+ 
+The French Revolution particularly ushered in the values of equality, universal 
+brotherhood, liberty and led to new system of society in which not birth related 
+status and power but acquired individual merit governed the place of individual in 
+the power and prestige scale of society. 
+ 
+Educational Revolution: separation of education from the Church, emergence of 
+university systems of education, universalisation of elementary education allowed 
+the pursuit of knowledge to take place free from any religious or sectarian 
+presumptions. 
+Therefore, the features of modern society are 
+ 
+the growth of universalistic laws: Fundamental rights 
+ 
+the evolution of modern institutions of money and banking  
+ 
+the institution of rational bureaucracy and  
+ 
+the growth of democratic society: By democracy he meant the freedom of 
+participation in political processes of society by contending groups of political 
+parties with multiple and contradictory ideologies 
+According to Parsons, all the above three revolutions occurred in the west. Hence, west is 
+responsible for the modernization of first their society and then of the other societies. 
+WAS PARSONS ETHNO-CENTRIC SCHOLAR? 
+ 
+He argued that the values of advanced industrial societies were superior to 
+those of traditional societies because modern values allow a society to be more 
+adaptive, whereas traditional values are more likely to prevent change and 
+keep things the way they are.Parsons explained how his four functional 
+perquisites compensate for each other in order to accommodate social change; he 
+termed such change as ‘social evolution’.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+He viewed social change as a process of social evolution from simple to more 
+complex forms of society.More complex forms of society are better because they 
+are more adaptive – more able to respond to changes in the environment, more 
+innovative, and more able to harness the talents of a wider range of individuals 
+(because they are meritocratic). They are thus more able to survive.  
+ 
+This is a highly positive model of social change. It assumes that as society evolves, 
+it grows generally better able to cope with its problems. In contrast, in 
+Marxian theory social change leads to the eventual destruction of capitalist 
+society. While he did deal with the change, he focussed on the positive aspects of 
+social change in the modern world rather than on its negative side.  
+SUMMARY OF PARSONS’s SYSTEM THEORY:  
+ 
+Society is a system composed of different action systems. 
+ 
+Society, in order to maintain itself, has four Functional prerequisites (AGIL) 
+ 
+Each functional prerequisite is undertaken by different sub-systems. 
+ 
+Each sub-system(Economy, Law, Govt., Family, and Religion) helps in maintaining 
+the system as a whole through AGIL 
+ 
+SECTORIZATION THEORY : In every sub-system, order(consensus/equilibrium) is 
+maintained through AGIL 
+ 
+CYBERNETIC HIERARCHY OF CONTROL: A change in one sub-system, due to 
+excess/deficit of adaptation, may create strain in overall system. The other parts of 
+the system will react to return the system to a state of equilibrium. Such a reaction 
+may lead to some degree of change, however small, in the system as a whole. This 
+change restores the system to a new state of equilibrium. This is known as moving 
+equilibrium. Basically, through exchange of information and energy, Equilibrium is 
+maintained. 
+ 
+Other sources of strain: Changes in demographic character due to migration and 
+racial intermixture, depletion of physical resources like land and water and 
+technological changes. Such strains invoke the need to establish a new equilibrium. 
+ 
+Hence old continuity replaced by new continuity. 
+ 
+Social life is a sum total of negotiation between organismic system, 
+personality system, social system &amp; Cultural system. 
+CRITICISM OF PARSONS THEORY 
+ 
+George Huaco: social system theory is a political programme through which 
+American’s dominant position is justified in the world order by showing that in 
+each sphere of American society AGIL is operating. Structural functionalism’s 
+argument that each part helps in maintaining the larger system was nothing less 
+than a celebration of the US and its world hegemony. The emphasis on 
+equilibrium (best social change is no change) meshed well with the 
+interests of the US, the then ‘wealthiest and most powerful empire in the 
+world’. Such a theory portrayed USA as the highly integrated society, and 
+undermined other societies. 
+ 
+Alvin Gouldner in his book Crises of western sociology argues,’ Parsons 
+persistently sees the partly filled glass of water as half full rather than half 
+empty because he emphasized only the economic advantages of living in our 
+society rather than its disadvantages. Structural Functionalism tends to mistake 
+ideological systems, promulgated by and for elites, for social reality. Parsonian 
+Functionalism is interpreted as modern version of complacent Bourgeouis 
+worldview developed in 1930s and 40s in response to the then contemporary 
+events like : rise of welfare state and threat of Marxist revolution in the 
+period of economic and political upheaval.  
+ 
+C.W. Mills: Parsonian theory is Tautological and Teleological. Teleological 
+explanation states that the parts of a system exist because of their beneficial 
+consequences for the system as a whole. For example it would be teleological to 
+argue that fruits and seeds exist so that animal and birds can eat them in order 
+to live; thus, according to this explanation the effect is treated as the cause. 
+Benzene</div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Functionalism & Social Systems</div><div class="hchain"><div class="step">Organic Analogy</div><span class="arr">→</span><div class="step">Equilibrium</div><span class="arr">→</span><div class="step">Value Consensus</div><span class="arr">→</span><div class="step">AGIL</div><span class="arr">→</span><div class="step">Manifest Function</div><span class="arr">→</span><div class="step">Latent Function</div></div></div>
+</div></div></body></html>

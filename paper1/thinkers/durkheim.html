@@ -1,0 +1,2453 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Emile Durkheim – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Emile Durkheim (1858–1917)</h1>
+
+<div class="rev-strip"><b>Core Formula:</b> Social Facts → External/Coercive → Division of Labour → Solidarity → Integration/Regulation → Suicide/Anomie</div>
+
+<h2>1. Core Framework</h2>
+<div class="tree"><span class="root">DURKHEIM</span><ul><li><span class="branch">Social Facts</span><ul><li><span class="leaf">'Ways of acting, thinking, feeling' – external to individual</span></li><li><span class="leaf">Exercise coercive power</span></li><li><span class="leaf">'Treat social facts as things'</span></li><li><span class="leaf">Material (law, population density) & Non-material (morality, religion)</span></li></ul></li><li><span class="branch">Division of Labour</span><ul><li><span class="branch">Mechanical Solidarity</span><ul><li><span class="leaf">Pre-modern, homogeneous societies</span></li><li><span class="leaf">Collective consciousness dominates</span></li><li><span class="leaf">Repressive law (punishment)</span></li></ul></li><li><span class="branch">Organic Solidarity</span><ul><li><span class="leaf">Modern, heterogeneous societies</span></li><li><span class="leaf">Interdependence through specialisation</span></li><li><span class="leaf">Restitutive law (compensation)</span></li></ul></li></ul></li><li><span class="branch">Suicide Study</span><ul><li><span class="branch">Integration Axis</span><ul><li><span class="leaf">Low → Egoistic Suicide (individualism)</span></li><li><span class="leaf">High → Altruistic Suicide (self-sacrifice)</span></li></ul></li><li><span class="branch">Regulation Axis</span><ul><li><span class="leaf">Low → Anomic Suicide (normlessness)</span></li><li><span class="leaf">High → Fatalistic Suicide (over-regulation)</span></li></ul></li></ul></li><li><span class="branch">Religion</span><ul><li><span class="leaf">Sacred vs Profane distinction</span></li><li><span class="leaf">Totemism: worshipping society itself</span></li><li><span class="leaf">Collective effervescence → solidarity</span></li></ul></li></ul></div>
+
+<h2>2. Solidarity Comparison</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Mechanical Solidarity</th><th>Organic Solidarity</th></tr><tr><td><b>Society Type</b></td><td>Pre-industrial, small, homogeneous</td><td>Industrial, large, heterogeneous</td></tr><tr><td><b>Basis</b></td><td>Likeness / sameness</td><td>Difference / interdependence</td></tr><tr><td><b>Collective Consciousness</b></td><td>Strong, pervasive</td><td>Weak, specialised</td></tr><tr><td><b>Law Type</b></td><td>Repressive (penal)</td><td>Restitutive (civil)</td></tr><tr><td><b>Individual</b></td><td>Submerged in group</td><td>Autonomous, differentiated</td></tr><tr><td><b>Example</b></td><td>Tribal communities, caste villages</td><td>Modern cities, corporate organisations</td></tr></table></div>
+
+<h2>3. Suicide Typology – 2×2 Matrix</h2>
+<div class="table-wrap"><table><tr><th></th><th>LOW Integration</th><th>HIGH Integration</th></tr><tr><td><b>LOW Regulation</b></td><td><b>Egoistic</b> + <b>Anomic</b><br>(Modern urban loneliness)</td><td><b>Anomic</b><br>(Rapid social change)</td></tr><tr><td><b>HIGH Regulation</b></td><td><b>Egoistic</b><br>(Protestant individualism)</td><td><b>Altruistic</b> + <b>Fatalistic</b><br>(Military sacrifice, slavery)</td></tr></table></div>
+<div class="vflow"><div class="node alt">Social Currents (Integration + Regulation)</div><div class="arrow">▼</div><div class="node neutral">Imbalance in either axis</div><div class="arrow">▼</div><div class="node warn">Suicide as a SOCIAL FACT (not individual pathology)</div></div>
+
+<h2>4. Religion – Process Flow</h2>
+<div class="hchain"><div class="step">Sacred-Profane Distinction</div><span class="arr">→</span><div class="step">Rituals & Ceremonies</div><span class="arr">→</span><div class="step green">Collective Effervescence</div><span class="arr">→</span><div class="step green">Group Solidarity</div><span class="arr">→</span><div class="step">Society worships itself</div></div>
+
+<h2>5. PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Social Facts</span><span class="kw">Mechanical Solidarity</span><span class="kw">Organic Solidarity</span><span class="kw">Anomie</span><span class="kw">Collective Consciousness</span><span class="kw">Sacred-Profane</span><span class="kw">Totemism</span><span class="kw">Egoistic Suicide</span><span class="kw">Repressive Law</span><span class="kw">Restitutive Law</span></div>
+<div class="pyq-box"><div class="label">UPSC PYQ Angles</div><ul>
+<li><b>2023:</b> Critically analyze Durkheim's theory of Suicide.</li>
+<li><b>2022:</b> Discuss Durkheim's concept of Social Facts.</li>
+<li><b>2020:</b> Explain the sacred and the profane in Durkheim's theory of religion.</li>
+</ul></div>
+
+<h2>6. 30-Second Revision</h2>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Emile Durkheim</div>
+<div class="hchain"><div class="step">Social Facts</div><span class="arr">→</span><div class="step">Division of Labour</div><span class="arr">→</span><div class="step">Mechanical → Organic</div><span class="arr">→</span><div class="step">Integration/Regulation</div><span class="arr">→</span><div class="step red">Suicide Types</div><span class="arr">→</span><div class="step green">Religion = Social Glue</div></div>
+<b>Quote:</b> "Society is a reality sui generis."<br>
+<b>Criticism:</b> Over-socialised view, neglects conflict, flawed suicide statistics<br>
+<b>Indian Link:</b> Anomie → farmer suicides; Caste solidarity = mechanical; Urban India = organic
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 83–99)</div><div class="src-excerpt">83 
+EMILE DURKHEIM. 
+. EMILE DURKHEIM (1858-1917) 
+Introduction 
+2 things influence every theory: 
+• 
+Imagination- as a sociologist 
+• 
+Personal Experience- as a person 
+Background: 
+• 
+DK was jew 
+• 
+His fore fathers were religious priests- Rabbis (priestly) family 
+• 
+1887, got scholarship to study in Germany and met Wilhelm Wundt who was best known for 
+applying scientific method in psychology. DK got influenced by him in applying science. 
+• 
+He wrote his PhD thesis on ‘Division of labour in society’ 
+Division of labour 
+Why did he choose topic DOL for his thesis? 
+• 
+Industrial societies of the time were celebrating utilitarian theory- and DOL was studied as a 
+product of specialization. Adam Smith’s book ‘’Wealth of Nations’’, studied DOL as an 
+economic fact. To DK it seemed something more than that- a social fact and thus, he chose 
+the topic to look at it from a different perspective. 
+• 
+Durkheim’s major concern as a sociologist is the theme of social order and integration. 
+Whatholds society together? What keeps it in an integrated whole? He was a nationalist. 
+Study of DOL: 
+• 
+Through his study of society DK demonstrates how the process of occupational 
+specialisation or division of labour helps to integrate societies where heterogeneity, 
+differentiation and complexity are to be found. 
+• 
+Durkheim studies division of labour in terms of 
+o 1) the function of division of labour 
+o 2) the causes underlying division of labour 
+o 3) deviations from the normal type of division of labour, i.e. abnormalforms. 
+• 
+DK argued that society changes and with it old society gives way to new DOL. 
+• 
+Scientific Approach: DK first studied existing studies on the topic, then proved/disproved 
+them and built his hypothesis and then worked towards confirming/negating it. Thus, he 
+followed a scientific method. 
+o Political Scientists: 
+ 
+Hobbes, Locke, Rousseau- They had established that thoruhg contract 
+different institutions are established. These contracts give birth to various 
+products like law, constitution etc. Thus, to them DOL was a political fact 
+embedded in contracts confirming to rules of institutions. 
+
+84 
+ 
+DK argued that, people respect to contracts respecting to the society. 
+Therefore, society comes first. Where DOL is normal, society is happy. 
+Normal is context specific, normative and driven by conscience collective. 
+Thus, DOL is a social fact. 
+o Economists: 
+ 
+Believed that needs gave rise to new technologies, hence new education, 
+new job market and vocation was based on utilitarian needs. 
+ 
+DK rejected utilitarian theory and proposed selection of a choice of work is a 
+social choice. Through occupation, people stay connected with society and 
+glorify it. 
+o Psychologists: 
+ 
+Eric Swift’s psychological theory suggested that people go for a job 
+depending on the psychic satisfaction they draw from it. If made to stay 
+because of compulsion- it leads to his alienation and crisis. 
+ 
+DK countered by arguing that construction of self is a social construct and 
+not a psychic construct. 
+o Demographers: 
+ 
+Like Hilberg attributed social change to increase in population and like 
+economists stressed at specialization as a cause of DOL. 
+ 
+DK differentiated between Material Density i.e. size of population and 
+Dynamic Density i.e. inter relationship among people. DK called dynamic 
+density a social fact. 
+• 
+Borrowing concepts: 
+o Conscience Collective from Schaffle- He argued that animal society doesn’t have 
+longevity because it is based on instincts. Human society on the other hand is 
+subjected to continuity because it is a product of shared ideas and collective 
+conscience.  
+o Society is Sui Genres from Fustel De Coulanges- He argued that society is unique 
+and one of a kind. Society comes first and then the individual. He was DK’s teacher 
+and his ideas had great influence on his works. 
+o Anomie from Ferdinand Tonnis- Society undergoes transition which is not 
+overnight. In transition stage old norms are not respected and new norms have not 
+solidified.  
+• 
+What causes DOL? 
+o According to DK, division of labour arises as a result of increased materialand moral 
+density in society. 
+o By material density Durkheim means the sheerincrease in the number of individuals 
+in a society, in other words,population growth. By moral density he means the 
+increased interactionthat results between individuals as a consequence of growth in 
+numbers. 
+o division of labour ensures that individuals specialise in different fields andareas 
+• 
+Anomie/Pathological society: 
+o This term means a state of normlessness 
+
+85 
+o When there is rapid change in society, conscience collective breaks down and 
+society enters into a zone of transition.Material life changes rapidly,but rules norms 
+and values do not keep pace with it. 
+o For instance, in a factoryassembly-line workers have to spend the whole day doing 
+boring,routine activities like fixing screws or nails to a piece of machinery.They fail to 
+see any meaning in what they do. 
+o This term is used by Durkheim to conveya situation in which the individual does 
+notfeel integrated in society. Social norms andvalues seem unclear and unintegrated 
+andthe individual does not feel morallyinvolved with the affairs of society. 
+o Pathological society has no concept of right or wrong and is characterized by 
+absence of conscience collective and generalized form of DOL.  
+o Anomie gives temporary happiness as man becomes free and there is no 
+pathological and no normal- only general is present.  
+o DK believed that he was a part of an anomic France.  
+o According to DK, Anomie gave way to a new conscience collective and a new social 
+order.  
+o This cycle continues. 
+• 
+Pathological Behaviour: It is present in a normal society because pathological is a relative 
+concept. Many times pathological is tolerated by the society as it is not dangerous to the 
+society as whole. Eg: Anna Hazare campaign against corruption. 
+• 
+Conscience Collective: 
+o The notion of collective conscience is of paramount importance inDurkheim’s 
+thought.  
+o Durkheim describes collective consciousness as ‘thebody of beliefs and sentiments 
+common to the average of the members ofa society’. 
+o The system of these beliefs and sentiments has a life of its own. 
+o Collective consciousness is independentof the particular conditions in which 
+individuals are placed. 
+o Can be divided on basis of forms (degree of autonomy),  
+• 
+DOL across different societies: Comparative method is hallmark of DK’s studies. He says that 
+comparative method is not a method but sociology itself. 
+o Simple polysegmental society- 
+ 
+Low material density 
+ 
+Identical conscience collective 
+ 
+Rudimentary form of DOL- identical 
+ 
+Very simple hierarchy- like chief- first among equals 
+ 
+Punishment- Repressive to protect pathological behaviour from spreading 
+ 
+Solidarity- Mechanical (based on similarity in society) 
+o Polysegmental Simple Compund society-  
+
+86 
+ 
+Population explosion-&gt; migration-&gt; new conscience collective 
+ 
+Settled agrarian societies 
+ 
+But simple societies- relationships based on kinship, art learnt from elders 
+ 
+Organizational 
+characteristics 
+not 
+greaty 
+different 
+from 
+simple 
+polysegmental society 
+ 
+Hence, Mechanical solidarity 
+o PolysegmentalCompund Society- 
+ 
+Contractual relationships 
+ 
+Anonymity 
+ 
+Initially lacks rules and norms 
+ 
+Anomie 
+ 
+Leads to new Conscience collective which respects differences &amp; pluralism. 
+ 
+New society characterized by organic solidarity 
+ 
+Punishment is not a deterrent but is given to restore faith in conscience 
+collective 
+• 
+Different kinds of solidarities: 
+• 
+Mechanical Solidarity:  
+o mechanical solidarity refers to a solidarity ofresemblance or likeness 
+o great deal of homogeneity andtightly-knit social bonds which serve to make the 
+individual membersone with their society. 
+o Individual differences areextremely limited and division of labour is at a relatively 
+simple level. 
+• 
+Organic Solidarity: 
+o solidarity based on differenceand complementarity of differences 
+o the strength of the collective conscience lessens,as individual conscience becomes 
+more and more distinct 
+Bases 
+of 
+distinction 
+Mechanical
+Organic
+1) 
+Structural 
+bases 
+• 
+based on likeness 
+(predominant in 
+lessdevelopedsociety) 
+• 
+segmental type (firstly,based 
+on clan then onterritory) 
+• 
+less volume 
+ofinterdependence(relatively,w
+eak social bonds) 
+• 
+relatively, low volumeof 
+population 
+• 
+based 
+on 
+difference 
+and 
+division 
+of 
+labour 
+(predominant 
+in 
+society 
+advanced societies) 
+• 
+org a n i s e d ( f i r s t l y, fusion 
+of 
+markets 
+and 
+later 
+development of city) 
+• 
+high 
+volume 
+ofinterdependence(relativelyst
+rong social bonds) 
+• 
+relatively, highvolume of moral 
+andmaterial density 
+2) 
+Types 
+of 
+norms 
+• 
+rules with repressivesanctions 
+• 
+practices of penal law 
+• 
+rules with restitutivesanctions 
+• 
+practices of cooperative law 
+
+87 
+3) 
+Characteristics 
+of 
+collective 
+conscience 
+a) form
+• 
+high volume 
+• 
+high intensity 
+• 
+high determinants 
+• 
+absolute collective 
+• 
+low volume 
+• 
+low intensity 
+• 
+low determinants 
+• 
+more chances to individuals for 
+selfreflection 
+b) content
+• 
+highly 
+religious 
+(closedfor 
+discussion) 
+• 
+attaching supremevalues to the 
+society 
+• 
+concrete and specific 
+• 
+secular, human oriented (open 
+for discussion) 
+• 
+attaching supreme values to 
+the individual 
+• 
+abstract and general 
+Basis
+Mechanical
+Organic
+Society
+Simple
+Complex
+Mutual cooperation
+High
+Low
+Focus of attention
+Similar
+Differentiated
+Emotional attachment
+High
+Low
+Membership symbol
+Concrete (Tattoos)
+Abstract (Nationalism)
+Reaction towards outsiders
+Mistrust &amp; hostile
+Enquiry &amp;accomodation
+• 
+Solidarity &amp; conscience : 
+Normal
+Pathalogical
+Solidarity
+Social
+Group
+Conscience
+Collective
+Class
+
+EMILE DURKHEIM- Social Fac
+Social Fact 
+For Durkheim sociology isthe st
+sociological manner. Durkheim 
+(1895). 
+• 
+Social fact is that wayo
+givensociety. 
+• 
+The true nature of socia
+society. 
+Types of Social Facts: 
+A- on basis of structure/institut
+1. 
+Structural or morpholog
+elementary parts of which soc
+distribution of population over
+communication system etc. 
+2. 
+Institutionalised forms 
+society.Under this category fall 
+practices prevalent in a society.
+3. 
+Not institutionalised so
+objective and independent exi
+individuals is not yet complete
+situations; enthusiasm generate
+indignity or pity aroused by spec
+B- On basis of acceptability: 
+1) Normal social facts: A socia
+certain type at a certain phase 
+any society. Hence according to 
+cts 
+udy of essentially social facts and the explanatio
+systematically discusses this in ‘The Rules of S
+f acting, thinking or feeling etc., which is more
+alfacts lies in the collective or associational chara
+tionalisation: 
+gical social phenomena:By this he meant the nu
+iety is composed. In this category of social fac
+r the surface of the territory, the forms of d
+of social facts: They are more or less general a
+legal and moral rules, religious dogma and est
+ocial facts: This category of social facts have 
+stence. Also their externality to and ascendan
+e. For example, sporadic currents of opinion g
+d in a crowd; transitory outbreaks in an assembl
+cific incidents 
+l fact is normal when it is generally encounter
+in its evolution. For example, some degree of c
+Durkheim crime to that extent is a normal fact.
+88 
+on of these facts in a 
+Sociological Method’ 
+e or less general in a 
+acteristics inherent in 
+umber and nature of 
+cts are included the 
+dwellings, nature of 
+and widely spread in 
+tablished beliefs and 
+not attained a total 
+ncy over and above 
+generated in specific 
+y of people; sense of 
+red in a society of a 
+crime is inevitable in 
+
+89 
+2) Pathological Fact: Every deviation from the standard is a pathological fact. an extraordinary 
+increase in the rate of crime is pathological. 
+Main Characteristics of Social Facts 
+The main characteristics of social facts are  
+(i) externality:  
+• 
+An individual takes birth in a society and leaves it after birth death, however social facts are 
+already given in society and remain in existence irrespective of birth or death of an 
+individual.  
+• 
+For example language continues to function independently of any single individual. 
+• 
+There are values,norms, beliefs and practices which the individual finds readymadeat birth 
+and which he learns through the process of socialisation. 
+• 
+any one individual is only a single element within the totalityof relationships. These 
+relationships are not the creation of any single individual. 
+(ii) constraint:  
+• 
+Social fact is recognized because it forces itself on the individual. For example, the 
+institutions of law, education, beliefs etc. are already given to everyone from without.  
+• 
+They are commanding and obligatory for all.When the individualattempts to resist social 
+facts they assert themselves. 
+(iii) independence: 
+(iv) generality: A social fact is that which has more or less a general occurrence in a society. 
+He tries to demonstrate that there may and must be a sociology, which is an objective science, 
+based on the model of other sciences. To make this objective science of social facts possible, 
+Durkheim gives the following two guidelines, namely,  
+Guidelines- Sociological Method: 
+(1) social facts must be regarded as things, 
+• 
+He means that we must shed our preconceptions and prejudices and observe social facts 
+from outside. 
+• 
+We must discover and observe them as we discover physical facts. 
+• 
+They are, external to the individual. They are real and exist independent of the individual’s 
+will or desire. 
+• 
+For instance, you want to study ‘democracy’ in India. If you follow Durkheim’s suggestion, 
+you will shed your preconceived or vague ideas, e.g., “democracy is a failure in India” or 
+“democracy is people’s rule”, and so on. 
+(2) a social fact exercises a constraint on individuals. 
+These two propositions, to regard social facts as things and to recognise social facts by the 
+constraints they exercise, are according to Raymond Aron, (1970: 72) the foundations of Durkheim’s 
+methodology. 
+
+90 
+Rules for the Observation of Social Facts: 
+• 
+As ‘things’ social facts have to be studied by the empirical method and not directintuition; 
+and also, they cannot be modified by a simple effort of the will. 
+• 
+While studying social facts as ‘things’ the following three rules have to befollowed in order 
+to be objective: 
+o All preconceptions must be eradicated. 
+o Sociologists have to formulate the concepts precisely. At the outset ofthe research 
+the sociologists are likely to have very little knowledgeof the phenomenon in 
+question. Therefore they must proceed byconceptualising their subject matter in 
+terms of those properties whichare external enough to be observed. 
+o The objectivity of social facts dependson their being separated from individual facts, 
+which express them.Social facts provide a common standard for members of the 
+society 
+Rules for Distinguishing between the Normal and the Pathological: 
+Durkheim was impressed by the way study of medicine had become scientific. The doctors study the 
+normal working of the body and its pathological features. The study of both of these features helps 
+one identify the nature of the body. He applied this method to study social facts. 
+When the rate of crime exceeds what is more Sociology as Science or less constant for a given social 
+type, then it becomes an abnormal or pathological fact. Similarly, using the same criteria, suicide is a 
+normal social fact (though it may be regarded as ‘wrong’ or ‘immoral’ because it goes against a set of 
+values that makes preservation of life absolute). But the sudden rise in the suicide rate in western 
+Europe during the nineteenth century was a cause for concern for Durkheim and one of the reasons 
+why he decided to study this phenomenon. 
+Rules for the Explanation of Social Facts 
+There are two approaches, which may be used in the explanation of social facts - the causal and the 
+functional. 
+i) Why: The former is concerned with explaining ‘why’ the social phenomenon in question exists. The 
+latter involves establishing the “correspondence between the fact under consideration and the 
+general needs of the social organism, and in what this correspondence consists”. For ex: Crime 
+offends collective sentiments in a society, while the function of punishment is to maintain these 
+sentiments at the same degree of intensity. If offences against them were not punished, the strength 
+of the sentiments necessary for social unity would not be preserved. 
+ii) How: Durkheim draws a sharp line between individual and society. Society is a separate reality 
+from the individuals who compose it. It has its own characteristics. There exists a line between 
+psychology and sociology. Any attempt to explain social facts directly in terms of individual 
+characteristics or in terms of psychology would make the explanation false. 
+
+91 
+Durkheim study of Religion: 
+It includes a system of beliefs and practices, which help human beings shape their actions and 
+orientations. The subject of religion has been one of great interest to sociologists and 
+anthropologists. The contributions of Durkheim and Weber are very important in this regard. 
+Durkheim’s study: 
+Durkheim’s work The Elementary Forms of Religious Life is an important one. 
+Why was Durkheim interested in only Elementary forms of religion? Because, DK believed that if the 
+simplest form of religion is understood, it will be of immense use in understanding the complexities 
+of ‘organised’ religions, in Durkheim’s view. 
+Durkheim considered religion as a reflection of man’s relation with society and nature. Religion 
+cannot be reduced to belief in God. Because there are religions without an apparent God. 
+Religion is a consecration of society. 
+According to Durkheim, all religions comprise two basic components, namely, beliefs and rites. 
+Beliefs are the collective representationsand rites are determined modes of action, which are 
+influenced by beliefs. 
+• 
+Collective Representations: 
+o They express the way in which a particular group of individuals conceives itself in 
+relation to the objects, which affect the social group. 
+o For example: in case of religion a piece of stone may be represented as ‘Mahadeva’. 
+College or school teams are represented through their symbolic colours, light blue, 
+dark blue, green and white, pink and blue etc. or in Asiad and the Olympics, national 
+teams through their colours. 
+Besides the notion of sacred, Durkheim noted the obligatory character of the religious beliefs lying 
+behind religious practices. There was a pressure exercised by a society upon its members to prevent 
+them from deviating from the common religious faith. 
+The religious belief has nothing to do with the inherent properties of the object of worship. The 
+world of religious beliefs is added and superimposed on the articles of worship. They are simply the 
+symbolic forms of collective representations. 
+Primitive societies: 
+In a primitive society, members of a clan feel that they are somehow related through a common 
+symbol, like a plant, an animal or an object. One group is called ‘Crow’ yet another ‘Eagle’ or a 
+‘Snake’; there are others that take a place name. This name helps them in many ways. Their attitude 
+towards the totem is one of respect. They will not harm that plant or animal. If there is a grave 
+emergency, they will first worship it and offer collective excuse before killing it.The symbol of the 
+determined society i.e. the clan. It is the flag of the clan. It is the signby which the clan 
+distinguishesitself from other clans. It is the visiblemark of the personality of the clan. So it is at once 
+
+92 
+the symbol of the supernatural and of the society. The god of the clan, the totemic principle, is 
+therefore, the clan itself. The clan gets personified and represented to the imagination under the 
+visible form of the animal or plant, which serves, as the totem.The idea of religion originates, 
+perpetuates in and through collective representations of beliefs, ideas, values and religious thoughts 
+and practised through cults and rituals by the community of believers (also called a Church in a 
+wider sense). 
+Durkheim’s views on Man, society and Nature: 
+Durkheim considered the relationship of man, society and nature. He noted that the study of nature 
+had increasingly been taken over by science. Thus the extension of science reduced the sphere of 
+religion.Earlier religion represented all forms of knowledge — sacred and secular. With the growth 
+of science, the sphere of the secular increased. Earlier morality was considered as religious duty. 
+Durkheim rejected the religious part of that duty and expressed his faith in secular morality. In the 
+modem times secular morality would, according to him, provide the basis for the moral order in 
+society. Thus secular morality could become a new form of group conscience. 
+Sacred and Profane: 
+The sacred is that which is set apart, considered holy and venerated or dreaded and avoided.The 
+sacred is usually in a higher position, valued more than profane things, and its identity and power 
+are protected by social rules. 
+The profane, on the other hand, refers to the mundane, ordinary aspects of day-to-day existence. 
+The sacred and profane are kept apart, says Durkheim, because they are heterogeneous (different), 
+antagonistic (in conflict) and isolated (separated).Rites therefore exist to mediate between the two 
+worlds. 
+Rites: 
+Rites are the rules of conduct that follow from beliefs, which prescribe how human beings must 
+behave With regard to sacred things.They bring individuals together, strengthening their social 
+natures. They are modes of expression of thecollective conscience, which, as you have studied, 
+refers to the commonly held values, beliefs and ideas of the community 
+Difference between Magic and Religion: 
+Following the ideas of the anthropologist Robertson-Smith, Durkheim holds that magic and religion 
+are indeed different. Magic is a private, selfish practice, performed at the individual level. For 
+example, if one wants to do better than one’s neighbour, so one goes to the magician and by paying 
+his/her fee, one asks him to cast a spell or perform ‘jadootona’ to kill your neighbour’s cows or spoil 
+his crops. Magic thus involves a bond only between the magician and his clients based on a selfish 
+motive, in order to manipulate nature to suit individual purposes.  
+Religion, on the other hand, is public and social. There are social bonds between followers, which 
+unite them into a group leading a common life. 
+Durkheim’s study of totemism: 
+Durkheim maintains that totemism is the most simple form of religion. He chose to study totemism 
+as practised by the aborigines of Central Australia. Ethnographic information on these groups was 
+available in plenty. Their social organisation was the simplest known to sociologists and 
+anthropologists. 
+
+93 
+The clan members may not be related by blood, but they have a common name, a common emblem. 
+Clan exogamy is thus an important rule. 
+Durkheim maintains that it is not actually the animal or plant itself that is worshipped or held sacred, 
+but a nameless and impersonal force which exists throughout the world and is diffused amongst all 
+the material objects of the world. This force is described by various names “mana” by the Samoans, 
+“wakan” by the Melanesians, “orenda” by some North American tribes. The totemic object is merely 
+a symbol of the ‘totemic principle’ which is nothing but the clan itself. 
+In Durkheim’s view, ‘god’ is nothing but society apotheosised or glorifiedand given a different shape 
+and form. 
+Why is society worshipped? 
+Durkheim says that it is physically and morally superior to individuals. It is ‘sui-generis’, with a reality 
+of its own. Its power is feared, its authority is respected. When a soldier gives up his life to defend 
+the flag of the country, he is not worshipping the flag itself, but what the flag stands for, namely, the 
+nation. 
+Society exists in and through individual conscience. It demands our sacrifices, it strengthens and 
+elevates the divine or sacred within each one of us.  
+Functions of religion: 
+1.Cognitive Functions: Religion is a knowledge giving experience. Informs about time, space and well 
+being. 
+2.Social Functions:According to Durkheim (1964: 16) the collective representation are the result of 
+'an immense cooperation'. They emerge, when the whole community comes together, to enact 
+certain rites in response to'the sacred. The rituals are to two types: positive and negative. Negative 
+rituals include a whole set of prohibitions to be observed to recreate the collective sentiment and 
+worship the sacred. The positive rituals, on the other hand, indicate the meticulous 'preparations' to 
+be undergone by the individual before approaching the sacred and participating in the community. 
+Critique of Durkheim’s study of religion: 
+Note: The fact that Durkheim has dealt with the functions of religion does not mean that he was a 
+'functionalist'. Durkheim's functionalism was simple one, very general in nature. It was after the 
+1920s, that functionalism came to be expounded systematically. The credit for that goes to 
+Malinowski, Radciliffe-Brown and Talcott Parson. 
+Criticism: 
+1. Evans-Pritchard:  
+• 
+Sacred-profane dichotomy is not universal. Sacred and the profane are not 
+alwaysantithetical. Especially among the Vedda of Sri Lanka and Melanesians, sacred-
+profane dischotomy does not seem to exist. 
+• 
+Totem of the clan need not be the totem of the individual 
+• 
+In his theory Durkheim failed to give the weightage to individual and emotionalaspects of 
+religion 
+2. Malinowski: 
+o There are many simple societies which don’t necessarily have totemism. 
+o Example, Trobriand islanders follow Manaism (spirit is omnipotent, omnipresent, 
+omniscient). Fishing community and Religion functioned here to essentially help one 
+to regain one's stability of mind and readjust to situations of emotional stress that 
+had arisen 
+
+94 
+o Religion here is not collective and promoting integration but is also utilitarian (to 
+overcome problems). Like magic, addresses smaller issues, religion addresses larger 
+ones. 
+3) A.R. Radcliffe Brown: 
+o Studied tribes in New South Wales where he discovered that totems are divided on 
+the basis of individuals, gender and clans.  
+o Hence, totems, not necessarily integrative, but also divisive. 
+4) Rodney Stark: 
+o When a society is based on religion it promotes religious nationalism and can bring 
+national crisis in a globalized world.  
+o Thus, there are functions as well as dysfunctions of religion. 
+o DK, over-emphasizes on the former. 
+5) Peter Berger: 
+o Modern society not engaged in society worship 
+o But different sects, cults and denominations address to immediate needs of people 
+and emerging into sub religions. 
+o Hence, not as integrative as DK envisaged it to be, infact, divisive. 
+Emile Durkheim- Study of Religion 
+• 
+DK Differentiated between positive and negative religion. Positive is the one that unites 
+people as against negative religion which is divisive.  
+• 
+DK wrote ‘Elementary forms of religion’ in 1912. 
+Method: 
+• 
+Positivistic 
+• 
+Reviewed literature of three previous theories on religion 
+o Rational approach 
+o Philosophical approach 
+o Critical approach 
+• 
+Borrowed few elements and supplemented with his own to develop a new theory of 
+religion 
+• 
+Rational approach: Looks at religion from secular perspective 
+o  JJ Rousseau-  
+ 
+Considers religion largely to be an intellectual phenomena 
+ 
+With rise of science, General will will take over and man will liberate 
+himself from orthodoxy. 
+ 
+State will evolve as new God 
+o August Comte 
+ 
+3 societies- theological, metaphysical and scientific. 
+ 
+One gives way to other.  
+
+95 
+ 
+Modern societies worships pioneers of science and scientific dev 
+• 
+Philosophical approach: 
+o Tocqueville 
+ 
+In his book ‘Democracy in America’ advocates that ‘religion is a body of 
+consciousness and form of experience that converts external chaos into 
+internal regularity. 
+ 
+Collective perception of sacred gives birth to religion 
+o Foutel de coulanges 
+ 
+Religion is this worldly experience and not other worldly.  
+o Robertson Smith 
+ 
+Religion should always be studied in terms of what people do and not 
+what they think- advocated study of rituals 
+ 
+According to him religion plays two roles- 
+• 
+Regulative 
+• 
+Stimulative 
+• 
+Critical Approach: 
+o Karl Marx 
+ 
+Religion is a making of upper class and creates falsified happiness to 
+channelize the anger of the oppressed. 
+ 
+It is opium of masses, it is illusory and should go. 
+Durkheim 
+• 
+To rationalists- Science is not a substitute of religion. In fact, old religion gives way to new 
+religion.  
+• 
+To philosophers- Religion has a functional role and is a knowledge giving experience 
+• 
+To critical theorists- Religion unifies people 
+Sacred: Acronym: WRC SUFI 
+• 
+W- When sacred enters prafanicworld, it doesn’t profanize itself but when profane enters sacred 
+world, it sacrileges itself. Thus it is the sacred world that matters &amp; not sacred objects. 
+• 
+R-  Man’s relation with sacred it dynamic, but respect is constant and uncompromised. 
+• 
+C-  Sacred has a commanding and constraining character 
+• 
+S-  Sacred has a strength giving character 
+• 
+U- Sacred, unlike profane, is non-utilitarian. 
+• 
+F-  Sacred is a matter of faith 
+• 
+I-  Sacred is based on a shared idea. 
+DK studies religion using comparative methodology and a positivistic approach. He uses data 
+collected by Spencer and Gillen on Arunta tribe of Central Australia. 
+Findings: 
+• 
+Religion makes distinction between insiders and outsiders. 
+
+96 
+• 
+Religion plays regulative and stimulative role (Robertson’s idea) 
+• 
+Normal and Pathological are not fixed. Whatever is endorsed by society as an idea of religion 
+is religion. 
+• 
+Religion is far more than caste or creed 
+• 
+Totemic culture 
+o In a totemic ceremony, people speak the language of all, what they cannot articulate 
+individually. 
+o In a totemic society, people are engaged in society worship. 
+o A totemic ritual, converts negative solidarity into positive solidarity.(Robertson 
+defined ritual as a collective assembly of people, sharing common moods and 
+motivation, forgetting differences and promoting intergration) 
+o Individual rituals, don’t build ego in a person as he surrenders himself to his totem 
+to overcome a difficulty. 
+o Totem alive or totem dead leads to integration of the society. 
+o Functions of a totem: 
+ 
+Injects divine sensation in collective minds 
+ 
+Bridges gap between ideal world and actual world through ritual 
+• 
+Modern society- Civil Religion: 
+o DK talks of how society ought to be. 
+o He never talks of religion as a separate institution like polity or economics 
+o He believes that abstract symbols like nationalism and patriotism will be new 
+religion endorsing state and rules of law which will bring integration in society. 
+
+97 
+Emile Durkeim’s study of Suicide 
+In 1897, Durkheim published his book on Suicide 
+Why did his chose to study suicide? 
+• 
+As, at that time, it was established that suicide was a psychological fact and a very unlikely 
+candidate for sociological analysis. 
+• 
+Availability of statistics from a number of European countries. He studied them and believed 
+that it was impossible to explain the patterns in suicide across countries if suicide was solely 
+seen as a personal and individual act. 
+Review of Literature: 
+• 
+Gabriel Tarde: Imitation theory of suicide-  
+o according to him, suicide is contagious and to can be explained according to his 
+imitation theory to a certain extent. For example- farmers commit suicide as one 
+leads to another.  
+o DK rejected Tarde’s theory by arguing that not everyone in the family of the person 
+who committed suicide, follows him. Infact, it leads to integration among the other 
+members and grief binds them together. 
+• 
+Mitchell and Bravo: Behavioural theory of suicide- 
+o He believed that people suffering from high anxiety, depression, addiction, regular 
+aggression or pain of a chronic disease, commit suicide. 
+o DK established, that this does not explain rate of suicides across religions, 
+nationalities and age groups. To him, there was a lot more to suicide than just 
+behaviour. 
+• 
+Culture of Neurasthenia theory- 
+o Modernity gives rise to situation where man develops limitless desires which cannot 
+be fulfilled through limited resources. Thus, more suicides can be attributed to such 
+condition of neurasthenia. 
+o Durkheim, through his study,  disagrees by arguing that suicide was also a feature of 
+simple societies. 
+Durkheim’s hypotheses: 
+• 
+Suicide is determined by organisational character of society 
+• 
+Suicide is driven by suicidal current 
+• 
+Suicide is a universal phenomena 
+• 
+Suicide is a social fact 
+Findings: 
+• 
+Religion: He found that suicide rates were higher in predominantly Protestant countries 
+than in Catholic ones. Jews, had low suicide rates, even lower than catholics. 
+• 
+Marital status &amp; motherhood: Generally, married people were less prone to suicide than 
+those who were single. Childless mothers had a high suicide rate. 
+
+98 
+• 
+Political upheaval: War reduced suicide rate (After war broke out in Austria and Italy, 
+suicide rate dropped by 14% in both the countries) 
+Methodology: 
+Social facts (unlike positivists, not just observable ones) statistical data correlation 
+causation multivariate analysis (after having established above correlations, Durkheim, used 
+multivariate analysis to isolate the most important variables and to determine whether there was a 
+genuine causal relationship between the factors and suicide). For example, he found that high levels 
+of education was related to high rate of suicide. But considered it lesser factor than religion, as 
+despite having high levels of education, jews had low suicide rate. 
+Durkheim used comparative method to explain how one set of social facts explains the others. As an 
+example in his study of Suicide Rates, he found the types of social groups in which these rates were 
+high and low. He compared these groups to know their differences, and how these differences could 
+explain the different rates. 
+Types of suicides: 
+High
+Low
+Integration
+Altruistic current
+Egoistic current
+Regulation
+Fatalistic current
+Anomic current
+Durkheim found that Egoistic and Anomic currents were present in modern industrial societies 
+whereas Altruistic and Fatalistic currents were more a feature of traditional societies. 
+1. 
+Egoistic Suicide: resulted from the individual being insufficiently integrated into the society. 
+For example: Protestant church encouraged ‘own’ interpretation of religion and advocated ‘free 
+enquiry’. Catholics on the other hand promoted Sunday visit to church and preachings. Thus, 
+Protestants were less likely to belong to a community that was unified.  
+For example, childless couple or single men/women are more prone to suicide precisely because of 
+this reason. 
+2. 
+Anomic Suicide: Anomic suicides took place when the society does not regulate the 
+individual sufficiently. This occurred when traditional norms and values were disrupted by rapid 
+social change. He found out that suicide rates increased during, both economic depression and 
+economic boom as moth brought uncertainty of anomie. 
+3. 
+Altruistic Suicide: It took place in highly integrated societies where personal sacrifices are 
+considered acts of duty towards others. For example, Sati system in ancient and Medieval India. 
+4. 
+Fatalistic suicide: Where high degree of regulation chokes passions of people pitilessly by 
+oppressive disciplines. For example, Durkheim found out high rate of suicide among slaves. 
+Criticism of Durkheim’s study of suicide: 
+
+99 
+• 
+Halbwachs: Though he appreciated DK’s study of suicide on many grounds, he criticized it 
+for over-emphasizing the role of religion in determining rate of suicide. Through his study, 
+he established that rural-urban divide was much more important factor than religion. 
+• 
+Gibbs and Martin: They believed that DK had failed to used positivistic methods as 
+rigorously as he advocated them. For example, he used concepts like integration and 
+regulation that were not directly observable and measurable. Infact, he even failed to define 
+them accurately. Hence, his theory was not testable. </div><div class="src-title">Source: LEVELUP (pp. 83–102)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Sociology Foundation 3.0 (2023-24) 
+Handout – 06 
+Emile Durkheim 
+4. SOCIOLOGICAL THINKERS 
+b. EMILE DURKHEIM (1858-1917) 
+General Features of Durkheim’s Sociology 
+Positivism: 
+Treats the natural sciences as the model for social science; the 
+goal of sociology is objective study of ‘social facts’. 
+Evolutionism 
+Society changes slowly and the process of change includes self-
+correction to problems, strains, or conflicts in the social world. 
+Organicism &amp;  
+Functionalism 
+Organicism equates society with human body; emphasizes the 
+functional importance of different parts of society (like the organs 
+of a body) to produce well-functioning society; emphasizes the 
+primacy of the whole(society) over the part (individual).  
+Moralism 
+Durkheim emphasized on the moral basis like collective values, 
+collective consciousness, ideals of social order. Every society 
+requires “moral” bonds to hold it together.  We need to figure out 
+what exactly a “moral” bond is in the modern society. 
+Historical context 
+After the French Revolution and the Enlightenment, some writers were concerned with how social 
+order could be maintained in the face of progress, revolution, disorder, and rule by the 
+people.  Early sociology is often considered to have emerged out of this conservative reaction to 
+the Enlightenment and the French Revolution.  
+Durkheim 
+was 
+especially 
+concerned 
+with 
+weakened 
+social 
+integration/collective 
+consciousness &amp; the resultant 
+higher crime rate, suicide rate, 
+and divorce rate in the modern 
+industrial society. 
+He termed this phase of 
+unregulated 
+material 
+desires, 
+growing 
+individualism, 
+and 
+weakening 
+social 
+integration in modern society as Anomie and tried to find out as to how modern society would 
+hold together given that society is now composed of many autonomous and self-interested 
+individuals. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Collective Consciousness: defined as a sense of agreed beliefs and norms. A totality of 
+beliefs and sentiments common to average members of society forms a system having 
+a life of its own. It is external to the individuals and has to be realized in Individuals. 
+ 
+Research Question for Durkheim: On the one hand, modern societies, with specialized 
+form of division of labor, expect an individual to develop specialization (which produces 
+individual consciousness) &amp; on the other hand, there are also moral ideas of encouraging 
+people to serve society (which expects collective consciousness).  These two seem 
+contradictory, and made Durkheim think how individualism and social cohesion are 
+reconciled in modern society.  
+ 
+Political position of Durkheim: since he was primarily concerned with order, 
+consensus, solidarity, social morality, and systems of religion, he was generally regarded 
+as conservative. However, this does not imply that he was against individual freedom. 
+Durkheim, being politically liberal, championed the liberation of individuals from 
+religious dogmas, but being socially conservative, he also feared that with their release 
+from tradition, individuals would fall into a state of Anomie —believed to be a core 
+pathology of modern life.   
+o 
+Compared to traditional societies, modern societies impose fewer restrictions on 
+everyone. Durkheim acknowledged the advantages of modern-day freedom, but 
+he warned of increased anomie- a condition in which society fails to regulate 
+individual’s desires. E.g. sudden fame tears people from their families and familiar 
+routines, disrupts established values &amp; norms, breaks down society’s support. 
+o 
+Durkheim’s observation that people with weak social bonds are prone to self-
+destructive behavior stands as a stark evidence of the power of society to shape 
+individual lives. 
+o 
+Therefore, Durkheim wanted that individual’s desires must be balanced by the 
+guidance of society- a balance which is difficult to achieve in the modern world.  
+He was called a social democrat for the same reason. 
+ 
+Durkheim on Human nature: Homo Duplex:  A man is both self-centric individual and 
+a moralist. In Pre-modern society, moralism was high, and in modern society, egoism is 
+high. 
+DIVISION OF LABOR 
+Book: Division of Labor in society (1893) 
+Division of Labor is dividing the work into a number of different tasks performed by different 
+workers specialized in each task to complete the product.  
+Durkheim argues that solidarity, or unity, was present in all types of societies but that different 
+types of societies created different types of social bonds. 
+Society 
+Social bonds 
+Simple society 
+Mechanical Solidarity 
+Complex society 
+Organic solidarity 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+In Traditional society/simple society, there was a close-knit interaction between families &amp; small 
+communities. Members shared common religion, they would eat together, stay together, work 
+together, and spend leisure time together. This brings high degree of social integration among 
+members. Instead of seeing themselves as unique individuals, people saw themselves as 
+members of a family, a clan, a warrior group, or a village. In such a society a person’s first duty 
+is to resemble everybody else &amp; thus formed Mechanical Solidarity. 
+Figure 2 Members of traditional society during work 
+Impact of Industrialization &amp; French Revolution 
+Modernization, Durkheim argued, leads to 
+ 
+population growth and increasing population density,  
+ 
+material density &amp; “moral density” (that is, the development of more complex social 
+interactions), and  
+ 
+the increasing specialization in work (i.e., the division of labor) &amp; complex division 
+of labor 
+ 
+Withering away of traditional bonds &amp; disruptions of collective norms 
+Specialized jobs: With Industrialization, people shifted away from subsistence labor on the 
+family farm to take on a specialized jobs like blacksmiths, factory workers, bakers, bankers, 
+store clerks, managers etc. Since all of them live very different lives, it becomes difficult to find 
+common values.  
+Material Density: He saw increasing population density and population growth as key 
+factors in the evolution of society. As the number of people in the given area increase 
+(material density), social interactions and complexity of society is increased. This population 
+growth creates competition which is then mitigated naturally through complex division of 
+Labor based on specialization (moral density).  
+Withering away of traditional bonds &amp; anomie: Durkheim also observed withering away of the 
+traditional bonds of family, religion, and moral solidarity that had ensured strong regulation 
+on their desires &amp; thereby strong social integration between them in the past. Where 
+Figure 1 members of modern society during work 
+Mechanical Solidarity: social bonds, based on common 
+sentiments and shared moral values, that are strong among 
+members of preindustrial societies. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+traditional societies successfully taught people to control their desires and goals, in modern 
+industrial society, the pursuit of personal gain and self-interest eroded the solidarity that was 
+previously found in more tightly-knit communities. 
+Durkheim devoted his life to the study of the forces which will be the basis for solidarity in the 
+modern societies.  
+Source of Social cohesion in modern society 
+ 
+As society moves from traditional to industrial, the division of labor became more 
+specialized/complex. This specialization led to the emergence of various occupational 
+groups, each with its own set of skills, tasks, and expertise.  
+ 
+Durkheim believed that modern society’s complex division of labor has potential to 
+foster social cohesion as members of society had become increasingly dependent on each 
+other for their daily needs. 
+ 
+Complex DOL generates organic solidarity. 
+ 
+Organic Solidarity: a social bond which develops as a result of interdependence between 
+members specialized in different tasks. The solidarity that was once rooted in likeness is 
+now based on differences among people who find that their specialized work makes them 
+rely on each other for most of their daily needs. 
+Occupational group refers to a collection of individuals within 
+society who share a common profession, trade, or occupation. E.g. 
+Doctors, lawyers, engineers, teachers.  
+ 
+The occupational groups act as intermediary entities 
+between the individual and the larger society. 
+ 
+They provide sense of belonging for members of huge &amp; 
+impersonal societies. 
+Complex division of labor ensures that individuals 
+specialized in different fields and areas can coexist and, 
+in fact complement each other. 
+In organic solidarity, the interactions are largely 
+limited, impersonal and instrumental. 
+ 
+We interact with people for a specific 
+purpose only &amp; not to know them. 
+ 
+We purchase the product, but don’t know 
+the people manufacturing the product. 
+ 
+We count on 10s of 1000s of others-
+strangers-for the goods &amp; services needed 
+every day. 
+ 
+Modern society rests far less on moral 
+consensus and far more on functional 
+interdependence.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Examples:  
+ 
+Global clothing chain: 30 % of Asian exports involve clothing. The 
+job of sewing the world’s clothes takes place in Asian countries. 
+This is one way in which the division of labor ties American 
+consumers to Asian factory workers. 
+ 
+Food Production Chain: a baker relies on a farmer for wheat, a 
+truck driver for transportation, and a grocery store employee for 
+selling the bread. 
+ 
+Medical chain: A doctor might rely on a pharmacist for 
+medications, a technician for tests, and an administrator for 
+scheduling—all contributing to the patient's well-being. 
+ 
+iPOD Case study: 
+o 
+iPod is assembled in 
+China 
+o 
+Coltan, metallic ore that 
+allows iPod’s battery to 
+store energy, is mined by 
+workers in DRC. 
+o 
+Others 
+navigate 
+the 
+freighters carrying iPods 
+to thousands of stores 
+located across the US. 
+o 
+Truck Drivers transport those iPods from China’s port to 
+US ports 
+o 
+Songwriters, podcasters, videographers, photographers 
+which create album. 
+ 
+Automobile chain: Engineers design the vehicle, factory workers 
+assemble it, suppliers provide parts, marketers promote it, and 
+salespeople sell it. Each role is essential for the creation and 
+distribution of the final product. 
+ 
+In these examples, the division of labor creates a system where 
+individuals depend on each other's specialized skills and 
+contributions. Should one part of the system fail or underperform, 
+it can impact the entire network. This interdependence fosters a 
+sense of solidarity among individuals, as they understand their 
+reliance on one another for the functioning of society as a whole. 
+o 
+Thus, although modern society may undermine the traditional bonds of 
+mechanical solidarity, it replaces them with the bonds of organic solidarity.  
+o 
+Even though specialization is a source of cohesion/interdependence in 
+modern society, Individuals may become isolated and be cut adrift in their 
+highly specialized activities. They can cease to feel a common bond with 
+those who work around them. Organic solidarity is prone to this particular 
+pathology, but Durkheim saw this as abnormal situation.  
+o 
+He was particularly concerned with the kind of events that break down 
+people’s ability to connect to each other, weakens collective bonds and 
+promote anomie. E.g. Americans today are less likely than ever to belong to the 
+types of community groups that can keep them connected to each other. Fewer 
+people bowl in leagues than ever before, people are less likely to participate in 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+organizations or engage in regular activities like Sunday picnics or monthly bridge 
+games. 
+o 
+Anomie 
+In simple words, Anomie means a state of moral disruption caused by rapid changes, 
+a phase  in which social control over individuals becomes ineffective , a phase where 
+society fails to effectively regulate the desires of its members. In better functioning 
+societies, human needs, ambitions &amp; desires are regulated by the collective order. If goals 
+are not regulated, individual aspirations may become unlimited, and deviance may result. 
+Under sudden moments of transition, societal constraints are not effective in regulating 
+human conduct. Acute forms of anomie then ensue, raising the level of suicide to 
+pathological levels.  
+Durkheim did not believe that needs were given in man’s biological, psychological, or 
+individual nature, rather needs are socially-derived. If such socially-derived desires were 
+not restrained, they would bring unhappiness. The individual’s wants were boundless 
+unless a limit was set on them by an external moral authority. 
+Modern society is always prone to anomie, but it comes to the fore in times of social and 
+economic crises. 
+Cause of Anomie:  
+Acute Anomie (transitory anomie): Acute anomie refers to sudden disruption of norms during 
+period of rapid changes like economic changes (Booms &amp; slumps), wars, disaster, technological 
+changes, epidemics etc. 
+ 
+Economic Bust: In the case of economic depression, individuals are laid off, and their 
+daily interactions shift from colleagues at work to contacts with people at the 
+unemployment office. Instead of working, person may watch TV, browse www.naukri.com 
+and stay frustrated. If the unemployed have a partner or children, the relationship may 
+get strained if the partner must overwork. 
+o 
+ILU states that absence of decent work is the primary cause of social 
+instability. 
+ 
+Continuous 
+Technological 
+Disruption 
+&amp; 
+structural 
+unemployment: 
+While 
+technological progress increased efficiency and productivity, it disrupted industries and 
+job markets. Automation, for example, made certain jobs obsolete, leading to 
+unemployment or a shift in required skills. This disruption can create uncertainty and 
+social tensions. If people continually face job insecurity, rapid changes in required skills, 
+and a lack of stability in employment due to automation or technological shifts, it can 
+create a sense of normlessness and uncertainty about the future. 
+ 
+Economic Boom: In the case of sudden wealth and prosperity, individuals are freed from 
+social restraint, their needs increasingly outstrip their means, and the consequent 
+disequilibrium creates more unhappiness and a state of meaninglessness, which 
+manifests itself in deviant behavior. E.g. wealth acquired by NFL players gives them “a 
+sense of power and supremacy that deceives them into believing that they are answerable 
+only to themselves”. 
+ 
+Natural disaster: During periods of natural disasters, society experience disruption 
+through destruction of infrastructure &amp; displacement of people. People may engage in 
+looting or other forms of deviant behavior in the aftermath of disaster. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+War or Civil Unrest: During periods of war or civil unrest, society experience disruption 
+through displacement of populations &amp; breakdown of governance. Soldiers or civilians 
+might engage in behaviors that are normally prohibited, such as looting, violence, or 
+black-market activities, due to the chaotic nature of the situation. 
+ 
+Abnormal forms of Division of labor: Durkheim criticized abnormal forms the 
+division of labor takes in modern society. 
+o 
+Anomic division of labor (meaninglessness at work &amp; worker strikes): 
+specialization creates possibility of monotonous routine, machine-like action of 
+the worker. To put it simply, individuals are working and producing but fail to see 
+any meaning in what they are doing. Worker strikes occur when a group of 
+workers stop working as a way of enforcing a demand related to pay, benefits, or 
+working conditions. This brings him quiet closer to Marx’s understanding of 
+Alienation and exploitation. However, Durkheim saw this as temporary 
+aberrations and not as inherent contradiction. 
+o 
+Forced division of labor: one in which the allocation of occupations does not 
+follow the principle of merit or skill. Rather, occupations are filled according to 
+ascribed statuses like age, race, sex, bribery, nepotism, social status etc. In some 
+society where the rich and strong rule, the unqualified, through bribes, could take 
+up some specific jobs and make a whole mess out of it. Outdated norms may force 
+individuals, groups into positions for which they are ill suited. 
+o 
+Inadequately coordinated Division of labor: Division of labor does not work 
+efficiently when those who want to work full time can find no work, can only find 
+part-time work, or become discouraged and stop looking. 
+Domestic Anomie: refers to a state of normlessness or breakdown of social norms and values 
+within the domestic sphere, particularly within the family unit. 
+ 
+Acute Domestic anomie: Acute domestic anomie refers to rapid shifts in gender roles 
+and expectations within families. E.g. if a society encourages women to work outside the 
+home without addressing changes in household responsibilities and expectations, it 
+might lead to tension and uncertainty within family dynamics. 
+ 
+Chronic Domestic anomie: Unlike married couples, bachelors experienced limitless 
+horizons, which lead to unrestrained passions that create a disjunction between means 
+and ends, and a state of chronic anomie. Consequently, bachelors had a higher suicide 
+rate than married men.  
+ 
+High Levels of Family Conflict: Families experiencing persistent conflicts, whether due 
+to economic stress, divorce, or other factors, can exhibit domestic anomie. This affects 
+the sense of cohesion and direction within the family unit. 
+ 
+High Suicide Rate: Not surprisingly, suicide rates were higher in manufacturing and 
+commercial occupations than they were in agriculture, because the latter still had 
+traditions and customs that exercised constraint. Constant economic striving after 
+limitless goals could not bring happiness, as was shown by the fact that the higher socio-
+economic strata had higher rates of suicide than the poor. When people “achieve sudden 
+prosperity, which they had thought impossible to achieve, they tend no longer to believe 
+in the impossibility of anything”….the appetites thus excited have become freed of any 
+limiting authority” . 
+Durkheim saw Anomie expressed not just through crime, but also by suicide, marital 
+breakdown, and industrial disputes. Durkheim observed increased instances of crime, 
+suicide, alcoholism, rape, homelessness, prostitution, theft, conflict between workers and 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+management. Disorders like industrial strike, disruption of ruling class, church-state 
+discord, rise of anti-semitism. Anomie posed a threat to the collective consciousness/common 
+morality of the society. Once these anomalies are fixed, DOL would produce organic solidarity. 
+How to Fix anomie? Abnormal DOL? 
+Durkheim believed that organic solidarity might not be sufficient to hold society together. 
+This is when he discussed the role of state and occupational groups. 
+ 
+State could embody morality According to Durkheim, the central organ necessary to 
+achieve integration and avoid anomie is the government as it can formally administer all 
+necessary laws for a national collectivity &amp; regulation of anomie. 
+ 
+Delicate balance between State and occupational associations: Durkheim realized 
+that in order to prevent the excesses of individual passions and oppressive bureaucracy 
+(state), occupational groups ought to participate in government.  
+ 
+Professional Ethics and Civic Morals:  Corporations should promote ‘We’ feeling among 
+workers by appreciating their work and giving them rewards in order to integrate them. 
+Each association must work in a manner that egoistic individualism is replaced by 
+moralistic individualism.  
+ 
+Truly representative administrative bodies: Industries should be governed by 
+administrative bodies representative of all the occupations in the industry. These bodies 
+and associations would solve the problems of anomie in two ways: counter individualism 
+&amp; and by establishing rewards for various members of society. 
+ 
+Teaching of Moral education: Moral Education is concerned with three "elements" of 
+morality: "the spirit of discipline," "attachment to social groups," Subjects like history, 
+language, and religious education link the individual to society past and present by 
+promoting sense of pride in the historical and religious achievements of their nation. 
+In summary, Durkheim argued that there were various means by which individual and 
+society could be connected.  Among these are education, social programs by state, 
+occupational groups, and laws.  Together these could assist in regulating individuals and 
+integrating individuals with society. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+RELEVANCE IN CONTEMPORARY TIMES: DURKHEIM IN THE AGE OF 
+INFORMATION REVOLUTION &amp; CHATGPT 
+Durkheim, who emphasized the increasing division of labor in modern society, would 
+probably wonder if new Information technology is pushing work specialization even further. 
+There is a good reason to think that it is. 
+Electronic communication like social media gives anyone a vast market, people specialize far 
+more than if they were trying to make a living in small geographic area. E.g. while most small-
+town lawyers have a general practice, an information age attorney, living anywhere, can provide 
+specialized guidance on, say, prenuptial agreements or electronic copyright law. 
+As we move into the electronic age, number of highly specialized small businesses in all fields is 
+increasing rapidly. 
+ 
+He might also point out that internet/social media threatens to increase our experience 
+of anomie. Using computers has tendency to isolate people from personal relationships 
+with others. In one recent survey, 9/10 in US said that they sometimes felt ognored by 
+someone in their own home who was spending too much time texting using a mobile 
+device. Perhaps, as we expect more from machines, we expect less from each other. 
+ 
+Although internet offers a flood of information, it provides little in the way of moral 
+guidance about what is wise or good or worth knowing. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Comparison between Traditional &amp; modern society 
+Organizational 
+characters 
+of 
+society 
+SIMPLE SOCIETY 
+COMPLEX SOCIETY 
+Economic 
+organization 
+Production for local use for the subsistence 
+need of the community. 
+Modern society has an industrialist capitalist 
+market system where people do not produce for 
+their own needs but instead produce for other 
+people’s needs.  
+Division of Labor 
+Simple/limited DOL (dominance of kin). 
+E.g. the rural farmer community has every 
+person as a farmer who might grow the same 
+crops. 
+Complex or high DOL or specialization  
+Nature 
+of 
+Collective 
+consciousness 
+a “single collective conscience” based on 
+likeness and common interests directs most 
+individuals 
+in the more differentiated societies where the 
+division of labor is complex, the collective 
+conscience weakens and individual differences 
+are supported . 
+Form of Bond 
+Mechanical Solidarity: social bonds, based 
+on common sentiments and shared moral 
+values, that are strong among members of 
+preindustrial 
+societies. 
+Society 
+held 
+together due to similarities and shared 
+ethos. 
+Organic solidarity: social bonds, based on 
+specialisation and interdependence, that are 
+strong among members of industrial societies. 
+Organic solidarity isn’t consciously experienced 
+by many modern people. Modern people feel 
+themselves to be captains of their fate (Cult of 
+Individual). 
+Forms of Law: 
+Law, 
+being 
+analogous 
+to 
+the 
+nervous system in 
+organisms, 
+regulates all parts of 
+society so that they 
+work 
+together 
+effectively. 
+Repressive (harsh) Laws. Because most 
+people feel the offense and believe deeply in 
+the common morality, an offender is likely to 
+be severely punished for any action that is 
+considered an offense against the collective 
+moral system. Law is designed in such a 
+manner that it works to maintain the 
+sameness of the society. Monitoring of 
+repressive law is largely in the hands of the 
+masses in a society with mechanical 
+solidarity 
+Restitutive (restorative) Laws: Even for law, we 
+have specialized institutions in terms of Police 
+and courts. This is consistent with the increased 
+DOL. Although some repressive law continues to 
+exist in a society with organic solidarity (for 
+example, death penalty), restitutive law is more 
+characteristic. 
+Due to little or no powerful common morality; the 
+vast majority of people do not react emotionally 
+to a breach of the law. Durkheim believed that 
+since law reproduces solidarity, the type of law 
+that we find in any society help us describe 
+the solidarity of that society. Modern society 
+is characterized by a solidarity (organic solidarity) 
+that preserves individualism. The presence of 
+Restitutive laws testify that. 
+INTEGRATION AND 
+REGULATION 
+HIGH 
+LOW 
+SUICIDE 
+ALTRUISTIC 
+(High 
+Integration) 
+and 
+FATALISTIC (high Regulation) 
+EGOISTIC and ANOMIC. 
+Critical analysis of the Division of Labor 
+Durkheim, following up his analogy between social and biological processes, argued that the 
+problems of the day were ‘temporary pathologies’ that could be ‘cured’ by the ‘social physician’. 
+This position of Durkheim gives him the identity of a reformist, not a radical or extreme 
+conservativist. Hence, DURKHEIM's SOCIOLOGY is more concerned about the 'making of 
+society' than making of Sociology. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Comparison between the DOL theories: 
+Adam Smith 
+Karl Marx 
+Emile Durkheim 
+Adam Smith saw the division of 
+labor as a positive source of 
+growing 
+productiveness 
+of 
+industrial capitalist markets.  
+He 
+believed 
+that 
+function 
+of 
+division of Labor is advancement in 
+Human civilization. 
+Viewed 
+DOL 
+as 
+a 
+product 
+of 
+Capitalism, made to serve the 
+interests of Bourgeoisie at the cost of 
+workers. Hence viewed DOL as a 
+source of disintegration, conflict 
+and divisions in society. 
+Identified DOL as a positive source 
+of solidarity/integration. However, 
+he argued that DOL could also have 
+a negative dimension if it is 
+Anomic, 
+forced 
+or 
+inadequately 
+coordinated. 
+In an Inquiry into the Nature and 
+Causes 
+of 
+the 
+Wealth 
+of 
+Nations Smith ties the division of 
+labor and the differentiation of 
+skills with increased productivity. 
+Smith gives the example of a pin. 
+According to Marx, division of labor 
+is imposed on workers so that the 
+capitalists 
+may 
+benefit. 
+Marx 
+stresses exploitation of a class and 
+conflict between classes. 
+Unlike Durkheim, he does not see 
+DOL as a means of cooperation 
+and coexistence. Rather, he views it 
+as a process forced upon workers in 
+order that the capitalist might 
+extract profit. He viewed division of 
+labor as division of laborers. 
+Durkheim 
+says 
+the 
+causes 
+of 
+division of labor lie in the fact that 
+individuals need to cooperate and do 
+a variety of tasks in order that 
+industrial society may survive. 
+Durkheim 
+stresses 
+cooperation 
+between members. 
+Durkheim explains division of labor 
+as 
+a 
+means 
+through 
+which 
+competition or the struggle for 
+existence can be eased 
+DOL as a source of productivity 
+He saw normal DOL as the one 
+which 
+favors 
+capitalists 
+over 
+workers. Hence, the normal in itself 
+was abnormal to MARX.  He saw 
+DOL as a source of ALIENATION. 
+He saw abnormal DOL as a source of 
+ANOMIE 
+Comparison between Anomie and Alienation  
+Anomie and Alienation reflect two different perspectives on the same conditions present in the 
+19th century western societies. 
+Anomie (Durkheim) 
+Alienation (Marx) 
+A Transition Phase of normlessness and lack of moral 
+values. Anomie is present when social controls are 
+weak, when the moral obligations which constrain 
+individuals and regulate their behavior are not strong 
+enough to function effectively. 
+Inherent feature of a society called Capitalism.  
+Alienation is present when economic control of owners 
+of the mop over the workers is very high. 
+Durkheim is complaining there is not enough 
+regulation in society. 
+While Marx argues there is too much regulation (on 
+workers) in society 
+Anomie is not only present in the economic sphere, 
+rather it is present in the sphere of education, politics, 
+family etc .For example, not only workers are working 
+without 
+any 
+sense 
+of 
+belonging 
+to 
+the 
+organization/product, 
+but 
+students 
+are 
+studying 
+without feeling integrated with the subjects, professors 
+are teaching without any passion, bureaucrats are 
+working without any empathy, politicians are ruling 
+without any sense of obligation to the masses etc.  
+Present only in the Economic sphere. Specific to the 
+feeling of workers. They feel alienated from fellow workers, 
+object they produce, their human potential and 
+production process (everything is economic here) 
+Anomie is a Mass experience. The whole society 
+experiences the normlessness as explained in the above 
+example. 
+Alienation is a Class experience (mainly specific to 
+proletariat class) 
+Solution: Durkheim favored a solution within the 
+system. In order to streamline self-interests of 
+individuals into a collective thread of society, he 
+suggested a code of ethics, professional associations, 
+and moral education which emphasizes the needs of 
+society as a whole. 
+Solution: Marx preaches the ‘revolution of the 
+proletariat’, which will do away with private property 
+and transfer the ownership of the means of production in 
+the hands of the workers. This will result in the 
+production process being designed and operated by the 
+workers themselves, enabling workers to give scope to 
+their creativity. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Criticism of Durkheim’s DOL 
+● 
+Henry Orenstein : The Indian jajmani system runs on exchange of goods &amp; services 
+between landowning higher caste (jajman) and landless service caste (kamin). The service 
+caste would receive grains against the services rendered to jajmans. It is the backbone of 
+rural economy and social order. Although the division of labor creates organic solidarity 
+between the two, it blinds us to the exploitation of lower castes by upper castes.  
+● 
+Dumont: the Indian caste system (hierarchical though it may be) is perfectly indicative 
+of the organic solidarity propounded by Durkheim. 
+● 
+Durkheim's primary objective was to evaluate social changes related to industrialization 
+and to better understand problems within an industrialized society. But British legal 
+philosopher Michael Clarke argues that Durkheim fell short by lumping a variety of 
+societies into two groups: industrialized and non-industrialized. 
+● 
+Lukes: “Durkheim vastly understated the degree of interdependence in pre-industrial 
+societies, constituted by ties of kinship, ritual participation and political alliance.” 
+Arguably, pre-modern societies are therefore influenced more by interdependence in the 
+same way as they are to a lower degree associated with repressive law.  
+o 
+Many of the simpler societies, for example the Nuer, have a mainly restitutive 
+system, while most modern societies use penal and repressive measures. It is an 
+indication of Durkheim's myopia that he did not look around him at European or 
+American or Chinese justice and see that they were heavily penal. 
+● 
+M.C. Kennedy: when we inspect abnormal forms throughout the world, it becomes 
+difficult to find one clear cut case of the normal DOL. He calls normal DOL as an ideal 
+of a moralistic sociologist and not of a sociologist of morals. 
+SOCIAL FACTS 
+Book: Rules of Sociological Method (1895) 
+Durkheim set out to establish the specific subject matter and method for the science of sociology 
+in this book ‘the rules of sociological methods’. 
+1) Study of Social facts: Sociology concerned itself exclusively with what he called the 
+‘emergent’ level, that is, the level of complex collective life where social phenomena can 
+emerge. Social entities like teams, political parties, street gangs, religious communities, 
+are at an ‘emergent’ level that sociology studies. 
+2) Sociology is an empirical science. Since social facts are external to individuals and 
+exist independently of them, just like natural elements in the universe exist 
+independently of us, they can be studied objectively. 
+These two features helped Durkheim to differentiate Sociology from Philosophy and Psychology. 
+Introduction: 
+ 
+Imagine yourself within a room. You have full freedom to do whatever you want in the 
+room, but the structure, design and shape of the room would limit the actions that you 
+can make. It means while the person is free, the range of choices is limited by the 
+structures around them. Our choices in a society are limited in a similar way by 
+Social Facts which Durkheim argues are as real as the walls in a room. They can 
+Social Facts: patterned ways of collective thinking, collective beliefs, collective 
+acting, external to individuals and coercive of actors are defined as social facts. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+certainly be just as constraining and coercive, and they shape our behavior. 
+Hmmmm… Ok, let’s see how. 
+ 
+Examples like norms, values, beliefs, customs, social structures like caste, family, 
+religion, class, cultural ways of being, expectations, ideologies and so on. SFs limit the 
+choices we have. They are separate from people, but impose themselves on people. If you 
+recall sociological imagination, one of the primary goals of sociology is to study how 
+personal choices/people’s behavior is shaped by their social conditions.  
+ 
+Durkheim, on the lines of Auguste Comte’s approach, argued that just as behavior of 
+matter can be regarded as a reaction to external stimuli, so the behavior of man can be 
+seen as a response to the external constraints of social facts.  
+ 
+Social facts have a reality sui generis: When human beings get together in a larger social 
+entity, he says this process of association creates entirely new phenomena that can’t 
+be found in the elements that compose it. Social facts that emerge from the association 
+of Individual human beings belong to a class all of their own (sui generis). Whole is 
+greater than sum of its parts. Society, like an organism, is more than sum of its parts. 
+ 
+He stressed that Sociology should study social facts along with continuum. 
+Types &amp; Features of Social Facts 
+Durkheim was mainly interested in studying non-material social facts, and believed that 
+material social facts are manifestations of non-material social facts. For example, Religion 
+(Material SF) is a manifestation of Collective effervescence (Non-Material SF). Suicide rate 
+(Material SF) is manifestation of Social currents of Integration and regulation forces (Non-
+material SF),  
+It was his focus on macro-level social facts that is one of the reasons why Durkheim’s work 
+played a central role in the development of Structural Functionalism. 
+Features of social fact 
+ 
+Externality: Language, religion, values, and norms are learned through socialization and 
+Individual simple conforms to it. Another example could be any collective feeling which 
+comes into existence due to larger collectivity of people and becomes external to them. 
+E.g. nationalism. 
+ 
+Constraint/Coercive: When individuals attempt to resist SFs they feel the constraining 
+character of the social facts.  
+Non Material Social Fact                                                  Material Social Fact 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Generality: general occurrence in society 
+ 
+Independence 
+Basically, he tries to demonstrate that Sociology is an objective science and to make the 
+objective science of social facts possible, he gives the following guidelines. 
+Rule for observing SF: Treat Social fact as things! 
+● 
+Since social sciences are like natural sciences, research should start from observation 
+(analyze social facts to build theory). 
+● 
+Social facts should be considered as things in the same way as the objects and events of 
+the natural world.  
+● 
+Once treated as thing, we should rid ourselves of prejudices and observe social facts 
+without values. E.g. rather than calling religion or caste as illogical, we should treat it as 
+an objective fact &amp; group together all those acts which produce what is regarded as 
+religion. 
+Rules for distinguishing between Normal and Pathological Social fact:  
+ 
+Normal social facts are those which are  
+o 
+generally encountered   
+o 
+inevitable 
+o 
+E,g, Crime &amp; suicide.  
+● 
+Every deviation from this standard is a pathological fact. E.g. high or low crime rate &amp; 
+high suicide rate 
+● 
+Crime looks like a pathological SF, but is it? Since Crime is present in all types of society, 
+it is an inevitable and normal social fact. It is inevitable because not every member can 
+be equally committed to the collective sentiments. Without crime, there would be no 
+change, no originality, no thinking against the herd, and no evolution of morality &amp; law. 
+E.g. Contribution by Socrates (independence of thought), Galileo (reason), Martin Luther 
+king (American civil rights campaigner), &amp; Nelson Mandela(campaign against apartheid) 
+would not have been possible if collective sentiments were all too powerful to block their 
+expressions. Durkheim regarded some crime as ‘an anticipation of the morality of the 
+future’. Society itself generates deviance for its own well-being. Therefore, the 
+function of punishment is not to end crime, but to maintain collective sentiments 
+at necessary level of strength (should not be too high). 
+Rules for classifying societies: the construction of social types and species 
+● 
+In Science, we observe particular and rise to general. Similarly, observation of few 
+societies would be enough to form social types. 
+● 
+Durkheim believed societies should be classified according to the degree of organization. 
+E.g. Horde, simply polysegmental, polysegmental societies simply compounded, 
+polysegmental societies doubly compounded. After this, development of some social fact 
+is traced throughout the evolution, as it adds elements becoming more complex. 
+● 
+Durkheim found it necessary to construct a bipolar model in order to interpret the most 
+significant pattern of change. So his treatise of the Division of Labour in Society is a 
+large scale theory of social change. The twofold typology displayed mechanical type of 
+solidarity in the simplest-societies and an organic type of solidarity possessing a complex 
+differentiation. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Rules for the explanation of SFs:  
+● 
+The task of sociology is to know the cause and the functions of social facts (institutions 
+and phenomena that contribute to the equilibrium).  
+● 
+Cause of a Social Fact: Remember SF should not be reduced to the level of 
+individuals. Cause of a social fact is another social fact (and not any individual 
+consciousness). E.g.  
+o 
+Causes of the variation in suicide rates are the variation in social currents of 
+integration and regulation, rather than individual reasons.  
+o 
+The cause behind Religion (Social fact) is another social fact called ‘Collective 
+effervescence’. Birth rate (Social fact) influenced by women empowerment, 
+education, economic growth and state-promoted family planning. 
+o 
+The cause behind division of labor is form of solidarity (non-material social fact). 
+● 
+Function of a Social Fact: function of a social fact lies in its usefulness for society. 
+Religion is to maintain social control and order. Similarly, function of crime is to bring 
+people together, thereby building social solidarity and cohesiveness, which in turn 
+decreases crime. E.g. Delhi rape was a very heinous crime but it directly influenced the 
+whole nation to raise a voice against it and helped us to formulate new stringent laws 
+against such criminals.  (Remember function of punishment is not to eliminate crime 
+because society ‘needs crime’. 
+Rules for testing sociological explanations:  
+ 
+In natural sciences, we do laboratory experiments, but in social sciences we can’t since 
+society, unlike nature, consists of thinking beings and not atoms. The only alternative 
+according to Durkheim is indirect experiment: the comparative method. Durkheim 
+refers to the ‘method of concomitant variation’ as the procedure of the comparative 
+method.  
+ 
+If variation in Phenomenon A coincide with variation in phenomenon B, it can be inferred 
+that A and B are causally related. If toxicity of water varies with lead, one can attribute 
+toxicity(effect) to the presence of lead(cause). Similarly, in the social world, if single 
+commit more suicide than married, one could infer causal relation between marital status 
+and suicide rate. The laws can be derived through the use of comparative method. 
+ 
+According to Durkheim “comparative sociology is not a particular branch of 
+sociology; it is sociology itself” 
+CRITICISM 
+He believes that a person behaves in a particular way because it is the Social facts which shape 
+his behavior, and are external to him. Such an approach negates the fact that human beings are 
+conscious beings, and do not react passively to the external stimuli.  
+● 
+Weber says Social facts make the individual in society redundant and assumes that 
+individuals simply react to it. Weber says that Individual’s meaning and motive needs to 
+be understood to understand what that social fact means to him. 
+● 
+Anthony Giddens in his book New Rules of Sociological Method indicates that 
+sociological method should be giving importance on understanding of negotiation 
+between agents &amp; structures than standing committed to mechanical scientific method. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+SUICIDE 
+Book: Suicide (1897) 
+Literature Review: Reasons proposed by earlier scholars for the cause of 
+suicide: Individual psychopathology, alcoholism (Skog), heredity, climate, or 
+imitation (Gabriel Tarde). He believed that only a social fact could be the 
+cause of another social fact (Remember one of the rules of Sociological 
+Method!). 
+Why as a Sociologist he chose to study Suicide?  
+ 
+He wanted to show that even a highly personal/private act like suicide is influenced by  
+o 
+degree of social cohesion within that society. Emile Durkheim, recorded an 
+apparent link between high suicide rates and a breakdown in social structure and 
+organization,  
+o 
+characteristics of communities that individuals are member of. 
+What exactly he wanted to study on Suicide? He was not concerned with why an Individual 
+commits suicide (It was the job of a psychologist to explain that), rather he was interested in 
+explaining why there are differences in suicide rates among different groups and different 
+countries. Durkheim looked at the number of suicides per million inhabitants.  
+He found that England had 67 suicides per million, France had 135 and Denmark had 277 per 
+million, and surprisingly these were constant. 
+His Research question was: 
+ 
+'Why would any society have such a comparatively high rate of reported suicide?' To 
+answer this question, Durkheim looked at the social factors that may influence a person 
+to commit suicide. 
+ 
+Why, within a society, suicide rate varied between different groups. 
+To answer these questions, he focused on: 
+ 
+Level of cohesiveness within a society : greater the integration of the religious, familial, 
+and political groups to which an individual belongs, the greater is his immunity to suicide. 
+o 
+Social Integration: Extent to which individual or group of individuals feel 
+accepted as full members of larger society. E.g. minority groups in America have 
+traditionally been less integrated, thus rate of despair and suicide is high. 
+o 
+Social Regulation: Extent to which limitless desires of individuals are limited. 
+E.g. lack of regulation on accumulation of wealth leads to frustration, suicide, loss 
+of family ties among lower classes. 
+Suicide Rate: number of suicides per million 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Social 
+groups 
+Suicide rate (Higher) 
+Suicide rate (Lower) 
+Religion 
+Protestants (Protestantism promotes 
+individual salvation through doctrine and 
+ritual) 
+Catholics (Catholicism emphasize salvation 
+through community and binds members to the 
+church. Catholic communities view suicide as 
+one of the worst sins) 
+Religious 
+Beliefs 
+Agnostic 
+Highly Religious 
+Gender 
+Male 
+Female 
+Age 
+Aged 
+Young 
+Wealth 
+Rich (Constant economic striving after 
+limitless goals could not bring happiness, 
+as was shown by the fact that the higher 
+socio-economic strata had higher rates of 
+suicide than the poor.) 
+Poor  
+Economy 
+in case of economic instability and 
+recession 
+Prosperity 
+Marital status 
+Single 
+Married 
+National status 
+In times of peace 
+in times of war 
+Basically, he was interested in why one group had a higher rate of suicide than another. 
+ 
+He believed that different social groups have different collective conscience, which 
+produce different social current, and this has differential effect on suicide rates. In 
+simple words, changes in suicide rates are caused by changes in social fact, primarily 
+social currents.  
+ 
+Basically, Durkheim believed the difference in suicide rates showed the influence of social 
+facts on actions.  
+ 
+He treated Suicide rate(SF) as a ‘thing’, kept all his prejudices and notions about suicide 
+aside, and believed that Social fact like Suicide rate can be explained by another 
+Social fact (Social currents of Integration and regulation, social structures and forces as 
+conceptualized in his multi-layered model), applied comparative method between 
+protestants and Catholics, unmarried and married, men and women to formulate a 
+theory/generalization (law of human behavior).  
+ 
+Durkheim concluded that the more socially integrated and connected a person is, the 
+less likely he or she is to commit suicide. As social integration decreases, people are more 
+likely to commit suicide. 
+ 
+Since he believed, Industrialization has weakened the integrative and regulative bonds, 
+he formulated a law of human behavior that individuals become more vulnerable to 
+suicidal currents during the phase of industrialization. He called Industrialization a 
+period of disruption which unleashed currents of anomie. 
+For Durkheim, Industrial societies were affected by egoism and anomie. Because of the 
+highly specialized division of labor in such societies, people were less integrated than simple or 
+primitive societies. Pre-Industrial societies suffered from the opposite types of suicide: Altruistic 
+and Fatalistic. E.g. Hindu widows would kill themselves at their husband’s funeral (sati); and in 
+traditional Ashanti society some of the king’s followers were expected to commit suicide after the 
+death of the monarch. Individuals were so strongly integrated that they would make sacrifices 
+for the benefit of others.  
+Correlation between suicide rates and levels of social integration and Regulation 
+(high/low) according to different societies (modern and traditional): 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Type of 
+Suicide 
+Level 
+of 
+Integration/Re
+gulation 
+Explanation 
+Example 
+Altruistic 
+High Integration  
+When Individual is Highly Integrated 
+into Society (Social bond is too strong). 
+Individual commits suicide for the 
+greater 
+good/welfare 
+of 
+the 
+group/society. 
+E.g. Islamic ‘suicide bombers’, 
+soldiers at the borders, Japanese 
+Kamikaze pilots. 
+Egoistic 
+Low Integration 
+stemming from the absence of social 
+integration. 
+It 
+is 
+committed 
+by 
+individuals who are social outcast and 
+see themselves as being alone or an 
+outsider. These individuals are unable 
+to find their own place in society and 
+have problems adjusting to groups. 
+They received little and no social care. 
+Suicide is seen as a solution for them 
+to free themselves from loneliness or 
+excessive individuation. 
+Moral disintegration of society/group 
+generates 
+social 
+currents 
+of 
+depression &amp; egoism. 
+Basically, when we don’t feel 
+integrated into society, we commit 
+this suicide. 
+E.g 
+Elderly 
+people, 
+working 
+professionals, students commit 
+suicide coz they feel they are good 
+for 
+nothing 
+to 
+the 
+family, 
+organization or to the society. 
+Fatalistic 
+Suicide 
+High Regulation 
+Stems from highly regulated control 
+over individuals. 
+If one feels highly controlled by his 
+family members, or teacher, or 
+employer, or master, or anyone, 
+one may commit suicide to escape 
+that control.  
+Anomic 
+Suicide 
+Low Regulation 
+Anomic suicide stems from sudden 
+and unexpected changes in situations. 
+For example, when individuals suffer 
+extreme 
+financial 
+loss, 
+the 
+disappointment 
+and 
+stress 
+that 
+individuals face may drive them 
+towards committing suicide as a 
+means of escape. 
+Rates of anomic suicide likely to rise 
+whether the nature of disruption is 
+positive (economic boom) or negative 
+(economic slump). 
+Economic anomie: Acute &amp; Chronic 
+Domestic anomie: Acute &amp; Chronic 
+Studies conducted by the Centres 
+for Disease Control and Prevention 
+(CDC) have found that historically, 
+suicides for people aged 25 to 64 
+rose during economic downturns 
+(Sternheimer, 2011).  
+There was a significant increase in 
+suicide rates in USA from 1928 to 
+1932 when unemployment rates 
+were nearly 24%.  
+How come suicide rates increase 
+during economic boom? Sudden 
+success leads individuals away 
+from the traditional structures in 
+which 
+they 
+are 
+embedded. 
+Economic success may lead him to 
+quit his job, move to a new 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+community, perhaps even find a 
+new spouse. All these changes 
+disrupt the regulative effects of 
+structures 
+and 
+leave 
+the 
+individual 
+in 
+boom 
+periods 
+vulnerable 
+to 
+anomic 
+social 
+currents. 
+Disasters can also be associated 
+with increases in suicide. The 
+Japanese 
+public 
+health 
+department reported that there 
+was a rise in suicide rates after the 
+1995 
+Kobe 
+earthquake. 
+Earthquake survivors faced great 
+stress and difficulty in trying to 
+rebuild their livelihood and soon 
+realised that their lives will not 
+return back to normal due to the 
+loss they suffered. Suicide became 
+a means for them to escape reality. 
+Although Durkheim used the categories of egoism, altruism, and anomie (not so much fatalism) 
+to distinguish suicidogenic currents, and collective tendencies, he admitted that in practice it 
+was very difficult to separate the currents of egoism and anomie as they flowed from a single 
+source-the loss of mechanical solidarity and the failure to develop a genuine organic solidarity.  
+Relevance of Durkheim’s theory of Suicide in India 
+Rapid Urbanization and fast paced changes in the economy and society are weakening social ties 
+that have been very important to individuals. Life in the cities move at a much faster pace than 
+in the rural areas, and many individuals experience loneliness, sleep disorders, family discord, 
+and major health risks like heart disease and depression. 
+Ramachandra Guha: The rash of suicides in Bangalore (India’s suicide city) is a 
+qualitatively new development in our history. What we now await is an Indian Durkheim. 
+Note: Current affair on this issue to be shared as and when it is required  
+POSITIVIST METHODOLOGY AND SUICIDE 
+Positivist Methodology: 
+Some Sociologists have tried to adopt the methods of the natural sciences. In doing so, they have 
+tended to advocate the use of quantitative methods. The earliest attempt to use such methods in 
+sociology is known as Positivism. Positivism is based upon an understanding of science that sees 
+science as using mainly inductive methodology. An inductive methodology starts by collecting 
+the data. The data are then analyzed and out of this analysis, theories are developed. 
+Steps of Positivist methodology  
+1) 
+Collection of data:  as a positivist, Comte 
+believed that scientific study of society 
+should be based on study of phenomenon 
+which can be objectively observed, data 
+collected, and classified. Since mental 
+states cannot be observed, they are not 
+measurable in an objective manner. 
+Durkheim collected official stats from the Police 
+station. But did not believe that Social facts consisted of 
+only those things that could be directly observed or 
+measured. For example, to Durkheim social facts included 
+such phenomena as the belief systems, customs and 
+institutions despite them not being measurable.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+2) 
+Statistical data: Positivists believed it was 
+possible to classify the social world in an 
+objective manner.  
+For example, Durkheim collected data on social facts such 
+as the suicide rate and membership of different religions. 
+3) 
+Correlation: look for correlation between 
+different social facts.  
+For example, Durkheim found correlation between a 
+particular religion, Protestantism, and a high suicide rate. 
+4) 
+Causation: If there is strong correlation 
+between two or more types of social 
+phenomenon, 
+then 
+positive 
+sociologists 
+might suspect that one of these phenomena 
+was causing the other to take place. 
+A strong correlation between Protestantism and suicide rate 
+might suggest that being Protestant might cause people to 
+commit suicide. However, it is possible that most of the 
+protestants are men. That way, we are actually looking into 
+the effects of gender on suicide. Problems with causation: 
+Spurious or indirect correlation: The original correlation 
+discovered could be a product of the concentration of men 
+in the protestants. 
+5) 
+Multivariate Analysis: In order to overcome 
+the 
+problem 
+of 
+indirect 
+correlation, 
+Durkheim 
+devised 
+a 
+technique 
+called 
+Multivariate analysis. Now we need to see 
+what causes suicide: Religion or Gender. To 
+assess the influence of one independent 
+variable on another, we can hold one variable 
+constant. For example, the effect of gender 
+on suicide could be isolated from the effect of 
+religion by comparing protestant men and 
+Protestant women to see whether their 
+suicide rates were similar or different 
+Durkheim used the same logic. For example, it may have 
+been possible that protestants of particular nationality had 
+high suicide rates than protestants of other nationality 
+(nationality in itself could have been third variable), or 
+it may have been possible that protestant men had high 
+suicide rate than protestant women (gender could have 
+been 
+fourth 
+variable).Hence 
+he 
+checked 
+whether 
+Protestantism was associated with a high suicide rate 
+regardless of nationality and gender by examining 
+suicide rates in a range of countries. 
+6) 
+Law of Human behavior: Positivists believe 
+that multivariate analysis can establish 
+causal connections between two or more 
+variables. 
+If 
+such 
+connections 
+are 
+established, we can establish the law of 
+human behavior. 
+Durkheim claimed to have discovered laws of human 
+behavior that governed the suicide rate. According to him, 
+different levels of Integration &amp; Regulation produced 
+different rates of suicide. Suicide rate always arose 
+during time of economic boom or slump.  
+Basically, Durkheim and Comte believed that such laws of 
+human behavior can be discovered by the collection of 
+objective facts about the social world in a statistical form, 
+careful analysis of the facts and repeated checking of the 
+findings in a series of contexts. 
+Basically, Durkheim tried to prove that there is a law of behavior and humans have little or 
+no choice about how they behave. People react to stimuli in a predictable and consistent 
+manner. 
+Criticism 
+● 
+Types are not ‘mutually exclusive’- a suicide may be the result of several types in 
+combination. Take an elderly man who just lost his wife, and takes his own life. His 
+suicide may occur for any of the above reasons. 
+Benzene</div></div></div></body></html>

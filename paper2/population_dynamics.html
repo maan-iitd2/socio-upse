@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Population Dynamics – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Population Dynamics</h1>
+<div class="def-box"><div class="label">Definition</div>Population dynamics studies changes in size, growth, composition, and distribution of populations driven by fertility, mortality, and migration.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Kingsley Davis</b></td><td>Mortality fell; fertility remained high</td></tr><tr><td><b>Amartya Sen</b></td><td>'Missing Women': sex-selective bias</td></tr><tr><td><b>Ashish Bose</b></td><td>BIMARU states concept</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Demographic Transition</span><span class="kw">Demographic Dividend</span><span class="kw">Missing Women</span><span class="kw">BIMARU</span><span class="kw">TFR</span><span class="kw">NPP 2000</span><span class="kw">Sex Ratio</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Malthusian alarms ignore unequal distribution</li><li>Family planning focused on female sterilisation</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU2 (pp. 252–277)</div><div class="src-excerpt">252 
+TOPIC-14: Population Dynamics: 
+• 
+Population size, growth, composition and distribution. 
+• 
+Components of population growth: birth, death, migration. 
+• 
+Population policy and family planning. 
+• 
+Emerging issues: ageing, sex ratios, child and infant mortality, reproductive health 
+Previous years’ questions 
+• 
+Write short note on increasing economic disparities b/w rural and urban populations.  
+• 
+socio-economic consequences of the changing age-structure of India’s population 
+• 
+short note on Socio-cultural factors related to declining proportion of females in sex ratio. 
+• 
+Write short note on Socio-cultural factors influencing infant mortality rates.  
+• 
+Discuss the salient features of the population policy of Government of India. What 
+modifications would you suggest to make it more effective 
+• 
+Write short note on Social factors related to declining sex-ratio.                                   
+• 
+Write short note on Reproductive Health.  
+• 
+Write short note on Fertility and population growth  
+• 
+Comment on the influence of social and cultural factors on family planning in India.  
+• 
+Discuss the socio-cultural factors for the declining sex-ratio in some states of India.  
+• 
+Social security measures for the elderly. (10/20) 
+• 
+Bring out relationship b/w fertility and social structure as viewed by Davis and Blake. 
+• 
+Infant Mortality Rate is the most sensitive index for measuring development. Comment  
+• 
+Explain interface between population, ecology and environment in the context of India.  
+Summary 
+Population Dynamics 
+• 
+Population explosion= rapid population growth. Not always bad. When economy is not 
+capable of maintaining the population, then its a problem. For India and China it might be 
+problem, where as for Israel, Russia and Japan, their governments promote population 
+growth. 
+• 
+Pre-industrial phase=high BR and and DR=agararian economy=low technology=infant 
+mortality rate high=so insecurity regading survival of new borns=motivation for frequent 
+child births=high fertility. 
+• 
+Early industrialisation phase= knowledge about hygiene=sanitation=health=development of 
+science and technology= vaccinations for epidemics and endemic diseases=low infant 
+mortality rate=low mortality rate. High BR due to low status of women=religion glorifying 
+child birth= deamand unskilled large manpower= traditional outlook, not open to adopt 
+family planning techniques etc= high BR=population explosion. 
+• 
+Advanced industrial society= low BR and low DR= improved medicines and other social and 
+natural environments=participation in the economy requires highly specialised skills-so 
+prolonged training and education is needed=so proper upbringing of children become 
+important with in limited resources=child birth controlled= people became rational and not 
+so much religion and myth driven.Improved status of women=working women=concerned 
+
+253 
+about health of mothers=easy availability of birth control measures due to innovation in the 
+birth control technology=child birth stabilised=stable population size. 
+• 
+India is in pre-industrial phase=as in last 30 years population has doubled=as per 2011 
+sensus provisional data=1.21 billion= a matter of concern for all of us. 
+Death and Mortality 
+• 
+Women died in the time child birth, no proper diagnosis of diseases. Other factors- western 
+medicines were inadequate for urban areas,not reaching rural areas-poverty no adequate 
+food-prone for diseases-not health conscious-were not informed about healthy practices- 
+married couple were not aware that health deteriorates after each child birth-child and 
+infant death were high- medical facility was costly not affordable by all. 
+Size and Growth of population of India 
+• 
+2011=2.1 billion, 18 crore added after 2001. 1951 census 360 million. Change in size of 
+population means= added by birth, substracted by death, net number by immigration or 
+emigration. Per capita production of food grain has increased but only marginally, because 
+of high population growth. Housing shortage. Health and Medical services have not been 
+met yet. The situation related to unemployment and underempoyment reflects the inability 
+of the employment market to absorb the pressure of increasingly large labour force. 
+Fertility 
+• 
+Reproductive performance of individual or group= in the crude birth rate considering the 
+children born alive is an important measurement of fertlity. 
+• 
+Religion and Social institutions supporting high fertility.  
+• 
+Marriage is sacrament in Hindu religion.  
+• 
+Custom in India, girl child to be married before she attains puberty. Even today despite 
+legislation of age bar at 18. Traditionally, they start childbearing at an early age, continue to 
+do so till she reaches the age at which they are no longer biologically capable of bearing 
+children. 
+• 
+Women who do not bear child looked doen upon by society. The new daughter-in-law 
+attains a rightful status in the family only after she produces a child,preferably a son. 
+• 
+Why son is imortant historically-lighting the funeral pyre of father effecting the salvation of 
+his fathers soul- extending family line-taking care of parents at their old age-it is so 
+important that child bearing goes on in the hope of having atleast one son. 
+• 
+Children are considered to be gifts of god. No control of child bearing.  
+• 
+High IMR and child mortality rate- in the hope of some children will reach their childhood-
+they may have more children . 
+• 
+Low status of women-unquestionably accept excessive child bearing-without any alternative 
+avenues of child bearing. 
+• 
+Poor families consider them as source of income. 
+
+254 
+Implications of high fertility rate- 
+1. Women are tied down to childbearing and childrearing for the best years of their 
+productive lives- denied the opportunity to explore other avenues for self-
+expression and self-development. 
+2. Excessive childbearing affects their own health and that of their children. Looking 
+after a large number of children puts further strain on the physical and emotional 
+resources of such women. 
+3. Burden on the bread winner of the family.To escape from the problems of everyday 
+life. He takes up to drinking- further deterioration of the economic and emotional 
+well being of the family. 
+4. The children are sometimes unwanted, unloved and neglected. Childlabour at an 
+early age. No education, whole life spoiled. Girls case more worse. Help her mother 
+at an early age. Domestic chores. And looking after siblings, when mother is at work. 
+Mortality 
+• 
+In IMR, girls mortality is more than boys. Biologically the chances survival of the girl child is 
+more than the boy , in reality the opposite happens.mortality rate among Girl children is 
+more compared to Boys. 
+• 
+Crude Death Rate : It is the ratio of total registered deaths occurring in a specified calendar 
+year to the total midyear population multiplied by 1000. 
+• 
+Expectation of life at birth: The average expectation of life at birth. 
+• 
+Infant mortality rate : Infants are defined as those children who are in the first year of their 
+life. As an indicator for determining the social economic status of the country and the quality 
+of life in it. 
+• 
+Decline in mortality rate in India due to public health and disease control measures. These 
+include vaccines against many communicable diseases, eradication of killer diseases like 
+plague and smallpox and extension of health and medical services. The effect of severe 
+famines have also been considerably reduced by preventive and relief measures. 
+• 
+When strong supports are not provided by the joint family, the burden falls on society. Old-
+age homes or foster care homes for the aged have to be provided from the state funds. 
+Various schemes to provide pension to old.  
+• 
+The high levels of infant and child mortality, a couple may go in for a large number of 
+children in the hope that at least a few would survive to reach adulthood. Thus, apart from 
+emotional trauma caused to parents, high infant and child mortality rates result in high 
+fertility rates leading to inflation and population. 
+• 
+While in traditional societies, age demands respect, modern societies may be more youth 
+oriented. 
+Age structure of India 
+• 
+More infants and children survive leading to an increase in the proportion of the young 
+persons in the population as in the case of India. Ageing of the population. Such a situation 
+prevails in developed countries like Sweden, the United States, the United Kingdom, Canada, 
+Japan, France and Australia.  
+
+255 
+• 
+The data shows that Indias working age population (15-64 years) is now 63.4% of the total, 
+as against just short of 60% in 2001. The numbers also show that the dependency ratio the 
+ratio of children (0-14) and the elderly (65-100) to those in the working age has shrunk 
+further to 0.55. Even as the western world is ageing, these new numbers show that Indias 
+population is still very young, 
+• 
+As fertility falls faster in urban areas, rural India is younger than urban India. 
+• 
+India, as expected, is not getting any younger. Indias median age has risen from around 22 
+years in 2001 to over 24 years in 2011. 
+• 
+The proportion of the population under the age of 24 has dropped by four percentage 
+points, but demographers caution that this should not be interpreted as a sign that the 
+youth bulge is shrinking. With falling fertility, the number of infants and children is what 
+reduces first and this is what we are seeing with the number of under-25s falling, Faujdar 
+Ram, director of the Mumbai-based International Institute for Population Sciences said. 
+• 
+The key issue in terms of a demographic dividend is whether this growing youth bulge has 
+the right skills for the workforce. 
+Sex Ratio 
+• 
+Number of females per 1000 males. 2011 census=940 Though biologically stronger than 
+male, the female in India is in a socially and culturally disadvantaged position and has been 
+accorded a inferior status since centuries. The death rates for the females in most age 
+groups are higher than those for the males. A sex ratio that is adverse to the females is a 
+peculiarity of the Indian demographic picture not seen anywhere else. 
+Family Planning and Welfare 
+• 
+The limited success in adoption of family planning in India can be explained in terms of 
+various socio-cultural and economic factors. Urban population is more responsive to family 
+planning measures than rural population. Further, educated groups accept birth control 
+practices much more easily.  
+• 
+Age of marriage- The traditional practices of early marriage in rural India and among the 
+poorer sections of urban population contributes to high fertility. 
+Low status of women:  
+The low status of women, lack of awareness regarding the consequences of mothers health due to 
+frequent pregnancy and the value system in India according to which respect is accorded to women 
+on the basis of number of children, especially sons they have given birth to, are responsible for high 
+birth rate. Even the joint family system in which women as wife is accorded a low status is 
+responsible for high birth rate. Women themselves decide to give birth to a number of sons and seek 
+emotional security in their relationship with the sons. This is mainly due to the fact that in a 
+patrilineal joint family husbandwife relations are not characterised by high emotional intimacy. 
+Religious Beliefs: 
+ Indian society continues to be predominantly rural and even in urban areas diffusion of secular 
+scientific education is confined only to the upper and middle classes. All religions extol childbirth and 
+are against any intervention in the process of reproduction.  
+
+256 
+• 
+The preoccupation with the birth of a son is to be found even among educated people in the 
+urban areas and thus the religious belief discourages them to adopt family planning 
+programmes. Even a Islam discourages its believers from adopting birth control measures. 
+The minority consciousness among the Muslims is another factor which motivates them in 
+giving birth to many children. 
+• 
+High infant mortality and lack of provisions for old age Security: High infant mortality and 
+the inability of the state to provide any provision for the old-age creates a sense of insecurity 
+and makes the rural people rely on their male children, to provide support in the old age 
+And hence birth of many children is considered desirable. 
+• 
+Economic reasons: Another most important factor which creates a preference for a larger 
+family is the high incidence of poverty in both rural and urban areas. Among the poor 
+sections of the population , children are viewed as an asset. The upbringing of the children 
+does not require any extra effort, neither do they provide for the education of the children. 
+At a very early age both boys and girls in the poorer families start working and begin 
+contributing to the family income. Similarly, in the farming sector among the middle and 
+small farmers, the agricultural practices are based on labour-intensive technology. Thus 
+large sized families are considered desirable because they supply the manpower needed for 
+agricultural activities. Thus poverty and backwardness and lack of modern scientific 
+education are also responsible to a great extent in discouraging people from the adoption of 
+family planning measures. 
+• 
+Another factor which has contributed to the poor performance of family planning programs 
+is that- the focus has been primarily on birth control , rather than making a multipronged 
+attack on various aspects which are responsible for high birth rate. Only in the sixth and 
+seventh five year plans, a broader perspective was adopted in the form of family welfare 
+programme. 
+Population Dynamics in India and  Implications for Economic Growth 
+Demographic change in India is opening up new economic opportunities. As in many countries,  
+declining infant and child mortality helped to spark lower fertility, effectively resulting in a  
+temporary baby boom. As this cohort moves into working ages, India finds itself with a  potentially 
+higher share of workers as compared with dependents. If working-age people can be  productively 
+employed, India’s economic growth stands to accelerate. Theoretical and empirical  literature on the 
+effect of demographics on labor supply, savings, and economic growth  underpins this effort to 
+understand and forecast economic growth in India. Policy choices can  potentiate India’s realization 
+of economic benefits stemming from demographic change. Failure  to take advantage of the 
+opportunities inherent in demographic change can lead to economic  stagnation. 
+Global population grew at roughly 2% per annum from 1960-2000, a level that is unsustainable  in 
+the long term, as it translates into population doubling every 35 years. India’s population is  
+currently growing at a rate of 1.4% per year, far surpassing China’s rate of 0.7%. The differential  
+between India and China will result in India surpassing China with respect to population size in  less 
+than 20 years. 
+
+257 
+While a cause for concern, global population growth has not met Malthus’ pessimistic  predictions of 
+human misery and mass mortality. During the past few decades, rapid population  growth has been 
+accompanied by an unparalleled decline in mortality rates and by an increase in  income per capita, 
+both globally and in India 
+Key facts about India’s population  
+• 
+In the past, India’s population has grown very rapidly and has imposed a substantial burden 
+of  youth dependency on the Indian economy. But in recent years, India’s demographic 
+profile has  begun to evolve in a way that is potentially more favorable to economic growth.  
+• 
+The interplay of these mortality and fertility changes  implies sizable changes in the age 
+structure of India’s population. Since 1950, India has  experienced a 70% decline in the infant 
+mortality rate, from over 165 deaths per thousand live births in the 1950s to around 50 
+today. India’s child (i.e., under age 5) mortality rate has fallen from 138 deaths per thousand 
+in the early 1980s to 75 today. Life expectancy has increased at an average pace of 4.5 years 
+per decade since 1950. The fertility rate has declined sharply from approximately 6 children 
+per woman in the 1950s to 2.7 children per woman today.  
+• 
+The population growth rate, after peaking in the late 1970s at about 2.3% per year, has 
+fallen to 1.4% in 2010. In spite of the decline in fertility and the population growth rate, 
+India’s population is still projected to increase (based on the UN’s medium-fertility scenario) 
+from about 1.2 billion today to an estimated 1.6 billion by 2050 due to population 
+momentum (i.e., the large cohort of women of reproductive age will fuel population growth 
+over the next generation, even if each woman has fewer children than previous generations 
+did). Finally, the decline of crude birth and death rates shows that India is well along in its 
+demographic transition. 
+• 
+The sex ratio at birth in India is 1.12 males for each female – one of the highest ratios in the  
+world. The corresponding figure for 2003 was 1.05 (United States Central Intelligence 
+Agency,  2010). Sex-selective abortions, although illegal, are thought to be a prime reason 
+for this high  ratio. Indian families have long shown favoritism toward boys, and new 
+technologies are  allowing that preference to be expressed in differential birth rates. 
+• 
+The sex ratio at birth in India is 1.12 males for each female – one of the highest ratios in the 
+world. The corresponding figure for 2003 was 1.05 (United States Central Intelligence 
+Agency, 2010). Sex-selective abortions, although illegal, are thought to be a prime reason for 
+this high ratio. Indian families have long shown favoritism toward boys, and new 
+technologies are allowing that preference to be expressed in differential birth rates. An 
+additional demographic fact deserves mention: there are an estimated 11.4 million Indians  
+living outside of India 
+• 
+India had 66% higher income per capita than China in 1980, but by the early 1990s China 
+overtook India. In 2008, the situation was decisively reversed, with income per capita in 
+China double that of India. 
+
+258 
+Policymakers may also consider three demographic- and health-related potential threats to India’s 
+future prosperity: population aging, population heterogeneity, and the effects of urbanization on 
+health. 
+1. Population aging 
+By 2050, over 33%, or roughly 536 million people, will be aged  
+50 or over; the share of those aged 65 and over will increase from 5% to 14%; and the share 
+of those aged 80 and over will rise from 1% to 3%. The main force driving India’s changing 
+age structure are the maturing of past birth cohorts, upward trends in life expectancy due to 
+increasing survival rates at older ages, and falling fertility 
+2. Population heterogeneity 
+For example, the total fertility rate (TFR) varied across the states of India by a factor of more 
+than 3 in 2001. Fertility in Kerala was well below the long-run replacement level of 2.1 
+children per woman, whereas it was more than twice the replacement level in Uttar 
+Pradesh; this disparity corresponds roughly to the current difference in fertility between 
+Japan and Kenya. India’s states also exhibit a large variation in life expectancy, with a range 
+from 73 years in Kerala to 59 years in Madhya Pradesh. While heterogeneity can be a source 
+of constructive synergy, it can also cause or contribute to social and political unrest and 
+instability, particularly when it is accompanied by economic inequality. 
+3. Urbanization and health 
+During this period, it has been confronting a surge in chronic diseases – accounting for 53% 
+of all deaths in India in 2005 (Reddy et al 2005) – that are related to a decline of infectious 
+disease mortality, tobacco consumption, patterns of nutrition, and urban living and a more 
+sedentary lifestyle. 
+India is poised to reap economic benefits from the favorable demographics discussed earlier, 
+but this windfall is not guaranteed. India has several opportunities to increase its chances of 
+success, the first being to make wider and deeper investments in health. 
+Theoretical Formulations about Population 
+Population problems have been an eternal concern of man. A modern theory of population was 
+proposed by Malthus in the late eighteenth century. His writings generated interests in population 
+and related economic and social issues for the first time. 
+Earlier to the Malthusian view, views about population were more in the nature of conjectures. In 
+the Roman Empire, population was considered a source of power. The economic and political advan-
+tages of a large population were emphasised in the context of nation-states and mercantile 
+interests. Malthus’ theory had its roots in political, economic and social issues which existed during 
+his time. 
+The same can be said of Marxist views on population. The other approaches to population, namely, 
+mathematical, biological, and sociological were formulated in terms of some contemporary 
+interests. The interest in population theories has aroused due to (1) the upsurge of population 
+growth, particularly in the developing countries, and (2) the preoccupation with the problems of 
+development. 
+
+259 
+1. Ancient Writings: 
+The ancient Chinese writers observed that mortality increases when food supply is insufficient, that 
+premature marriage makes for high infant mortality rates, that war checks population growth and 
+that costly marriage ceremonies reduce the marriage rate. In China, the doctrines of Confucius 
+regarding family, marriage and procreation were favourable for population increase. 
+The writers of early Greece, especially Plato and Aristotle, referred to the ‘optimum’ population for 
+city-states. They looked at population mainly in terms of defence, security and government. Plato 
+suggested a population of 5,000 citizens for a city-state as the ideal number. He suggested remedial 
+measures for both under-population and overpopulation. The Romans thought of population in 
+terms of the expansion of their empire. They thought of several devices to promote increase in 
+population. 
+Kautilya, the author of Arthashastra, a classic of economics, thought of a large population as a 
+source of political, economic and military power. He thought of a population of 100 to 500 for a 
+village. Traditional Hindu philosophy considered marriage a sacrament.  
+A girl was given in marriage in the form of kanyadan. Procreation was considered a duty, and the 
+birth of a son was considered a necessity for giving pitradan to the dead souls. A girl was denied the 
+right of giving pitradan, hence, a male child was considered a necessity. Large families were 
+considered an asset for economic pursuits. Later on, joint families were immensely valued in Hindu 
+society. 
+2. The Pre-Malthusian Views: 
+Islam inadvertently encouraged population increase by allowing four wives. Child marriage became a 
+part of the Islamic ethos. Even today, Islam does not openly promote measures to check population 
+increase. Only Christianity emphasised celibacy and thought of marriage and reproduction as evils. 
+However, later on, Christianity considered marriage necessary for procreation. Thus, these views 
+were more philosophical, moral and religious rather than the theories of population. 
+The period of the Renaissance witnessed the emergence of the nation-state, new scientific 
+discoveries, exploration of new territories, rapid growth of trade, dissolution of medieval feudalism, 
+a” development of early capitalism, which later on paved a way for Industrial Revolution. The 
+Renaissance contributed to the evolution of economic ideas and thinking on population. These 
+developments took place between the late fifteenth and the late eighteenth centuries. 
+Mercantilism was the dominant school of this period. Population increase was encouraged through 
+large families, early marriage and immigration. It was not a scientific theory of population. This 
+school had two tenets: (1) increase in national wealth by production and export of goods, and (2) 
+rivalry among nations. A sizeable population was required for warfare. Inflation and human 
+exploitation were its two natural consequences. Thus, mercantilism was a policy for obtaining 
+economic and political gains. Because of the overemphasis on population increase, some people 
+foresaw a scarcity of the means of subsistence, and therefore, suggested some checks on population 
+growth. 
+3. The Malthusian Theory: 
+Thomas Robert Malthus was first to develop a consistent and comprehensive theory of population in 
+relation to economic conditions. His first essay on population: “An Essay on the Principle of 
+Population”, 1799 
+
+260 
+Malthus regarded the social institutions of his times as natural and inevitable. He asserted that the 
+pressure of want, the cause of poverty, and the unequal distribution of property were not related to 
+forms of government. 
+He formulated the principle that man could increase his subsistence only in arithmetical progression 
+whereas his numbers tended to increase in geometrical progression. “Population always tended 
+towards the limits set by subsistence, and was contained within those limits by the operation of 
+positive and preventive checks.” In the revised version of this essay, 
+Malthus made the following propositions: 
+1. Population is necessarily limited by the means of subsistence. 
+2. Population invariably increases where the means of subsistence increase, unless prevented by 
+some very powerful and obvious checks. 
+3. These and other checks are all resolvable into moral restraint ‘vice’, and ‘misery’. 
+Malthus drew two conclusions: 
+(1) With natural increase, population tends to double itself every 25 years, thus increasing in a 
+geometrical progression; and 
+(2) Under the most favourable conditions, agricultural production increases each 25 years by an 
+equal quantity, in an arithmetical progression. 
+In general, Malthus assumes diminishing returns from land. There are other checks, which keep 
+population down to the level of subsistence. These checks are the preventive and the positive 
+checks. The preventive checks are voluntary in nature, and include moral restraint, implying 
+deferring of marriage, and ‘vice’. The positive checks include epidemics, wars, plague and famine, all 
+manifestations of ‘misery’. These checks have operated in all countries with some variations. Only in 
+a few cases population has increased beyond the means of subsistence. 
+4. Neo-classical Theories: 
+In the neo-classical period two schools of thought dominated: 
+(1) The classical school of political economy, and 
+(2) The socialists and the Marxists. 
+Both the schools were concerned with the causes and consequences of population changes, 
+particularly with a view to discover the laws related to production, wages, interest, rents and profits. 
+The scholars of this period argued that population growth tended to depress wages and create 
+poverty. J.S. Mill (1830) thought that population control, through flow of goods and services in a 
+given country, would bring down the population pressure. Circumstances checked the growth of 
+population. Technological progress also brought down the population pressure. 
+The natural or biological theory is that fertility decreases with the increase in density of population. 
+This is known as the theory of optimum population. M.T. Sadler (1830) argued: “The fecundity of 
+human beings under similar circumstances varied inversely as their numbers increase on a given 
+space.” By fecundity he meant the physiological capacity to conceive and bear living children “A 
+population cannot have high fertility without being highly fecund, but it can be highly fecund 
+without having either a high fertility or a high rate of increase. 
+Thomas Doubleday (1830) observed that “man’s increase in numbers was inversely related to his 
+food supply. The better the food supply, the slower the increase in his numbers”. Herbert Spencer 
+(1961) thought that with increase in scientific and economic development interest in reproduction 
+tended to decrease. 
+
+261 
+Karl Marx (1973) observed that when the capitalistic mode of production was replaced by a 
+socialistic mode of production, the population pressure would decrease. The rise in the standard of 
+living would bring down inequalities and result in a decline in both birth and death rates. Moral 
+restraint would also be strong under the new conditions. Marx’s view is just opposite to that of 
+Malthus. Marx traces the genesis of the problem of overpopulation to that of the capitalist society. 
+Alexander Morris Carr-Saunders (1922) felt that man always strived to arrive at an optimum 
+population. He took all the factors including environment, skill and customs into account to attain 
+this number. The optimum number is not fixed for all times. It depends upon the changes that occur 
+in a given country or context. All the methods of putting a check on overpopulation strive at an 
+optimum number that a country can afford. 
+5. Theory of Demographic Transition: 
+The theory of demographic transition is based on the historical experience of different societies such 
+as the primitive, the intermediate and the modern. Similar to historical evolution, stages of 
+demographic evolution have also been found. These stages have been ascertained on the basis of 
+different permutations and combinations of birth and death rates. 
+There are, for example: 
+(1) The high stationary stage; 
+(2) The early expanding stage; 
+(3) The late expanding stage; 
+(4) The low stationary stage; and 
+(5) The declining stage. 
+Certain modern forces of development and change are taken into account in understanding of these 
+stages in different countries. 
+Measures Adopted for Reducing Population in India 
+• 
+India was the first country to evolve a government-backed family planning programme in the 
+1950s when the rest of the world was not aware of the problem. Today, after 49 years, India 
+is trailing behind in population control. During the notorious Emergency regime between 
+1975 and 1977, the political leaders, the government officials and policemen shouted 
+themselves hoarse advocating sterilizations. 
+• 
+They devised ambitious programmes and carried them out against popular wishes, and even 
+used such harsh and coercive methods for sterilization that today one is reluctant to talk of 
+family planning to the populace. The concerned officials in family welfare/planning 
+departments have been scared away from it. 
+• 
+The experts have jettisoned hopes of reaching targets. In fact, for all practical purposes, the 
+country is without an effective programme or an effective target. Political parties studiously 
+skirt the subject, and election campaigns are conducted without a word about it. What was 
+once a highly dramatic political issue has suddenly become taboo? 
+• 
+In 1977, ‘family planning’ was rechristened ‘family welfare’, and tasks beyond its 
+competence embracing all aspects of family welfare, including improvement of women’s 
+educational level, were included in it. In its family planning awareness drive, the 
+Government of India adopted the UNEP guideline of delaying the first child and spacing the 
+subsequent birth(s). 
+
+262 
+The methods in family planning are: 
+• 
+sterilization, loop, pill, withdrawal, rhythm, sheath, and diaphragm. 
+• 
+The rubber and the pill seems most popular among the high socio-economic groups; so are 
+the withdrawal method among the middle socio-economic groups and sterilization are 
+preferred by people belonging to the low social strata. 
+• 
+Operations for family planning are not very popular among the socially well-placed, as this 
+group is exposed to other methods of birth control. A good number of women use more 
+than one method, depending on circumstances, availability and mood of the moment. 
+Measures Adopted: 
+• 
+Officially mobilised in 1951, about 150 family planning clinics were established during the 
+First Five Year Plan period (1951-56). Since then, a network of Community Health Centres 
+(CHCs), Primary Health Centres (PHCs) and Sub-Centres (SCs) have been created for 
+implementing family planning programme through state governments with a hundred per 
+cent assistance. A large number of centres and sub-centres are created in rural areas in each 
+Five Year Plan. In 1998 there were about 1.5 lakh SCs, 25,000 PHCs and 2500 CHCs in the 
+country. 
+• 
+Of the various methods of family planning, the government till recently depended more on 
+the ‘camp approach’ which relied implicitly on the district authorities applying pressure on 
+their officials to intensify the sterilization campaign (mostly male sterilization). 
+• 
+The government set targets for different states and districts and adopted persuasive, 
+monetary, as well as coercive measures to achieve targets. The highest rate of target 
+achievement (200%) was in 1976-77, while the achievement rate of sterilization targets in 
+different years has normally varied between 40 per cent and 65 per cent. 
+• 
+The highest rate of achievement in 1976-77 has been described as ‘Sanjay effect’ which was 
+the result of coercion, cruelty, corruption, and inflated achievement figures. The worst 
+victims of cruelty and brutality were the Harijans, peons, clerical staff, school teachers, 
+innocent rural people, hospital patients, jail inmates and pavement-dwellers. This brutality 
+through family planning (sterilization) method ultimately led to the fall of the government in 
+1977. 
+• 
+The Primary Health Centres in villages, engaged in family planning programmes, perform 
+two specific functions: providing services to people and disseminating information about 
+these services in an effective manner in order to motivate people to accept family planning. 
+Nearly half a million medical and paramedical persons are engaged in the programme, 
+besides half a million part-time village health guides. 
+The available facts pertaining to reproductive health in India point out that: 
+ 
+Of the total conceptions that take place annually, about 78 per cent are 
+unplanned and about 25 per cent are definitely unwanted. About 30 million 
+women-in India desire better family planning services since they are not 
+satisfied with the available facilities/programmes. 
+ 
+Out of about 11 million abortions every year, 69 per cent are induced and 31 
+per cent are spontaneous. 
+ 
+Over one lakh women die every year during pregnancy and childbirth. 
+
+263 
+ 
+About three-fourth babies are delivered at home and only one-third 
+deliveries are assisted by a doctor, a nurse or a midwife. 
+ 
+One in every 13 children dies within the first year of life and one in every 
+nine dies before reaching the age of five. Infant mortality is as high as 52 per 
+cent in rural areas. 
+Attitudes towards Family Planning: 
+• 
+The idea of family planning has been successfully brought to the notice of an average Indian 
+woman. The attitude of a woman towards family planning is influenced by her education, 
+age, income background, husband’s occupation, and her (working) status among other 
+factors. 
+• 
+In terms of age, it has been found that the percentage of women approving family planning 
+decreases as the age group increases. But the acceptance is about two-third even among the 
+older age groups. This clearly shows that the great majority of Indian women approve of 
+family planning, irrespective of age. 
+• 
+In a survey conducted in Rajasthan in 1988 by Kothari and Gulati, it was found that out of 
+total persons studied, 88.1 per cent were in favour of family planning and 11.9 per cent were 
+against it. Kothari (1994) also noted that according to the findings of the National Family 
+Welfare Survey, conducted in Rajasthan in 1993, of the women married in the 13-49 years 
+age group, 90 per cent knew some method of family planning, and 76.2 per cent were aware 
+of some sources of getting the required contraceptives, though only 31.8 per cent were 
+actually using the contraceptives. 
+• 
+A survey was conducted on attitude towards family planning in Velore city of Tamil Nadu 
+and its surrounding villages by Rao and in- baraj. In all, 2,426 persons were interviewed with 
+the intention of finding out whether they considered it within the power of the couple to 
+control the number of children. 
+• 
+Around 37 per cent replied in the affirmative and 41 per cent replied in the negative. Of 
+those 899 persons who considered it possible, 46.6 per cent considered it possible through 
+family planning measures, 37.5 per cent through control on self, while 15.9 per cent did not 
+point to any specific method. 
+• 
+When they were asked whether they themselves were in favour of family planning, 64.6 per 
+cent said ‘Yes’ and 25.4 per cent said ‘No’. The reasons given for hostility to family planning 
+measures were: it was harmful to women, it went against family economy, it was against 
+God’s will, and it constituted unnatural behaviour. However, since seven out of every ten 
+persons were in favour of family planning, it points to the fact that people today have 
+ceased to be very traditional in their beliefs and values. 
+• 
+A study made by the National Institute of Community Development covering 365 villages in 
+16 states and 43 districts and 7,224 respondents also revealed that 51.6 per cent were in 
+favour of family planning and 23.7 per cent were against it. 
+• 
+Since illiteracy is found more among the poorer section of our society, it is seen that women 
+with low education in the lower strata are more reluctant to accept family planning 
+methods. Their contention is that since they have no money to fall back upon, their only 
+hope of survival is their children’s income. An average poor Indian couple is not satisfied 
+with fewer than two or three children. Time and again, studies in various parts of the 
+country have revealed this fact. 
+
+264 
+• 
+About a decade ago, a large- scale survey covering some 32,000 respondents sponsored by 
+the Ministry of Health and Family Welfare came to the conclusion that most couples wanted 
+not only three or more children but they also wanted that two of them should be sons. 
+• 
+A survey was conducted in 1991 on ‘Socialisation of Indian Youth about Population’ by the 
+Family Planning Foundation, Delhi in collaboration with Operation Research Group, Delhi. 
+This survey studied the attitudes of 17,185 male and female children selected from 251 
+schools from urban and rural areas of 22 districts of Uttar Pradesh, Rajasthan, Haryana and 
+Delhi. A large number of the respondents were in favour of two-children family. 
+• 
+While about 90 per cent subjects preferred one son and one daughter, 73 per cent were not 
+very keen about giving undue importance to the sex of the children. A majority of the 
+respondents did not consider the age of marriage of both boys and girls below 22 years as 
+the correct marriage age. A good number of them had slight knowledge of contraceptives 
+but they were not very well informed about the subject. A large number had acquired this 
+knowledge from watching the TV. 
+• 
+A survey was conducted by Population Research Centre of Udaipur University in Rajasthan in 
+1992 in which 5,211 women (1,019 from urban areas and 4,192 from rural areas) from 27 
+districts in 13-49 years age group were interviewed. 
+• 
+The survey revealed that among the currently married women (i.e., 5058), 99 per cent in 
+urban areas and 84 per cent in rural areas had knowledge of at least one modern method of 
+family planning (i.e., sterilization, pill, IUD and injection) as different from the traditional 
+method of periodic abstinence, withdrawal, etc.). 
+• 
+As regards their husbands, amongst 2,433 rural husbands, 57.1 per cent approved family 
+planning, 16.8 per cent disapproved it, and 26.1 per cent were unsure. Amongst urban 
+husbands, 74.9 per cent approved it, 9.4 per cent disapproved it, and 15.7 per cent were 
+unsure. 
+• 
+Of the women studied, 27.7 per cent (women or wives of sterilized men) had undergone 
+sterilization. The reasons given by 2035 (39%) women for not using any method of family 
+planning were: wanted children (39.7%), wanted son or daughter (22.9%), worry about the 
+side-effects (1.3%), lack of knowledge (3.7%), fear of sterilization (4.3%), against religion 
+(1.4%), opposed to family planning (0.8%), opposition by husband (3.7%) or in-laws (0.7%), 
+health did not permit (2%), inconvenient (0.4%) and menopausal (10.7%). 
+• 
+Out of 3,027 women (2,433 rural and 594 urban) interviewed (i.e., excluding those who 
+either themselves or their husbands were sterilized), 75.5 per cent were in favour of family 
+planning, while 23.4 per cent did not express specific attitude. Of these, 50.5 per cent 
+currently married women were actually using some contraceptive method. 
+Impact of Population Growth 
+• 
+India's population growth rate has been declining over the years but the overall population 
+will continue to grow as 51% of the population is in the reproductive age group (15-49). 
+Millions more will join this cohort each year. Every year, 26 million babies are born. Only 
+53% of the eligible couples are using contraceptives. At current levels, it may take several 
+decades more to stabilise the population. 
+
+265 
+• 
+In India the levels of maternal and infant mortality are very high. Repeated childbirths are 
+seen as an insurance against multiple infant and child deaths. Vast numbers of people 
+cannot avail of services even when they are available, due to problems of knowledge and 
+access. 
+• 
+India accounts for 2.4% of the world's surface area yet it supports 16.7% of the world's 
+population. As the population grows, the pressure on natural resources will intensify. 
+Population pressure will reduce the per capita availability of land for farming, which will 
+affect availability of food grain, drinking water, besides excluding millions of people from the 
+benefits of health and education and the opportunity to become productive members of 
+society. More than half a billion Indians are less than 25 years of age. 
+• 
+In the states where the growth rates are high, maternal mortality and infant mortality is also 
+very high. Repeated child births aggravate the health and survival risks to both mother and 
+child. According to the International Institute for Population Sciences, 2006 in a study 
+prepared for the Ministry of Health and Family Welfare and National Commission on 
+Population, early pregnancies before the age of 20 increase maternal and child birth risks. 
+The societal pressure for early child bearing and lack of spacing thereafter affects the 
+mother's health and can lead to death of the infant or the birth of an underweight child. This 
+sets in motion a vicious cycle of births, deaths and ill-health. It affects overall development. 
+It is vitally necessary to make family planning services available where men and women can 
+access them freely. IIPS's study indicates that in many states like Bihar, Jharkhand, 
+Rajasthan, Uttar Pradesh and some North Eastern States several districts have a low couple 
+protection rate of 40%. This is in contrast to the rest of the country where the couple 
+protection rates are 52 to 62%. Unless young people adopt family planning methods and 
+space families, population growth will pull back the development of the country. 
+• 
+India is the best country to study the consequences of over population. Geometric growth in 
+population has pushed our country into population explosion leading to number of serious 
+consequences. Some of them are: 
+• 
+Decreased availability of food and clothing. 
+• 
+Decreased per capita food availability despite phenomenal increase in their production. 
+• 
+Decreased per capita GMP and reduced standard of living due to ever increasing population. 
+• 
+Increased pressure on resources like land, water, natural forests, animals etc. leading to 
+many far reaching effects like: 
+o Fragmentation of land below the economic level. 
+o Acute shortage of drinking and irrigation water. 
+o Denudation of forest (Deforestation) to increase the area 
+under agriculture. 
+o Pollution of water, land, food materials etc. 
+• 
+Urbanistaion beyond a healthy developmental limit as more rural people shift to towns / 
+cities in search of better work / earning. Urbanization has led to may problems such as 
+• 
+Increased housing problems in cities / towns. 
+• 
+Very high vehicular movement in cities / towns leading to accidents, 
+pollution, etc. 
+• 
+Serious problem connected to vast urban waste generation and its 
+disposal. 
+
+266 
+• 
+Serious drinking water shortages. 
+• 
+Unending demands for civic amenities like roads, transport, 
+markets, etc. 
+• 
+Unemployment problems of serious dimension both in urban and rural areas leading to 
+reduced per capita earning, poverty, etc. 
+• 
+Hunger deaths - because of reduced per capita food availability and poor distribution of 
+food. 
+• 
+Acute shortage of medical facilities including qualified doctors, medicines, dispensaries, 
+modern health care facilities etc - due to high population. 
+• 
+Shortage of education facilities including schools, colleges, qualified teachers. 
+• 
+Serious shortage of power and problems connected with its distribution. 
+• 
+Increased inflation. 
+• 
+Increased borrowings from international organisations. 
+• 
+Reduced care of young ones leading to increased child health problems as well as 
+vulnerability of children to many diseases. 
+• 
+Reduced health care to mothers. 
+• 
+Difficulties encountered in implementation of all national and state developmental 
+programmes. 
+• 
+Increased government expenditure. 
+• 
+Increased density of population. 
+• 
+In India, the over population has engulfed almost all our achievements in industrial growth, 
+agricultural production, supporting services like medical care, housing, transport, education, 
+banking etc. It has put serious pressures on every sector of our economy and every section 
+of society. Almost all our national problems can be traced back to have their roots in 
+overgrowing population. 
+David and Blake study 
+SOCIAL STRUCTURE AND FERTILITY: AN ANALYTIC FRAMEWORK 
+• 
+David and Blake’s (1956) introduction of “intermediate fertility variables” to describe the 
+biological and behavioral mechanisms through which social, economic and cultural 
+conditions can affect fertility 
+• 
+A striking feature of underdeveloped areas is that virtually all of them exhibit a much higher 
+fertility than do urban-industrial societies. This well-documented but insufficiently analyzed 
+fact is known to be connected with pro-found differences in social organization as between 
+the two types of society,and is therefore significant for the comparative sociology of 
+reproduction. Theclarity and importance of the contrast, however, should not be allowed to 
+obscurethe equally important fact that underdeveloped areas themselves differ markedlyin 
+social organization, and that these differences appear to bring about vari-ations in fertility. 
+Though the demographic statistics of backward regions havegenerally been so poor as to 
+place in doubt the validity of reported differences, there are cases in which the evidence is 
+reliable (e. g., as betweenhlerto Rico and Jamaica, or Arab Palestine and Ceylon). Of equal 
+interest arethe cases in which societies with differing social organization have the same level 
+of fertility, for they may reach this common result by quite different institutional 
+
+267 
+mechanisms. All told, ample opportunity exists for the compara- tive analysis of social 
+structure as it affects fertility. In view of the bearing of future population trends on 
+economic development, the pursuit of such analysis has a practical as well as a theoretical 
+significance. 
+• 
+The present paper represents an attempt to set forth and utilize an ana- lytical framework 
+for the comparative sociology of fertility. It first presents a classification of the intemediate 
+variables through which any social factors influencing the level of fertility must operate. It 
+next tries to show, in broad outline, how some types and elements of social organization, 
+acting through these variables, appear to enhance or depress societal fertility. Our hope is 
+that as more sociological and demographic information becomes available, the theories 
+advanced can be refined further and tested empirically. 
+• 
+The Intermediate Variables 
+• 
+The process of reproduction involves three necessary steps sufficiently obvious to be 
+generally recognized in human culture: (l) intercourse, (2) con-ception, and (3) gestation and 
+parturition.1 In analyzing cultural influences on fertility, one may well start with the factors 
+directly connected with these three steps. Such factors would be those through which, and 
+only through which, cultural conditions $1 affect fertility. For this reason, by way of conveni-
+ence, they can be called the "intermediate variables" and can be presented schematically as 
+follows: 
+o Although the physiologist sees more steps in the process, these can all be subsumed 
+under the three headings given here. We are concerned only with the steps in 
+reproduction as they may be socially recognized and utilized. 
+Different parameters 
+Intercourse Variables 
+A. Those governing the formation and dissolution of unions in the repro- ductive period. 
+1. Age of entry into sexual unions. 
+2. Permanent celibacy: proportion of women never entering sexual unions. 
+3. Amount of reproductive period spent after or between unions. 
+a. When unions are broken by divorce, separation, or desertion. 
+b. When unions are broken by death of husband. 
+B. Those governing the exposure to intercourse within unions. 
+4. Voluntary abstinence. 
+5. Involuntary abstinence (from impotence, illness, unavoidable but temporary separations). 
+6. Coital frequency (excluding periods of abstinence). 
+Conception Variables 
+7. Fecundity or infecundity, as affected by involuntary causes. 
+8. Use or non-use of contraception. 
+a. By mechanical and chemical means. 
+b. By other means. 
+9. Fecundity or infecundity, as affected by voluntary causes (sterilization, subincision, medical 
+treatment, etc.). 
+Gestation Variables 
+10. Foetal mortality from involuntary causes. 
+
+268 
+
+269 
+Population facts 
+ India adds more people to its population every year than any other country. Between the 2001 
+and 2011 censuses India grew by 181 million people, nearly the entire population of Pakistan. 
+India will have overtaken China as the world’s largest country by 2025, when it is projected to 
+have a population of 1.44 billion. By 2050, the population will have swelled to 1.65 billion.  
+ India is multilingual. A total of 122 languages are each spoken by more than 10,000 people and 
+six languages – Hindi, Bengali, Telegu, Tamil, Marathi, Urdu – are spoken by 50 million people or 
+more. Hindi is the mother tongue of 41% of the population. English is a subsidiary official 
+language.  
+ Thanks to average GDP growth of 5% every year since 1990 India has overtaken Japan to become 
+the world’s third largest economy in terms of purchasing power parity (i.e. adjusting for 
+differences in prices in different countries). 
+ According to the World Bank, more than 400 million Indians – one third of the population – live in 
+poverty (earning less than $1.25 a day). That is a substantial improvement since 1990 when the 
+poverty rate was 53%. If measured by the Indian national poverty line ($0.45 a day in rural areas) 
+the rate reduces to 22% in 2012, compared to 45% in 1994. 
+ Nearly half (48%) of Indian children under 5 years old are stunted due to chronic undernutrition. 
+India accounts for more than 3 out of every 10 stunted children in the world. Undernutrition is 
+significantly higher in rural than in urban areas. 
+ About 70% of Indians live in rural areas although some 10 million Indians move from rural areas 
+to towns and cities each year. There are now over 50 Indian cities home to at least one million 
+people and the urban population is growing by 2.5% a year, nearly double the overall growth 
+rate. 
+ India will soon have the largest, youngest workforce ever. Nearly half the population is under 24 
+years of age while about 64% of Indians are of working age. Around 12 million young Indians will 
+enter the job market each month for the next 20 years. About half of Indian workers are 
+employed in agriculture. 
+ Less than 10 percent of the working-age population has completed secondary school. By 2022, 
+India is projected to be missing 103 million skilled workers in the infrastructure sector, about 35 
+million in the automobile industry and 33 million in construction. 
+ In the 2014 Indian elections, 150 million 18- to 23-year-olds qualified to vote for the first time, 
+swelling the electorate to over half a billion. In the largest democratic exercise ever, 550 million 
+people voted – a turnout of 66%. 
+ Indians working abroad sent $70 billion home in 2013 making India the world’s largest recipient 
+of remittances ahead of China, the Philippines and Mexico. 
+ Nearly half (47%) of Indian girls are married before the legal age for marriage of 18. About 18% 
+are married before reaching 15 years of age. 
+ India is the largest user of groundwater in the world, using over a quarter of the global total. 
+More than 60% of irrigated agriculture and 85% of drinking water supplies in the country are 
+dependent on groundwater. 
+
+270 
+Topic-15: Challenges of Social Transformation: 
+• 
+Crisis of development: displacement, environmental problems and sustainability. 
+• 
+Poverty, deprivation and inequalities. 
+• 
+Violence against women 
+• 
+Caste conflicts.  
+• 
+Ethnic conflicts, communalism, religious revivalism.  
+• 
+Illiteracy and disparities in education. 
+Previous years’ questions 
+• 
+Describe the factures responsible for increasing economic inequalities in India and discuss 
+their social consequences.       
+• 
+How far has education of women led to an improvement in their social status in the modern 
+Indian society? Which other factors are related to the status of women in India?  
+• 
+ “Political and economic empowerment of women is necessary but not a sufficient 
+condition for improving social of women in India.” 
+• 
+Critically evaluate the existing welfare programmes for women in India. Have they benefited 
+all sections of women in India? 
+• 
+Write short note on Nature of atrocities on married                                                
+• 
+Discuss in detail atrocities women and suggest annihilative measures for them.            
+• 
+Write short note on Discrimination against women.                                                      
+• 
+Write short note on Problem of dowry. 
+• 
+ Write short note on Religious revivalism.                                                                     
+• 
+How do you define development? What are your suggestions to resolve the issues of 
+displacement and environment related to development?  
+• 
+Do you think that poverty, deprivation and inequalities are the major challenges in the 
+process of social transformation? What are your suggestions to address and resolve these 
+problems? 
+• 
+Highlight the important dimensions of inter-caste conflict in India.                                 
+• 
+Structural factors behind violence against women                                                     
+• 
+Casteism is the modern edition of the caste system.’ Do you agree with this statement? 
+Discuss with arguments      (11/20) 
+• 
+“Tradition and modernity are misplaced polarities in the study of social change in India” 
+Elucidate 
+Crisis of developmet :Displacement 
+• 
+Development induced displacement- equal to forced migration- violation of human rights- 
+effects spill over generations- loss of traditional means of employment- change of 
+environment- disrupted community life and relationships- marginalisation- psychological 
+trauma. 
+• 
+Singur WB Tata Nano Shifted to Guju- Posco Odisha- developing SEZs- Sardar Sarovar Dam 
+Narmada and camcellation of the dam by world bank due to protests- Tehri dam outer 
+himalays etc. 
+• 
+Devlopment induced displacement- ecological- social-emotive- cultural connotations. 
+• 
+Land given for compensation- infertile- non productive. No compensation for common 
+property resources like forest land, pasture land, river bed which are not compensated- 
+
+271 
+Traditional skill lose its significace, no income, poverty- sometimes they are asked to pay 
+differential price, difficult for them to arrange- distress migration-women and children are 
+most affected- sociological cost-human cost-ecological cost-cultural cust which is more than 
+the economic cost. 
+• 
+Steps to be taken- before introduction of any project, alternate site for rehabilitation, should 
+nt be far away from the original place-common property resources re-enacted- education 
+and training so that they can be employed- sanitation, education, health care, community 
+infrastructure support- minimum ecological damaga- consent based approach not 
+consultation. 
+• 
+Ramachandra Guha- Environmental movements are not grounded on skepticism-it is 
+addressing to the fundamental questions like civil rights, political rights, economic rights, 
+which is taken away from them by the protector of these rights. 
+• 
+Environmental movement- peoples perception of state stands dialectical to the strategy for 
+development adopted by state government. 
+• 
+Land aquision resettlement and rehabilitation bill 
+Environmental problems 
+• 
+Economic development- population growth 300 million in 1947 to 1.2 billion now- strain on 
+countrys natural resources. 
+• 
+Industrial pollution- soil erosion- water bodies pollution- land degradation- deforestation- 
+unplanned urbanisation- rapid industrialisation- heavy reliance on coal fo power generation- 
+more than 80% of energy from coal.  
+• 
+Land degradation- wind erosion-water logging- bad land use practices. 
+• 
+Loss of biodiversity- Air pollution- Contamination of water bodies along with ground water 
+aquifers- Fly ash from coal plants, which have traces of alumina and traces of carcinogenic 
+material- Dams and large area submerged in water- Open cast mining, ground water and 
+surface water contamintation, eye sight issue and lungs issue,when abandoned, no re-
+growth of ecology,permanent damage to environment. 
+Addressing Sustainability 
+• 
+Meeting present needs keeping an eye on future generations- Removal of poverty- 
+Technology and infrastructure decisions should be taken on the basis of sustainabiity- 
+evaluation of projects in ecological perspective- incuding local people to know their stakes- 
+Biomass is the fuel for rural poor, startegy to help them for sustainable usage-Sacred groves 
+and ponds by community participation-Women empowerment- PRIs- Effect of Globalisation-
+SHGs. 
+Violence against Women 
+• 
+Marraige Occupations- norms of every day behaviour- there is a cultural lag- even a backlash 
+when women demand their newly available rights. 
+• 
+Criminal violence- Rape, Murder, Abduction, Molestation,prostitution, trafficing, Acid attack. 
+• 
+Domestic violence- Dowry death,wife battering, sexual abuse by kins, maltreatment of 
+widows and elderly women,torture of daughter-in-laws. 
+• 
+Social 
+and 
+cultural 
+violence- 
+Female 
+foeticide,infanticide,eve-teasing,widow 
+immolation(sati), refusing to give share to women in property. 
+
+272 
+• 
+Domestic violence-young married women- in their affinal homes- beating, turturing,verbal 
+abuse, starving,locking up, imposing excess work burden,sexual abuse, marital rape, even 
+murder or woman commits suicide- murder camouflaged as suicide- Reasons- suspicion 
+about wifes fiedility, her childlessness- not bearing a son- disputes about household matter- 
+wifes protests about husbands alcoholism- husbands infactuation with another woman etc- 
+complaints in these areas are rarely registered- if registered rarely apprehended- if 
+apprehended rarely brought court- if brought to court rarely convicted. Sometimes Media 
+and womens group put pressure. 
+• 
+Tulsi Patel age of marriage, frequency of pregnancy, womens health, their rights over food 
+are decided by traditional customs and conventions not by her choice. Women are assumed 
+to take the role of preparing food and produce children. 
+• 
+Nivedita Menon- The gender gap in education is related to the problem of dowry-birth of 
+child is considered as a future liability- In GR belts they dont see the light of the day- female 
+foeticide. 
+• 
+MN Srinivas- Dowry as modern day Sati. 
+• 
+Malavika Karlekar- Domestic violence- more in urban upper middle class families- Women 
+are subjected to Devi-Dasi dichotomy more sacifice will cosidered Devi- asking for her rights 
+Dasi and subjected to physical and mental agony. 
+• 
+Rape-grossly unreported due to the stigma attached to the victim- young girls in squatter 
+settlements- low caste and tribal women- women during communal riots- AFSPA army and 
+paramilitary in sensitive areas- disaster hit regions. 
+• 
+Child marriage- physical injury to girl due to early consummation of marriage- early 
+pregnancies can be fatal- emotional strain of domestic responsibilities-Child Marriage 
+Restraint Act 
+• 
+Prostitution- Prevention of Immoral Traffic in Women Act- poverty, sexual abuse and rape in 
+childhood makes them easy victims of the prostitution racket- women rescued from brothels 
+face rejection from their families- fate in rescue home is also bad. 
+• 
+Eve-teasing- harassment of women in public places-both rural and urban-Verma committee 
+report included eveteasing-SCs order to govt to treat the eveteaser with an iron fist. 
+• 
+Acid attack- SCs order, regulation on sale of acid etc. 
+How to adress-  
+• 
+Creating awareness among women about their rights- strcit laws- morally sensitive officers- 
+strong support system for women in distress- moral support-legal aid- giving them jobs- 
+running training programmes- legal literacy- school curriculum should promote equality 
+among genders and respect for women- Sensitization of the police- government official- 
+judiciary etc. 
+• 
+Ujjawala- Swadhar- STEP-One stop crisis centre= govt pgms 
+Ethnic Conflicts 
+• 
+Ethnic group- common language- common culture- sometimes shared religion- common 
+ancestry-endogamy-common religious faith. 
+• 
+Ghanashyam Saha- During Indias freedom struggle, there was glorification of north south 
+divide- apprehension north indias brahminic sanskritic culture will be imposed on indigenous 
+non-sanskritic dravidian peasant culture. So Tamil Brahmins first went for modern 
+
+273 
+education, trade and commerce without rejecting sanskritik values- non brahmins went for 
+modernisation and secularisation rejecting sanskritic values-hence caste was weak in south 
+india, communal disparity was minimum and political awareness was more. 
+• 
+Assam-due to influx of Bengalis 
+• 
+Meghalaya- between Garo and Khasi tribes- not for culture rather access for power, 
+education etc. 
+• 
+Manipur- Conflict between Naga and Kuki-On control over public institutions-Tribal advisory 
+council-District autonomous council-looks for land , forest and other resources-son of the 
+soils is getting glorified. 
+• 
+Maharashtra- Mumbaikars-non marathis- access to education and employment- 1960s it 
+was between South indians vs marathis- now it is north indians vs marathis. 
+• 
+Hindi as national language issue- to promote unity in diversity- riot in Tamil Nadu. 
+• 
+Ethnic conflicts- manifest cause-language, region, religion. Latent cause-conflicting 
+economic and political interests. 
+Communalism 
+• 
+Indian context- conflict between religious communities 
+• 
+Bipin Chandra- marxist historian- anti human mobilisation- lose lose situation- minority 
+communalism and majority communalism- with modernity and literacy communalism 
+wouldnt disappear- historically glorification of communalism- Mao in china uneducated- 
+Hitler in Germany highly educated masses 
+• 
+Khuswant singh Communalism has nothing to do with ideology- first phase politics then 
+economcs and then differential psychosis- in all cases th religious minorities suffer a lot. 
+• 
+Amartya Sen, Upendra Bakshi, Andre Beteille, Rajeev Bhargav historic roots of comunal 
+tensions- india pak division bad memories- Britishs divide and rule policy. 
+• 
+Repeated communal tension- concentration of minorities in specific localities. 
+• 
+State support to communal tension- Vote bank politics behind communal tensions. 
+• 
+T N Madan- think communl- eat communal- eat communal- marry communal-speak 
+communal- glorification of communal identities- Secularism is impossible- communalism is 
+bound to appear in one form or the other. 
+• 
+Sudhir Kakkar- Communalism a state of mind- modernity brings uniformity and people love 
+diversity- most of the communal tensions in modern India- more modernity more communal 
+tensions. 
+• 
+Sociologits- Kerala model vs Dharavi slum or Aligarh communalism 
+• 
+It should not be studied only from political and economic stand point but also from 
+development disparity. 
+Illiteracy and disparities in education 
+• 
+Traditional- Sanskritic education and Madrasa education 
+• 
+British- non vocational and christian missionaries 
+• 
+British education system- new middle class- glorification of class education 
+• 
+Kothari commission(1968)- To accelerate mass education- community made mud school 
+building- 5 years, pukka house, grants in aid- 9 years full grant- many schools came up, but 
+without adequate teachers. 
+
+274 
+• 
+1990s- universalisation of education- vocatinalisation of secondary educaion- delinking of 
+jobs from certificate. 
+• 
+Veena Mazumdar- entry of a girl to the world of work at a tender age- the compulsion of 
+dowry- patriarchal character of society which emphasizes on sexual purity- lack of schools 
+for girls- lack of women teachers- responsible for gender gap in education. 
+• 
+Recent Supreme courts order to constuct sanitation facilities in schools, because of lack of 
+sanitaion facilities, girls are the majority amon dropouts. 
+• 
+Among STs- curriculum is not revised- texts not available in thier triba language- huge gap 
+between tribal thinking and courses in schools- large scale dropouts. 
+• 
+Sachar Committee report on muslim education- 4% 10th- 2% 12th- 1.2% graduation- 1% 
+graduation among women- state sponsored madrasa eduction- importance to religious 
+education, producing youths unfit for modern employment- orthodox islamic world view 
+prohibited co-education- so less literacy among muslim women. 
+• 
+Modernity- Rich people pvt schools-poor students govt schools- RTE is a myth- SCs order 
+25% reservation in private schools-influence of social background on education- Cycles by 
+state govts to girl students and SC ST students- Laptops to meritorius students bt stae govts. 
+• 
+Andre Beteille- In the sphere of education there is present social and cultural reproduction 
+rather than education promoting equality in Indian society. 
+Poverty, Deprivation and Inequalities 
+• 
+Economist- Calorie and Income 
+• 
+Sociologist- Access to education, Health care facilities, source of entertainment, quality of 
+life, political participation. 
+• 
+Amartya Sen- Poverty is a life experience, cant be explained in mechanical economics terms. 
+• 
+Andre Beteille- Poverty is more contagious than pollution. Poverty breeds poverty. If the 
+father is poor,he cant buy nutritious food,good education for his children, children will 
+endup in low paying jobs, hence poverty continues. 
+• 
+SC Dubey- Poverty and prosperity are self perpetuating in character. In case of India, most of 
+the poor are born as poor, few of the poors stay as non-poors and none of the rich ever 
+become poor. 
+• 
+Dada Bhai Naroji- first nationalist who relate poverty to colonial rule- drain of wealth theory. 
+• 
+AR Desai- None of the poverty alliviation programmes of state is successful in eradicating 
+poverty. Poverty linked to ecology. Rural poors coming to urban environment and after a 
+long period of time spoiling their health and going back to rural environment. Hence poverty 
+is transferred and transmitted rather getting cured. 
+• 
+Planning commissions recent poverty line figures-based on Tendulkar committee report- 
+2400 calories in rural areas and 2100 calories in urban areas- accordingly money to purchase 
+these items. International poverty line 1 dollar in PPP terms. 32Rs in urban and 27 Rs in rural 
+areas. 
+• 
+Recent reports on poverty figures have to be included- Civil society criticised the poverty line 
+figures. 
+• 
+Poverty is not just an economic handicap- Policy makers not took humanistic figures like 
+happiness, quality of life, freedom, gender equality into considertaion- so holistic approach 
+
+275 
+is needed to solve the problem of inequality,health,education, land allocation, employment 
+opportunities etc- mechanistic approach to poverty is responsible for its perpetuation. 
+• 
+Yogendra Singh- poverty perpetuates because of lack of activities by civil society 
+organisations- Rampant among SCs, STs ,elderly persons, physically handicapped, victims of 
+disstress migration and single parent family. 
+• 
+Anand Kumar BookPolitics of poverty Most of the poverty eradication programmes are not 
+to eliminate poverty but to manifest the visibility of government to people. Anti poverty 
+programmes are becoming hotbeds of politics in rural India, dividing people on the basis of 
+caste, creed, religion, political affiliation; therefore politics of poverty ensures poverty stays 
+in India to make India a democracy. 
+Developmental Displacement: 
+• 
+Arundhati Roy in book ‘Greater common good’- The millions of displaced people in India are 
+nothing but refugees of an unacknowledged war. 
+• 
+A review by the World Bank notes that an average of 13000 people are displaced by each 
+new large dam constructed currently. By this estimate, the number of people displaced by 
+3000 + large dams would be over 39 million. That’s three times the people displaced during 
+partition of India. The tribals who comprise 8.08% of India’s population are estimated to be 
+more than 40% of the displaced population. Dalits constitute 20% of displaced persons 
+(DPs). Most of the remaining are other rural poor. 
+• 
+Many DPs are subjected to multiple displacement. A chilling case of this trauma is that of the 
+displaced of Singrauli who are part of the over 2 lakh people first displaced by the Rihand 
+dam in 1964. “Tens of thousands” says Smitu Kothari, "who in the absence of any 
+resettlement programs, settled on the banks of reservoir, cultivating the land which is 
+exposed when the reservoir recedes in the summer season. They were subsequently 
+displaced by Thermal Power plants, Coal mines, Railways, Industries and urbanisation and 
+now face displacement for an incomprehensible fifth time in a single generation as their 
+temporary settlements are to be evicted to make way for urban, road and rail transport and 
+afforestation projects. The entire process of displacement is disempowering because it 
+breaks up socio-political organisations opposing the project or the development process 
+itself. In the case of tribals, the experience of displacement becomes much more monstrous. 
+• 
+Arundhati Roy says, "many of those who have been resettled are people who have lived all 
+their lives deep in the forest . Instead of a forest from which they gathered everything they 
+needed - food, fuel, fodder, rope, gum, tobacco, tooth powder, medicinal herbs, housing 
+material - they earn between ten and twenty rupees a day with which to feed and keep their 
+families. Instead of a river, they have a hand pump. In their old village, they had no money, 
+but they were insured. If the rains failed, they had the forests to turn to. The river to fish in. 
+Their livestock was their fixed deposit. Without all this, they are a heart beat away from 
+destitution." 
+Violence against women:  
+• 
+Rape- Marital rape, Gang rape; Female infanticide- Female foeticide; Domestic violence; 
+Acid throwing; Dowry deaths; Honour killings; Abduction; Insult to modesty; Human 
+trafficking and forced prostitution 
+
+276 
+• 
+Rape: In India, a woman is raped every 29 minutes. In India, marital rape is not a criminal 
+offense. As per: International Men and Gender Equality Survey (IMAGES) Survey, 20% of 
+Indian men admit to forcing their wives or partners to have sex. 
+• 
+Domestic Violence: Domestic violence is also known as domestic abuse, spousal abuse, 
+battering, family violence, dating abuse and intimate partner violence. Domestic violence 
+can be physical, emotional, verbal, economic and sexual abuse.  
+• 
+Acid Attacks: At least 72% of reported acid attacks in India have involved women. 34% of 
+acid attacks in India have been determined to be related to rejection of marriage or refusal 
+by a women of sexual advances.20% of acid attacks have been determined to be related to 
+land, property, and/or business disputes. Acid attacks related to marriage are often spurred 
+by dowry disagreements (Avon Foundation for women) 
+• 
+Dowry deaths: In Uttar Pradesh, 2,244 cases were reported, accounting for 27.3% of the 
+dowry deaths nationwide (Total 8233 in India in 2012) 
+• 
+Honour Killings: Honour killings can be very violent. For example, in June 2012, a father 
+chopped off his 20 year old daughter's head with a sword in pure rage upon hearing that she 
+was dating a man who he did not approve of 
+• 
+Human trafficking and forced prostitution: From 2011 to 2012, there was a 26.3% decrease 
+in girls imported to India from another country. Karnataka had 32 cases, and West Bengal 
+had 12 cases, together accounting for 93.2% of the total cases nationwide 
+• 
+Female Infanticide and Foetal Killing This refers to killing the infant soon after its birth or at 
+the foetus stage. The former is common amongst certain tribes and caste groups such as the 
+Kallars of Tamil Nadu. The Kallars live in abject poverty. For livelihood they work in illicit 
+liquor distilleries and coconut groves. Which require more male hands. The birth of a 
+daughter is burden for them for not only there’s insufficient occupation for her, but dowry 
+has to be given for her wedding and other gifts to be given to her husbands family on various 
+occasions after the solemnisation of the marriage. 
+• 
+Foetal killing has been a crucial problem in some urban areas. A medical diagnostic process 
+called, amniocentesis, is used in the U.S.A. to check possible deformities of the unborn child. 
+However, this is fast being used by parents to select the sex of their child. Misuse of the sex 
+determination test has been a crucial issue in some urban places in India. This has resulted in 
+a new type femicide i.e., abortion of female foetuses. A survey carried out in Bombay during 
+1984 revealed that out of 8,000 abortions 7,999 were female foetuses (Government of India 
+1988: 98). It is reported that in Dharampuri district of Tamil Nadu, the place where female 
+infant mortality rate as per 1991 census was 100.1, 105 female infants were killed every 
+month in 1997. Testing for sex determination of the unborn child has been now banned in 
+India. </div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Population Dynamics</div><div class="hchain"><div class="step">Demographic Transition</div><span class="arr">→</span><div class="step">Demographic Dividend</div><span class="arr">→</span><div class="step">Missing Women</div><span class="arr">→</span><div class="step">BIMARU</div><span class="arr">→</span><div class="step">TFR</div><span class="arr">→</span><div class="step">NPP 2000</div></div></div>
+</div></div></body></html>

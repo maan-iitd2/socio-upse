@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Perspectives on Indian Society – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Perspectives on Indian Society</h1>
+<div class="def-box"><div class="label">Definition</div>Three dominant perspectives have shaped the study of Indian society: Indological (text-based), Structural-Functional (field-based), and Marxist (class-based).</div>
+
+<h2>1. Three Approaches – Master Comparison</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Indological</th><th>Structural-Functional</th><th>Marxist</th></tr><tr><td><b>Proponents</b></td><td>Ghurye, Dumont</td><td>Srinivas, S.C. Dube</td><td>A.R. Desai, D.D. Kosambi</td></tr><tr><td><b>Method</b></td><td>Sanskrit texts, scriptures</td><td>Village fieldwork, ethnography</td><td>Historical materialism, class analysis</td></tr><tr><td><b>Focus</b></td><td>Values, beliefs, civilization</td><td>Social structure, rituals, institutions</td><td>Property, class, colonial exploitation</td></tr><tr><td><b>View of Caste</b></td><td>Integrative feature of Hinduism</td><td>Dynamic, changing (Sanskritization)</td><td>Mechanism of class exploitation</td></tr><tr><td><b>Key Concept</b></td><td>Book View</td><td>Field View</td><td>Dialectical Materialism</td></tr><tr><td><b>Criticism</b></td><td>Brahmanical bias, ignores change</td><td>Harmony bias, ignores conflict</td><td>Economic reductionism, fits caste into class</td></tr></table></div>
+
+<h2>2. Key Thinker Contributions</h2>
+<div class="tree"><span class="root">INDIAN SOCIOLOGY</span><ul><li><span class="branch">G.S. Ghurye (1893–1984)</span><ul><li><span class="leaf">Father of Indian Sociology (Bombay School)</span></li><li><span class="leaf">Indological approach: caste, tribe, kinship from texts</span></li><li><span class="leaf">Tribes = 'Backward Hindus' (assimilationist)</span></li><li><span class="leaf">6 features of caste</span></li></ul></li><li><span class="branch">M.N. Srinivas (1916–1999)</span><ul><li><span class="leaf">Structural-Functionalism (Lucknow-Delhi tradition)</span></li><li><span class="leaf">Field View vs Book View</span></li><li><span class="leaf">Sanskritization, Westernization, Dominant Caste</span></li><li><span class="leaf">Village studies: 'Religion and Society among the Coorgs'</span></li></ul></li><li><span class="branch">A.R. Desai (1915–1994)</span><ul><li><span class="leaf">Marxist Sociology</span></li><li><span class="leaf">'Social Background of Indian Nationalism'</span></li><li><span class="leaf">Colonial capitalism → classes → national movement</span></li><li><span class="leaf">Criticism of Nehruvian planning from left</span></li></ul></li></ul></div>
+
+<h2>3. Book View vs Field View</h2>
+<div class="table-wrap"><table><tr><th></th><th>Book View (Ghurye/Dumont)</th><th>Field View (Srinivas/Dube)</th></tr><tr><td><b>Source</b></td><td>Sacred texts, scriptures</td><td>Intensive village fieldwork</td></tr><tr><td><b>Strength</b></td><td>Historical depth, civilizational context</td><td>Captures lived reality, local dynamics</td></tr><tr><td><b>Weakness</b></td><td>Prescriptive, ignores practice</td><td>Limited generalisability, one village</td></tr><tr><td><b>Caste View</b></td><td>Idealized Varna hierarchy</td><td>Jati-based, dynamic, competitive</td></tr></table></div>
+
+<h2>4. PYQ & Revision</h2>
+<div class="kw-row"><span class="kw">Indological</span><span class="kw">Field View</span><span class="kw">Book View</span><span class="kw">Sanskritization</span><span class="kw">Dominant Caste</span><span class="kw">Dialectical Materialism</span><span class="kw">Backward Hindus</span><span class="kw">Coorgs Study</span><span class="kw">Indian Nationalism</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Perspectives on Indian Society</div>
+<div class="hchain"><div class="step">Ghurye (Text)</div><span class="arr">→</span><div class="step">Srinivas (Field)</div><span class="arr">→</span><div class="step">Desai (Class)</div></div>
+Modern Indian sociology = eclectic combination of all three + Subaltern + Feminist perspectives
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU2 (pp. 12–31)</div><div class="src-excerpt">12 
+TOPIC-01- PERSPECTIVES ON THE STUDY OF INDIAN SOCIETY 
+Questions asked in previous years 
+• 
+Indology (GS. Ghurye). 
+• 
+Structural functionalism (M N Srinivas). 
+• 
+Marxist sociology ( A R Desai). 
+• 
+Indology (GS. Ghurye). 
+• 
+Short note on Indological perspective of GS Ghurye 
+• 
+Examine utility and limitations of indological source material to understand Indian society 
+Structure of Indian sociology: 
+Cultural approach- 3 types: 
+• 
+Indological 
+• 
+Little and Great tradition (Milton Singer and McKim Marriot) 
+• 
+Pure and Impure theory- Louis Dumont 
+Sociological methods to study Indian society- 2 schools 
+• 
+Sociology for India: Can’t compartmentalize sociology. A discipline is not country specific. 
+Indians go abroad to study Sociological theories and then apply them on India. (Dubey, Andre 
+Beteille, AR Desai) 
+• 
+Sociology of India: Culture is guide to human behaviour and Indian sociology is different. It has 
+many of its own context like paap-punya. kanyadaan, pitradaan etc. Indian culture is uniques 
+and so should the indian sociology. Eg: Indologists, culturologists (Ghurye, Dumont, Oommen 
+Chandy)  
+
+13 
+o Criticism: SC Dubey- Hindu culture is not Indian culture. Plus, it is constantly changing 
+and no fixed entity like Indian culture. It tell what society ought to be &amp; not what it 
+actually is. Andre Beteille: Follower of Weber; Vast unorganized dichotomous and 
+chaotic. 
+Indological or culturological approach 
+• 
+Indology- literally means- systematic study of Indian society. 
+• 
+The Indological approach rested on assumption that historically, Indian society &amp; culture are 
+unique and that this ‘contextually’ specificity of Indian social realities could be grasped 
+better through ‘texts’ 
+• 
+It may also be viewed that Indological approach refers to the historical and comparative 
+method based on Indian texts in the study of Indian society. Therefore, Indologists use 
+ancient history, epics, religious manuscripts and texts etc. in the study of Indian social 
+institutions. 
+• 
+It is seen as a distinct perspective because its followers believe that India cannot be studied 
+through European concepts. The look at scriptural texts to study India 
+• 
+As social institutions of Indian society are rooted in literary and learned traditions,many 
+sociological studies have made use of textual sources for explaining ideological and jural 
+bases of our institutions. 
+• 
+Indologists make sense of India through lens of Indian culture.  
+• 
+The implicit assumption here is that there has been cultural continuity in Indian society as 
+the texts are centuries old. Two main indologists- GS Ghurye and Louis Dumont. 
+• 
+Indological approach is grounded in 18-19th century orientalist approach, which was initiated 
+by Europeans to know India better. The development of sociology in india owes deeply to 
+the contributions made by orientalists like Sir William jones, Henry Maine, max Mueller and 
+others. These scholars studied the rich ancient cultural and philosophical tradition of India.  
+• 
+The study of Sanskrit provided a powerful stimulus not only to Indology but to other 
+disciplines as well, such as- philology, comparative mythology and comparative 
+jurisprudence 
+• 
+The Indological writings dealing with the Indian philosophy, art and culture are reflected in 
+the works of most of the Indian scholars. Ananda Coomarswamy. B.K. Sarkar, 
+RadhakamalMukerjee, G.S.Ghurye, D.P. Mukerji are some of the examples who have 
+revealed this in their works 
+• 
+It gives book-view, They imagine India through the texts left behind. These texts range from 
+literature, art, architecture, dances, rituals, symbols etc. Book view can be religious 
+(Mahabharata, Ramayana, manusmriti, vedas, Upanishads etc) or non-religious (Indica, 
+Arthashastra, Ain-i-Akbari etc). Can be unauthenticated like most of the texts left behind or 
+authentic like govt. census.  
+• 
+Celebrate Indian culture. Integrative approach.  
+• 
+History, Sanskrit and Philosophy are strongly grounded in indological approach 
+Limitations of indological approach: 
+• 
+Fundamentally based on assumption that Indian society unchanged for 3000 years.  
+
+14 
+• 
+Equate Indian culture to Hindu culture, and hindu culture to brahmanical culture. Brahmins 
+are just 15% of Hindus. Divisive ideas. Brahmanical culture did influence India but that was 
+only one of the many factors. 
+• 
+Treat entire Indian society as monolithic and has over simplified.  
+A. GS Ghurye (GovindSadashivGhurye- 1893-1984) 
+• 
+Sanskritic scholar- studied from Brahmanic perspective. He was catholic in his interests &amp; 
+methods. 
+• 
+He was an ethnographer who studied tribes and castes of India using historical, Indological 
+and statistical data 
+• 
+Diffusionist theory- followed by Rivers and Franz Boas as well. Aryans did not move 
+physically across India, but it was the culture that spread through diffusion. 
+• 
+Ghurye emphasised integration. According to him,the guiding force in Indian society was the 
+Hindu ideology. Even the Indian secularism was a product of the tolerant spirit of Hinduism. 
+• 
+G.S. Ghurye’s contributions to Indian sociology were mainly in the areas of ethnography of 
+castes and tribes, rural-urbanisation, religious phenomena, social tensions and Indian Art. 
+• 
+His students inc MN Srinivas, AR Desai, Irawati Karwe. Ghurye was a staunch nationalist in 
+his approach but wasn’t intolerant to different views. Eg: AR Desai, pioneer of Marxist 
+sociology in India was his student. 
+• 
+His books: Caste and Race in India explained origin of caste purely on basis on Rigveda 
+where varna meant colour.  
+• 
+Ghurye on India:  
+o India is surviving as a nation because of common value consensus. No central 
+authority. 
+• 
+Ghurye on religious beliefs and practices 
+o Religious consciousness in ancient India, Egypt and Babylonia was centered around 
+temples. 
+o In his work on the role of Gods in Indian religion, Ghurye traced the rise of major 
+deities such as Shiva, Vishnu and Durga to the need to integrate local or sub-regional 
+beliefs into a macro-level system of worship 
+• 
+Role of sadhus in Indian Tradition: 
+o In his work, Indian Sadhus, Ghurye examined paradoxical nature of renunciation in 
+India 
+o Indian renouncers have acted as the arbiters of religious disputes, patronised 
+learning of scriptures and even defended religion against external attacks. 
+• 
+Ghurye on Rural-urbanisation in India 
+o He held the view that the urbanisation in India was not a simple function of 
+industrial growth. In India, the process of urbanisation, at least till 1980s, started 
+from within the rural area itself 
+o Hence, in many rural regions, one part of a big village was converted into a market; 
+in turn, this led to a township which developed administrative, judicial and other 
+institutions.  
+
+15 
+o With coming up of metropolis type manufacturing the urbanisation has started 
+making inroads into the rural hinterland. But, he believed, village continued to 
+survive in its original form. 
+• 
+Ghurye on caste and kinship: 
+o He examined the caste system from historical, comparative and integrative 
+perspectives. A particular group was never attached to a particular occupation.  
+o Ghurye has described caste system as Brahminical system and believes that 
+conquered non-Aryan race becomes shudras who weredebarred from religious and 
+social activity of Aryans. 
+o Gradually it became a form of specialization and hereditary. No hierarchy, only 
+difference 
+o The term ‘varna’ literally means colour and it was originally used to refer tothe 
+distinction between Arya and Dasa, in ancient India. According to the Rig-Veda, it 
+was not applied to any classes, such as Brahman, Kshatriya, etc. However, the 
+classes which existed at that time later came to be described asvarna and the 
+original distinction between Arya and Dasa gave place to the distinction between 
+Arya and Shudra. Ghurye traces elements of caste outside India like Egypt, Western 
+Asia,China, Japan, America, Rome and Tribal Europe. 
+o Caste as an exploitative system not part of original culture and magnified with fall of 
+hindu rulers. Later rulers used it as a tool of division and political benefits. 
+o The gotra and charana were kin-categories of Indo-European languages which 
+systematised the rank and status of the people. These categories were derived from 
+names of sages of the past. These sages were the real or eponymous founders of 
+gotra and charana. In India descent has not always been traced to the blood tie; 
+lineages were often based on spiritual descent from sages of the past. Outside 
+kinship we might notice guru-shishya relationship.  
+o In contemporary India, he noticed that scramble for privileges was damaging unity 
+of society 
+• 
+Ghurye on tribes: 
+o He saw them divided into three classes:“First, such as the Raj Gonds and others who 
+have successfully fought the battle, and are recognized as members of a fairly high 
+status within Hindu society; second the large mass that has been partially Hinduized 
+and has come into closer contact with Hindus; and third the Hill sections, which 
+“have exhibited the greatest power of resistance to alien cultures that have pressed 
+upon their border. 
+o Ghurye calls the tribal populations of India as imperfectly integrated segment of the 
+Hindus. 
+o Argued for their assimilation in hindu culture and argued that that’s been the case 
+thru history 
+• 
+Ghurye on art and architecture: 
+o According to him, the Hindu, Jain and Buddhist artistic monuments shared common 
+elements. 
+o But Muslim art was Persian or Arabic and had no roots in this soil. He did not agree 
+with the view that the Muslim monuments in India represented a synthesis. 
+
+16 
+• 
+Ghurye on hindu Muslim relationships: 
+o Ghurye’s works often discussed Hindu-Muslim relationships. He regarded Hindus 
+and Muslims as separate groups, with little possibility of mutual give and take. 
+Ghurye’s works have focused on the disturbances during his life-time. 
+• 
+Criticism:  
+o Overglorifying Hindu cultural tradition- talks of synthesis of Aryan, dravadian culture 
+and caste, tribal culture. It lacks methodological empiricism and highly text based &amp; 
+biased. 
+o More about how unity is maintained and not how unity is questioned. Ignores how 
+throughout history Brahmanic tradition has been questioned. Sociological 
+romanticism in his writings. 
+o Talks of one Indian culture. but SC Dubey points out that in case of India there are 
+multiple cultures- each family, village, caste, mass, nation has a culture. 
+o Berreman (1991) has criticised Brahmanical view on the following basis: 
+ 
+The Brahminical view takes a position that the people conform to universal 
+values unquestioningly while the truth is that individuals have their own will.  
+ 
+The Brahminical view is based on sacred Sanskrit texts. These texts are, in 
+fact, biased and of limited scope. The perspective that emerges fromthem, 
+therefore, presents caste as rigid, stiff, stereotyped, and idealized construct. 
+o They don’t lay emphasis on other movements like Bhakti movement which were 
+integrative in character too,, but selectively pickup scriptural cannons. 
+B. Structural functionalism (M N Srinivas).- 
+Previous years questions:   
+• 
+Indian society can be understood as a system of cognitive structures. how far do u agree? 
+• 
+Short note on book view versus field view in Indian sociology 
+• 
+How far structural functional perspective helpful in understanding changes in contemporary 
+society? What are main principles of structural functional perspective? 
+Mysore Narasimhachar Srinivas (1916-1999): 
+• 
+Started socio department in DSE, 1959 
+• 
+PhD from Oxford university- met Hobhouse (learnt liberal philosophy) &amp;AR Radcliffe Brown 
+(learnt how to study small societites by applying structural functional approach)  
+• 
+PhD topic- Socity&amp;Religion among Coorgs in Mysore. Studied village Rampura &amp; wrote a 
+book- ‘Remembered village’. 
+• 
+He is mostly known for his work on caste &amp;caste systems, social stratification, Sanskritisation 
+&amp; Westernisation in southern India &amp;concept of 'Dominant Caste'. 
+• 
+Colonial assumptions about an unchanging Indian society led to curious assemblage of 
+Sanskrit studies with contemporary issues in most South Asian departments in US 
+&amp;elsewhere. It was strongly believed that an Indian sociology must lie at conjunction of 
+Indology &amp;sociology. 
+• 
+By inclination, he was not given to utopian constructions: his ideas about justice, equality 
+&amp;eradication of poverty were rooted in his experiences on ground. His integrity in face of 
+
+17 
+demands that his sociology should take into account new &amp;radical aspirations was one of 
+most moving aspects of his writing. By use of terms such as Sanskritisation, "dominant 
+caste", "vertical (inter-caste) &amp;horizontal (intra-caste) solidarities", Srinivas sought to 
+capture fluid &amp;dynamic essence of caste as a social institution. 
+• 
+Methodology:  
+o Structural Functionalism: 
+ 
+The followers of this perspective focus on the understanding of the 
+‘ordering’ and ‘patterning’ of the social world. Their focus of attention is 
+mainly the ‘problem of order’ at a societal level. Their theoretical and 
+empirical analyses have generally been based on the assumption that 
+societies can be seen as persistent, cohesive, stable, generally inherited 
+wholes differentiated by their culture and social structural arrangements. 
+ 
+According to Srinivas, “In the recent British social anthropology, the two 
+important concepts – structure and function – imply that every society is a 
+whole and that its various parts are interrelated. In other words, the various 
+groups and categories which are part of a society are related to each other” 
+o Srinivas strongly advocated ethnographic research based on Participant observation 
+o He was much impressed by AR Radcliffe Brown’s structural functionalism (&amp;not 
+Merton’s- which was in response to parson’s theory). Parson’s SF was not suited for 
+a country like India which had many traditional elements. Brown’s theory was much 
+more suited.  
+o Brown doesn’t look at a structure as an institution but a product of roles which keep 
+changing. 
+o India is not exactly traditional where every structure is linked to every other 
+structure or exactly modern where structures are clearly defined &amp;established. 
+Hence, need of British sociology of Brown &amp;not American sociology of Parsons 
+o Brown gave 3 concepts to study sociology which were applied by Srinivas: 
+ 
+Structural unit (eg: mudra/brother-sister r’ship) 
+ 
+Structural form (eg: school of bharatnatyam/parent-child r’ship) 
+ 
+Structural morphology (eg: Bharatnatyam/Family) 
+o He was a strong advocate in studying reality outside framework of gr8 theories. He 
+wasn’t in favour of using much jargons &amp; gr8 theoretical designs. Thus, he focussed 
+on field study &amp; brought sociology closer to social anthropology in case of India. As 
+India lives in villages, Social anthropology more applicable. 
+o He gave example of dynamic structure- where in Rampura village people unified 
+across castes to protect common village pond from government action. 
+o Edmund leach criticizes- says outsider’s view important to prevent any biasness- 
+but Srinivas countered- If sociological perspectives are clear, analysis is bound to be 
+objective. Infact, insider would be more sensitized &amp;give more authenticity to 
+research 
+o Respects appropriate methodology instead of going for celebration of a particular 
+Book View versus Field View: 
+o Book view (bookish perspective):Religion, varna, caste, family, village and 
+geographical structure are the main elements, which are known as the bases of 
+
+18 
+Indian society. The knowledge about such elements is gained through sacred texts or 
+from books. Srinivas calls it book view or bookish perspective. Book view is also 
+known as Indology, which is not acceptable to Srinivas and he emphasized to the 
+field view 
+o Field view (field work):Srinivas believes that the knowledge about the different 
+regions of Indian society can be attained through field work. This he calls field view. 
+Consequently, he prefers empirical study to understand our society. Srinivas took 
+the path of small regional studies rather than the construction of grand theories. In 
+this context, field work plays an important role to understand the nativity of the 
+rural Indian society 
+• 
+Srinivas on caste 
+o Caste is not static system as assumed by Westerners while differentiating it from 
+class. Infact, class is dynamic &amp;undergoes changes over period of time. Book view of 
+caste is driven by holism but field view is driven by empiricism. 
+o he found that varna view of caste is very incomplete &amp;there are huge number of 
+castes. Conflict erupts not just between different castes but is also present within 
+castes. 
+o Srinivas differentiates varna from castes by saying that varna scheme refers at most 
+only to broad categories of society &amp;not to actually existing effective units. Relations 
+between castes are governed, among other things by concepts of pollution &amp;purity, 
+&amp;generally maximum commensality i.e. inter-dining occurs within caste.  
+o Srinivas states that Varna scheme has certainly distorted picture of caste but it has 
+also enabled ordinary men &amp; women to understand &amp; assess general place of a caste 
+within this framework throughout India. It has provided a common social language, 
+which holds good in all parts of India. This sense of familiarity, even when not based 
+on real facts leads to a sense of unity amongst people. 
+o He noted: A caste is considered to be high if its characteristic way of life is high &amp; 
+pure &amp; it is considered to be low if its way of life is low &amp;polluting. By term ‘way of 
+life’ we mean whether its traditional occupation is ritually pure or polluting. For 
+example, occupation of Brahman Priest is ritually pure while traditional occupation 
+of a leather working caste like Chamars of U.P. is considered to be ritually polluting. 
+But remarkable aspect of caste system is that presumed hierarchy of ‘way of life’, 
+which includes diet, occupation, etc. does not often correlate with observed order of 
+caste ranking found in several regions of India. For example, in spite of trader castes 
+being vegetarian (which is considered to be ritually higher) in Rampura,a village of 
+Mysore, they are ranked ritually lower than non-vegetarian peasant castes of same 
+village 
+Srinivas on different structures: 
+o Family: We did not shift from joint to nuclear but from joint to fission extended 
+families. 
+o Village structure: Srinivas contested colonial notion of Indian village being a 
+completely self-sufficient republic. Village, he argued, ‘was always a part of a wider 
+entity. (Srinivas, Village is not just a geographical area but a social space. Village 
+solidarity is manifested during marriages, fairs, festivals, disasters etc. Village is not a 
+
+19 
+closed entity &amp;people of village always interact with outsiders. Despite urbanization, 
+a village is not losing its perpetual character. Locality- Srinivas argued that 
+individuals in his village had a sense of identification with their village &amp; an insult to 
+one’s village had to be avenged like an insult to oneself, one’s wife, or one’s family 
+o Social structure of caste- changing- Through various reforms- like PRI, Ind reforms 
+etc, ex-lower castes have become dominant castes. Thus ritual domination by 
+Brahmins &amp;secular domination by backward castes. 
+Sanskritization 
+o According to Srinivas, “Sanskritisation is process by which a low Hindu caste or tribe 
+or other group changes its customs, ritual, ideology &amp;way of life in direction of a 
+high,&amp; frequently twice-born caste”. 
+o He considers most important reference group of other models as well. In fact 
+culturally patterned expressiveness of Kshatriya is more accessible &amp;has been more 
+widely used than culturally patterned asceticism of Brahamans. 
+o K. M. Pannikar maintains that last true Kshatriyas were Nandas who disappeared in 
+fifth century. Since then Sudras have produced anunsually large number of royal 
+families. In fact it was always king, secular power, that determined hierarchical order 
+of castes on advice of Brahmans, 
+o Thus through process of Sanskritization, changes in economic interest &amp; political 
+power of groups could be accommodated, for it provided a symbolic justification in 
+terms of caste ideology for de facto results of interactional process. It is important to 
+note that changes we are considering are positional not structural. &amp; mobility here 
+refers not to individual mobility in span of a life-time, or familial mobility across a 
+generation or two, but to community mobility that spans many generations 
+o Sanskritization has been prevalent throughout history &amp;has assumed various forms. 
+It has been used as mechanism to bridge gap between secular &amp;ritual rank. 
+Whenever a caste achieved secular power it tried to legitimise its status by acquiring 
+traditional symbols of high castes by adopting their customs, rituals. Beliefs &amp;ideas 
+such as vegetarianism &amp;teetotalism. Besides, they tried to obtain services of 
+Brahmin priests, visited pilgrimage centres &amp;acquired knowledge of sacred texts. 
+o Castes located in middle of stratification system sought mobility by orienting 
+themselves to emulate upper caste behaviour ideologies &amp;ritual. In such endeavour 
+sseeking elevated status in prevalent stratification system aspiring categories were 
+required to give up their traditional marks of inferiority especially such practices that 
+were supposedly polluting. Such aspirations for cultural mobility tended to foster 
+&amp;traditionally ordained framework of 'Great Tradition'. Maratha Sagar, Dhangar of 
+Maharashtra, Kurmi &amp; Yadava ofBihar, Koli of Gujarat, Kaibartta of West Bengal, 
+Lingayat  of Karnataka &amp;Teli of Orissa are reported to have adopted sanskritization 
+as a strategy to seek elevated corporate status. 
+o Another very significant pattern of Sanskritization involved increasing Puritanism on 
+part of castes who rejected superiority of twice born e.g. Koris of eastern Uttar 
+Pradesh refused to accept water from Brahmins. Such a process of de-
+sanskritization contributes to crystallization of new groups &amp;greater political 
+mobilization. Re-sanskritization is another process in endeavour to attain 
+
+20 
+mobility. In this caseformerly westernised or modernised groups discard many 
+symbols of modernization &amp;revert to traditional sanskritic life styles.  
+o Sanskritization that was chief channel of mobility in pre-independent lndia can very 
+easily be described in terms of this theory. But socio-economic changes in post-
+independent lndia &amp; particularly new found status of 'citizen' &amp;'voter' that lower 
+caste groups have activated makes political participation serve as a fundamental 
+alternative towards mobility instead of Sanskritization. Indeed whole Buddhist 
+movement among navbudhs is rightly interpreted as a rejection of Sanskritization. 
+o Is like a middle range theory introduced by Merton which he uses to study social 
+structures, social relationships &amp;social change, establishing balance between 
+empiricism, historicism &amp; Indology. 
+• 
+Westernization: 
+o Westernisation, as defined by Srinivas (1980), “characterises changes brought about 
+in society &amp;culture as a result of over 150 years of British rule, &amp;term subsumes 
+changes occurring at various levels—technology, institutions, ideology, values”. 
+o Westernization runs in direction opposite to that of Sanskritization, but whereas 
+latter has affected whole indian society for centuries, former is a comparatively 
+recent &amp; largely an urban phenomenon.  
+o Basic similarity between both sanskritization &amp; Westernization is at cultural level. 
+o Westernization is a vast, multidimensional &amp;complex process which impinged upon 
+various domains through a number of institutions &amp; hence had a significant bearing 
+on caste mobility. It not only altered existing set up but also opened fresh avenues &amp; 
+doors for social mobility. 
+o The British rule provided fresh avenues for social mobility altering the nature of pre-
+existing institutions such as schools and colleges which opened their doors to all 
+castes and establishing new ones such as army, bureaucracy and law courts which 
+recruited members on the basis of merit and hence provided ample source of 
+mobility. 
+o It must be noted that westernization did not begin and end with British rule. It 
+provided tracks which furthered and accelerated the mobility process. It set the ball 
+rolling which gained further momentum after Independence. The independent India 
+took over from the rationalistic egalitarian and humanitarian principles from the 
+British and created further room for mobility 
+• 
+Dominant caste: 
+o According to Srinivas (1966), a caste is said to be dominant when it is numerically 
+strongest in village or local area &amp;economically &amp;politically exercises a 
+preponderating influence. status of a dominant caste appears to rest on such criteria 
+as 
+ 
+control of economic resources; 
+ 
+numerical strength; 
+ 
+a relatively high ritual status in caste hierarchy; and 
+ 
+educational status of its members. 
+
+21 
+o Numerical strength alone may not place a group in a bargaining position. It needs an 
+economic power base to backup its strength. Once economic rights are in 
+possession, however size of a group does become important. Control of resources 
+by members of a dominant caste lead in turn, to making decisions for others, which 
+constitutes real dominance. The interesting aspect of this concept is that the ritual 
+ranking of a caste no longer remains the major basis of its position in the social 
+hierarchy. 
+o Numbers alone do not guarantee power. Caste groups numerically preponderant, 
+but with divided loyalties, creating disunity, may not wield power. It is only when a 
+caste group becomes politically united that it becomes apolitical force. 
+• 
+Srinivas on change: 
+o 2 kinds of changes: Orthgenetic (coming from within)-eg--buddhism, Jainism etc &amp; 
+heterogenetic (coming from outside)- eg--british type industries. 
+o Based on these, 3 kinds of people: 
+ 
+Internal sanskritization &amp; external sanskritization 
+ 
+Internal        ‘’              &amp;external westernization 
+ 
+Internal westernization &amp;external       ‘’                   - maximum 
+o Book- ‘20th century of avatar of caste’, notes how ideologically incompatible cste 
+groups are coming together to capture power. 
+o His last lecture on ‘obituary to caste’, caste comes in where there is need &amp;society is 
+not caste-centric as it was in past. 
+• 
+Srinivas on gender issues 
+o Dowry: article in 80s- ‘some reflections on dowry’- dowry is modern sati. Rapid 
+economic transformation is responsible for commodification of women who are 
+used as instruments of consolidation of private wealth. M.N. Srinivas (1976: 90) has 
+pointed out that in contemporary caste society cognate jatis tend to get telescoped 
+to form a single entity for purposes of marriage caste both imposes constraints 
+&amp;creates dominant ethos which underlie practice of dowry within Hindu society. 
+Increasing social &amp;economic differentiation has increased demands and expectation 
+on part of groom’s family. 
+o Position of women- house. ‘social world of woman was synonymous with household 
+&amp;kinship group while men inhabited a more heterogeneous world’. Masculine 
+&amp;feminine pursuits were clearly distinguished. He pointed out that two sets of 
+occupations were not only separated but also seen as unequal. 
+• 
+Criticism: 
+o Srinivas, for example, admits that while he was collecting genealogies &amp;a household 
+census, he deliberately excluded Harijan ward’. He thought that he ‘should approach 
+Harijans only through headman’. consequence was that his account of village was 
+biased in favour of upper caste Hindus. 
+o The life mission of Srinivas has been to understand Indian society. He though talks 
+about economic and technological development but in the study of these areas 
+sidetracks lower segments of society. In his endeavour for promoting sanskritization, 
+he has marginalized and alienated religious minorities. 
+
+22 
+o For him, Indian traditions are those, which are manifested in caste and village. His 
+traditions are Hinduized traditions and in no sense secular ones. The construction of 
+sanskritization and dominant caste put him closer to Hindutva ideology of cultural 
+nationalism. One can say that his understanding was more elitist or presents only 
+upper caste view. 
+o Now, as a summary of certain characteristics spontaneously observable in society, 
+these concepts cannot claim any originality . What Srinivas characterized as 
+sanskritization in the idiom of sociology currently fashionable, had been described 
+by the proto-sociologists Lyall and Risley as ‘Aryanization’ and ‘Brahminization’, as 
+mentioned by Mukherjee in the first chapter of his book Sociology of Indian 
+Sociology . 
+o Conclusion: 
+o Srinivas occupies an eminent place among the first-generation sociologists of India. 
+His focus on ‘field view’ over the ‘book view’ is a remarkable step in understanding 
+the reality of Indian society. This reflects sociology of nativity. His field work among 
+the Coorgs relates his approach as structural-functional and represents an 
+exposition of the complex interrelationship between ritual and social order in Coorg 
+society. 
+o It also deals with the crucial notion of purity and pollution as also with the process of 
+incorporation of non-Hindu communities into the Hindu social order. This refers to 
+the concept of ‘sanskritization’ which he used to describe the process of the 
+penetration of Sanskritic values into the remotest parts of India. 
+Sanskritzation: 
+Endogenous changes in tradition of Hinduism - confined to Sanskritization before Western contact. 
+Sanskritization took place in two different forms 
+• 
+first, as historical process by collective recognition of lower castes to the ranks of upper 
+castes as a result of their acts of chivalry, rise in economic and power status and political 
+alliances.In most such cases mobility was legitimized by consensus of the dominant castes 
+and came into being as a historical necessity. Such legitimating to status upgrading was 
+provided by the estab-lished higher castes, even by kings through royal decrees, and by 
+other formal means of admittance to a higher rank recognized by the priestly castes. 
+Here, Sanskritization had a wider historical implication. Although its impact was confined to 
+a region or a sub-region the implicit political and economic relationship in its background 
+gave it a new dimension of importance. 
+• 
+Second form, Sanskritization has a contextual or local meaning and generally amounts to 
+unilateral attempt of a caste or sub-caste to move upward in hierarchy. A major difference 
+in this process from the historical context of Sanskritization is the absence of consensus. 
+Often the opposite of it, that is, resistance by the dominant castes, prevails. Sanskritization 
+in this form is seldom legitimized within the caste system. The maximum empirical cases of 
+Sanskritization refer to this type of change.Sanskritization in the second, or the contextual 
+form, is a slow and non- spectacular process of cultural mobility of castes. It is devoid of 
+wider political implications which this process follows in the historical sense. 
+
+23 
+• 
+In both forms, Sanskritization needs some structural pre-requisites.These are: 
+o A change in the self-image of castes or groups followed by higher status aspiration; 
+o Some improvement in social and economic status of these castes  
+o The closure of stratification system in respect of other avenues except emulation 
+o The absence of social &amp; psychological pressures among aspiring castes to identify 
+upper caste status as negative reference group either due to deeper commitment to 
+ideology of traditional society or force of habit; and 
+o The absence of organized opposition from the upper castes to such behaviour. 
+• 
+In the light of these pre-requisites which in various combinations are present in all reported 
+cases of Sanskritization, whether historical or con-textual, many structural implications of 
+this process can be seen. Sanskrit-ization, might not be a result of lower castes’ greater 
+acceptance of the values of the Great tradition held by the upper castes, but it might be 
+used as the only pragmatic means available to them for status mobility in a closed system 
+of social stratification. 
+• 
+Sanskritization denotes changes in cultural and not structural aspect of tradition and society. 
+• 
+Owen M. Lynch writes:Under the frame or analysis provided by reference group and status 
+role theories, Sanskritization can be defined not only culturally but also structurally.  
+• 
+Such social action has the intended consequence of a rise in status within the caste 
+hierarchy and an opening of the power and opportunity structure to the members of the 
+Sanskrits tang caste. More often than not, such social action has the unintended 
+consequence of ‘conflict’ or ‘contradiction’.  
+• 
+Important distinctions that Merton has introduced while formulating his reference group 
+conceptual frame. 
+• 
+These are: 
+o The distinction between membership and non-membership groups based on the 
+feeling of relative deprivation of members within a group ; 
+o The process of anticipatory socialization of members willing to renounce their 
+existing membership to a group in favor of some non-membership group; and 
+o The important role of closure or openness of membership of the aspired for non-
+membership group which would finally define the limit of success or failure. 
+• 
+Sanskritization process found in some, castes is more like anticipatory socialization in the 
+hope of status enhancement; but it must be stated that this hope is rarely if ever realized.  
+• 
+The fatavas of Agra whose cases he cites could never be accepted within the membership 
+fold of the upper castes; their interaction with upper (Kshatriya or Brahmin) castes could 
+never be either commensally or connubial, the two most significant and key forms of 
+interactions which define the structure of the caste system. 
+• 
+In a more comprehensive treatment of the reference group theory as applied to the study 
+of mobility in the caste systemY.B. Damle writes:The caste system is characterized as a 
+closed system and inclusion into a caste (jati) other than one’s own (by birth) is not normally 
+possible. But the reference group theory sets forth the pre-requisites for positive 
+orientation in an open system, 
+• 
+Anticipatory socialization can thus occur and it has the effect of reducing distance and 
+repulsion between castes even if it does not ensure ultimate absorption or inclusion. 
+
+24 
+• 
+This renders it clear that Sanskritization as a process only refers to changes in cultural 
+attributes of a caste and not to a structural change in its system; the structural factors, 
+however, are highly meaningful; mention may be made of the five structural pre-requisites 
+of Sanskritization we mentioned above. 
+• 
+Despite these limitations, Sanskritization is an extremely viable concept to understand the 
+changes in the traditional system of Indian society, where the social stratification system 
+was closed and the normative principles were correspondingly hierarchical and holistic; the 
+latter strengthened the former and thus a relatively stable social equilibrium was achieved. 
+• 
+The changes which took place within tradition were seldom contradictor to this system of 
+stratification and the value-themes. On the contrary legitimating was sought for changes 
+and innovations from within these twin structural-normative attributes of the traditional 
+society. Sanskritization connotes the special form that change takes place in the framework 
+of Indian tradition. 
+• 
+But what were the forms of structural changes in the traditional Indian society? To analyse 
+such changes we have made a distinction between micro-structures and macro-structures of 
+society. Heuristically, this categorization is attempted on the basis of extension of networks 
+of relationships. 
+• 
+The range of extension of relationships of micro-structure is limited both in terms of 
+territory and choices of activities involved. Its instances are: family, caste and sub-caste, and 
+village com-munity. The caste structure played crucial role in defining the networks of 
+relationship both of the family and community in the traditional society. 
+• 
+Empirical studies suggest that its own boundaries of interaction very rarely outcrosses the 
+limits set by the regional-linguistic and cultural inclusiveness, which in territorial terms 
+extended not beyond two to three hundred miles. 
+• 
+The macro-structures, on the other hand, have an inter-regional and pan-Indian spread of 
+relational networks. Instances of such macro- structures in traditional India were the 
+imperial and feudal political net-works, the institutions of banking and commerce and 
+monastic and other religious structures, etc. 
+• 
+An important aspect of structural change in the traditional society was determined by the 
+nature of the relationship which existed between the micro-structures and the macro-
+structures. These relationships were characterized by a high degree of autonomy; its 
+consequence was that changes and upheavals at macro-structural levels could seldom 
+generate corresponding repercussions at the micro-level of society. 
+• 
+Hence, the specta-cular continuity of cultural practices and norms in India despite the steady 
+stream of encroachments to its cultural identity from alien sources. The inter-structural 
+autonomy helped in selective syncretism of new cultural modes, forms of behavior and 
+structure. Innovation at one level could be effected without causing breakdown in the social 
+structure as a whole. 
+• 
+This structural characteristic of traditional Indian society proved to be extremely helpful in 
+its adaptive transformations towards modernization, beginning with the British regime. This 
+attribute of traditional society also set a limit to the nature and direction of structural 
+changes. 
+
+25 
+• 
+These changes were characterized by cir-cular processes: a joint family would become 
+nuclear and then again grow, joint in structure; townships and trading centers would appear 
+and dis-appear and re-appear; there would be circulation of elite and rulers from among the 
+same class and caste, etc. without major structural transformations. 
+• 
+The changes were, therefore, adaptive rather than structural in the real sense. Fluctuating 
+nature of these changes would be evident from the estimates of India’s population between 
+300 B.C. and 1845; population during this period fluctuated between 100 and 140 millions. 
+Only after 1855 a rising trend in population seems to have stabilized in India. 
+• 
+The social structure had, thus a ‘fused’ character without much functional differentiation of 
+roles. This was because most innovations were re-inter-pretative adjustments in structural 
+forms and activities (role-structures) within the traditional principles of legitimating and not 
+alternative evolutionary solutions. This pattern continued even after the first major 
+exogenous impact, that of Islam, on the traditional Hindu social structure 
+(c) Marxist sociology ( A R Desai) 
+• 
+Limitations of dialectical approach to study of Indian society 
+Akshay Ramanlal Desai (1915-1994) 
+He graduated from University of Bombay, and also obtained a law degree and a PhD in sociology 
+under G.S. Ghurye from same university in 1946. In 1953, he took membership of Trotskyites 
+Revolutionary Socialist Party and resigned from its membership in 1981 
+Methodology: 
+He consistently advocated and applied dialectical-historical model in his sociological studies. Desai 
+closely studied works of Marx and Engels and writings of Leon Trotsky by whom he was very much 
+influenced. He may be regarded as one of pioneers in introducing modern Marxist approach to 
+empirical investigations involving bibliographical and field research. 
+He is a doctrinaire Marxist. He rejects any interpretations of tradition with reference to religion, 
+rituals and festivities. It is essentially a secular phenomenon. Its nature is economic and it originates 
+and develops in economics. He finds it in family, village and other social institutions. He also does 
+not find origin of tradition in western culture.  
+His studies mainly of nationalism and its social configuration , his examination of community 
+development programmes for economic development in villages, his diagnosis of interface between 
+state and society in India or relationship between polity and social structure , his treatment of urban 
+slums and their demographic problems , and finally his study of peasant movements are all based on 
+a Marxist method of historical-dialectical materialism. 
+He considers that emerging contradictions in Indian process of social transformation arise mainly 
+from growing nexus among capitalist bourgeoisie, rural petty-bourgeoisie and a state apparatus, 
+all drawn from similar social roots. 
+Writings of Desai: 
+Here, we would discuss important contribu-tions of Desai on major themes as follows: 
+
+26 
+• 
+Village structure 
+• 
+Transformation of Indian society 
+• 
+Social background of Indian nationalism 
+• 
+Peasant struggles 
+• 
+State and society 
+• 
+Village Structure: 
+o It is viewed that Indian village was a self-sufficient unit in pre-British period. village 
+population was mainly composed of peasants. peasant families enjoyed traditional 
+hereditary right to possess and cultivate his holding from generation to generation. 
+Therefore, village was based on agriculture carried on with primitive plough and 
+bullock-power and handicraft by means of primitive equipment. village council was 
+de facto owner of village land, which represented village community. All exchange of 
+products produced by village workers was limited to village community. village did 
+not have any appreciable exchange relations with outside world. Culture of pre-
+British India was feudal in nature, which was predominantly mystical in character. 
+This was due to fact that society was economically on a low level, stationary and 
+socially rigid. Whatever changes occurred was quantitative and not qualitative in 
+character. 
+• 
+Transformation of Indian Society: 
+o Transformation of pre-British India from feudal economy to capitalist economy was 
+a result of British conquest of India. British government adopted capitalist path of 
+development in their political and economic policies at three levels, viz., trade, 
+industry and finance. Introduction of new economic reforms of British government 
+disrupted old economic system. Consequently, it decayed old land relations and 
+artisans with emergence of new land relations and modern industries. In place of 
+village commune appeared modern peasant proprietors or zamindars, as private 
+owner of land. New classes like capitalist, industrial workers, agricultural labourers, 
+tenants, merchants etc. emerged. It led to transformation of economic anatomy of 
+Indian society, but also its social physiognomy.  
+o At higher level, this resulted in growing polarization of classes in agrarian areas, 
+poverty in rural areas and exploitation by owners of land. It gives rise to new class 
+structure in agrarian society with categories like zamindars, absentee landlords, 
+tenants, peasant proprietors, agricultural labourers, moneylenders and merchant 
+class. Similarly, in urban society, there were capitalist industrial working class, petty 
+traders, professional class like doctors, lawyers, engineers etc. 
+o British government also introduced railways, postal services, centralized uniform 
+law, English education, modern industry and many more, which brought qualitative 
+change in Indian society. It is said that although British government had various 
+exploitative mechanisms in India, but unintentionally these efforts led to unification 
+of Indian society. Role of railways and press is significant in this direction. It has 
+brought scattered and disintegrated Indians into mainstream. implication was social 
+movements, collective representations, national sentiments, and consciousness 
+
+27 
+among Indian people and formation of unionism at various levels. Such a social 
+infrastructural set-up gave rise to nationalist freedom movement and awakening of 
+Indian nationalism. 
+• 
+Social Background of Indian Nationalism: 
+o Desai applies Marxist approach to study of ‘nationalism’ in India during British rule. 
+He spells out historical-dialectical materialism and applies it to study of various types 
+of movements – rural and urban, caste and class structure, social mobility, education 
+and other aspects of Indian society.  
+o Quite like other Marxists, he employs production relations for explanation of 
+traditional social background of Indian nationalism in his classical work. The book is 
+an excellent effort to trace emergence of Indian nationalism from dialectical 
+perspective.  
+o According to Desai, India’s nationalism is result of material conditions created by 
+British colonialism. Britishers developed new economic relations by introducing 
+industrialization and modern-ization. 
+o This economic relationship is predominantly a stabilizing factor in continuity of 
+traditional institutions in India, which would undergo changes as these relations 
+would change. Desai thinks that when traditions are linked with economic relations, 
+change in latter would eventually change traditions. It is in this context that he 
+thinks that caste will disintegrate with creation of new social and material 
+conditions, such as industries, economic growth, education, etc. 
+o Desai’s definition of tradition is a watershed. He does not trace it from caste, 
+religion or ritual. Dialectical history of India that he presents very clearly shows that 
+traditions have their roots in India’s economy and production relations. 
+Criticism by Yogendra Singh of dialectical materialism approach 
+What is wrong with Desai is that he was very profound when he applies principles of Marxism in 
+analyzingIndian situation but fails at level of empirical support. In other words, his theoretical 
+framework can be challenged by strength of substantial data. In theoretical terms, however, this 
+approach can be more visible for analysis of processes of change and conflict in India provided it is 
+founded upon a sound tradition of scientific research. Despite this limitation, some studies 
+conducted on this model offer useful hypotheses, which can be further tested in course of studies on 
+social change. 
+The theme of relation between state and capitalist class was explored in his writings. To him, 
+administrative level apparatus of state performed twin functions of protecting propertied classes 
+and suppressing struggles of exploited classes. 
+• 
+Peasant Struggles: 
+o In his two volumes entitled Peasant Struggles in India (1979) and Agrarian Struggles 
+in India after Independence (1986), Desai has complied excellent material on 
+peasant struggles in India during colonial rule and after independence.  
+o Agrarian struggles, at present, Desai suggests, are waged by newly-emerged 
+propertied classes as well as agrarian poor, especially agrarian proletariat, whereas 
+former fight for a greater share in fruits of development. 
+
+28 
+o The poor comprising pauperized peasants and labourers belonging to low castes and 
+tribal communities struggle for survival and for a better life for themselves. Thus, 
+Desai maintained, progress could be achieved only by radically transforming 
+exploitative capitalist system in India.  
+• 
+State and Society: 
+o In State and Society in India book, Desai provided a critique of theories of 
+modernization accepted by a large number of academic establishments. He clearly 
+stated that in reality concept assumed “modernization on capitalist path a desirable 
+value premise”. It, however, served as a valuable ideological vehicle to ruling class 
+pursuing capitalist path.In many of his later works he pursued theme of repressive 
+role of state and growing resistance to it. In Violation of Democratic Rights in India 
+(book), Repression and Resistance in India (book) , Expanding Governmental 
+Lawlessness (book), he highlights violation of democratic rights of minorities, 
+women, slum dwellers in urban India, press and other media by state   
+o According to Desai, polarization of class interest, especially of bourgeoisie, is 
+foundation of modern society in India. It has thus inherent in it class contradictions 
+and logic of its dialectics.  
+Relevance of Marxist Approach: 
+In fifties and early sixties, American structural-functionalism and British functionalism dominated 
+social sciences in general and sociological researches in particular. However, Desai undeterred by 
+these imperialistic influences continued to write on Indian society and state from perspective of an 
+involved scholarship. 
+Thus, in his presidential address, Desai focused on relevance of Marxist approach to study of Indian 
+society. According to him, Marxist approach helps one to raise relevant questions, conduct 
+researches in right direction, formulate adequate hypotheses, evolve proper concepts, adopt and 
+combine appropriate research techniques and locate central tendencies of transformation with its 
+major implications. 
+Hence, Marxist approach will help Indian scholars to designate type of society and its class character, 
+role of state and specificity of path of development with all implications. Desai argues that property 
+relations are crucial because they shape purpose, nature, control, direction and objectives 
+under-lying production. Further, property relations determine norms about who shall get how much 
+and on what grounds. 
+In this context, Desai tried to understand Indian society which also reflects in his works. Desai not 
+only did give notice to mainstream that Marx has a place in sociology, but also, he provided a forum 
+for radical-minded scholars to broaden their horizon of research. 
+Analysis of Indian Society through Marxist Approach: 
+Marx pointed out that different sub-formations within a society could not be understood adequately 
+if seen in context of historical level. Thus, Marxist approach endeavours to locate, within a specific 
+society, forces which preserve and forces which prompt it to change, i.e., forces driving to take a 
+leap into a new or a higher form of social organization, which would unleash productive power of 
+mankind to a next higher level. 
+
+29 
+Marxist approach further considers that focusing on type of property relations prevailing in Indian 
+society as crucial-axial element for properly understanding nature of transformation that has been 
+taking place in country. This approach does not demand crude reducing of every phenomenon to 
+economic factor; it also does not deny autonomy, or prevalence of distinct institutional and 
+normative features peculiar to a particular society. 
+For instance, it does not deny necessity of understanding institution like caste system, religions, 
+linguistic or tribal groups or even specific cultural traditions which are characteristics of Indian 
+society. 
+Desai feels that adoption of Marxist approach will be helpful in studying industrial relations, not 
+merely as management-labour relations, but as capital-labour relations, and also in context of state 
+wedded to capitalist path of development, shaping these relations.  
+The constitution evolved its bourgeois constitution and leadership is representing capitalist class and 
+is reshaping economy and society on capitalist path. The slogan of socialistic pattern is a hoax to 
+create illusion and confuse masses. The real intentions and practices are geared to development on 
+capitalist lines. 
+According to Desai, bourgeoisie is dominant class in India. Indian society is based on capitalist 
+economy. The dominant culture in our country is therefore culture of dominant capitalist class. 
+Indian capitalism was a by-product of imperialist capitalism.  
+Desai argues that Indian bourgeoisie built up a fundamentally secular bourgeois democratic state, 
+which has been imparting modern scientific, technological and liberal democratic education. This 
+class and its intelligentsia have been, in cultural field revivalist and more and more popularizing 
+supporting and spreading old religious and ideal-istic philosophic concepts among people. The 
+idealistic and religio-mystical philosophies of ruling bourgeois class, further reinforced by crude 
+mythological culture rampant among masses, constitute dominant culture of Indian people today. 
+The social role played by this culture is reactionary since it gives myopic picture of physical universe 
+and social world, a mis-explanation of fundamental causes of economic and social crises, opiates 
+consciousness of masses and tries to divert latter from advancing on road of specific solutions of 
+their problems. 
+Conclusion: 
+We have tried to focus upon works of A.R. Desai, which show that how Marxist approach can be 
+applied in understanding Indian social reality. Social Background of Indian Nationalism reflects on 
+economic interpretation of Indian society. Desai applies historical materialism for understanding 
+transformation of Indian society. 
+He explains that how national consciousness emerged through qualitative changes in Indian society. 
+It must be observed by concluding words that in all his writings Desai has examined usefulness of 
+Marxian framework to understand Indian’s reality. Desai’s all other writings also reflect Marxist 
+approach to understand Indian society. 
+
+30 
+Miscellaneous topics 
+• 
+Interaction of little tradition with great tradition 
+• 
+Positional change versus structural change 
+• 
+Significance of empirical approach in study of Indian society. How does use of historical 
+approach enrich empirical orientation 
+• 
+Examine features of continuity and change of Indian society in historical perspective 
+• 
+Write short note on Grihasth-ashram 
+Historical perspective: 
+• 
+Plenty texts left behind by indian and foreign scholars giving account of Indian history 
+• 
+History and sociology- sociology is present history and vice versa- GE howard 
+• 
+Not possible to make sense of India today, unless its history thoroughly understood 
+Different colonialisms 
+• 
+External vs Internal i.e. British Vs Landlords, Industrialists etc 
+• 
+Old Vs new i.e. British Vs Globalisation (Critical theorists angle) 
+• 
+BrahmanicVs Patriarchal (Subaltern angle) 
+• 
+Milton Singer and McKim Marriot- Little Versus Great tradition 
+Hinduism belief systems: 
+Different Ashrams: 
+• 
+Bhramacharya Ashram: studying scriptures, accumulating knowledge &amp; following a rigorous 
+way of life a Hindu may fulfil his obligation to the sages. These are the activities of the 
+Brahmacharya ashram. 
+• 
+Grihasthashram:The obligation to the ancestors can be fulfilled by leading the life of a 
+householder. As a householder his responsibilities are to procreate, to maintain the tradition 
+of his ancestor, to take care of the young who are at the stage of learning, to take care of 
+those who treat the foresters and wanderers stages of life. 
+• 
+Vanaprastha:openings are made to be one with the gods. Leaving home behind the lives the 
+lifeof homelessness. "So be one with gods means to be one with all manifest 
+powersreflected in all elements,'all living beings and all nature". This stage of life 
+prepareshim for such a manifestation 
+• 
+Sanyasashram:In the fourth and the final stage he fulfils his obligationstoall beings. He 
+becomes nameless, homeless wanderer and becomes a renouncer. 
+Moksha 
+• 
+The concept of hfoksha (liberation from the chain of rebirth) is closely related tothe notion 
+of Karma and in turn with Dharma. It is the reward of the persistentgood deeds, Karma, that 
+liberalise the individual from the cycle of birth, death andrebirth; and ultimately brings him 
+in contact with the Brahman (the universal soul.Hindu theology is largely preoccupied with 
+the issue of achievement of Moksha. 
+• 
+Itis significant to mention here that Bhagavad gita has given a new direction forachieving 
+Moksha. The Bhagavad Gita has emphasised on the way of works anddevotion to bring 
+liberation with the reach of "man-in-the-World", including womenand lower castes. 
+
+31 
+Karma 
+• 
+The notions of Dharma and Karma are closely interlinked to each other and onmany 
+occasion they are indistinguishable and inseparable." If Dharma is a socialconsciousness 
+about the good life, Karma is the individual actor's effort to liveaccording to it". The literary 
+meaning of the notion of Karma is action. Accordingto the message of Bhagavad Gita the 
+direction of the Karma is value neutral andone must perform Karma without expecting the 
+rewards which may be desirableor undesirable. It also accords highest emphasis on the 
+accomplishment of Karma. 
+• 
+Orthodox Hindu will explain Karma in terms of certain rituals in the form ofworship or prayer 
+of favourite Gods and Goddesses which are popularly knownas puja. 
+Rins 
+• 
+There are four important obligations (Rins) for a Hindu. These are obligations tothe sages, to 
+the ancestors, to god and to human beings. These obligations arefulfilled through the 
+performance of duties in various stages of life (ashrama). 
+Purushartha 
+• 
+There has been a constant quest towards achieving a fruitful life in Hinduism.Pursuits of 
+certail goals has been considered inhabitable, for the achievement ofsuch life. The 
+integrated life of a Hindu involves the pursuit of four goals: Dharma,Artha, (material 
+pursuits) Karna (love desire) and Moksha (salvation). The pursuit of these four fold goals is 
+known as purusartha. 
+Dharma 
+• 
+Dharma has plural meanings. It "includes cosmological, ethical, social and legalprinciples 
+that provide the basis for the notion of an ordered universe. In the socialcontext, it stands 
+for the imperative or righteousness in the definition of good life.Put simply, for every person 
+there is a mode of conduct that is most appropriate:it is his or her svadharma, which may be 
+translated as 'vocation'. </div></div></div></body></html>

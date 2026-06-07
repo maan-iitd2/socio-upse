@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Anomie – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Anomie</h1>
+<div class="def-box"><div class="label">Definition</div>Anomie is a social condition of normlessness arising from the breakdown or inadequacy of moral regulation in rapidly changing societies.</div>
+
+<h2>1. Durkheim vs Merton – Side by Side</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Durkheim's Anomie</th><th>Merton's Anomie/Strain</th></tr><tr><td><b>Definition</b></td><td>Normlessness from rapid social change</td><td>Structural gap between cultural goals & legitimate means</td></tr><tr><td><b>Cause</b></td><td>Moral deregulation, rapid economic shifts</td><td>Unequal opportunity structure</td></tr><tr><td><b>Locus</b></td><td>Society's moral framework</td><td>Social structure / stratification system</td></tr><tr><td><b>Outcome</b></td><td>Anomic suicide</td><td>5 modes of adaptation (deviance typology)</td></tr><tr><td><b>Solution</b></td><td>Occupational guilds, moral education</td><td>Expand legitimate means/opportunities</td></tr></table></div>
+
+<h2>2. Merton's 5 Modes – Flow</h2>
+<div class="vflow"><div class="node alt">Cultural Goals (e.g. Material Success)</div><div class="arrow">▼</div><div class="node alt">Institutional Means (e.g. Education, Jobs)</div><div class="arrow">▼</div><div class="node warn">DISJUNCTION → STRAIN</div></div>
+<div class="table-wrap"><table><tr><th>Mode</th><th>Goals</th><th>Means</th><th>Example</th></tr><tr><td><b>Conformity</b></td><td>✓</td><td>✓</td><td>Middle-class law-abiding citizens</td></tr><tr><td><b>Innovation</b></td><td>✓</td><td>✗</td><td>White-collar crime, corruption</td></tr><tr><td><b>Ritualism</b></td><td>✗</td><td>✓</td><td>Bureaucratic blind rule-following</td></tr><tr><td><b>Retreatism</b></td><td>✗</td><td>✗</td><td>Substance abuse, homelessness</td></tr><tr><td><b>Rebellion</b></td><td>↺</td><td>↺</td><td>Revolutionary movements, Naxalism</td></tr></table></div>
+
+<h2>3. Indian Application</h2>
+<div class="tree"><span class="root">ANOMIE IN INDIA</span><ul><li><span class="branch">Agrarian Crisis</span><ul><li><span class="leaf">Crop failure + debt → no institutional support</span></li><li><span class="leaf">Anomic suicides among farmers (Durkheimian)</span></li><li><span class="leaf">Innovation: informal moneylending (exploitative)</span></li></ul></li><li><span class="branch">Urban Youth</span><ul><li><span class="leaf">Aspirational culture + limited formal jobs</span></li><li><span class="leaf">Innovation: fraud, scams, informal economy</span></li><li><span class="leaf">Retreatism: substance abuse in migrant workers</span></li></ul></li></ul></div>
+
+<h2>4. Revision</h2>
+<div class="kw-row"><span class="kw">Anomie</span><span class="kw">Normlessness</span><span class="kw">Strain Theory</span><span class="kw">Deviance</span><span class="kw">Regulation</span><span class="kw">Goals-Means Gap</span><span class="kw">Farmer Suicides</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Anomie</div>
+<b>Durkheim:</b> Anomie = failure of moral regulation (society-level)<br>
+<b>Merton:</b> Anomie = goals-means gap in stratified society (structure-level)<br>
+<b>Indian:</b> Agrarian distress, student suicides, corruption as 'Innovation'
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 83–87)</div><div class="src-excerpt">83 
+EMILE DURKHEIM. 
+. EMILE DURKHEIM (1858-1917) 
+Introduction 
+2 things influence every theory: 
+• 
+Imagination- as a sociologist 
+• 
+Personal Experience- as a person 
+Background: 
+• 
+DK was jew 
+• 
+His fore fathers were religious priests- Rabbis (priestly) family 
+• 
+1887, got scholarship to study in Germany and met Wilhelm Wundt who was best known for 
+applying scientific method in psychology. DK got influenced by him in applying science. 
+• 
+He wrote his PhD thesis on ‘Division of labour in society’ 
+Division of labour 
+Why did he choose topic DOL for his thesis? 
+• 
+Industrial societies of the time were celebrating utilitarian theory- and DOL was studied as a 
+product of specialization. Adam Smith’s book ‘’Wealth of Nations’’, studied DOL as an 
+economic fact. To DK it seemed something more than that- a social fact and thus, he chose 
+the topic to look at it from a different perspective. 
+• 
+Durkheim’s major concern as a sociologist is the theme of social order and integration. 
+Whatholds society together? What keeps it in an integrated whole? He was a nationalist. 
+Study of DOL: 
+• 
+Through his study of society DK demonstrates how the process of occupational 
+specialisation or division of labour helps to integrate societies where heterogeneity, 
+differentiation and complexity are to be found. 
+• 
+Durkheim studies division of labour in terms of 
+o 1) the function of division of labour 
+o 2) the causes underlying division of labour 
+o 3) deviations from the normal type of division of labour, i.e. abnormalforms. 
+• 
+DK argued that society changes and with it old society gives way to new DOL. 
+• 
+Scientific Approach: DK first studied existing studies on the topic, then proved/disproved 
+them and built his hypothesis and then worked towards confirming/negating it. Thus, he 
+followed a scientific method. 
+o Political Scientists: 
+ 
+Hobbes, Locke, Rousseau- They had established that thoruhg contract 
+different institutions are established. These contracts give birth to various 
+products like law, constitution etc. Thus, to them DOL was a political fact 
+embedded in contracts confirming to rules of institutions. 
+
+84 
+ 
+DK argued that, people respect to contracts respecting to the society. 
+Therefore, society comes first. Where DOL is normal, society is happy. 
+Normal is context specific, normative and driven by conscience collective. 
+Thus, DOL is a social fact. 
+o Economists: 
+ 
+Believed that needs gave rise to new technologies, hence new education, 
+new job market and vocation was based on utilitarian needs. 
+ 
+DK rejected utilitarian theory and proposed selection of a choice of work is a 
+social choice. Through occupation, people stay connected with society and 
+glorify it. 
+o Psychologists: 
+ 
+Eric Swift’s psychological theory suggested that people go for a job 
+depending on the psychic satisfaction they draw from it. If made to stay 
+because of compulsion- it leads to his alienation and crisis. 
+ 
+DK countered by arguing that construction of self is a social construct and 
+not a psychic construct. 
+o Demographers: 
+ 
+Like Hilberg attributed social change to increase in population and like 
+economists stressed at specialization as a cause of DOL. 
+ 
+DK differentiated between Material Density i.e. size of population and 
+Dynamic Density i.e. inter relationship among people. DK called dynamic 
+density a social fact. 
+• 
+Borrowing concepts: 
+o Conscience Collective from Schaffle- He argued that animal society doesn’t have 
+longevity because it is based on instincts. Human society on the other hand is 
+subjected to continuity because it is a product of shared ideas and collective 
+conscience.  
+o Society is Sui Genres from Fustel De Coulanges- He argued that society is unique 
+and one of a kind. Society comes first and then the individual. He was DK’s teacher 
+and his ideas had great influence on his works. 
+o Anomie from Ferdinand Tonnis- Society undergoes transition which is not 
+overnight. In transition stage old norms are not respected and new norms have not 
+solidified.  
+• 
+What causes DOL? 
+o According to DK, division of labour arises as a result of increased materialand moral 
+density in society. 
+o By material density Durkheim means the sheerincrease in the number of individuals 
+in a society, in other words,population growth. By moral density he means the 
+increased interactionthat results between individuals as a consequence of growth in 
+numbers. 
+o division of labour ensures that individuals specialise in different fields andareas 
+• 
+Anomie/Pathological society: 
+o This term means a state of normlessness 
+
+85 
+o When there is rapid change in society, conscience collective breaks down and 
+society enters into a zone of transition.Material life changes rapidly,but rules norms 
+and values do not keep pace with it. 
+o For instance, in a factoryassembly-line workers have to spend the whole day doing 
+boring,routine activities like fixing screws or nails to a piece of machinery.They fail to 
+see any meaning in what they do. 
+o This term is used by Durkheim to conveya situation in which the individual does 
+notfeel integrated in society. Social norms andvalues seem unclear and unintegrated 
+andthe individual does not feel morallyinvolved with the affairs of society. 
+o Pathological society has no concept of right or wrong and is characterized by 
+absence of conscience collective and generalized form of DOL.  
+o Anomie gives temporary happiness as man becomes free and there is no 
+pathological and no normal- only general is present.  
+o DK believed that he was a part of an anomic France.  
+o According to DK, Anomie gave way to a new conscience collective and a new social 
+order.  
+o This cycle continues. 
+• 
+Pathological Behaviour: It is present in a normal society because pathological is a relative 
+concept. Many times pathological is tolerated by the society as it is not dangerous to the 
+society as whole. Eg: Anna Hazare campaign against corruption. 
+• 
+Conscience Collective: 
+o The notion of collective conscience is of paramount importance inDurkheim’s 
+thought.  
+o Durkheim describes collective consciousness as ‘thebody of beliefs and sentiments 
+common to the average of the members ofa society’. 
+o The system of these beliefs and sentiments has a life of its own. 
+o Collective consciousness is independentof the particular conditions in which 
+individuals are placed. 
+o Can be divided on basis of forms (degree of autonomy),  
+• 
+DOL across different societies: Comparative method is hallmark of DK’s studies. He says that 
+comparative method is not a method but sociology itself. 
+o Simple polysegmental society- 
+ 
+Low material density 
+ 
+Identical conscience collective 
+ 
+Rudimentary form of DOL- identical 
+ 
+Very simple hierarchy- like chief- first among equals 
+ 
+Punishment- Repressive to protect pathological behaviour from spreading 
+ 
+Solidarity- Mechanical (based on similarity in society) 
+o Polysegmental Simple Compund society-  
+
+86 
+ 
+Population explosion-&gt; migration-&gt; new conscience collective 
+ 
+Settled agrarian societies 
+ 
+But simple societies- relationships based on kinship, art learnt from elders 
+ 
+Organizational 
+characteristics 
+not 
+greaty 
+different 
+from 
+simple 
+polysegmental society 
+ 
+Hence, Mechanical solidarity 
+o PolysegmentalCompund Society- 
+ 
+Contractual relationships 
+ 
+Anonymity 
+ 
+Initially lacks rules and norms 
+ 
+Anomie 
+ 
+Leads to new Conscience collective which respects differences &amp; pluralism. 
+ 
+New society characterized by organic solidarity 
+ 
+Punishment is not a deterrent but is given to restore faith in conscience 
+collective 
+• 
+Different kinds of solidarities: 
+• 
+Mechanical Solidarity:  
+o mechanical solidarity refers to a solidarity ofresemblance or likeness 
+o great deal of homogeneity andtightly-knit social bonds which serve to make the 
+individual membersone with their society. 
+o Individual differences areextremely limited and division of labour is at a relatively 
+simple level. 
+• 
+Organic Solidarity: 
+o solidarity based on differenceand complementarity of differences 
+o the strength of the collective conscience lessens,as individual conscience becomes 
+more and more distinct 
+Bases 
+of 
+distinction 
+Mechanical
+Organic
+1) 
+Structural 
+bases 
+• 
+based on likeness 
+(predominant in 
+lessdevelopedsociety) 
+• 
+segmental type (firstly,based 
+on clan then onterritory) 
+• 
+less volume 
+ofinterdependence(relatively,w
+eak social bonds) 
+• 
+relatively, low volumeof 
+population 
+• 
+based 
+on 
+difference 
+and 
+division 
+of 
+labour 
+(predominant 
+in 
+society 
+advanced societies) 
+• 
+org a n i s e d ( f i r s t l y, fusion 
+of 
+markets 
+and 
+later 
+development of city) 
+• 
+high 
+volume 
+ofinterdependence(relativelyst
+rong social bonds) 
+• 
+relatively, highvolume of moral 
+andmaterial density 
+2) 
+Types 
+of 
+norms 
+• 
+rules with repressivesanctions 
+• 
+practices of penal law 
+• 
+rules with restitutivesanctions 
+• 
+practices of cooperative law 
+
+87 
+3) 
+Characteristics 
+of 
+collective 
+conscience 
+a) form
+• 
+high volume 
+• 
+high intensity 
+• 
+high determinants 
+• 
+absolute collective 
+• 
+low volume 
+• 
+low intensity 
+• 
+low determinants 
+• 
+more chances to individuals for 
+selfreflection 
+b) content
+• 
+highly 
+religious 
+(closedfor 
+discussion) 
+• 
+attaching supremevalues to the 
+society 
+• 
+concrete and specific 
+• 
+secular, human oriented (open 
+for discussion) 
+• 
+attaching supreme values to 
+the individual 
+• 
+abstract and general 
+Basis
+Mechanical
+Organic
+Society
+Simple
+Complex
+Mutual cooperation
+High
+Low
+Focus of attention
+Similar
+Differentiated
+Emotional attachment
+High
+Low
+Membership symbol
+Concrete (Tattoos)
+Abstract (Nationalism)
+Reaction towards outsiders
+Mistrust &amp; hostile
+Enquiry &amp;accomodation
+• 
+Solidarity &amp; conscience : 
+Normal
+Pathalogical
+Solidarity
+Social
+Group
+Conscience
+Collective
+Class</div><div class="src-title">Source: TUSHARANSHU1 (pp. 131–135)</div><div class="src-excerpt">131 
+Robert K Merton and study of deviance 
+Norms are prescribed standards which guide and regulate behaviour. They are accepted by the 
+group and shared by group members. For this reason, it is only with reference to norms that we can 
+speak of, or define deviance. Deviance essentially refers to that behaviour which departs from some 
+norms or standard of behaviour. 
+It is not easy to define deviance because it is not easy to define norms which are different in 
+different societies. For example, prostitutionmay be viewed as well as defined by law as deviant 
+behaviour in India and USA. 
+Deviance can be interpreted only in the socio-cultural context in which it occurs. Deviance is not 
+absolute but relative to the social expectations, norms and rules of a particular society.Thus, 
+deviance can vary with time, culture and social position 
+Types of deviance: 
+Different scholars classify deviance under three categories: 
+1. 
+Cultural and Psychological Deviation: In cultural deviation one departs from the norms of a 
+culture, while the psychological deviant deviates from the norms in personality organisation, for 
+example, the psychotic and neurotic. 
+2. 
+Individual and Group Deviation: In individual deviation, the person deviates from the norms 
+of a sub-culture. For example, a boy belonging to an educated and respected family takes to drugs 
+and becomes a school dropout. In group deviation, the deviant sub-culture has norms which are 
+condemned by the conventional morality of the society, for example, a street-corner gang of 
+unemployed youth indulging in all sorts of unlawful activities. 
+3. Primary and Secondary Deviation Social Deviance: Primary deviance refers to the violation of 
+social norms committed by a person who is not labelled as a deviant, and who is basically a 
+conformist in his or her life. The deviant act is trivial or tolerated or concealed so that one is not 
+identified as a deviant. For instance, slipping an extra apple into the shopping bag without paying for 
+it etc. Secondary deviation is that which follows from one’s public identification as a deviant. One is 
+labelled as a deviant. The labelling process is often the point of no return in the development of 
+deviance. It leads to isolations, possible dismissal, ostracism and sometimes even imprisonment. 
+Theories of deviance: 
+Scientists have offered a variety of theories to explain deviance. Biological theories tend to focus on 
+hereditary, anatomical or physiological factors (mesomorph, ectomorph and endomorph). 
+Psychological explanations tend to discuss personality, movies, aggression, frustration, and other 
+
+132 
+subjective factors (eg, Sigmund Freud theory links deviance with super ego). Sociologists usually 
+emphasise socio-cultural factors. Some of these explanations have more empirical support than 
+others. 
+Sociological Theories of deviance: (i) Anomie theory (ii)Socio-cultural learning theory (iii) Labelling 
+theory and (iv) Conflict theory 
+(I) 
+Anomie theory: 
+Anomie refers to a social and cultural condition in which there is either conflict of norms or 
+ambivalent orientation towards norms. The credit for bringing out the implications of anomie for a 
+general theory of deviant behaviour goes to the American sociologist, Robert K. Merton (1968). He 
+aimed at showing how some social structures exert a definite pressure upon certain persons in the 
+society, to engage in non-conforming rather than conforming conduct. Merton attempted to specify 
+the social and cultural situations which generate varying ratesand types of deviant behaviours in 
+different social structures. 
+He identified two important elements of social and cultural structures:  
+(i) Culturally prescribed goals: These culturally prescribed goals are held out as legitimate objectives, 
+for all the members of the society. The members are supposed to strive for these objectives. 
+(ii) Actual structures: provide the accepted modes or ways of reaching these goals. They are 
+normatively controlled means to pursue the ends. It also depends upon what Merton calls, 
+Opportunity structure in society. As these opportunities are unequally distributed there is unequal 
+access to legal means to achieve goals. 
+Thus cultural goals are held out equally for all whereas institutional means to achieve them are 
+not equally available.This differential access to legitimate means and opportunities to achieve 
+goals results in strain, namely, a sense of frustration and injustice.Deviant behaviour can be seen 
+as a symptom of this strain.When people are unable to realise the culturally prescribed aspirations, 
+through socially structured avenues which are not equally available to them, they may adopt 
+alternative, illegitimate means to achieve them. 
+Thus Merton propounds that deviance is present in so called normal people and is a result of 
+mismatch between culturally prescribed goals and means.The term anomie, derived from Émile 
+Durkheim, for Merton means a discontinuity between cultural goals and the legitimate means 
+available for reaching them. Merton believes that all subscribe to the American Dream, but the 
+
+133 
+ways in which people go about obtaining the Dream are not the same because not everyone has the 
+same opportunities and advantages as the next person. 
+Merton's Paradigm of Deviant Behaviour
+Attitude 
+to 
+Goals 
+Attitude 
+to 
+Means 
+Modes 
+of 
+adaptation 
+accept
+accept
+Conformity
+accept
+reject
+Innovation
+reject
+accept
+Ritualism
+reject
+reject
+Retreatism
+reject/accept
+reject/accept
+Rebellion
+1. Conformists: attaining of societal goals by socially accepted means eg. IAS prep 
+2. Innovators: Innovators find and create their own way to go about obtaining what they want, and 
+a majority of the time, these new ways are considered to be socially unaccepted and deviant. Eg: 
+Kejriwal 
+3. Ritualists: Ritualists continue to subscribe to the means, but they have rejected the overall goal; 
+they are not viewed as deviant. 
+4. Retreatists: Retreaters want to find a way to escape from everything and therefore reject the 
+goals and the means and are seen as deviant.Eg: Taliban 
+5. Rebellions: Rebellion is a combination of rejection of societal goals and means and a substitution 
+of other goals and means. They are also seen as deviants.Eg: revolutionaries during British Raj. 
+Therefore, Merton developed a middle range theory to explain deviance present in various forms. 
+This theory would not be applicable in normless societies, but present where uniform norms and 
+values are present.  
+
+Criticism of this theory: 
+• 
+Different goals: Critics a
+shared by the entire soc
+aim for the same goals. 
+• 
+Different Responses: Th
+choose one response, w
+• 
+Serious Crimes: Some 
+behaviour of hippies in t
+• 
+Society’s reaction- Othe
+reactions in the develop
+(II) Socio-cultural Learning Theo
+(a) Sub-Culture or Cult
+culture”. 
+(b) The Differential As
+some people attracted 
+involvement’s are know
+criminals is a necessary c
+(III) Labelling Theory: 
+Labelling theory looks sp
+directs attention to the 
+Secondly, the role of tho
+variable in creating or le
+(IV) Conflict Theory: 
+argue that it wrongly assumes that a single syste
+ciety. The goals are different for different people
+he critics point out that it has also failed to expla
+while others choose a different one.  
+have been pointed out that certain types of
+the 1960s-have not been accommodated in his a
+er critics argue that Merton’s theory ignores the i
+pment of deviance 
+ories: 
+ture Transmission Theory: They simply mean 
+sociation Theory: Devised by Sutherland, to u
+to deviant behaviours while others are not. The
+wn as “differential association”. He did not belie
+condition for a person to become deviant. 
+pecifically at the consequences of labelling a pers
+fact that social deviance, as defined by social n
+ose involved in labelling a person as deviant, is it
+eading to deviance. 
+134 
+m of cultural goals is 
+e. Everyone does not 
+ain why some people 
+f deviance-rape, the 
+nalysis.  
+influence of society’s 
+“a culture within a 
+understand Why are 
+e variations in group 
+ve that contact with 
+son “deviant”.First, it 
+orms, is relative and 
+tself an independent 
+
+135 
+Conflict theory argues that most societies have many groups which have different, often 
+conflicting values. The strongest groups in a society have the power and authority to define 
+the values of weaker and subordinate groups as deviant. 
+Difference between Non-conformist and a deviant 
+First, unlike the criminal, the non-conformist announces his dissent. Secondly, the non-conformist is 
+not an opportunist. They challenge the legitimacy of the norms and expectations and reject them. 
+But the criminal does not have the courage to reject their legitimacy. He does not agree thattheft is 
+right and murder virtuous, he or she simply finds it expedient to violate the norms and evade them. 
+Thirdly, the non-conformists believe that they are gifted with a ‘higher morality’ and want to alter 
+the norms of the group accordingly. The criminal does not have, however, any such vision of 
+morality. 
+The fact that the non-conformist “tends to elicit some measure of respect” implies that the 
+membership group begins to become uncertain about itself, about its norms, and values. </div></div></div></body></html>

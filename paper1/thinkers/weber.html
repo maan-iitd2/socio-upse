@@ -1,0 +1,2655 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Max Weber – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Max Weber (1864–1920)</h1>
+
+<div class="rev-strip"><b>Core Formula:</b> Subjective Meaning → Social Action → Ideal Types → Rationalization → Bureaucracy → Iron Cage</div>
+
+<h2>1. Social Action Typology</h2>
+<div class="table-wrap"><table><tr><th>Type of Action</th><th>Basis</th><th>Example</th></tr><tr><td><b>Instrumentally Rational (Zweckrational)</b></td><td>Calculated means-end efficiency</td><td>Business decisions, exam strategy</td></tr><tr><td><b>Value-Rational (Wertrational)</b></td><td>Commitment to absolute values</td><td>Religious vows, ethical stands</td></tr><tr><td><b>Affective</b></td><td>Emotional impulse</td><td>Anger, love, grief reactions</td></tr><tr><td><b>Traditional</b></td><td>Ingrained habit/custom</td><td>Touching elders' feet, festivals</td></tr></table></div>
+
+<h2>2. Conceptual Architecture</h2>
+<div class="tree"><span class="root">MAX WEBER</span><ul><li><span class="branch">Social Action Theory</span><ul><li><span class="leaf">Subjective meaning (Verstehen)</span></li><li><span class="leaf">4 types of action</span></li><li><span class="leaf">Anti-positivist methodology</span></li></ul></li><li><span class="branch">Ideal Types</span><ul><li><span class="leaf">Heuristic analytical tool</span></li><li><span class="leaf">Not empirical description</span></li><li><span class="leaf">One-sided accentuation of reality</span></li></ul></li><li><span class="branch">Authority & Domination</span><ul><li><span class="leaf">Rational-Legal (rules, offices)</span></li><li><span class="leaf">Traditional (customs, heredity)</span></li><li><span class="leaf">Charismatic (extraordinary leaders)</span></li></ul></li><li><span class="branch">Bureaucracy</span><ul><li><span class="leaf">Hierarchy of offices</span></li><li><span class="leaf">Written rules & files</span></li><li><span class="leaf">Merit-based recruitment</span></li><li><span class="leaf">Impersonal relations</span></li><li><span class="leaf">'Iron Cage' of rationality</span></li></ul></li><li><span class="branch">Protestant Ethic</span><ul><li><span class="leaf">Calvinist predestination → anxiety</span></li><li><span class="leaf">Worldly asceticism → accumulation</span></li><li><span class="leaf">Spirit of Capitalism</span></li></ul></li><li><span class="branch">Stratification</span><ul><li><span class="leaf">Class (market situation)</span></li><li><span class="leaf">Status (social honour/prestige)</span></li><li><span class="leaf">Party (political power)</span></li></ul></li></ul></div>
+
+<h2>3. Protestant Ethic → Capitalism Flow</h2>
+<div class="vflow"><div class="node alt">Calvinist Doctrine: Predestination</div><div class="arrow">▼</div><div class="node neutral">Salvation Anxiety – Am I among the Elect?</div><div class="arrow">▼</div><div class="node">Worldly Asceticism: Hard work as religious duty</div><div class="arrow">▼</div><div class="node">Accumulation without luxury spending</div><div class="arrow">▼</div><div class="node">Reinvestment → Rational profit-seeking</div><div class="arrow">▼</div><div class="node">Spirit of Capitalism</div></div>
+
+<h2>4. Authority Types – Visual Comparison</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Rational-Legal</th><th>Traditional</th><th>Charismatic</th></tr><tr><td><b>Source</b></td><td>Legal rules & procedures</td><td>Custom, heredity, precedent</td><td>Extraordinary personal qualities</td></tr><tr><td><b>Obedience to</b></td><td>The office/position</td><td>The person (patriarch, elder)</td><td>The individual leader</td></tr><tr><td><b>Staff</b></td><td>Bureaucracy (officials)</td><td>Personal retainers, kinsmen</td><td>Devoted disciples</td></tr><tr><td><b>Example</b></td><td>Modern civil service, courts</td><td>Monarchy, caste elders</td><td>Gandhi, Martin Luther King</td></tr><tr><td><b>Stability</b></td><td>Most stable</td><td>Stable but rigid</td><td>Unstable → routinisation</td></tr></table></div>
+
+<h2>5. Rationalization & Iron Cage</h2>
+<div class="hchain"><div class="step">Tradition-bound Society</div><span class="arr">→</span><div class="step">Enlightenment & Science</div><span class="arr">→</span><div class="step">Bureaucratization</div><span class="arr">→</span><div class="step">Disenchantment of World</div><span class="arr">→</span><div class="step red">Iron Cage of Rationality</div></div>
+
+<h2>6. PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Verstehen</span><span class="kw">Social Action</span><span class="kw">Ideal Type</span><span class="kw">Rational-Legal Authority</span><span class="kw">Charisma</span><span class="kw">Bureaucracy</span><span class="kw">Iron Cage</span><span class="kw">Protestant Ethic</span><span class="kw">Disenchantment</span><span class="kw">Class-Status-Party</span></div>
+<div class="pyq-box"><div class="label">UPSC PYQ Angles</div><ul>
+<li><b>2023:</b> Discuss Weber's theory of social action.</li>
+<li><b>2022:</b> Critically examine Weber's ideal-typical model of bureaucracy.</li>
+<li><b>2021:</b> Examine Weber's thesis on Protestant Ethic and Capitalism.</li>
+</ul></div>
+
+<h2>7. 30-Second Revision</h2>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Max Weber</div>
+<div class="hchain"><div class="step">Verstehen</div><span class="arr">→</span><div class="step">Social Action (4 types)</div><span class="arr">→</span><div class="step">Ideal Types</div><span class="arr">→</span><div class="step">Authority (3 types)</div><span class="arr">→</span><div class="step">Rationalization</div><span class="arr">→</span><div class="step red">Iron Cage</div></div>
+<b>Quote:</b> "The fate of our times is characterized by rationalization and the disenchantment of the world."<br>
+<b>Criticism:</b> Methodological individualism, Eurocentric capitalism thesis, over-idealized bureaucracy<br>
+<b>Indian Link:</b> Weber on Hinduism (Karma = other-worldly), critiqued by Srinivas and Milton Singer
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 100–114)</div><div class="src-excerpt">100 
+MAX WEBER 
+. Max Weber and Social Action 
+Max Weber conceives sociology as a comprehensive science of social action. He focuses on the 
+subjective meanings that human actors attach to their actions and interactions within their specific 
+social-historical contexts.Social action had to be comprehended in terms of the meanings governing 
+people's actions, and it had to be explained in terms of causal antecedents and their effects. 
+Weber rejects the positivist notion that the aims and methods of natural sciences and social or 
+cultural sciences are the same. He takes the stand that the human being, in contrast to things or 
+natural objects, has certain underlying motivations, which the sociologist must try to understand. 
+Action is social when the actor behaves in such a manner that his action is intended to influence the 
+action of one or more other persons. 
+According to Max Weber “Sociology is a science which attempts the interpretative understanding of 
+social action in order thereby to arrive at a causal explanation of its cause and effects”. Here we can 
+point out the following important elements of social action 
+i) social action includes all human behaviour. 
+ii) social action attaches a subjective meaning to it. 
+iii) the acting individual or individuals take into account the behaviour of others. 
+iv) social action is oriented and reoriented in its course. 
+There are two kinds of social actions- explicit (that is expressed) and implicit (that is not expressed). 
+Hence, there are two kinds if understanding: a) direct observational understanding of subjective 
+meaning of a given act (e.g., if I start to shout at you, you could directly observe. my irrational 
+emotional reaction by virtue of my shouting). b) Indirect explanatory understanding: we understand 
+motive, or, what makes an individual do a particular thing in a particular circumstance. Since we are 
+interested in the subjective meaning of action, we must place an action in the complex of meaning in 
+which it takes place. 
+Types of Social Action 
+Depending on the mode of orientation of the actors four major types of social action are 
+distinguished in Weber's sociology: 
+i) Zweckrational action or rational action in relation to a goal 
+Rational action with reference to goals is classified in terms of the conditions or means for the 
+successful attainment of the actor’s own rationally chosen ends. Zweckrationalitat refers to 
+rationalisation of means and goals/ ends. Reason and logical thinking are recommended in order to 
+obtain one’s desires.An example of this is an engineer constructing a bridge, who uses certain 
+materials in a certain manner to achieve goal. This activity is directed towards obtaining that goal, 
+
+101 
+namely, completing the construction.Instrumental rationality evaluates rationally the means and 
+ends of actions as well as the values of the different possible ends of actions. It represents the 
+completion of man'sability to react upon the ways and purposes of his behaviour. It is present in all 
+societies butemerges to predominance in advanced capitalistsocieties. 
+ii) Wertrational action, or rational action in relation to a value 
+Rational action with reference to value is classified in terms of rational orientation to an absolute 
+value, that is, action which is directed to overriding ideals of duty, honour or devotion to a cause. It 
+is involved with morality and touches upon emotions, sentiments and beliefs. Societal approval of 
+individual action is considered important. Here, one may give the example of a soldier laying down 
+his life for the country. His action is not directed towards attaining specific material goal like wealth. 
+It is for the sake of certain values like honour and patriotism.Value rationality is characteristic of 
+early modern societies and civilizations that have not made the transition to high modernity. Social 
+action achieves high levels of rationality but is unable to react upon the value or worth of the ends 
+of actions themselves. This ultimate stage of reflexivity is denied by adherence to strong belief 
+systems. 
+iii) Affective action 
+Affective action is classified in terms of affectual orientation, especially emotional, determined by 
+the specific states of feeling of the actor. This kind of action results from the emotional state of mind 
+of the actor. If someone is teasing a girl in a bus, she may get so irritated that she may slap the 
+offending person. She has been provoked so much that she has reacted violently. 
+iv) Traditional action 
+Traditional action type is classified as one which is under the influence of long practice, customs and 
+habits. This is an action, which is guided by customs and longstanding beliefs, which become second 
+nature or habit. In traditional Indian society, doing ‘pranam’ or ‘namaskar’ to elders is almost second 
+nature needing no prompting. It is a border line case of Weberian social facts because meanings are 
+not always present but expectations of others are and are done to draw a response. 
+Since reality presents a mixture of the four pure types of action, for our analysis and understanding 
+we separate them analytically into pure or ideal types. 
+Read:  (1) 
+Domination and legitimacy (Pg 420 of notes) 
+(2) 
+Difference between rationality and rationalization (Pg 408 of notes) 
+(3) 
+Weber on modernity (Pg 413 of notes) 
+
+102 
+Max Weber and Ideal Types 
+According to New Websters Dictionary (NWD 1985), ‘ideal’ is a ‘conception or a standard of 
+something in its highest perfection’. It refers to a mental image or conception rather than a material 
+object. 
+Weber used ideal type in a specific sense.To him, ideal type is a mental construct, like a model, for 
+the scrutiny and systematic characterisation of a concrete situation. Indeed, he used ideal type as a 
+methodological tool to understand and analyse social reality. 
+Max Weber was particularly concerned with the problem of objectivity in social sciences. Hence he 
+used ideal type as a methodological tool that looks at reality objectively. It scrutinises, classifies, 
+systematises and defines social reality without subjective bias. 
+The ideal type has nothing to do with values. Its function, as a research tool, is for classification and 
+comparison. 
+Ideal types are concepts formulated on the basis of facts collected carefully and analytically for 
+empirical research. In this sense, ideal types are constructs or concepts which are used as 
+methodological devices or tools in our understanding and analysis of any social problem. 
+Construction- ideal types 
+Ideal types are formulated by the abstraction and combination of an indefinite number of elements, 
+which though found in reality, are rarely or never discovered in specific form. 
+Therefore, Weber does not consider that he is establishing a new conceptual method. He 
+emphasises that he is making explicit what is already done in practice. For the construction of ideal 
+types, the sociologist selects a certain number of traits from the whole which is otherwise confusing 
+and obscure, to constitute an intelligible entity. 
+For example, if we wish to study the state of democracy in India (or for that matter of secularism, 
+communalism, equality a court of law) then our first task will be to define the concept of democracy 
+with the help of its essential and typical characteristics.Here we can mention some of the essential 
+characteristics of democracy, namely, existence of a multi-party system, universal adult franchise, 
+formation of government by peoplesrepresentatives, peoples participation in the decision making, 
+equality before law, respect to majority verdict and each others’ views as well. This formulation of a 
+pure type or an ideal type concept of democracy will guide us and work as a tool in our analysis. 
+Any deviation from or conformity to it will unfold the reality.Ideal types, therefore, do not 
+represent the common or the average characteristics but focus on the typical and the essential 
+characteristics 
+Characteristics:  
+ACRONYM: DAT (Daant) GP(gap)- D-Descriptive A- Analysis T- Typical traits G- Guide P-
+Partial conception 
+From the above discussion we can draw some important characteristics of ideal types. 
+i)  
+TYPICAL &amp; ESSENTIAL TRAITS: Ideal types are not general or average types. That is, they are 
+not defined by the characteristics common to all phenomena or objects of study. They are 
+formulated on the basis of certain typical and essential traits, which are essential to the 
+construction of an ideal type concept. 
+
+103 
+ii)  
+PARTIAL CONCEPTION: Ideal types are not a presentation of total reality or they do not 
+explain everything. They exhibit partial conception of the whole. 
+iii)  
+DIFFERENT FROM DESCRITIVE CONCEPTS: Ideal types are neither a description of any 
+definite concept of reality, nor a hypothesis, but they can aid both in description and 
+explanation. Any descriptive concept can be transformed into an ideal type through 
+abstraction and recombination of certain elements when we wish to explain or analyse 
+rather than describe a phenomenon. 
+iv)  
+ANALYSIS: They also help in reaching to general propositions and in comparative analysis. 
+v)  
+GUIDE: Ideal types serve to guide empirical research, and are used in systematisation of data 
+on historical and social reality. 
+Purpose and use of ideal types: 
+We can therefore say that, ideal types are a methodological device which not only help us in the 
+analysis of empirical questions, but also in avoiding obscurity and ambiguity in the concepts which 
+other disciplines may use loosely. 
+For example 
+Weber distinguishes three types of authority, namely, rational, legal, traditional, and charismatic, 
+each of which was defined by the motivation of obedience or by the nature of legitimacyclaimed by 
+the leader. Realityis vast, unorganised, dichotomous and chaotic and presents a mixture or 
+confusion of the three ideal types and because of this very reason we must approach the types of 
+authority with a clear idea. Because these types merge in reality each must be rigorously defined. 
+Max Weber used three kinds of ideal types in his works: 
+1. 
+Ideal Types of Historical Particulars: Eg- Protestant Ethics etc. this kind of ideal types refer 
+to the phenomena that appear only in the specific historical periods and in particular cultural areas. 
+2. 
+Abstract Elements of Social Reality: Eg bureaucracy, authority, feudalism. These elements of 
+social reality are found in a variety of historical and cultural contexts. 
+3. 
+Reconstruction of a particular kind of behaviour:Eg according to Weber, all propositions in 
+economic theory are merely ideal typical reconstructions of the ways people would behave if they 
+were pure economic subjects. These include laws of supply and demand, marginal utilities etc. 
+
+104 
+Weber- power and authority 
+Power: 
+Sociologists describe it as the ability of an individual or group to fulfil its desires and implement its 
+decisions and ideas. It involves the ability to influence and/ or control the behaviour of others even 
+against their will.For Max Weber, power is an aspect of social relationships. It refers to the possibility 
+of imposing one’s will upon the behaviour of another person. 
+It is not restricted to a battlefield or to politics. It is to be observed in the market place, on a lecture 
+platform, at a social gathering, in sports, scientific discussions and even through charity. For 
+example, giving alms or ‘daan’to a beggar is a subtle way of exercising your superior economic 
+power. You can bring a smile of joy to the beggar’s face or a feeling of despair by giving or refusing 
+alms.anydiscussion of power leads us to think about its legitimacy. It is legitimacy, which according 
+to Weber constitutes the core point of authority. 
+Authority: 
+The German word “Herrschaft”, used by Weber, has been variously translated. Some sociologists 
+term it as ‘authority’, others as ‘domination’or ‘command’. Herrschaft is a situation in which a ‘Herr’ 
+or master dominates or commands others. Raymond Aron (1967: 187) defines Herrschaft as the 
+master’s ability to obtain the obedience of those who theoretically owe it to him. 
+Difference between power and authority: 
+Power, as you have seen, refers to the ability or capacity to control another. Authority refers to 
+legitimised power. It means that the master has the right to command and can expect to be 
+obeyed.For a system of authority to exist the following elements must be present: 
+i) 
+An individual ruler/master or a group of rulers/masters. 
+ii) 
+An individual/group that is ruled. 
+iii) 
+The will of the ruler to influence the conduct of the ruled which may be expressed through 
+commands. 
+iv) 
+Evidence of the influence of the rulers in terms of compliance or obedience shown by the 
+ruled. 
+v)  
+Direct or indirect evidence which shows that the ruled have internalised and accepted the 
+fact that the ruler’s commands must be obeyed. 
+Authority implies a reciprocal relationshipbetween the rulers and the ruled. The rulers believe that 
+they have the legitimate right to exercise their authority. On the other hand, the ruled accept this 
+power and comply with it, reinforcing its legitimacy. 
+According to Weber, there are three systems of legitimation, each with its corresponding norms, 
+which justify the power to command. It is these systems of legitimation which are designated as the 
+following types of authority. 
+(i)  
+Traditional authority 
+(ii)  
+Charismatic authority 
+(iii)  
+Rational-legal authority 
+Traditional Authority 
+
+105 
+This system of legitimation flows from traditional action. In other words, it is based on customary 
+law and the sanctity of ancient traditions. It is based on the belief that a certain authority is to be 
+respected because it has existed since time immemorial.In traditional authority, rulers enjoy 
+personal authority by virtue of their inherited status. Their commands are in accordance with 
+customs and they also possess the right to extract compliance from the ruled. Traditional authority 
+derives its legitimacy from longstanding traditions, which enable some to command and compel 
+others to obey. It is hereditary authority and does not require written rules. The ‘masters’exercise 
+their authority with the help of loyal relatives and friends. Weber considers this kind of authority as 
+irrational. It is therefore rarely found in modern developed societies. 
+Charismatic Authority 
+Charisma means an extraordinary quality possessed by some individuals. This gives such people 
+unique powers to capture the fancy and devotion of ordinary people. Charismatic authority is based 
+on extraordinary devotion to an individual and to the way of life preached by this person. The 
+charismatic leader ‘proves’ his/her power through miracles, military and other victories or the 
+dramatic prosperity of the disciples. As long as charismatic leaders continue to ‘prove’ their 
+miraculous powers in the eyes of their disciples, their authority stays intact.It is purely the result of 
+the special qualities of the leader who governs or rules in his personal capacity. Charismatic 
+authority is not organised; therefore there is no paid staff or administrative set-up. 
+Based, as it is, on the personal qualities of an individual, the problem of succession arises with the 
+death or disappearance of the leader. The person who succeeds the leader may not have charismatic 
+powers. In order to transmit the original message of the leader, some sort of organisation develops. 
+The original charisma gets transformed either into traditional authority or rational-legal authority. 
+Weber calls this routinisationof charisma. Weber used routinisation to mean the “transformation of 
+charismatic leadership into institutionalised leadership where one office takes the place of a 
+personality as the focus of authority” 
+Rational-legal Authority 
+The term refers to a system of authority, which are both, rational and legal. It is vested in a regular 
+administrative staff who operate in accordance with certain written rules and laws. Those who 
+exercise authority are appointed to do so on the basis of their achieved qualifications, which are 
+prescribed and codified. Those in authority consider it a profession and are paid a salary. Thus, it is a 
+rational system.It is legal because it is in accordance with the laws of the land which people 
+recognise and feel obliged to obey.Rational-legal authority is a typical feature of modern society. It is 
+the reflection of the process of rationalisation. It is, according to Weber, a specific product of human 
+thought and deliberation. 
+
+106 
+Weber-Rationality Vs Rationalization 
+Rationality refers to those ideas and behaviours which are logically coherent and consistent and 
+amenable to empirical knowledge. Rationalisation refers to the process whereby rationality is 
+applied to various aspects and activities of life. The conviction that rationality is the distinctive 
+characteristic of human beings has made it a central theme in Western philosophy for over two 
+hundred years 
+According to Weber, the contemporary world is characterised by rationality.Individuals rely more on 
+logic, reason calculation than on supernatural beliefs. To Weber rationalisation meansthat 
+“principally there are no mysterious incalculable forces that come intoplay, but rather one can, in 
+principle, master all things by calculation. Oneneed no longer have recourse to magical means in 
+order to master or implorethe spirits, as did the savage, for whom such mysterious power existed.” 
+For example, If a farmer wants to reap a good harvest, he can spend time, energy and money on 
+conducting poojasand prayers. On the other hand, he can utilise the same effort and expense in 
+digging irrigation canals or a tube-well so that his crops may thrive. In the first case, he is dependent 
+on “mysterious incalculable forces”; in the second case he is using rational calculation. 
+The rationalisation characteristic of modem societies is manifested in terms of the ‘Zweckrational’ 
+actions, i.e. actions in relation to goals. Hence the sphere of rationalisation is extended to economic, 
+political, religious organisations etc. 
+Weber’s treatment of the concept of rationality 
+Weber treated or handled rationality in his work in the following two major 
+ways. 
+i) Society as a Rationalisation Process 
+The first meaning is related to the study of society as a process of rationalisation. That is, an older, 
+less rational form changes into a newer more rational form. This is what he calls rationalisation, i.e. 
+the way in which reason becomes effective in history, the actual historical process. 
+Weber sees the development of history, and particularly recent history, i.e. the ‘modern’, as one of 
+increasing rationality and rationalisation. Protestantism, capitalism and bureaucracy are successive 
+forms of this process of rationalisation. They gain their meaningfulness as part of a historical 
+development, i.e. the way in which a later development is more rational than a former. 
+ii) Rationality as a Methodological Tool 
+The second way of seeing rationality is as a methodological principle, a strategy of inquiry, a method 
+of investigation. It is Weber’s aim tolay bare the logic of various social forms and processes even 
+when they appear at first glance to be irrational, non-rational or anti-rational. In this sense 
+rationality is a mode of inquiry that seek to discover the reason of a social form or development. 
+
+107 
+In order to explain modernity, Weber speaks about Rationalization which is present in different 
+historical and empirical context in divergent forms. Thus he develops an ideal type of rationality, 
+classifying it into 4 different types: Formal Rationality (follows systematic means, rule of law and 
+logic), Substantive rationality (gives importance on values and not rule of law- goals are not 
+important as values become goals in itself- for ex, soldier dying for his nation), Practical rationality 
+(not committed to means but to goals, driven by individualism and utilitarianism) and Theoretical 
+rationality (having a vision for future, imagination). 
+Weber and Bureaucracy 
+Bureaucracy, as per Weber is the medium through which rational-legal authority is carried out. It is 
+the organisational apparatus of the modern state and the modern capitalist state is completely 
+dependent upon bureaucratic organisation for its continued existence. 
+Bureaucratic set up developed, for example in ancient Egypt, when the monarch needed a 
+permanent army, to ensure supplies of arms and military equipment. According to Weber these 
+developments were the most important factors promoting the emergence of the modern state in 
+which the expert officialdom,based on the division of labour is wholly separated from ownership of 
+its means of administration. 
+Officials in modern, rational bureaucracies have little or no control over what they do since the rules 
+and procedures of bureaucracies take on a life of their own, restricting the activities and decisions of 
+those who work in them to the functions of the offices they fill. 
+Ideal Type of Bureaucracy 
+The characteristic features of the ideal type of bureaucracy according to Weber are 
+ACRONYM: WOT CASH- W- Written, O- Ownership separate, T- training; C-continuous; A- 
+appropriation by incumbent; S-specific sphere; H-hierarchy. 
+1) A continuous organisation of official functions bound by rules. 
+2) A specific sphere of competence. This involves (a) a sphere of obligation to perform functions, 
+which has been marked off as part of a systematic division of labour. (b) The provision of the 
+incumbent with the necessary authority to carry out these functions. (c) That the necessary means 
+of compulsion are clearly defined and their use is subject to definite conditions. 
+3) The organisation of offices follows the principle of hierarchy; that is, each lower office is under the 
+control and supervision of a higher one. There is a right of appeal and of statement of grievances 
+from lower to the higher.  
+4) The rules which regulate the conduct of an office may be technical rules or norms. In both cases, if 
+their application is to be fully rational, specialised training is necessary.  
+
+108 
+5) In the rational type it is a matter of principle that the members of the administrative staff should 
+be completely separated from ownership of the means of production and administration.  
+6) In the rational type case, there is also a complete absence of appropriation of his official position 
+by the incumbent. Where ‘rights’ to an office exist, as in the case of judges, and recently of an 
+increasing proportion of officials and even of workers, they do not normally serve the purpose of 
+appropriation by the officialbut of securing the purely objective and independent character of the 
+conduct of the office so that is oriented only to the relevant norms. 
+7) Administrative acts, decisions and rules formulated and recorded in writing, even in cases where 
+oral discussion is the rule or is even mandatory. The combination of written documents and 
+continuous organisation of official functions constitutes the ‘office’ which is the central focus of all 
+types of modern action. 
+Criticism: 
+Criticism of Weber is not really possible in the strictest of sense as Weber is a non-committal and a 
+non-determinist sociologist. Anybody who criticizes him, actually in one way or the other, 
+supplements his theory of ideal type by comparing it with actual type of his time. 
+Robert K Merton talks about administrative bureaucracy as functional, dysfunctional and non-
+functional to society. Cozier, through his empirical study of bureaucracy argues that it has failed to 
+fulfil the expectations of people and has refused to learn from it’s mistakes. It is a system which can 
+destroy itself from within and hence, not entirely rational. Gouldnersees in his study of industrial 
+mines that bureaucracy is not present and required everywhere in a modern society. He observes 
+that inside a mine, supervisor and workers share an informal relation to overcome hazards and 
+maximize efficiency but in industry they follow a more rule bound and hierarchical relationship. 
+Similarly, Stacker, favours de-bureaucratisation of many industries like software industry, creative 
+industry etc.Pourwell,argued that there is a possibility of certain influential people capturing 
+bureaucracy and dominating those who work for bureaucracy. LatifChaudhary, in his study on 
+corruption in SE Asia, establishes that there are two kind of bureaucracies- Lower level bureaucracy 
+which is full of rent seekers and higher level bureaucracy which is made of policy makers and there 
+lacks a coordination between the two. 
+Thus, different sociologists, reflect upon Weberian ideal type of bureaucracy and apply that to 
+different empirical situations. 
+
+Weber-religion, protestant e
+The term ‘religion’ refers to a se
+lives of human beings. 
+By systematically analysing the d
+Pietisem, Weber came to bel
+development in many European
+thought and behaviour, which a
+words, represent what “ought” t
+groups of which they are part. 
+In the eyes of Max Weber, religi
+economic order. Through his 'T
+Weber proposed the thesis tha
+centuries in Europe, aided thro
+The PE is a study of what drove
+conditions on which modern cap
+debate among scholars, reg
+development.The doctrine of p
+people already, and one could 
+followed by Catholics. The doctr
+chosen, in the minds of the beli
+became an end in itself, for it wa
+wordly pleasures and prosperiti
+ethics and capitalism 
+et of ideas and beliefs about the “supernatural” a
+doctrines of certain Protestant sects like Luthera
+ieve that ethics generated by these sects h
+n countries.Ethics is important because it sets 
+re used to evaluate or judge actual behaviour. Et
+to be done. They reflect the particular values and
+ious ideas can act as powerful force in determin
+The Protestant Ethic and the Spirit of Capitalism
+at various Protestant sects that emerged during
+ough their doctrines, the emergence of modem
+e the early Puritan to create the economic, soci
+pitalism was built.Max Weber 'sthesis was part o
+arding the role of ideal and material fa
+predestination, preached by Calvin, said that 
+live by faith alone. Calvin criticised all kinds 
+rine of predestination aroused the question. "A
+evers. This question resulted in the hard work a
+as for the greater glory of god. Work was no mo
+es. Asceticism combined with hardwork resulte
+109 
+and its impact on the 
+anism, Calvinism and 
+ave aided capitalist 
+certain standards of 
+thical codes, in other 
+d beliefs of the social 
+ing the course of the 
+m' (1958, 1905), Max 
+g the 16th and 17th 
+m rational capitalism. 
+ial and psychological 
+of a larger intellectual 
+actors in historical 
+god had chosen his 
+of magical practices 
+m I one of the God's 
+and asceticism. Work 
+re a means to obtain 
+d in accumulation of 
+
+110 
+wealth (capital) which was reinvested to accelerate the pace of industrialisation. Thus religious ideas 
+generated by the Protestant sects aided capitalist development, according to Weber. 
+Weber studied the major features of world religions: Hinduism, Buddhisim, Catholocism and 
+Protestantism, Islam, Confucianism and Taoism, and Judaism. He found that religion restated the 
+basic postulates of a culture in new, vivid terms and reemphasised them in ritual. Weber had a 
+historical and comparative approach to explaining religious beliefs.Though Max Weber agreed that 
+religion will vanish ultimately, he demonstrated the power of religious ideas to act as forces of 
+development. 
+His interest in religion arose from a double source. One was the question why capitalism had 
+developed in the West, rather than in other cultural areas, such as Asia where there were large 
+resources and educated classes. The other was the question of status position of different social 
+classes. He proposed the "Protestant Ethic" as a right answer to both the question. He argued that 
+Catholicism looked down upon economic activities and had held the profit-seeker in low social 
+esteem. Protestantism, on the other hand, regarded all works as justified "calling". 
+The difference between Weber and the outright idealists is that Weber never said that the 
+Protestant ethic caused capitalism. 
+The Protestant Ethic 
+As the name suggests, it is a religion of protest. It arose in the sixteenth century in Europe in the 
+period known as the Reformation. Its founding fathers like Martin Luther and John Calvin broke 
+away from the Catholic Church. They felt that the Church had become too immersed in doctrines 
+and rituals. It had lost touch with the common people.Weber analyses the great religions of literate 
+people in relation to economic institutions. He came to the conclusion that except Protestantism all 
+the religious have laid special stress on religious practices. In his book on Protestant Ethic Weber 
+(1930) mentions that Protestantism does not emphasise orthodox religious practices because it gives 
+importance to the materialistic point of view, unlike the other-worldly views in the other religions. 
+The adherents of Protestant ethic believe that doing one's duty means serving God. It emphasises 
+the importance of time, labour and money. Owing to these traits some European countries with a 
+large Protestant population witnessed the growth of capitalism. Main features of Protestantism are: 
+• 
+Calvin’s Image of God- all transcendental  
+• 
+Doctrine of Pre-destination 
+• 
+This-worldly asceticism 
+• 
+The notion of “calling”: It is not mere work, it is a calling or a missionand should be 
+performed with devotion and sincerity. 
+
+111 
+Weber holds that the present capitalistic system is based on rationality, savings, time management, 
+competition, and a desire to earn money. He relates this spirit of capitalism to the Protestant Ethic. 
+As against this, Weber believes that the religions of the East-Hinduism, Buddhism, Confucianism and 
+Islam-did not encourage the economic goals and competition which are essential to the 
+development of the modem industrial capitalistic system. 
+To Weber the major callings for the Protestants of Puritian sects are: 
+a) There exists an absolute transcendent God who created the world and rules it, but he is 
+incomprehensible and inaccessible to the finite mind ofman, 
+b) This all powerful and mysterious God had predestined each of us to salvation or damnation, so 
+that we cannot by our works after a divine which was made before we were born, 
+c) God created the world for his own glory, 
+d) Whether he is saved or damned, a man is obliged to work for the glory of God and to create the 
+kingdom of God on earth. 
+e) Earthly things, human nature, and flesh belong to the order of sin and death and salvation can 
+come to man only through divine grace (Aron, 1967 : 22 1-222). 
+These callings helped the Calvinist Protestants to beself-disciplined, dedicated to work, honest and 
+follow the path of "this worldly asceticism". For them work is worship and there is no space for 
+idleness or laziness. This specific character of Calvinistic belief accounted for the relation between 
+Calvinist doctrine and the spirit of capitalism which was characterised by a unique devotion to the 
+earning of wealth through legitimate economic activity.that the “Protestant ethic” and the “spirit of 
+capitalism” (by which Weber referred to an ideal type of the main features of capitalism) do not 
+have a mechanical or monocausalrelationship. The Protestant ethic according to Weber is one of the 
+sources that bred rational capitalism. 
+The Spirit of Capitalism 
+The desire for wealth or profit is as old as human history. Wealth has long been regarded as a 
+symbol of power, status and prestige. But never before in human history did the desire for wealth 
+assume the organised and disciplined form that it did in modem or rational capitalism. It is this 
+rational capitalism that Weber wanted to study. He distinguishes between traditional or adventurist 
+capitalism of former times and rational capitalism of modern times. What is important is to note that 
+rational capitalism does not deal with a few luxury items but with almost all the daily material 
+requirements from bread to cloth to cars. Rational capitalism is constantly expanding and looking for 
+new methods, new inventions, new products and new customers. Involving methodical work and 
+regularised transactions, it is thus qualitatively and quantitatively different from traditional 
+capitalism.According to Weber, the capitalists desired wealth not for enjoyment or luxurious living. 
+
+112 
+They wanted it so that they could use it to make more wealth. The thirst for money-making for its 
+own sake is the very essence of modern capitalism. Capitalism is an economic system which aims at 
+the unlimited accumulation of profit through the rational organisation of production.in capitalism, 
+the worker is regarded by the capitalist as a means to an end. But under traditionalism, the worker 
+employer relationship is informal, direct and personal. Weber sees legal rational capitalism as the 
+one which has both values as well as substance or resources for rise of capitalism as it did in West.  
+Society
+Live
+Value
+s 
+Substance
+Possibility 
+of 
+LR 
+capitalism 
+Tribal
+For the day
+No
+No
+No
+Oriental
+For generation
+No
+Yes
+No
+Europe
+For wealth
+Yes
+Yes
+Yes
+Blacks
+Yes
+No 
+(cornered 
+by 
+whites) 
+No
+Other religions and capitalism 
+Weber classifies religion into 3 types on the basis of its relationship with capitalism viz.  
+1. Strong linkages- Protestantism 
+2. Weak Linkage- Catholicism, Judaism, Islam 
+3. Negative Linkage- Confucianism, Buddhism, Hinduism  
+In the case of religions of China, Weber is primarily interested in the idea of material rationality 
+which is characteristic of the Chinese image of the world. Material rationality is just as rational in the 
+context of China as protestant rationality, but it is contrary and unfavourable to the development of 
+typical capitalism. This religion stresses harmony, traditionalism and family obligations. This is quite 
+different from the relentless pursuit of profit. Within its special framework it is a rational doctrine of 
+adoption of the world. 
+In the case of the religion of India, Weber observes that a process of rationalisation has occurred in 
+the context of a ritualist religion and philosophy whose central theme is the transmigration of soul. 
+Weber calls Hinduism a kind of Indian Catholicism which reduces the hardness of the pure Buddhist-
+type doctrine by supplementing it with a ritual significance of caste observances. He holds that 
+religious ritualism is the strongest principles of social conservatism which has hindered the growth of 
+capitalism in India. He pointed out that the Hindu belief system, which centeredaround the doctrines 
+of Dharma, Karma and Moksha, and the social institution of the Hinduism producedan irrational and 
+
+113 
+'otherworldly' social atmosphere.The ideas of “Karma”, “dharma” and “punarjanma” (the cycle of 
+births and rebirths) made Indians defeatists, fatalists.Hinduism preaches 
+“other-worldly asceticism”. The material world is de-emphasised. Material prosperity is not given 
+importance, as it is temporary and illusory.However, the validity of the thesis of Max Weber was 
+challenged by many scholars. For example Milton Singer  pointed out that Hinduism has not 
+hindered the growth of the same. The traditional business families in India have generated the 
+required capital from family sources and their traditional expertise are also used for economic 
+development. To him caste background and tradition may equally be fitted for the industrial 
+development in India. Caste based division of labour has been used successfully in the specialisation 
+of industrial workers. Singer observed that through the process of “compartmentalisation”, many 
+industrialists kept their business obligations and ritual obligations separate or in distinct 
+compartments.Weber regards Judaism as the religion of Ancient Palestine, as one which blocks the 
+development of inner worldly asceticism. It especially inhibits this development at the social level 
+because it remains attached to a traditionally defined ethic community. Judaism, says Weber, could 
+have generated the “spirit of capitalism”. 
+However, certain historical forces prevented this. The Exodus or mass migration of the Jews from 
+their homeland due to persecution left them scattered all over the world. 
+Weber and Durkheim’s study of religion: 
+At the outset of this work Weber (1963) interprets religion in a manner which is very close to 
+Durkheim's The Elementary Forms of the Religious Life. He considers the notion of charisma as the 
+major concept in the study of primitive religions. Charisma is the quality which is outside the 
+ordinary and which becomes attached to human beings, for example, as in the case of a charismatic 
+leader. Weber recognises that there is no known society without religion. Every society possesses 
+some conceptions of a supernatural order in the forms of spirits, gods, or impersonal forces which 
+are different from and superior to those forces conceived as governing ordinary natural events. But, 
+Weber’s primary interest in religions is to locate a source of the principle of social change, and not 
+religion as a reinforcement of the stability of societies. This is tile basic difference of emphasis 
+between the sociology of religion of Weber and Durkheim. 
+The Future of the Rationalised Western World: The ‘Iron Cage’ 
+Weber views rationality as a key process of western civilisation. The rationalisation of economy, 
+polity, cultures and day-to-day existence has important implications. Rationalisation leads to 
+disenchantment of the world. Because science seems to have answers for almost everything, human 
+beings lose their reverence and awe for the world. Rationalisation of day-to-day life traps human 
+beings into routines. Life becomes mechanical, predictable and systematic and hence dull. This can 
+
+114 
+have the effect of making human beings less creative and reluctant to break routines and schedules. 
+Human beings get caught in a prison of their own making, an iron cage from which there seems to 
+be no escape.Weber paints a gloomy picture of the future. Rationality which reflects in economic 
+and political structures will make life routinised and monotonous. To Marx, capitalism is rooted in 
+irrationality, to Weber it is a reflection of rationality. 
+Criticism: 
+Finfani and Dickson observed that capitalism was established much before industrial revolution. For 
+eg: banking system in Italy was a result of capitalistic ventures. RH Tawney,argued that it is not 
+Protestantism that influences rationalization but Protestantism itself is a product of rationalization. 
+Capitalism is a product of mind more than that of a rational religion. Bendix and Lipsetfound that 
+Germany went for capitalism borrowing substance and values from other countries. Hence, cross 
+cultural interactions were a pre-requisite for rise of capitalism. Hence, these scholars merely add to 
+the ideal type of Weber instead of refuting it as Weber was not a causal determinist sociologist. </div><div class="src-title">Source: LEVELUP (pp. 108–136)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+4. SOCIOLOGICAL THINKERS 
+C. Max Weber (1864-1920) 
+METHODOLOGY: MACRO or MICRO? 
+Windelband argues that there have been two dominant approaches in Sociology: 
+Nomothetic &amp; Idiographic approach:  
+ 
+Nomothetic approach(macro/positivist) is about making large scale generalizations &amp; 
+common in the natural sciences. E.g. Scientific laws or general truth. Group X has higher 
+suicide rate than Group Y. 
+ 
+Idiographic approach(micro/subjectivist): is about focus on a particular case, place, 
+or phenomenon &amp; is not concerned with any sort of generalization. One would typically 
+use qualitative methods like participant observation to conduct idiographic research. 
+Application in Sociology: Sociology is a discipline that combines these two approaches. It is 
+believed that one can get comprehensive understanding of situation by combining the two. E.g. 
+To study gender bias, A nomothetic approach would look for statistics/data on gender pay gap, 
+LFPR, and political electorate, whereas idiographic approach would focus on talking to women 
+about their experience of discrimination/sexism. 
+Weber rejected both extremes and developed a fusion of 
+the two orientations. This unification is achieved through 
+development of general concepts (ideal types) in the 
+study of particular individuals, events, or societies. By 
+introducing the subjective and interpretive examination 
+of individual’s social actions, he offered not only an 
+alternative 
+to 
+Durkheim’s 
+positivism 
+and 
+Marx’s 
+materialist determinism but also pointed out the 
+inapplicability of the natural sciences methodology in 
+social sciences, and significance of ideas and culture 
+over economic considerations. 
+Hermeuneticists holds that unlike the natural 
+sciences whose aim is to establish natural laws and 
+proceed by experimentation and causal analysis, the 
+social sciences seek understanding (“Verstehen”) of 
+social phenomena, the interpretive examination of the 
+meaning individuals attribute to their actions. Sociology, 
+like the other social sciences, cannot formulate laws, but 
+only strong probabilities that something will happen. As 
+an example, he mentions Gresham’s Law.  
+Unlike earlier classical scholars who emphasized on structures of society or Social facts, Weber 
+focused more on Individuals and their actions, and how their actions contribute to the 
+making of large-scale social structures. Weber believed that unlike matter, people have 
+consciousness. They see, interpret and experience the world in terms of the meanings, and for 
+this reason, the method of natural sciences isn’t applicable in social sciences. 
+People do not react automatically to external stimuli as positivist claim. Instead, they 
+interpret the meaning of a stimulus before responding to it. The social world, for Weber, was 
+LevelUP IAS
+Benzene
+Sociology  
+Foundation 3.0 (2023-24) 
+Handout#07
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+founded on subjective meanings, values, feelings, prejudices, ideals and so on. Therefore, the 
+study of social world has to deal with these subjective meanings of the actor. 
+Subject matter of Sociology 
+“Sociology is a science which attempts the interpretative understanding of social action in 
+order thereby to arrive at a causal explanation of its cause and effects”. Since human actions 
+necessarily involved subjective meanings, the methods of enquiry of social science also had to be 
+different from the methods of natural science. 
+Social action: 
+● 
+Action of an individual which is meaningful or to which actors attach a certain 
+meaning, taking into consideration presence of others (oriented to others) is described 
+as a Social action. 
+● 
+To accomplish this task the sociologist has to put himself/herself in the actor’s place 
+and imagine the world from actor’s perspective. Weber termed this process of 
+understanding as ‘Verstehen’ 
+● 
+Hence, Sociology is a systematic form of ‘empathetic understanding’ undertaken by the 
+sociologist to access the subjective meanings and motivations of social actors. 
+● 
+But, the understanding of these subjective meanings of an actor has to be done in an 
+‘objective ‘manner. 
+OBJECTIVITY IN SOCIAL SCIENCES 
+“Objectivity” in Social Science and Social Policy’, is remembered for advocating a radical 
+disjuncture between facts and values on the one hand and outlining the ideal-type 
+conceptualization on the other. The idea that facts and values are sharply separated, and 
+scientific knowledge is based on facts alone, dominated the creation of modern social sciences. As 
+Putnam (2002) writes in “The Collapse of the Fact/Value Dichotomy”, facts and values are 
+“inextricably entangled” in most of our social science discourse. It is not possible to separate the 
+two. 
+Weber advocated objectivity in social sciences through 
+ 
+Ideal Type: There is no absolutely objective scientific analysis of social 
+phenomenon, independent of ‘one sided’ viewpoints. All knowledge in social science 
+comes from a point of view, and social scientists interpret the world using particular 
+concepts. Ideal type concept is necessary because there ‘is no absolutely “objective” 
+scientific analysis of culture’ and that ‘social phenomena’ are constituted by the 
+perspective or viewpoint of the researcher. Therefore, Ideal type serves as a 
+methodological tool describing the one-sided accentuated characteristics deemed 
+essential to researcher. Weber clearly said Ideal type serve as a tool to understand 
+empirical reality. It should not be confused with reality itself. A historian must explicitly 
+mention how he wants the concepts that he/she has used to be interpreted by the reader. 
+E.g. Capitalism, democracy, Church, sect etc. If a historian does not pay enough attention 
+to the use of Ideal types without elaboration, his work may be vaguely felt. 
+ 
+Value relevance: Values are relevant in selection of topic and researcher must clarify the 
+same at the outset.  Value relevance, in research selection, can provide desired objectivity. 
+This way, real objectivity is possible. 
+ 
+Value neutrality: refers to neutrally recording subjective values without being affected 
+by personal beliefs). This isn’t an easy process because the sociologist himself is the 
+member of society and has his own subjective beliefs/values which might interfere 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+with the process of understanding someone else’s subjective values.Weber says, 
+Sociologist has to practice iron will in order to remain ‘value neutral’ when describing 
+the values of others. E.g. When watching cock fights in a tribal society, a sociologist can’t 
+afford to make a mockery of, or ridicule, that event as immature or nonsense, rather one 
+has to keep his own values aside and put oneself into the shoes of the actors involved in 
+the cock fight. Clifford Geertz tried to understand the deep play underlying this 
+seemingly mundane event and called it a symbolic war over status. 
+ 
+Causal probabilism: With regard to causality, weber uses probabilistic frameworks. For 
+instance, in his famous Protestant ethics and spirit of capitalism, he laid out probable 
+factors for the rise of rational capitalism, and called Protestants ethics as probably the 
+necessary causal factor and not the only causal factor. 
+Weber has suggested three methodological tools for doing sociological research 
+1) Verstehen 
+2) Ideal Type 
+3) Causality 
+Verstehen/ Interpretive Understanding/ Historical Method 
+Weber’s thoughts on Verstehen were derived from a field known as Hermeunetics. Hermeunetics 
+was a special approach to the understanding &amp; interpretation of published writings. Its goal was 
+to understand thinking of the author as well as the basic structure of text. Weber &amp; Wilhelm 
+Dilthey sought to extend this idea from the understanding of text to the understanding of 
+actors, interaction, and indeed all of human history. 
+Historical method: it is a classical method of interpretation applied to overt action(instead 
+of texts) to identify meaning behind observable events. It can be applied to human interaction as 
+to individual actors. From this point of view, all history is interaction which has to be interpreted in 
+terms of rival plans of various actors. 
+Verstehen: involves interpretation of both individual action and culture. The action cannot 
+be understood without understanding the context (culture). The cultural level interpretation 
+of Verstehen would be consistent with large-scale theories (structural functionalism), whereas 
+an individual level view is appropriate for small-scale theories (for example, symbolic 
+interactionism). 
+Limitations of Interpretative Sociology/Verstehen/Value-neutrality: 
+● 
+It is almost impossible to put yourself into the shoes of an individual who belongs to other 
+culture. 
+● 
+Lacks reliability. E.g. Weber says it was the meanings and motives of Protestants which 
+led to the rise of capitalism. It lacks reliability because if someone else tries to repeat the 
+research he may not come up with the same finding. 
+● 
+Crisis of Representation: Many a times the researcher belongs to ‘superior’ culture and 
+the researched is from ‘inferior culture’. 
+Causality:  Weber firmly believed in the multi-causality of social phenomenon. He expressed 
+causality in terms of probabilities. Weber rejected mono-causal explanation and operated with 
+Multi-causal approach in his study of the relationship between protestant ethic and spirit of 
+capitalism.  
+Marx had unduly emphasized one particular causal chain, the one leading from the economic 
+infrastructure to the cultural superstructure. He disagreed with Marx's assertion of the absolute 
+primacy of material conditions in determining human behavior. Weber attempted to show that 
+the relations between ideas and social structures were multiple and varied, and that causal 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+connections went in both directions.  While Weber basically agreed with Marx that economic 
+factors were key in understanding the social system, he gave much greater emphasis to 
+the influence and interaction of ideas and values on sociocultural evolution. 
+ 
+Adequate Causality: The best we can do in Sociology is to make probabilistic statements 
+about the relationship between social phenomena; that is, if x occurs, it is probable 
+that y will occur. Thus, the causal knowledge of the social scientist is different from the 
+causal knowledge of the natural scientist; that is, if x occurs, y will occur. 
+IDEAL TYPE 
+Weber believed that historians overemphasize the uniqueness of social phenomena and 
+Sociologists develop overgeneralizations in the search for patterns. The issue with historians is 
+that in search for uniqueness, they miss out on things that are common in unique events, 
+whereas Sociologists, in the search of overgeneralizations, miss out on unique elements. Ideal 
+type as a conceptual tool helps to resolve this dilemma. For example, if we discuss capitalism, 
+Japanese, South African, Australian, American capitalism are different. Yet saying they all have 
+capitalist economies is too broad to understand what capitalism is.  
+Weber believed the ideal type as an analytical tool could resolve this dilemma and establish 
+nice balance between understanding a social phenomenon’s general patterns and its unique 
+features. 
+Ideal type: can be defined as a one-sided accentuation or a mental construct of any social 
+phenomena describing its essential features ; a measuring rod to determine how the real social 
+phenomenon are similar to or different from its pure form.  In its conceptual purity, this mental 
+construct cannot be found empirically anywhere in reality. It is a utopia. 
+Weber believed that scholars till now have assumed that they have got the whole picture of 
+reality, whereas the fact is that they have just formulated their own ideas of those social 
+phenomena which is not really the whole picture of reality. What Marx called as capitalism 
+was not the whole picture, rather his own image of capitalism, whereas the really existing 
+capitalist systems appeared to be more flexible and more robust.  
+"Ideal 
+Capitalism," 
+for 
+example, 
+is 
+used 
+extensively in social science literature. According 
+to the ideal type, capitalism consists of few 
+essential traits. In reality, all capitalist systems 
+deviate from the mental construct we call "ideal 
+capitalism." The 4 features of capitalism can be 
+used to evaluate how capitalism in USA operates.  
+Even the U.S., often considered the most 
+capitalistic nation on earth, strays measurably 
+from the ideal.   
+ 
+For example, federal, state and local 
+governments do operate some potentially 
+profitable 
+activities 
+(parks, 
+power 
+companies, and the Post Office come to mind).   
+ 
+Many markets in the U.S. are not very competitive, being dominated by large monopolies 
+or oligopolies (and here, the list is endless).   
+ 
+Finally, various levels of government do, occasionally, regulate the economy.   
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Still, the ideal construct of capitalism allows us to compare and contrast the economic systems 
+of various societies to this definition, or compare the American economy to itself over time. That 
+way, Ideal type facilitates comparative analysis to establish its divergences or similarities, and 
+reasons behind divergences/similarities.  
+Ideal does not mean desirable, an ideal is simply a standard against which real cases can be 
+compared. There can be an "ideal type" whore house or a religious sect, ideal type dictatorship, 
+or an ideal democracy (none of which may be "ideal" in the colloquial sense of the term) 
+An ideal type allows us to compare: 
+ 
+similarities and differences between the same social phenomenon over time. For 
+example, how has capitalism in America changed from 1815 to 2021? 
+ 
+similarities and differences during the same period; for example, how does capitalism 
+differ today in the U.S., Japan, Peru, South Africa, etc.? 
+Sociologists also use ideal types to establish possible causal connections (adequate causality) 
+between social phenomena. 
+Characteristics: 
+1) Consists of certain typical traits. For example, family has many traits but there are 
+some typical traits which can help us to construct an Ideal type of the family. For example, 
+Husband-wife and children. 
+2) Ideal types are not actual types or average types, they are approximate types (since 
+it represents partial reality).  
+3) It acts as a measuring rod &amp;helps in comparative analysis (An ideal type is an 
+analytical construct that serves as a measuring rod for social observers to determine the 
+extent to which concrete social institutions are similar and how they differ from some 
+defined measure. Thus, the Ideal type helps in making comparison. 
+4) Guide empirical research: No Ideal type is good or bad, rather they guide our empirical 
+research. 
+Types of Ideal Types 
+● 
+Ideal type of Historical Particular: Ideal types which emerge in particular historical 
+conditions. E.g. Capitalism in the west is a historically unique phenomenon. 
+● 
+Ideal types of Historical Universal: Ideal types which are found universally in a variety 
+of historical contexts. E.g. Bureaucracy and Feudalism. 
+SOCIAL ACTION 
+To Weber, it is imperative that we understand the motivations behind a person’s actions. 
+It was his belief that individuals are motivated to act based on their interpretations of 
+social situations. 
+Social action theory is concerned with people’s subjective realities than the role of social 
+institutions in shaping who they are. It is a microsociological perspective rather than a 
+macrosociological perspective. 
+A Social action is considered any action that has meaning attached to it. Weber’s intention is to 
+examine the underpinning meaning ascribed to it. 
+Weber believed we can act instrumentally, value-rationally, emotionally, or even traditionally.  
+Weber believed that a social analyst should not pass value judgement or call them irrational but 
+try to understand what drives other people. This is particularly a debate with economists. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Economists tend to have very strong conception that there is ONE economically rational 
+behavior. Weber said there are various ways we act and our job is not to say this is rational or 
+irrational, rather our job is to understand why you did and why you did the way you did. This is 
+interpretative Sociology (Verstehen). 
+Max Weber now presents his own classification of four ideal types of social action: 
+1) Zweck Rational Social action (Instrumentally rational action): This comes closest 
+to what neoclassical economists regard as rational economic action. Social actions 
+with “rationally pursued and calculated means &amp; ends”. Actions involving mental 
+cost-benefit analysis. When choices are driven not by values or emotions, rather by 
+efficiency at any cost. People in modern society favor rationality, a way of thinking 
+that emphasizes deliberate, calculation of the most efficient way to accomplish a 
+particular task. They evaluate jobs, schooling, and even relationships in terms of 
+what they put into them and what they expect to receive in return. 
+a. Educational planning: A student choosing a course in college based on a well 
+thought out career plan, aiming to acquire specific skills and knowledge to achieve 
+career goals.  
+b. A businessman firing his workers because he found AI to do the jobs for him. 
+c. Retirement savings: An individual investing his money in 4-5 different channels 
+like SIP, Mutual Fund, Groww App, Small case, Stock Market, Gold, Bond, and 
+Start-ups after rigorous economic computations to maximize his returns in 
+minimum time. 
+d. Political campaign: political candidate designing a campaign strategy focused on 
+maximizing voter outreach to increase the chances of winning the election. 
+2) Wert Rational Social action (Value-rational action): action based on person’s moral, 
+ethical, or religious beliefs. Actions where the end is pursued for its own sake mainly 
+due to commitment to a set of personal values or beliefs. These actions are selfless or 
+well-intended. It comes from a sense of duty or obligations to your family or community.  
+a. E.g People joining together and protesting something they believe is an injustice. 
+b. group prayer or attendance at a memorial service may create the goal of spiritual 
+peace for the individual;  
+c. performing music for others. 
+d. Playing cricket for charity. 
+e. Joining military to serve the nation. 
+f. 
+Quitting your job after your boss instructs you to do something unethical. 
+g. It may be instrumentally irrational, but it is value rational. 
+3) Affective action : actions determined by one’s emotional state. These actions are all 
+about “uncontrolled/impulsive reaction to a situation”. Social actions among family 
+members, friends, and intimate partners are examples.  
+a. E.g. Expressing love, compassion, or anger &amp; frustration. 
+b. Crying from joy at a victory, crying from sadness at a funeral. 
+c. Unexpected crying during a scene in a movie. 
+4) Traditional action. actions determined by traditions, “the way it has always been done”. 
+Traditional actions are most often associated with pre-modern societies or 
+collectivist cultures where traditions are highly valued. This action is not about 
+individual thinking, but about carrying on traditions. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+a. Going to mandir on Sunday and acting in a certain way in mandir. 
+This may be the most difficult to distinguish from conscious action in that action that was 
+initially instrumental, value-rational, or affectual social action may become habitual, traditional, 
+and not consciously considered at a later time. Affectual and traditional action may not be as 
+central to Weber’s analysis of social action in that they can become value or instrumentally 
+rational or can become unconscious. 
+It should be noted that although Weber differentiated four ideal-typical forms of action, he 
+was well aware that any given action usually involves some combination of all four ideal 
+types of action.. His classification of types of action provides a basis for his investigation of the 
+social evolutionary process in which behavior in modern times had come to be increasingly 
+dominated by goal-oriented rationality (zweckrational)--less and less by tradition, values or 
+emotions.  While he proposed that the basic distinguishing feature of modern society was best 
+viewed in terms of this characteristic shift in motivation, he rooted that shift in the growth of 
+bureaucracy and industrialism. 
+When large numbers of people behave in similar ways, this could lead to large scale structures 
+such as Bureaucracy, State, Capitalism, and Nuclear Family etc. Thus, Weber rejects Durkheim’s 
+and Marxian theory that speaks about supremacy of society over individuals. 
+SIGNIFICANCE OF SOCIAL ACTION: 
+The task of Sociology, according to Weber, is the interpretive understanding of social 
+action, its causes and consequences. The significance of a social action lies in its 
+consequences. Authority, capitalism, and most of the large-scale social structures are the 
+consequences of micro level social actions manifested by a large number of people. For Weber, 
+'Sociology is a science concerning itself with interpretive understanding of social action and 
+thereby with a causal explanation of its course and consequences’. 
+Are all the actions Social? 
+ 
+Action is non-social if it is oriented solely to the behavior of inanimate objects. i.e. 
+religious activity is not social if it is simply for individual contemplation or prayer. 
+ 
+Action is non-social if it is merely a natural accident (collision of two cyclists) 
+ 
+Action is non-social if it is based on imitation. 
+ 
+Distinguishing meaningful action from simple reaction is difficult, and purely historical 
+actions are often both active and reactive. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+AUTHORITY/LEGITIMATE DOMINATION 
+Book: Theory of Social and Economic Organizations (1920) 
+Power: Probability of a man/number of men to exercise their 
+will even against the resistance of others.  
+This is a very broad definition and includes a very wide range 
+of types of power. In order to make this definition more useful 
+in the study of history and society, Weber suggests 
+domination as an alternative. 
+Why Weber wanted to study domination and its acceptance? 
+Weber argues that historically, there has been change in 
+the patterns of command-obedience: command of 
+power-holders &amp; obedience of subjects.  
+ 
+Weber 
+was 
+interested 
+in 
+understanding 
+relationships of command &amp; obedience which are 
+legitimized on different grounds. 
+ 
+Historically, 
+Power-holders 
+have 
+advanced 
+explanations to convince power-subjects that their 
+rule is rightful &amp; legitimate. This is how the study of Legitimate authority becomes 
+central to Weber’s study of power. 
+ 
+In the case of coercive authority, only constant surveillance and supervision can ensure 
+that subordinates completely comply with commands, for subordinates will comply only 
+when they face the prospect of punishment for non-compliance.  
+ 
+In the case of reward-based authority, obedience has to be ‘purchased’ through the offer 
+of rewards for compliance. 
+Domination: probability that certain specific commands 
+(or all commands) will be obeyed by a given group of 
+persons. 
+Every domination is legitimate when the subordinate 
+accept it, obey it, considers it desirable. Such legitimate 
+forms of domination are called Authority. 
+Examples 
+of 
+legitimate 
+forms 
+of 
+domination 
+(authority): 
+parent-child 
+relationship, 
+employer-
+employee relationship, teacher-student relationship, 
+Legitimate authority is less ‘costly’ form of authority than either coercive or reward-based 
+authority since it obviates the need for surveillance and rewards, &amp; subordinates feel obliged 
+to obey whether there is reward or punishment for compliance or not. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Typology of the forms of legitimate domination 
+ 
+Traditional  
+ 
+Charismatic 
+ 
+Rational-Legal Authority 
+Traditional authority a form of authority which is obeyed due to sanctity of age 
+old customs/traditions. Traditional forms of authority existed in many societies throughout 
+much of history. In modern times, the incidence of traditional authority has declined/diluted. 
+E.g. Monarchy in UK still exists, but in a highly diluted form.  
+In Ancient India, Hindu upper caste men were the traditional rulers. 
+Typology of the forms of traditional domination 
+ 
+Gerontocracy or rule by elders 
+ 
+Patriarchalism 
+ 
+Patrimonialism 
+Gerontocracy:  
+ 
+refers to all kinds of exercise of 
+authority 
+in 
+which 
+men 
+defined 
+socially 
+as 
+“old” 
+dominated 
+the 
+decision-making process. 
+ 
+Examples: 
+Ancient 
+Athenian 
+Democracy, village panchayat (Gram 
+Sabha), caste council etc. 
+Patriarchalism: 
+ 
+Patriarchalism means the authority of the father, the 
+husband, the senior of the house. 
+ 
+The leader may emerge naturally (on the basis of age or 
+sex),or is selected on the basis of adherence to traditional 
+principles. Weber notes that ‘to those in modern societies 
+the means by which people are selected for positions or the 
+practices carried out may appear irrational’.  
+ 
+The patriarch rules without a staff 
+ 
+Examples:  
+Patrimonialism (a modern form of Patriarchalism):  
+ 
+At the level of the household or family, patriarch may continue without administration, 
+but at the level of clan, gang or empire, it may be necessary for the patriarch to rely 
+on some form of administration/bureaucracy. Therefore, it is often called extended 
+version of patriarchal family.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Monks, priests, &amp; nuns were officials who served 
+as traditional bureaucrats. 
+ 
+This 
+formed 
+traditional 
+bureaucracies 
+in 
+patrimonial society. 
+ 
+Patrimonialism means authority of the master 
+assisted by an administration or military force 
+that are purely personal instruments of the 
+master.  
+ 
+Examples: 
+Mughal Empire, Ancient Egypt, 
+Ancient China, medieval Europe, the roman 
+catholic 
+church 
+provided 
+most 
+of 
+the 
+traditional/patrimonial bureaucracy.   
+Features: 
+• 
+In this form of authority, all officials are 
+personal favorites appointed by the ruler 
+&amp; therefore they are pure loyalist to the 
+leader (not the nation).  
+• 
+These officials have no rights, and their 
+privileges are subject to commands of 
+leader. 
+• 
+Important order may be given orally. 
+• 
+No divide between public and private 
+ends. 
+• 
+There 
+is 
+no 
+regular 
+system 
+of 
+appointment, promotion &amp; technical 
+training.  
+Weber saw the structures of traditional authority, in any form, as barriers to the development of 
+formal rationality (rational economy and rational social organizations like judicial systems, 
+media, and government). E.g. Patrimonialism permits primitive capitalism but not the highly 
+rational formal capitalism characteristic of the modern west. Weber notes that Patrimonialism 
+declined with the advent of reformation &amp; capitalism. 
+Charismatic Authority: A form of authority which 
+is obeyed due to sanctity of personal qualities, charisma, and 
+exceptional 
+characteristics 
+of 
+an 
+individual 
+leader. 
+Charismatic domination can be said to exist when the governed 
+submit because of their belief in the extraordinary quality of a 
+specific person. Charismatic authority can be found in various 
+domains, including religion, politics, social movements, and 
+business.  
+ 
+Religious Leaders: Prophet Muhammad, Guru Nanak, 
+Jesus christ etc.  
+ 
+Political Leaders: Mahatma Gandhi, Nelson mandela &amp; Dr. 
+Martin Luther King Jr. are examples of charismatic 
+authorities.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Business Visionaries: Steve Jobs &amp; Jeff Bezos.  
+ 
+Spiritual Gurus: Osho (Rajneesh) &amp; Sadhguru. 
+Features: 
+ 
+It is the oldest type, but all through history it had its 
+comebacks, especially in times of crises. When permanent 
+structures no longer suffice, people turn to a 'leader' who 
+is 
+believed 
+to 
+possess 
+extraordinary, 
+magical/supernatural powers &amp; qualities. E.g. Winston 
+Churchill and Hitler during World War. 
+● 
+He may be a tyrant or a hero.  
+● 
+His extraordinary qualities turns audience into followers.  
+● 
+Charismatic authority make their own rules &amp; tend to 
+challenge conventionally accepted forms of authority and 
+is therefore often considered revolutionary.  
+● 
+It is temporary and relatively unstable as it derives from 
+Individual leaders who may change their minds, leave, or die. 
+● 
+For this reason, charismatic authority often becomes routinized. 
+Routinization of Charisma is a process by which Charisma of a 
+leader, on his death, tends to become either traditionalized or 
+rationalized or both because it is unstable. Weber calls it a transitory 
+phenomenon.  
+Examples: Imagine you are a leader of a college music club. What 
+happens to the club once you graduate? Well, either your friend 
+succeeds or you write a constitution detailing the organization’s rules 
+and procedures. In the first case, charismatic authority got 
+traditionalized; in the latter, it has been rationalized. 
+Rational-legal authority: a form of authority which is obeyed due to a belief 
+in the 'legality' of rationally established rules. Command of ruler is based on legal rules and 
+obedience of subject is based upon 'duty of office' which is fixed by rationally established norms.  
+ 
+Legal norms can be justified on the basis 
+of their 'rationality', or the fact that they 
+have been consciously enacted.  
+ 
+Legal rational authority is the most 
+effective way to meet goals of the larger 
+society in an efficient manner.  
+ 
+Example:  one obeys a police officer not 
+because of charisma or holy tradition, but 
+only due to him being the official to enforce 
+a law. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+COMPARISON BETWEEN TYPES OF AUTHORITY 
+The principles of legitimacy vary according to the type of command-obedience relation.  
+Weber himself noted, both charismatic and traditional domination rest upon belief in the sanctity 
+of something.  
+ 
+Charismatic domination rests exclusively upon the charisma of an individual person, as 
+distinct from that of social norms. 
+ 
+Legal authority rests upon belief in the legality of rationally established norms 
+ 
+Traditional authority rests upon a belief in the sanctity of norms based on precedent,that 
+is, handed down from the past. 
+ 
+All of the forms of authority are still in existence in all cultures &amp; organisations today, 
+even in rationalized western societies 
+Remember! This is an ideal typical classification. In reality we come across all kinds of 
+interesting mixtures. E.g. In Indian politics, we see rational legal authority all over the place. 
+Of course, it’s a modern nation-state, but there are some elements of traditionalism and some of 
+our politicians may even profit from a certain degree of charisma, but the general direction is 
+clear: the realm of legal-rational authority is dominating and the realm of traditional and 
+charismatic authority seems to dwindle away. Modern state rules through a combination of 
+what we call legal-rational and charismatic legitimacy.  
+Unlike Marx quoting economic reasons for such dominance, Weber claimed that not every case 
+of domination makes use of economic means, nor such dominations have economic objectives 
+always. Normally, the rule over considerable number of persons requires a staff (administrative 
+machinery) entrusted to execute the policy. Purely material interests may not be the basis of 
+solidarity between the chief and administrative staff. Normally other elements like affectual, 
+normative and ideal supplement material interests. 
+Unlike Marx who called it economic exploitation, Weber believed we must understand quality of 
+motives to determine the type of domination. 
+RATIONALITY (NOT IMPORTANT).  
+Rationality to Weber is about how conscious you are of what you do and its consequences. One 
+is irrational when one doesn’t know about the consequences of one’s action. Weber’s main 
+interest was in why modern western societies had developed so differently than other societies. 
+Modern society, however, is driven by formal rationality (a way of thinking that emphasizes 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+cost benefit analysis and calculation of the most efficient way to accomplish a task). People 
+in rational, modern societies calculate potential rewards and consequences of their choices, 
+evaluating colleges, job choices, and even relationships.  
+Prior to Weber, sociologists used to consider that rationality is unique to European society and 
+non-European societies are irrational. But Weber described that it is not something peculiar to 
+European society, rather it exists in multiple forms in different societies.   
+Ideal types of Rationality: 
+ 
+Practical rationality Practical rationality involves systematically deciding the best way 
+to achieve a desired end based on what is practical. It exists trans-civilizational in all 
+societies. Trying to decide the best way to get home is an example of practical rationality. 
+ 
+Theoretical rationality: Theoretical rationality involves understanding the world 
+through abstract concepts. It is a province of intellectuals. E.g. Using logic and reasoning 
+to gain an understanding of the concept of happiness is an example of theoretical 
+rationality 
+ 
+Substantive rationality: choosing between right and wrong based on values and 
+morality. The decision not to have sex until marriage because it is something that you 
+value is an example of substantive rationality. 
+ 
+Formal rationality: way of thinking that emphasizes a matter-of-fact calculation of the 
+most efficient way to accomplish a task. Conflict between Formal and substantive 
+rationalities led to unfolding of the rationalization process in the West. Weber was 
+concerned with the rationalization of institutions: he described modern capitalism as the 
+rationalized economy, bureaucracy as the rationalized organization, modern state as 
+based on the formal procedures and rules. 
+Although all other types of rationality are trans-civilizational, formal rationality arose only in 
+the west with the coming of industrialization. However, Weber feared that formal rationality 
+was becoming more dominant in modern, western society, with substantive rationality 
+declining in importance. For example, When a CEO signs the dotted line to deforest a whole 
+rainforest, he sees dollar signs - not the displacement of indigenous peoples nor environmental 
+catastrophe.  
+RATIONALIZATION 
+Define: process of historical change from tradition to rationality as a way of thinking (cold 
+calculations) in every sphere of life.  
+It means that bureaucracies, with their rules and emphasis on results, would increasingly 
+dominate our lives. 
+Weber viewed the Industrial revolution, development of modern capitalism &amp; Reformation as 
+evidence of the rational way of thinking. Weber went on to describe modern society as 
+“disenchanted” because scientific thinking has swept away most of people’s sentimental ties to 
+the past. 
+Characteristics of Rationalization 
+● 
+Efficiency : achieving the maximum results in minimum time 
+● 
+Predictability : refers to standardization of product &amp; process 
+● 
+Calculability: emphasis on quantitative aspects of the product or process, i.e., statistics 
+and scoring 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+● 
+Non-human technology: Behavior of customers and workers is reduced to a series of 
+machinelike actions. Ultimately, efficient technologies replace much of the work that 
+humans once performed. 
+Application: 
+ 
+Capitalism: Weber argued that the emergence of capitalism represented a rationalization 
+of economic activity. In a capitalist system, economic transactions are driven by rational 
+calculations of profit and loss, and the market mechanism is designed to allocate 
+resources efficiently. This contrasts with traditional economic systems based on custom 
+and barter. 
+ 
+Rational Legal Systems: Modern legal systems are designed to be rational and 
+consistent, with laws and regulations applied uniformly to all citizens. This contrasts with 
+traditional legal systems that may be based on religious or customary norms. The 
+rationalization of the legal system promotes fairness and predictability. 
+ 
+Education: Modern educational systems are characterized by standardized curricula, 
+examinations, and grading systems. The goal is to provide a rational and consistent 
+means of assessing and certifying knowledge and skills. 
+ 
+Healthcare: In the healthcare field, the rationalization process involves evidence-based 
+medicine, standardized treatment protocols, and the use of technology for diagnosis and 
+treatment. This aims to improve the efficiency and effectiveness of healthcare delivery. 
+ 
+Food: Consumption of processed food has increased magnanimously mainly because it 
+is efficient, standardized, large in quantity for low price, and easily available through 
+technology (Swiggy and Zomato). 
+ 
+Transportation and Infrastructure: Rational urban planning also aims to optimize 
+traffic flow, maximize land use and resource allocation. 
+ 
+Communication and Information Technology: Technologies like smartphone &amp; 
+Internet enable the efficient exchange of information and access to vast amounts of 
+knowledge. 
+ 
+Financial Systems: Modern financial markets are highly rationalized, with standardized 
+financial instruments, trading platforms, and regulatory frameworks. Algorithms are 
+used for trading and risk management, aiming to maximize returns and minimize losses. 
+ 
+Political Campaigns: Modern political campaigns employ data analytics and voter 
+profiling to target specific demographics and tailor campaign messages to maximize 
+electoral success. 
+ 
+Agricultural Practices: Agriculture has undergone rationalization with the use of 
+modern farming techniques, such as crop rotation, precision agriculture, and genetically 
+modified crops. These practices are designed to increase crop yields and reduce resource 
+wastage. 
+Weber's focus on the trend of rationalization led him to concern himself with the operation and 
+expansion of large-scale bureaucracies in both the public and private sectors of modern societies. 
+Modern Bureaucracy runs on machine-like rational principles to organize the task in the most 
+efficient manner.  
+Modern world’s obsession with efficiency and rational control of all aspects of the social world 
+will eventually put the questions of ethics, affection and tradition aside making us miserable and 
+will trap us in an ‘iron cage’. The iron cage, stated Weber, is the effect of living in a bureaucratic 
+society based on rational calculation. He feared that too much rationalization can be 
+irrational and put us into the Iron cage. However, to work within an administrative apparatus 
+can lead to individual disenchantment: with little scope for personal initiative and creativity, a 
+bureaucrat can feel their lot is one of monotonous and repetitive paperwork, and this is what 
+Weber called Irrationality of Rationality. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Rationalization of social life: Where Max Weber used the model of the bureaucracy to 
+represent the direction of this changing society, Ritzer sees the fast-food restaurant as having 
+become a more representative contemporary paradigm in contemporary societies. In Ritzer’s 
+book, McDonald’s serves as the case model of this process in the 1990s. The popularity of 
+McDonald's itself is a perfect example of rationalization because traditional, home-cooked family 
+meals have been replaced with meals of practicality and convenience. 
+McDonaldization has 5 dimensions:  
+Efficiency, predictability, calculability, control and 
+Irrationality of rationality. 
+Irrationality of Rationality: implies that a 
+rationalized system may result in events or outcomes 
+that 
+were 
+neither 
+anticipated 
+or 
+desired, 
+(McDonaldization 
+leads 
+to 
+inefficiency; 
+unpredictability; 
+incalculability; 
+and 
+loss 
+of 
+control) 
+Efficiency Interactive machines, QR code payment, drive 
+through, App based delivery make it possible. Similarly, 
+Education system has adopted machine graded MCQ, CBT, 
+web portal for assessing maximum students in minimum 
+time.  
+McDonalds in the name of efficiency is Deskilling 
+the Workers. Students, instead of learning, focus on 
+rote learning and memorizing facts.  
+Calculability: McDonaldization developed the notion that 
+quantity equals quality.  
+E.g. Quality at McDonald is assessed in terms of quantity 
+of food. Similarly, Quality of education is assessed in terms 
+of Grades, GPA, Rank list. 
+It is irrational for us to eat high fat, salt, and low 
+nutrition fast food. It is also unhealthy for the 
+environment, as it results in excessive waste, 
+consumes a lot of fuel, and emits greenhouse gases. 
+It takes all the personal flavor and meaning out of our 
+academic studies 
+Predictability: no matter where a person goes, they will 
+receive the same service and receive the same product every 
+time they interact with the McDonaldized organization. This 
+also applies to the workers in those organizations. Their 
+tasks are highly repetitive, highly routine, and predictable. 
+Universities also have a standardized timetable and syllabi 
+laying out the assignment tests and credits of the subject. 
+It takes away all the flavor out of the customer’s 
+experience. You feel like talking to a robot. 
+There are no elements of surprises in education. 
+Emphasis on Non human Technology: skills are taken 
+away from the employees and built into technologies 
+(deskilling). This is the process of standardization. 
+Consumer patterns are unified, and starting with the food 
+chains, local cultures are westernized. This is cultural 
+hybridization. 
+Administration 
+exercise 
+control 
+over 
+students by creating a semester system. Any student who 
+doesn’t pass all semesters is refused a degree. 
+Workers in these conditions engage in repetitive, 
+routinized, highly focused and compartmentalized 
+tasks that are quickly and cheaply taught, and thus 
+easy to replace. This kind of work devalues labor and 
+takes away workers' bargaining power.  
+Education is a completely different field than the food 
+industry. While McDonald’s ultimate goal is to make 
+profit, the purpose of education is to build a creative 
+mind. Hence education requires a lot more personal 
+interaction and creative thinking than making a 
+cheeseburger. 
+Let’s Revise ! 
+Basically, he recognized that Bureaucracy was both inevitable and necessary in modern 
+industrial society due to its effectiveness and efficiency which enables society to prosper 
+economically.  
+However, whereas the decline of religion meant that people were liberated from irrational social 
+norms, a bureaucratic structure imposed a new form of control and threatened to stifle the very 
+individualism that had led people to reject dogmatic religious authority. Many members of 
+modern society now felt trapped by the rigid rules of bureaucracy as if in an ‘iron cage’ of 
+rationalization.  
+Like Durkheim, Weber is trying to explain the great transition into modern. In the Modern, 
+everything is explainable by means of reason, logic and all action proceeds by formal rationality. 
+The change in social action is the basis of Weber’s large-scale sense of Rationalization, 
+which led to the disenchantment of society and, as a result, religious motives for action 
+were replaced by rational motives for action. Weber traced the origin of modern rationality 
+(formal rationality) to Protestant Reformation which involves similar principles of rationality 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+and methodical way of life. Basically, he showed how the west developed a rational religious 
+system (Calvinism) that played a key role in the rise of the rational economic system 
+(capitalism).  
+BUREAUCRACY 
+Formal Organisation: a large secondary group, highly organized to accomplish a complex task 
+or tasks to achieve goals efficiently. 
+Bureaucracy is a formal organization or a non-personal organizational model designed according 
+to rational principles to perform tasks efficiently.  
+ 
+task of feeding people (McDonald’s),  
+ 
+task of recruiting civil servants (UPSC),  
+ 
+task of counting population (Population commission),  
+ 
+task of collecting taxes (Revenue services),  
+ 
+task of providing a health service (hospital),  
+ 
+task of providing cab service (Uber/Ola). 
+In contemporary society, just about everything you need or want is created, produced, 
+distributed, and serviced by bureaucracy. The water in the tap, the lights, the streets, the car, 
+the insurance, the food on the table, the table itself, the movies, songs, and books you enjoy- all 
+are the products of bureaucratic organisations. Modern bureaucratic organization and its 
+principles can be found in both public and private sectors. Weber's focus on the trend of 
+rationalization made him concerned with expansion of large-scale enterprises in both the public 
+and private sectors of modern societies. Bureaucracy can be considered to be a particular 
+case of rationalization, or rationalization applied to human organization. Bureaucratic 
+coordination of human action, Weber believed, is the distinctive mark of modern social 
+structures.  
+In order to study these organizations, both historically and in contemporary society, Weber 
+developed the characteristics of an ideal-type bureaucracy. 
+Characteristics of Ideal-type Bureaucracy 
+ 
+High degree of division of labor and specialisation: Complex tasks are broken down 
+into manageable parts with each official specializing in a particular area.  
+● 
+Merit based recruitment: officials are appointed on the basis of merit, technical 
+knowledge. Academic degrees, test results but not emotional considerations, such as 
+family ties or friendship.  
+● 
+Strict separation of private and official ends : The staff that fills the offices does not 
+own the means of production or administration associated with the position. Those filling 
+the position cannot pass the position on to friends or family and once their contract ends, 
+they have no rights to any aspect of the position.  
+● 
+Written rules : The rules of the bureaucratic organizations are standardized and codified 
+(you can look them up in written documents like manuals, handbooks or bylaws). 
+● 
+Impersonal relations: In a bureaucracy, organizational personnel treat clients or 
+customers as cases. In a university setting, student admissions are typically based on 
+academic qualifications and standardized test scores rather than personal relationships. 
+This impersonal approach ensures fairness in the selection process. The impersonality of 
+conduct produces ‘specialists without spirit’. People in such an organization are free to 
+leave the job, and the corporation is free to end the individual’s contract with the 
+organization. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+● 
+Officials not allowed to improvise: The official cannot improvise (playing around with 
+the rules).  
+● 
+Hierarchy of authority: It is a hierarchical organization with a top-down structure of 
+pyramid. There is a chain of command stretching from top to bottom wherein the 
+officials in the lower ranks have to do exactly what the officials in the higher positions tell 
+them to do.  
+These characteristics have made bureaucracies so successful that they have even begun to take 
+over most of the areas of life, from small colleges to MNCs. The whole Bureaucratic organizational 
+design is optimized to keep social-emotional relations and interactions at a minimum and 
+instrumental interaction at a maximum for producing standardized, predictable outcomes within 
+narrow limits of variation. These bureaucratic structures tend to develop in most institutions of 
+capitalism inevitably– economic, political, educational, religious, military, communications and 
+media. A good example of a bureaucracy is a university, where most of these characteristics 
+are expected to exist. Of course, in the social world, no bureaucracy conforms exactly to the 
+ideal type, and there is often favouritism, bending of rules, or incompetence. But many 
+organizations have a large number of characteristics of this ideal type. The manner in which any 
+actual bureaucracy operates can be compared to the ideal type.  
+Disadvantages of Bureaucracy 
+Weber believed that the more an organization approaches the ideal type of bureaucracy, the more 
+effective it will be in pursuing the objectives for which it was established. But he also had major 
+concerns regarding bureaucracy (Weber had very ambivalent views regarding Bureaucracy): 
+● 
+Red tape: procrastination of work and delays in organization makes bureaucracy trying 
+and difficult. 
+● 
+Promotes dictatorship of the officials (inevitability of oligarchy): Since the effective 
+functioning of an organization cannot be made by large number of people in an efficient 
+manner, power gets concentrated in the hands of a few people (Centralisation of power 
+by design). Only the top officials can make major decisions; all others share the common 
+interest of seeing the bureaucratic machine continue.  
+Robert Michels, a friend of Weber, argued that the socialist parties of Europe, despite their 
+democratic ideology and provisions for mass participation, seemed to be dominated by their 
+leaders, just as the traditional conservative parties. True democracy means that each citizen is 
+essentially a legislator. However, as the scale of democracy expands, high level of mass 
+participation becomes unsustainable. Direct deliberate democracy, like a town hall meeting, is 
+pretty difficult to pull off when the populace grows beyond a few hundred citizens. In large and 
+complex organisations (like a state), the power structure inevitably begins to resemble an 
+oligarchy. Michels argued all organisations encounter the iron law of oligarchy- the tendency 
+of an organization to be dominated by a small group of leaders (elites). 
+● 
+Bureaucratic Alienation: Bureaucracy generates passive and rule based human beings 
+who can’t be expressive and creative. This he called as irrationality of rationality. 
+● 
+Iron cage of rationality: is an expression to denote industrious way of life designed 
+to bring efficiency and predictability: establishment of a rigid institutional “iron cage”, a 
+dehumanized organization 
+o 
+Traps professional in a web of rules alienating them from empathetic concerns. 
+o 
+Devalues individual innovation in favor of standardized procedures. Employees 
+may feel like cog in the machines, following predetermined protocols &amp; SOPs 
+rather than using their own judgement &amp; innovative solutions to solve problems. 
+o 
+Tends to be rigid or impervious to change. Creating change in the iron cage is 
+hard. Even if rule is no longer serving the purpose, it can be challenging to alter 
+or eliminate it. This stifles innovation. 
+o 
+May lead to erosion of purpose &amp; meaning in work. People may lose satisfaction 
+at work. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+o 
+Contemporary life is filled with disenchantment: an inevitable result of 
+bureaucratization of modern life.  
+▪ 
+Examples: 
+● 
+Healthcare Administration: Doctors and nurses often spend a 
+significant amount of their time dealing with paperwork, insurance 
+claims, and administrative tasks rather than focusing on patient 
+care. 
+● 
+Education: Teachers may feel pressured to "teach to the test," 
+prioritizing test preparation over more holistic and creative 
+approaches to education. Students may experience stress and a 
+lack of joy in learning. 
+● 
+Technology companies: Even in tech industry, where innovation 
+is highly valued, SOPs can stifle creativity. E.g. a software 
+development 
+company 
+with 
+strict 
+coding 
+standards 
+and 
+development processes may discourage programmers from 
+exploring unconventional or cutting edge approaches to problem-
+solving, as they fear astraying from established procedures. 
+● 
+State Bureaucracy: Government agencies are notorious for their 
+bureaucratic structures and lengthy processes. Citizens may 
+encounter long wait times, excessive paperwork, and a lack of 
+personalized service when dealing with government services. This 
+can be particularly frustrating in areas such as applying for 
+permits, social services, or immigration procedures. 
+Weber’s model of Bureaucracy seems cold &amp; heartless, alienating and impersonal, rule-
+bound, inflexible, and undemocratic. Indeed, many bureaucracies are like this. They are 
+highly efficient which operate on the principle of rationalization where the focus is on 
+logical procedures, rules &amp; regulations are paramount &amp; the subjective concerns of 
+individual are not important. 
+While bureaucracies may seem to limit freedom, they are also necessary to carry out the 
+administration of modern, complex society in efficient &amp; standardized manner. If these 
+bureaucratic forms did not exist, society would be worse off, in that actions would be carried out 
+in an inefficient and wasteful manner. Standardized rules make it less possible for personal 
+favors to be provided and for arbitrary directive to be given. Before condemning bureaucracies in 
+their totality, the overall effect of these organizations, both positive and negative, should be 
+considered.Bureaucracy is a machine with good, legal intentions that nevertheless is subjected 
+to bad results like dehumanization, slowness &amp; corruption. He argued that bureaucratization of 
+society is inevitable and the future belongs to bureaucracy.  
+Responding to Bureaucratic constraints: 
+So how can we benefit from our contact with bureaucracies without being controlled by them? 
+ 
+Informal networking: Even the most overrationalised, McDonaldized Bureaucracy is 
+populated by people who are capable of forming primary group relations as well, who 
+might celebrate Birthdays, throw parties, go out for drinks after work. 
+ 
+Expressive environment: Businesses like Google have come to believe that corporate 
+success and employee well-being are complementary. Larry page embraced the idea that 
+data analysis can create a better &amp; happier work-place. The Google’s human resource 
+department found that women who had recently given birth were leaving at twice Google’s 
+average departure rate, a problem they addressed by increasing maternity leave from 
+three to five months.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Innovation centric ecosystem: Many large businesses are also involved in organizing 
+employee retreats &amp; provide an ecosystem to lower level workers to suggest innovative 
+ways to improve the organization, and upper level managers are required to actually put 
+these ideas into practice, rewarding individual creativity and benefitting the company at 
+the same time. 
+ 
+Focus on roleMission Karamyogi: Read this on your own 
+R.K. Merton: in his article Bureaucratic structure and personality discussed Dysfunctions of 
+Bureaucracy:  
+ 
+Goal displacement: Bureaucrats often engage in “Bureaucratic ritualism”: they 
+become most concerned with “going through the motions” and “following the rules”, 
+rather than keeping rules just as a means. Such workers are Bureaucratic 
+personalities who are concerned with following correct procedures than they are with 
+getting the job done correctly. Such workers can deal routine situations but incapable 
+of handling unique problem. Veblen used the term trained incapacity to 
+characterize situations in which workers have become so highly specialized that they 
+are unable to come up with creative solutions to problems. 
+ 
+Impersonality in procedures may lead to friction between officials and the 
+public. E.g. clients may expect certain sympathy or concern for their problems, but 
+the cold nature of bureaucrats may be seen as arrogant. 
+Bureaucratic incompetence (Peter Principle): People who perform well are promoted. This 
+continues until they are promoted to a level at which they can no longer handle the 
+responsibilities well. They hide behind the work of others, taking credit for accomplishment of 
+junior employees. 
+Charles Page: 
+Actual bureaucracies do not meet this exact description. In reality, a bureaucracy has an 
+informal network (grapevine) too. It evolves over time as a reaction to the formality and 
+impersonality of the bureaucracy. It works better, faster and sometimes even more accurately 
+than formal channels. E.g. It spreads information much faster than do official channels of 
+communication, which tend to be slow and unresponsive.Thus, administrative staff will 
+sometimes “bend the rules a bit” when asked to do something more quickly than usual and 
+sometimes bend the rules in another direction by slowing down. 
+Charles Page coined the phrase Bureaucracy’s other face to describe this condition. 
+Henry Mintzberg 
+ 
+Entrepreneurial Bureaucracy: Organisation where founder makes major strategic 
+decision and directs the work of the HR, marketing, accounting, sales and IT managers. 
+This is the way many companies begin because founders are usually risking their own 
+money (and their dreams) and are nervous about delegating important decisions to 
+anyone else. Managers are nervous about moving ahead without permission every 
+step of the way. This can lead to micromanagement and reduced productivity and 
+efficiency. As companies grow, the entrepreneurial model shifts to one with more 
+decentralized authority and more layers of management. Many businesses that 
+start with this flat structure add more layers as they grow. 
+ 
+Professional Bureaucracy: Mintzberg cites schools, hospitals, and professional practices 
+as example of this structure.Professional organizations rely on highly trained 
+professionals who demand control of their own work. Professional bureaucracy is more 
+democratic than the machine bureaucracy counterpart. So, while there's a high degree 
+of specialization, decision making is decentralized. This structure is typical when 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+the organization contains a large number of knowledge workers, and it's why it's 
+common in places like schools and universities, and in accounting and law firms. 
+However, supporting staff within these organizations typically follow a machine 
+structure. 
+ 
+Machine Bureaucracy: Work is very formalized, there are many routines and 
+procedures, decision-making is centralized, and tasks are grouped by functional 
+departments. Jobs are clearly defined, there's a formal planning process with 
+budgets and audits, and procedures are regularly analyzed for efficiency. These 
+organizations can be very efficient, and they rely heavily on economies of scale for 
+their success. Large manufacturers are often machine organizations, as are 
+government agencies and service firms that perform routine tasks.  
+ 
+Adhocracy: An innovative organization differs from an entrepreneurial organizational 
+model in that the former refers to more control by new founders, while the latter refers 
+to an emphasis on continuing new product development. Innovative organizations often 
+bring in temporary staff to create a new product or service. Decisions are 
+decentralized, and power is delegated to wherever it's needed. 
+o 
+They might include 
+project-based organizations, like filmmaking, 
+consulting 
+and 
+pharmaceutical 
+firms. 
+Adhocracies 
+or 
+innovative 
+organizations like these typically bring in experts from a variety of areas to 
+form a creative, functional team.  
+o 
+The clear advantage of adhocracies is that they maintain a central pool of 
+talent from which people can be drawn at any time to solve problems and 
+work in a highly flexible way. Workers typically move from team to team as 
+projects are completed, and as new projects develop. Alvin Toffler claimed in 
+his book Future Shock that adhocracies will get more common and are likely to 
+replace bureaucracy. Adhocracy is a temporary structure, formed to resolve a 
+given problem and dissolved afterwards. Example, COVID Task Force (30 doctors 
+and scientists), task force to improve India’s ease of doing business rank, Swach 
+Bharat mission task force (city sanitation task force), task force on elimination of 
+poverty (NITI Aayog) 
+The people brought in are experts at what they do, and they often do work for multiple 
+companies. Think of a movie studio making a movie, bringing in a director, producer, 
+scriptwriter and actors to make one film. Pharmaceutical companies often use this 
+management model to put together temporary scientific teams to create new drugs, which 
+are then turned over to the marketing team. 
+However, given the complex and dynamic state of most operating environments, 
+adhocracy is a common structural choice, and it's popular with young organizations that 
+require lots of flexibility. 
+Alwin Gouldner: In his study of miners at gypsum plant in USA found that miners working in 
+gypsum mines could afford to take risks involved in mining because of the sense of unity and 
+cooperation, but when a new manager was appointed, he introduced specific time schedule and 
+organizational characters which increased the degree of bureaucratization and decreased the 
+productivity (efficiency) of the miners (Kind of Hawthorne effect). Hence Bureaucracy can’t be 
+universally efficient/functional. In one line, the degree of bureaucratization varies inversely with 
+the efficiency of work. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Burns and Stalker: Organizations are of two types: 
+Mechanistic 
+organizations 
+and 
+Organic 
+organizations. The degree of Bureaucratization 
+varies with the type of Industry/organization. 
+Mechanistic organizations require formal rules and 
+communication, strict DOL, Traditional Hierarchy for 
+efficiency, whereas Organic organizations work on 
+informal relationships and communications, liberal 
+DOL, flexible rules and participatory decision 
+making. Universities and Ministries are Mechanistic 
+organizations, whereas LevelupIAS would be Organic 
+one. 
+Warren Bennis: changing nature of work (Knowledge work instead of unskilled work, innovation 
+instead of meaningless repetitive tasks, and team work instead of individual work) will lead to 
+modifications in bureaucracy. 
+Jerry Pournelle: IRON LAW OF BUREAUCRACY states that in any bureaucratic organization 
+there are two kinds of people: those who work for the goals of the organization (teachers at 
+LevelupIAS, engineers and MBAs in organizations, scientists at ISRO), and those dedicated to 
+the organization itself (administrative staff, and union representatives who work to protect the 
+first kind of people and image of the organization). Though the first type is efficient, the Second 
+type will be more visible. Visibility is rewarded more than efficiency. The iron law states that 
+in all cases, the second type of person will always gain control of the organization, and will always 
+write the rules under which the organization functions. 
+Latif Chowdhury: has given the concept of Rent-seeking Bureaucracy. There is a division in 
+bureaucracy in the third world:  
+ 
+Bureaucrats at higher level as policy makers  
+ 
+Bureaucrats at lower level as Rent-seekers.  
+The rent seeking behavior of lower-level bureaucrats increases the price of public goods, which 
+affects the common men the most. Public wealth is converted into private gains. 
+THE PROTESTANT ETHIC AND SPIRIT OF CAPITALISM 
+Definition: He defined capitalism as a state of mind concerning the renewal of the wealth by 
+means of continuous, rational, &amp; efficient means. The mindset to earn wealth is as old as 
+human history. However, the desire to earn wealth got an organized form in modern or 
+rational capitalism. 
+Four Ideal Type of Capitalism: 
+● 
+Traditional Capitalism: Selling few products to few clients at a high cost. Traditional 
+capitalist trade in luxury goods (silk, spice, ivory) and their markets are restricted to a 
+few products and a small group of clients. It was visible among silk route merchants and 
+Italian cities. 
+● 
+Pariah Capitalism: borne out of commercial activity of money lending activities carried 
+out by Jews excluded from mainstream society 
+● 
+Booty capitalism: Acquiring wealth by war and plunder (present in tribal societies). 
+● 
+Legal Rational Industrial Capitalism:  
+o 
+Concerned with mass production in an efficient, standardized, disciplined 
+manner to earn vast amount of money. 
+o 
+Factory system, new inventions, new tools and machines are employed. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+o 
+The process has a beginning (investment) and an end (return), is not chance or 
+haphazard, and is coherent and considered.  
+Basically, the way to make wealth has changed. It has gotten rationalized.In Weber’s view, there 
+are many institutional prerequisites which are necessary for emergence of large-scale rational 
+capitalism. 
+Institutional Prerequisites: 
+ 
+Development of western city with a trading structure 
+ 
+trading must not be restricted by irrational restrictions 
+ 
+Separation of productive enterprise from household 
+ 
+Private appropriation of the physical means of production  
+ 
+freedom of the market,  
+ 
+rational technology,  
+ 
+western law, including the separation between corporate and personal property 
+ 
+Bureaucracy to develop framework under which capitalism could develop. The availability 
+of 
+literate 
+administrators, 
+technology 
+of 
+long-distance 
+transportation 
+and 
+communication, writing and record-keeping materials,  
+ 
+Double entry book keeping to allow businesses keep track of inflows and outflows 
+ 
+Rational capitalist organization (calculated administration, a disciplined labour force, and 
+the regularised investment of capital) 
+ 
+Labor must be free to move about to any work in response to conditions of demand 
+ 
+finally, the commercialization of economic life.  
+Weber does not spend much time analyzing these institutional prerequisites for capitalism. His 
+Research Question was: ‘why did rational capitalism, despite existence of these 
+prerequisites in most European countries, develop in Netherlands and England first’?  
+Weber was primarily concerned with the influence of ideas, most specifically religious ideas, in 
+the development of capitalism. Weber claimed that the key to birth of Industrial capitalism 
+lay in the particular religious ideas of Calvinism, a branch of protestantism. The formal 
+religion of these countries was Protestantism.Protestant Reformation had given ideas 
+which somehow abandoned traditional ways. Weber notes that rational capitalism failed to 
+emerge in non-western societies. The only force missing in these societies were the positive 
+sanctions to abandon traditional ways.  
+Particular forms of Protestantism (Calvinism and Puritanism) ingrained a belief among adherents 
+that they should avoid superficial hobbies and commit themselves totally to whatever calling to 
+which God had summoned them. The change in production process, shift to maximum output 
+with minimum prices, strict earning of more and more money, focused minds, disciplined work 
+habits combined with the strict avoidance of all spontaneous enjoyment of life were the ethics of 
+protestants. It is the spirit of ‘unrelenting pursuit of profit’ (reinvestment instead of 
+vociferous consumption) by means of continuous, rational, capitalistic enterprise which are fit 
+for, and demanded by capitalism, and can therefore be termed as Spirit of Capitalism. 
+Weber believed that Franklin’s thoughts in Advice to young Trademen, Autobiography, and Way 
+to Wealth represent the spirit of capitalism:  
+ 
+save time(industrious),  
+ 
+save money (frugal),  
+ 
+money can beget money, make best use of both time and money (inner-worldly asceticism),  
+ 
+be punctual,  
+ 
+earning money is a legitimate end in itself,  
+ 
+and it is our duty to keep increasing our wealth (a lesson in morality).  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+What distinguishes modern spirit of capitalism from the previous forms of capitalism is that the 
+modern form of capitalism is about unrelenting pursuit of making money without concern for 
+indulgence comfort, consumption for oneself and family. The money is made in the glory of god. 
+The traditional spirit was one of “working to live, the new spirit was about ‘living to 
+work’. 
+Such an attitude was not present anywhere in history. This made the rational capitalism of 
+the West unique and distinct than capitalism in the past. Basically, the answer for Weber 
+didn’t lie in changes in social solidarity or technology, but in birth of Religious ideas, 
+specifically, Calvinism and the Protestant ethic. 
+The protestant ethic provided religious sanctions that fostered a spirit of rigorous discipline, 
+encouraging men to apply themselves rationally to acquire wealth. Protestantism made religion 
+more secular and promoted work and entrepreneurism. What started out as a religious ethics 
+was gradually transformed into a work ethic. 
+Since social action has been the subject matter to Weber, he was interested in understanding 
+the rise of large-scale rational capitalism through rationalization of social action.  
+"By such a comparative analysis of causal sequences, Weber tried to find not only the necessary 
+but the sufficient conditions of capitalism". Protestant ethics is a necessary but not a 
+sufficient condition of rational capitalism:  
+PROTESTANT REFORMATION 
+During middle-ages, Catholic church was the dominant religion in Western Europe, and catholic 
+pope was the political leader. However, it was soon to lose its dominance due to social and 
+political grievances against it. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Basically, Weber tried to show that there was a relationship between ascetic Protestantism and 
+capitalism (CAUSAL relationship established).  
+It is argued that, given these necessary conditions, a rational this–worldly ascetic ethic is 
+crucial in the emergence of modern capitalism. To test this thesis Weber went about an 
+experimental cross-cultural comparison of civilizations to discover whether these factors were 
+present and whether a causally dominant ethic was absent. From this exercise he emerged with 
+the finding that, in India, China and the Islamic lands of the Middle East many of the 
+prerequisites of capitalism were absent.  
+In order to establish causal relationships, he tried to understand the motives of ascetic 
+Protestants for adopting capitalist behavior. He believed that the main motive was to 
+convince themselves that they were predestined to go to heaven. Over the years, this work 
+ethic encouraged individuals to set up businesses and re-invest the money (to spend on oneself 
+or luxury is a sin for Protestants). Hence modern rational capitalism was an unintended 
+consequence of religious adherence. Thereafter, he argued that there is an “Elective affinity’ 
+between the teachings of Protestantism and capitalism. 
+Hinduism:  
+ 
+Lack of a Rational Work Ethic: Unlike Protestantism which emphasized hard work, 
+thrift, and rational economic planning, Hinduism did not have a similar emphasis on 
+economic success as a sign of religious salvation. 
+ 
+Caste System and Occupational Rigidity: Caste system limited social mobility and the 
+ability of individuals to pursue economic opportunities outside their assigned caste roles. 
+ 
+Belief in Karma and Reincarnation: The idea that one's current circumstances were 
+determined by past actions made Indians fatalists and defeatists. Weber feels that Hindus 
+have no motivation to improve their economic condition. Therefore, they don’t consider it 
+worthwhile to put in hard work that capitalism demanded. 
+ 
+Asceticism and Worldly Detachment: Hindu ideal of “moksha” or salvation states that 
+our souls can be liberated only when we empty ourselves of worldly desires or “vasana”. 
+The material world is an illusion or “maya”. Hinduism preaches “other-worldly 
+asceticism”. The material world is de-emphasised. 
+Basically, the value-systems of these societies were such that the pursuit of wealth for 
+own sake and rational organisation of work to achieve this purpose did not make sense 
+SECULARIZATION 
+Although the values of hard work, self-control, and self-discipline upon which capitalism is 
+founded have remained and are valued socially, their religious roots have disappeared. Basically, 
+with the growing rationalization, the power of religion to influence our actions has 
+greatly diminished. Weber argues,’ The Puritans (Protestant) wanted to work in a calling; and 
+we are forced to do so’.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+CRITIQUE OF PROTESTANT ETHICS 
+● 
+Amintore Fanfani argues that spirit of capitalism was born in Italian merchant states 
+under the religious umbrella of Catholicism and was the result of general revolution of 
+thought (Renaissance and Reformation). 
+● 
+RH Tawney:  Tawney’s most damning critique was that important capitalist institutions 
+such as banking and long-distance credit preceded the Reformation. In his survey of late 
+medieval economic history, Tawney found no shortage of entrepreneurial energy and 
+observed that, “modern capitalism took root in the 15th century in Italy, southern 
+Germany, and Flanders. Capitalism was the cause &amp; justification of the Protestant 
+Ethic, &amp; not the effect.  
+● 
+Milton Singer To him caste background and tradition may equally be fitted for the 
+industrial development in India. In his study of the leading industrialists of the city 
+of Madras observed through the process of “compartmentalization”, many 
+industrialists kept their business obligations and ritual obligations separate or in distinct 
+compartments. Hence there was no conflict between an individual’s role as a 
+businessman, on the one hand, and a religious person on the other. Capitalism in India 
+can develop within the given cultural norms and institutions of our society. 
+● 
+Meera Nanda: Hinduism has evolved to assist the rapid economic growth. Traditionally, 
+Hinduism denounced wealth as a sin, but the Tele-gurus have changed the way 
+Hinduism values wealth &amp; prosperity, stating it a sign of divine favor. This encourage 
+them to pursue opportunities brought by globalization without any guilt imposed by 
+traditional Hinduism. 
+● 
+Kurt Samuelsson ‘capitalism’ and the ‘capitalistic ethic’ had existed long before the 
+Reformation.” Indeed, the real key to the success of England, Holland, Scotland, and the 
+northern part of Germany lay “in their location on ocean shores of transcontinental routes 
+that were in use hundreds of years before the Reformation.” 
+● 
+JPS Uberoi and Veena Das argue that Protestantism is not a religious specific value. It 
+is present in different religions &amp; the rise of capitalism stimulates people to go for 
+appropriate behavioral changes. Baniyas of Hinduism, Sindhis, Parsis &amp; Punjabis 
+manifest prudent behavior, rational utilisation of money and time, and methodical 
+approach to life. 
+● 
+Weber’s theory of the origins of capitalism cannot be tested with available evidence, isn’t 
+reliable, it cannot be falsified, and it does not add anything to our understanding of 
+contemporary consumer-based capitalism. 
+● 
+Weber concentrated very selectively on certain aspects of religious ethics and interpreted 
+them very narrowly so that they may fit in with his theory. For example, “karma” and 
+“dharma” actually spur individuals to act, to perform their duties, to live up to their 
+obligations. The concept of calling which forms the very foundation of the spirit of 
+capitalism is also prevalent in Hinduism (principle in the Bhagwada Gita of doing one’s 
+duty without thinking of benefit is similar to the doctrine of calling). 
+All these scholars merely refined the ideal type of Weber instead of discarding it as Weber himself 
+was not a mono causal determinist sociologist. 
+MARX AND WEBER COMPARISON 
+It is sometimes suggested that Weber took Marx’s theory upside down. Weber attempted to show 
+that the relations between ideas and social structures were multiple and varied, and that causal 
+connections went in both directions. While Weber basically agreed with Marx that economic 
+factors were key in understanding the social system, he gave much greater emphasis to the 
+influence and interaction of ideas and values on sociocultural evolution. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Weber is often called ‘bourgeois Marx’ to reflect the similarities in the intellectual interests 
+of Marx &amp; Weber as well as their different political orientations. However, he turned Marx 
+upside down on many fronts. 
+Marx 
+Weber 
+Philosophical 
+approach 
+Marx 
+philosophical 
+approach, 
+materialism, 
+emphasized 
+how 
+material conditions shape society 
+Weber’s philosophical approach, 
+called idealism, emphasized how 
+human ideas (beliefs &amp; values) 
+shape society. 
+Subject 
+matter 
+of 
+Sociology 
+Class struggle: Marx believed 
+that historically ruling class &amp; 
+subject class have had conflicts 
+over material interests. 
+Social action: Weber believed 
+that ruling class and subject do 
+not share only economic relation. 
+Purely material interest do no 
+drive the relation.  
+How 
+they 
+viewed 
+differences 
+between 
+societies? 
+Most 
+important 
+differences 
+among societies is how people 
+produce things 
+Rather 
+than 
+categorizing 
+societies 
+according 
+to 
+their 
+technology 
+or 
+productive 
+systems, Weber focused on ways 
+that people think about their 
+world. 
+Members 
+of 
+pre-industrial 
+societies are bound by tradition. 
+People in Industrial-capitalist 
+societies 
+are 
+guided 
+by 
+rationality. 
+Origin 
+of 
+modern 
+capitalism 
+Material 
+conditions 
+like 
+industries were sufficient for the 
+rise of capitalism. 
+Weber suggests that material 
+conditions combined with Ideas, 
+particularly religious ideas, gives 
+rise to modern capitalism. 
+No one planned for the growth of 
+this 
+system 
+to 
+happen, 
+it 
+emerged almost as an accident of 
+history, 
+an 
+unintended 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+consequence 
+of 
+protestant 
+reformation. 
+Definition 
+of 
+capitalism 
+ 
+Marx defined capitalism 
+as a mode of production 
+characterized by 
+profit 
+accumulation. 
+ 
+views capitalism as the 
+central feature of modern 
+western societies 
+ 
+Capitalism is explained 
+as a unique historical 
+occurrence 
+during 
+Industrial revolution era 
+ 
+Weber called capitalism a 
+state of mind: an outlook 
+that involved unrelenting 
+pursuit of wealth as a 
+religious duty. 
+ 
+Weber 
+considered 
+multiple 
+forms 
+of 
+capitalism (Booty, pariah, 
+traditional, and modern 
+rational) 
+and 
+differentiated 
+modern 
+one from previous three. 
+ 
+Capitalism is just one of 
+the aspects of the larger 
+process of rationalization 
+which 
+has 
+come 
+to 
+dominate 
+modern 
+thought and society. 
+ 
+Capitalism has always 
+existed 
+since 
+ancient 
+time. Only the forms have 
+varied. 
+Commentary 
+on 
+capitalism 
+Capitalism 
+characterized 
+by 
+mechanization of production 
+Weber sees not only increasing 
+mechanization 
+of 
+production 
+process, but also increasing 
+mechanization 
+of 
+social 
+structures 
+(e.g. 
+Industrial 
+organization) and with it, an 
+increasing 
+instrumentality 
+in 
+human consciousness. 
+What 
+he 
+means 
+by 
+rationalization is an ongoing 
+process of making all things 
+incredibly 
+efficient 
+and 
+calculable and thus controllable 
+for humans over nature as well 
+as over others. 
+Marx considered capitalism to be 
+highly irrational because it fails 
+to meet the basic needs of most 
+of the people. 
+Weber 
+considered 
+capitalism 
+highly 
+rational 
+because 
+capitalists make money in most 
+efficient manner. 
+In Capitalism, product is not at 
+the disposal of the workers &amp; the 
+workers are separated from the 
+means of production. 
+Marx called this phenomenon 
+Alienation of working class. 
+The separation of the workers 
+from their means of production is 
+NOT 
+peculiar 
+only 
+to 
+the 
+economic process of production 
+and private enterprise. Be it 
+business, 
+government, 
+army, 
+and university institutes, the 
+means are concentrated in the 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+hands of few who control the 
+apparatus.  
+ 
+Soldiers separated form 
+means of waging war 
+ 
+Paid officials separated 
+from 
+means 
+of 
+government 
+ 
+Professors 
+separated 
+from 
+the 
+means 
+of 
+teaching. 
+ 
+Working class separated 
+from 
+the 
+means 
+of 
+production. 
+University: 
+ 
+Professors must abide by 
+standing 
+regulations 
+exactly as workers must. 
+ 
+Professors in university 
+do not own materials, 
+apparatus, 
+machine, 
+blackboard 
+which 
+are 
+used in an institute for 
+chemistry or physics or a 
+clinic.  
+ 
+Universities are property 
+of state and managed by 
+head of institute 
+Weber called this phenomenon of 
+ever-increasing 
+bureaucratic 
+control as Bureaucratization of 
+society/iron cage from which 
+we cannot escape. 
+Socialism: 
+Marx believed socialism to be a 
+panacea. 
+In Socialism,  
+ 
+the means of production 
+would be communally 
+owned by the state run 
+by working class. 
+ 
+socially 
+useful 
+goods 
+would be produced. 
+Socialization of the means of 
+production would merely subject 
+autonomous economic life to the 
+bureaucratic management of the 
+state. The state would indeed 
+become total &amp; socialism would 
+thus lead to a further serfdom." 
+Weber had little faith in the 
+ability of masses to create better 
+society. Socialist society would 
+inevitably be run by organization 
+of professional bureaucrats &amp; 
+state leaders. 
+The "separation" from the means 
+of production continues even in 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+socialism when, instead of a 
+private manufacturer, a State 
+President has the means at his 
+disposal.  
+Weber believed that in socialism 
+we would see an increase in 
+bureaucratization. If socialism 
+were 
+to 
+achieve 
+efficiency 
+comparable 
+to 
+capitalism, 
+it 
+would 
+mean 
+tremendous 
+increase in the importance of 
+professional 
+bureaucrats. 
+Basically, the Socialists can only 
+make things worse by expanding 
+the degree of bureaucratization 
+in society. 
+In capitalism, at least the owners 
+are not bureaucrats, but in 
+socialism 
+even 
+the 
+top-level 
+leaders would be bureaucrats. 
+Weber thus believed that even 
+with its problems “capitalism 
+presented the best chances for 
+the preservation of individual 
+freedom and creative leadership 
+in a bureaucratic world”. 
+Weber 
+considered 
+himself 
+a 
+liberal and he tended to favour a 
+parliamentary democracy within 
+a capitalist organization of the 
+economy. 
+SUMMARY OF WEBER 
+The general direction is clear: the realm of Goal-rational Social action, Formal rationality, legal-
+rational authority is increasing and the realm of Value-rational social action, Substantive rationality 
+and traditional and charismatic authority seems to dwindle away. 
+SOCIAL ACTION 
+Traditional, 
+Affective, 
+and 
+Value-rational 
+Social Action (Wert-rational) 
+Goal-Rational Social action 
+(Zweck-rational) 
+Rationality 
+Theoretical, Practical, Substantive Rationality 
+Formal Rationality 
+Authority 
+Charismatic Authority, Traditional Authority 
+Legal-Rational Authority 
+Capitalism 
+Booty 
+Capitalism, 
+Pariah 
+Capitalism, 
+Traditional Capitalism 
+Legal-Rational Capitalism 
+Benzene</div></div></div></body></html>

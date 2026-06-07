@@ -1,0 +1,3384 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Social Mobility – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Social Mobility</h1>
+<div class="def-box"><div class="label">Definition</div>Social mobility is the movement of individuals or groups from one social layer to another within a stratification system.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Sorokin</b></td><td>Channels of vertical circulation</td></tr><tr><td><b>Lipset & Bendix</b></td><td>Industrialisation → increased mobility</td></tr><tr><td><b>Goldthorpe</b></td><td>Class mobility patterns in Britain</td></tr><tr><td><b>Srinivas</b></td><td>Sanskritization as collective caste mobility</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Vertical</span><span class="kw">Horizontal</span><span class="kw">Inter-generational</span><span class="kw">Intra-generational</span><span class="kw">Structural</span><span class="kw">Sanskritization</span><span class="kw">Open vs Closed</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Ignores women's mobility</li><li>Meritocracy is largely an illusion</li><li>Cultural capital dictates inheritance of status</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU1 (pp. 164–168)</div><div class="src-excerpt">164 
+Social mobility 
+Social mobility- open &amp; closed system, types of mobility, sources &amp; causes of mobility 
+• 
+Social Mobility means change from one social position to another. It normally entails 
+changes in the life-chances and lifestyles. (Life chances- chances of obtaining those things 
+defined as desirable by the society). Having said that, it is important to note that social 
+mobility may not just be limited to class. For example, simply adapting to a new language or 
+mannerisms may increase mobility of a person in a relatively open structure.  
+• 
+Implicit in invoking the concept of social mobility is the recognition of social hierarchy and 
+gradation in society. This gradation is usually in terms of power, wealth and prestige.  
+• 
+Strata sub-cultures tend to be particularly distinctive when there is little opportunity to 
+move from one stratum to another. This opportunity to move decided whether a system of 
+stratification is open or closed. 
+Types of social mobility: 
+(a) Horizontal versus Vertical 
+Horizontal social mobility means movement by individuals or groups from one position to another in 
+society which does not involve a shift into a higher or lower stratum. For example, from one 
+citizenship to another, from one family (as husband or wife) or another by divorce and remarriage, 
+from one factory to another in the same occupational status, are all instances of horizontal social 
+mobility.More contemporary sociologist Anthony Giddens considers that there is a great deal of 
+mobility along the lateral direction in modem societies. He prefers to define horizontal mobility as 
+lateral mobility. 
+Essentially vertical mobility involves a movement which ensures enhancing or lowering of rank. 
+According to Pritrim Sorokin, the direction of the transition there are two types of vertical social 
+mobility: ascending and descending, or 'social climbing' and 'social sinking' respectively.Anthony 
+Giddens refers to vertical mobility as movement up or down the socio-economic scale. According to 
+him, those who gain in property, income or status are said to be upwardly mobile, while those who 
+move in the opposite direction are downwardly mobile 
+Interestingly, Giddens comments that in modem societies vertical and horizontal (lateral) mobility 
+are often combined. For instance, on individual working in a company in one city might be promoted 
+
+165 
+to higher position in a branch of the firm located in another town, or even in a different country. In 
+fact mobility is being considered as a factor of promotions in modern societies. 
+(b) Intra-generational and iner-generational mobility 
+Intra generational mobility talks about individual’s own career-how far they move up or down the 
+social scale in the course of their working lives. It is also often popularly called career mobility. 
+Alternatively, one can analyse how far children enter the same type of occupation as their parents or 
+grandparents. Mobility across the generation is called Intergenerational mobility. Since it just covers 
+one lifetime, it throws less light on the openness of the society as a whole. 
+Studying the American occupational structure, Blau and Duncan have found that a person's chances 
+of moving up the occupational ladder are strongly influenced by (i) amount of education (ii) nature 
+of first job (iii) father’s occupation. 
+(c) Absolute and Relative mobility 
+(d) Structural and Circular mobility 
+(e) Upward and Downward mobility 
+Open and Closed system-  
+• 
+Weber talks of social closure by different status groups, eg caste exogamy crime. 
+• 
+Open systems permit flow of statuses, powers and prestige both horizontally and vertically.  
+• 
+Most open societies tend to be highly industrialised. Additionally,urbanization contributes to 
+vertical social mobility because ascriptive criteria become lessimportant in the anonymity of 
+the city. 
+• 
+Very little vertical mobility is possible in a closed society. Pre-modem Colombia and 
+Indiamore or less approximate such type. In contrast, an open society allows for greater 
+vertical social mobility. 
+• 
+However, even in open societies people cannot move from one stratum to another without 
+resistance. 
+• 
+Blau and Duncan in their study on mobility of different societies that most open societies 
+have fairly high degree of vertical social mobility but the social distance travelled is not very 
+long. 
+• 
+Every society has established criteria - which might be propermanners, family lineage, 
+education, or racial affiliation etc., which must satisfied beforepeople can move to a higher 
+social level. 
+
+166 
+• 
+What makes mobility a reality is a change in occupation structure, enlarging the range and 
+proportion of middle - and upper-level occupations while reducing the proportions of 
+lowerones. Mobility created by changes in the occupational structure of the society is called 
+structural mobility. 
+• 
+Lipset&amp;Bendixstudy on social mobility confirms that rate of mobilitydisplay a basic similarly 
+across industrial societies. But they also point out that the highmobility of industrial societies 
+is less an effect of greater openness of these societies. "Instead they consider the high 
+mobility as primarily caused by structural change of thesesocieties. 
+3. Sources of mobility: Stratification system, Economic criteria, Role of state and Value system. 
+Causes of mobility 
+According to Russian sociologist, Sorokin, there are certain primary factors that affect mobility-in all 
+societies, and secondary factors that are specific to particular societies at particular times. He listed 
+four primary factors, namely the  
+• 
+demographic factor,  
+• 
+the abilities of parents and children,  
+• 
+the faulty distribution of individuals in social positions, and  
+• 
+the change of the environment. 
+1. 
+Demographic factor: In general, it has been observed that the birth rate of higher groups is 
+lower than that of lower groups. Even though the death rates of the lower groups are higher, the net 
+reproduction rate is such that there is usually some room at the top for members of lower 
+groups.This is true not only in terms of higher and lower groups, but also in terms of urban and rural 
+populations. The latter usually have higher net reproduction rates. Despite this, urban populations 
+have been growing much more rapidly than nlral ones. This is due largely to migration, rather than 
+due to a natural increase in population.From the mobility angle, this means that new kind of 
+vacancies are created which must then be filled. 
+2.Talent and Ability:Sorokin notes that usually, abilities of parents and children do not match. In 
+ascriptive societies, children may not always be as suited to their inherited status positions as their 
+parents.Lipsetand Bendix state that there are always new supplies of talent which must be absorbed 
+somewhere or the other. Even in societies with inherited status positions, there were always 
+opportunities for talented individuals to be upwardly mobile. Forexample under feudalism's first 
+age, individuals with military prowess could rise. But critics argue that that’s not always the case, as 
+satire on "The Rise of the Meritocracy" by Michael Young, effectively debunks the myththat the 
+
+167 
+'open' societies are really responsive to talent and ability.The class of origin still matters in that the 
+topmost positions and the lowest positions are largely self-recruiting. 
+3. Faulty distribution of individuals: Pareto says that ‘history is graveyard of aristocracies’.He 
+contended that over time generations lose their innate qualities, or persons from lower strata might 
+exhibit those qualities, and thus a change in the personnel of the elite would take place. 
+4. Change in social environment: Changes of various kinds, economic, social, political, legal, 
+technological, and other, have an effect on social mobility. 
+5. Lipset and Bendix, list five main points, the factors of social mobility in industrial societies. 
+These are: 
+• 
+Changes in the number of available vacancies 
+• 
+Different rates of fertility 
+• 
+Changes in the rank accorded to occupations 
+• 
+Changes in the number of inheritable status positions 
+• 
+Changes in legal restrictions pertaining to potential opportunities. 
+6. Goldthorpecities the work of Miller, who, using more data than Lipset and Bendix, shows that in 
+factthere is a lack of convergence between the rates of mobility of industrial societies. This shows 
+that perhaps it is not industrialization per se, but also other factors, such as cultural factors, the 
+education system etc., which also have a bearing on social mobility 
+7. Barriers to mobility:Marxian viewpoint 
+8. Subjective factors: Aspirations, motivation of people, degree of exclusivity. Merton has also 
+written about the importance of the reference group in determining social behaviour. He states that 
+the individual who seeks to be mobile has as a reference group a non membership group, rather 
+than his own group, goes for anticipatory socialization. 
+Causes for downward mobility: 
+• 
+Downward mobility can occur because certainoccupations have lost in prestige through a 
+reranking of positions, and thus their occupantshave moved down. 
+• 
+In a number of cases however, it may not merely be a case of demotion,but rather, that 
+those very positions cease to exist.For example the coming of polyester and other synthetic 
+fabrics in India has drastically reduced the demand for cotton.  
+Social Mobility &amp; Social Change: Giddens criticizes conventional discussions of mobility which look 
+at classes as fixed categories which can be populated by different people at different times. 
+Schumpeter for example likens classes to buses, which have different passengers at different times. 
+
+168 
+Merton's work on social structure and anomie, sheds more light on this. He differentiates between 
+socially accepted goals and means of achieving these goals. The goals refer to the values of society. 
+Those who accept the goals and the means of achieving them are Conformists. But there may be 
+those who-reject the goals, i.e. The values, as well as the means of achieving them. These people 
+may either retreat from social life, Retreatism, or may rebel against society, Rebellion. In the latter 
+case, they may, as referred to earliest, postulate a new structure of society, rather than seek 
+advancement within the given structure. 
+Give examples like- top 20% control 80% wealth, Scotland wanted to go for vote for independence 
+as 432 individuals controlled 50% of property in Scotland.  </div><div class="src-title">Source: LEVELUP (pp. 236–278)</div><div class="src-excerpt">2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SL Sharma: Instead of diluting or undermining Ethic distinction, modernization has sharpened 
+ethnic diversities, association, mobilizations, and ethno-nationalism. 
+Examples: 
+ 
+Ethnic associations: Democracy eroded the traditional monopoly on power held by the 
+priestly &amp; landed castes. E.g. have been formed on parochial lines. At the time of 
+elections, castes, religion, language, and region play significant roles in the electoral 
+process of country. Caste associations, political parties, mobilization on ethnic lines to 
+demand reservation, defence forces, sports team are formed on primordial lines. 
+ 
+Ethnic diversities: more visibility of Durga Puja, Ganesh chaturthi, rath Yatra, Ravi das 
+Jayanti, &amp; Guru Parva’s processions. 
+ 
+Politicization of ethnicity &amp; Ethno-nationalism: Gorkhaland, Bodoland, Khalistan, 
+Dravidian movement, linguistic reorganization, Hindutva movement. 
+ 
+Traditionalization of secularism: Unlike western secularism, ours is equal respect for 
+all religions. 
+(d) Social Mobility-open and closed systems, types of mobility, sources and causes 
+of mobility 
+OPEN &amp; CLOSED SYSTEMS OF STRATIFICATION 
+Dipankar Gupta argues  
+Hierarchy is only one kind of stratification where the 
+stratas are arranged vertically.  
+ 
+Difference is another kind of stratification. 
+Although 
+differences 
+can’t 
+be 
+hierarchized 
+objectively, very often ranking is imposed on 
+differences.  
+ 
+Social stratification in society consists of both hierarchy and differences.  
+ 
+Some are open stratification systems, while some are closed ones. 
+o 
+Open system: in which hierarchy is legitimated on the basis of quantifiable 
+criterion. E.g. Class as an open stratification has wealth as an objective-criteria 
+which is quantifiable.  
+o 
+Closed system: in which differences based on race, caste, estate, gender are 
+hierarchized without objective criterion. This is where dimensions of political 
+power and prejudice takes over. E.g. Blacks are seen as inferior because in a 
+racist society the white population controls power and use color as an ideological 
+weapon of subjugation. Similarly, in the ancient caste society the Brahmin 
+population who controlled power decided which caste will be superior to which 
+other. 
+Marx was the champion of differences and 
+Weber of hierarchy in study of class, status 
+and party.  At first sight it seems 
+Bourgeoisie 
+and 
+proletariat 
+can 
+be 
+hierarchized but remember one is owner of 
+means of production and hence a class, 
+second is owner of labor, and hence another 
+class. They can’t be hierarchized. They are 
+completely different that way. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Since differences automatically carry traces of hierarchy, it is impossible to think of differences 
+without surreptitiously bringing in hierarchy.  Hence -a society without hierarchy seems 
+implausible or utopian in nature. 
+Open systems of Stratification 
+Closed systems of Stratification 
+Systems in which Hierarchy is quantifiable 
+and legitimized on meritocratic grounds. 
+systems in which Differences based on race, 
+caste, 
+estate, 
+gender 
+are 
+hierarchized 
+without objective criterion (D.Gupta) 
+An open system is one in which different 
+components are recombined in diverse 
+ways. E.g. j2,c1p3,j1,c2p1 (A.Beteille) 
+j- status 
+c-class 
+p-power 
+A closed system is one in which different 
+components are combined in the same way. 
+E.g. j1c1p1,j2c2p2 (symmetrical) A.Beteille 
+Mobility is accepted feature of hierarchy in 
+open system 
+Mobility is strongly discouraged and is not 
+acceptable feature of hierarchy. 
+Mobility is at the level of individuals. They 
+can move up or down or horizontally within 
+system.  E.g. from clerk to manager, a 
+manager to ED and so on.  
+Mobility is at the level of group.  Since 
+hierarchy based on caste, race, gender can’t 
+be resisted/ countered by an individual 
+mobility. Sanskritization is not individual 
+mobility but a group mobility. 
+However, it doesn’t mean individual mobility 
+is absent here. According to Dumont, 
+Hinduism allows for individual mobility 
+provided one becomes sanyasi. 
+In open system, upward mobility does not 
+mean 
+that 
+somebody 
+else 
+would 
+be 
+displaced or must lose status.  
+When a group rises in ranks within a closed 
+system, it must necessarily displace the 
+superior position of some other group. E.g. 
+When a Harijan claims to belong to a 
+Brahmin caste, Brahmins undergo status 
+diminution. Murray Milner said Status 
+hierarchies are zero sum. 
+Such movements take place with relative 
+ease because the movement is at the level of 
+individual who is not marked by difference 
+but positioned according to quantifiable 
+attribute. 
+In such cases, ideological wars have to be 
+waged by the social groups in their bid for 
+upward mobility. E.g. Gender creates only 
+differences, but if it is hierarchized by 
+patriarchal structures, ideological war in the 
+name of feminism is the only solution. 
+Similarly, Caste creates difference only, but 
+if 
+it 
+is 
+hierarchized 
+by 
+Brahmanical 
+structures, ideological war in the name of 
+anti-brahmanic movement is waged. 
+Draws 
+sustenance 
+from 
+quantitative 
+hierarchies.  
+Draws 
+sustenance 
+from 
+Qualitative 
+differences. 
+Similarities between both open and closed systems of stratification 
+Open and closed systems are not always discrete categories and may intertwine.  
+ 
+In every open system, there is a point beyond which mobility is made extremely difficult.  
+ 
+Similarly closed systems have also witnessed tremendous dynamism. Dominating forces 
+of modernization and industrialization brought openness even in a closed system. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SOCIAL MOBILITY 
+Sorokin was the first sociologist who wrote a book on mobility titled “Social and Cultural 
+Mobility”. He was of the opinion that  
+ 
+There is no society which is absolutely closed and no society which is completely open.  
+ 
+No two societies are exactly same in the amount of movement allowed or discouraged.  
+ 
+Further the speed of movement or change may differ from one period of time to another.  
+ 
+The rate of change depends upon the level of modernization of a given society. 
+Factors affecting social mobility (Sources of Social mobility) 
+The rate of mobility in modern societies is determined by structural &amp; individual factors  
+• 
+Motivation: Each individual has a desire/motivation to work hard and improve upon the 
+skills so that one can attain higher social status. 
+• 
+Education: Education facilitates upward mobility, whereas lack of education can lead to 
+downward mobility. It is through education that in modern India the members of 
+Scheduled Castes and Scheduled Tribes are not only able to change their traditional 
+occupation but have also started occupying jobs of higher prestige.  
+• 
+Skills and Training: skills and training facilitate in improvement of the position, this 
+leading to social mobility. 
+• 
+Migration People migrate from one place to another either due to pull or push factors. 
+These persons avail of these opportunities and improve upon their social position.  
+• 
+Industrialization: In the industrial society, the statuses are achieved, whereas in the 
+traditional society like India, the statuses are ascribed according to birth. Hence 
+industrialization facilitates greater social mobility.  
+• 
+Urbanization: Urban settlements offer lots of work and educational facilities to people 
+keeping aside their ascribed status.  
+• 
+Legislation: Enactment of new laws also facilitate social mobility. Legislations like right 
+to education to all, property rights to women, zamindari abolition and reservation 
+resulting in social mobility.  
+• 
+Modernization facilitates social mobility: With coming of Industrial capitalism, the link 
+between caste and occupation is broken, Jajmani system withers away &amp; recognition 
+based on a scribed status weakens. In other words, modernization facilitates social 
+mobility.  
+Anthony Giddens: When the rate of social mobility is high, class solidarity and cohesion will be 
+low 
+TYPES OF SOCIAL MOBILITY 
+Horizontal Mobility  
+According to Sorokin, “Horizontal mobility refers to territorial, religious, political party, family, 
+occupational and other horizontal shifting without any noticeable change in vertical position.” 
+• 
+Inter-religious Mobility 
+• 
+Inter-state mobility 
+• 
+Inter-occupational Mobility (occupation of same prestige, wealth): Certain occupations 
+like Doctor, Engineer, and Professor may enjoy the same status but when an engineer 
+changes his occupation from engineer to teaching engineering, he has horizontally moved 
+from one occupational category to another. But no change has taken place in the system 
+of social stratification. 
+Social mobility: The changes in social position with regard to variations in 
+occupations, prestige, income, wealth, power and social class are referred to as 
+Social mobility. Social mobility is a good indicator of life-chances for the individual. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+VERTICAL MOBILITY 
+There are two types of vertical social mobility: ascending and descending or social climbing 
+and social sinking (Sorokin) 
+ 
+There has scarcely been any society whose strata were absolutely closed or in which 
+vertical mobility, in its three forms: economic, political and occupational, was not present. 
+o 
+E.g. a person belonging to a lower caste and occupying a lower position after 
+winning elections becomes a Minister and occupies a higher position. He may not 
+be able to change his caste but with his economic and political power, he may 
+move upward in class and power.  
+ 
+Proletarianization: refers to the process of non-manual middle class workers losing jobs 
+or getting deskilled due to technology, making them equal to working class in terms of 
+job security &amp; wealth.  
+ 
+Embourgeouisment: refers to process of working class becoming middle class in lifestyle 
+and values as their incomes increase. It was popularized by Clark Kerr in 1950s &amp; 60s. 
+There has never existed a society in which vertical social mobility has been absolutely free and 
+the transition from one special stratum to another has had no resistance. 
+HORIZONTAL AND VERTICAL CAN BE COMBINED AS WELL: If someone working in a 
+company in one city gets to a higher position in a branch of the firm located in another town, 
+this is an example of both horizontal and vertical. 
+INTERGENERATIONAL vs INTRAGENERATIONAL (lipset &amp; Bendix) 
+• 
+Inter-generational mobility: mobility between generations. 
+• 
+Intra-generational mobility: mobility within a person’s lifetime 
+RELATIVE vs ABSOLUTE MOBILITY 
+• 
+Absolute: When population or individual moves up or down in an absolute fashion. E.g. 
+2010- Income (30000), 2021-Income (300000). Absolute upward mobility. 
+• 
+Relative: When individual move up or down compared relatively E.g. You achieved 
+absolute upward in comparison to your own position 10 years back, but your friend has 
+made more than double relatively. 
+STRUCTURAL vs INDIVIDUAL MOBILITY 
+• 
+Structural mobility: Structural mobility refers to mobility that is brought about by 
+structural changes and not because of individual attempts. For example, with invention 
+of computers, people went from blue collar to white collar jobs, Demonetization, 
+Pandemic. An influx of immigrants may also alter class alignments -especially if the new 
+arrivals are disproportionately highly skilled or unskilled. 
+• 
+Individual mobility: Individual mobility is a micro view of social mobility. Individual 
+characteristics such as race, ethnicity, gender, religion, level of education, skills, 
+determination, occupation, place of residence and health determine individual mobility. 
+Opportunity for individual mobility can be restricted by several factors. For example 
+women, certain ethnic groups or disabled person, opportunities for upward mobility are 
+limited. 
+Long Range vs Short Range 
+• 
+Long Range Social mobility: movement from bottom strata to the top. E.g. Lower 
+working class to upper middle class.  
+• 
+Short Range social mobility: movement between strata that are close together. E.g. from 
+lower working class to upper working class. 
+SPONSORED vs CONTESTED (RH TURNER) 
+Theories on Social mobility: 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Functionalist theory Peter Saunders- claimed that UK is a meritocratic society and the 
+inequality that we see is the result of differences in effort and intelligence. Class 
+destinations reflect individual merit much more than class background.  
+ 
+Marxist theory Social mobility is a myth- class society is reproduced.  
+o 
+Goldthorpe: Britain isn’t an absolutely open society. It has limited short range 
+mobility. 
+o 
+Kellner &amp; Wilby gave a rule of 1:2:4 rule of relative hope- whatever the chance 
+of a working-class son being in the professional class as an adult, it was twice as 
+much for an intermediate-class son and 4 times as much for an upper-class son. 
+Basically, there is a greater chance of higher class people staying in that class 
+than working class people moving up. The elite recruit the sons of those already 
+in the elite (elite-self recruitment). 
+ 
+Interpretative theory (Weberian) Goldthorpe argues that people are rational actors who 
+calculate the relative costs and benefits of social mobility. Rates of absolute and relative 
+mobility can be explained by this. E.g. a working class family may see the achievement 
+of a service sector job for their children as success whereas a middle class family will view 
+it as failure. 
+ 
+Feminist theory: A woman’s class used to defined by the class of the male she lived with. 
+Feminist sociologists used to argue that as long as that was the case, social mobility could 
+not reveal much about the impact of gender on social mobility.  
+In UK in the year 2000, government statistics switched from a scheme that measured women by 
+the man’s job to a scheme which measured women by their own job, so female social mobility is 
+now being studied in its own right. 
+Case Studies on Social mobility 
+Social mobility can be assessed on 3 scales –Prestige, Property and power. Open society would 
+be the one where social mobility takes places in all the 3 scales. Different mobility studies are 
+conducted by sociologists to evaluate degree of openness of modern societies of west. Some 
+sociologists take into consideration occupational prestige and others take into consideration 
+income from occupation. 
+GLASS 
+• 
+First study on mobility, 
+• 
+He compared the social class of fathers and sons using statistical data. 
+• 
+Survey in 1949 on 4000 males to study mobility among them. 
+• 
+They were asked their class origin, their first job and their present job- to see if any 
+mobility existed. 
+• 
+Glass found that the social mobility in Britain was short-range intergenerational 
+mobility. Most sons moved to the next class up or the next class down.
+GOLDTHORPE –AFFLUENT WORKERS 1963 
+• 
+Manual workers of assembly line had earned high wages for jobs. 
+• 
+Their increasing affluence made news headlines ‘We are middle class now’. 
+• 
+Goldthorpe et al tested the embourgeoisement thesis by interviewing car workers in 
+Luton. 
+• 
+Goldthorpe claimed they were highly paid, but were not really middle class in attitude, 
+values, morals, behavior because they had no bank accounts, no political knowledge, no 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+job security, &amp; they were paid weekly instead of monthly. It means clear differences 
+remained between them and the non-manual middle class workers. 
+• 
+Only 2/80 were accepted as middle class by other middle class groups. Others had 
+become new middle class- who had their private home and wealth but did not 
+possess middle class outlook, norms, etiquettes, and attitude. 
+• 
+Hence everybody had absolute mobility, but only 2 had relatively upward. 
+Lockwood- BLACK COATED WORKER  
+• 
+While some groups appeared to be showing signs of upwards mobility, others were moving 
+down the class system. It was Black coated workers. 
+• 
+1958, Clerical workers used to wear Black coat and saw themselves as middle class and 
+apart of management (not part of workers). Clerical work was seen as high status job. 
+• 
+They had never unionized because they considered themselves part of management only. 
+• 
+But when educational qualifications became important, and management trainees were 
+introduced, clerk had become less important. 
+• 
+They saw downward mobility as their pay and working conditions were not protected. 
+Goldthorpe noticed that black-coated workers experienced downward mobility, poverty, &amp; 
+marginalisation, whereas affluent workers experienced upward mobility. So mobility took place 
+in both the directions explaining British society as open society. 
+OXFORD STUDY: Goldthorpe and Lockwood 1972 
+Goldthorpe also compared the social class of fathers and sons. 
+10000 males researched using Hope Goldthorpe Scale in England and Wales to test social 
+mobility.  
+There were higher rates of social mobility than in 1949-half of all sons were in a different social 
+class from their fathers. Most of this movement was to a higher social class than down to a lower 
+one. 
+This has been used by functionalist sociologists to show that Britain has become a more open 
+and meritocratic society. 
+Goldthorpe found that those born higher up the social scale had better chances of achieving 
+higher class positions. So equality of opportunity had not been achieved. Refer 1:2:4 rule of 
+relative hope.This study shows Britain is an unfair society. 
+Lipset and Bendix analyzed data from 9 industrialized societies-Britain, France, Germany, 
+Sweden, Japan, Denmark, Italy and USA to see mobility of men from blue collar to white collar 
+work. They found no evidence to suggest US more open than European societies. Total mobility 
+across BCWC line was 30 % in US, and other societies had a range of 28-31. Hence, all 
+Industrialized societies experienced similar changes in their occupational structure which led to 
+upward mobility. 
+IHDS Survey on Social Mobility: In the Indian case, several studies have shown that 
+intergenerational mobility is weaker for individuals from disadvantaged groups such as 
+backward castes and tribes (Scheduled Castes and Scheduled Tribes and Other Backward 
+Classes (SC, ST, and OBC, respectively)), from religious minorities, and for individuals based in 
+rural areas.  
+Dalits or Scheduled Castes (SCs) and especially Adivasis or Scheduled Tribes (STs) are the 
+most disadvantaged social groups in India. Combined with their high rates of poverty, very low 
+rates of social mobility prevail among these social groups.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SOCIAL MOBILITY IN CASTE 
+Generally caste in India and open mobile class structures of America are presented as two 
+contrasting systems of stratification. Though caste is prime example of closed form of ascriptive 
+based stratification, it is not as if no mobility had ever taken place in Indian history, but whenever 
+it happened it faced opposition from powerful castes.  
+MN Srinivas: Varna model of caste presents ritual hierarchy as permanent and static feature of 
+Indian society, but the Jati model of caste varies locally. 
+The important channels of social mobility that we find in Indian society are  
+• 
+Sanskritisation: whenever a caste achieved secular power, it tried to legitimize its status 
+by acquiring traditional symbols of high castes by adopting their customs, rituals, sought 
+services of Brahmins, visiting pilgrimage centres, acquiring knowledge of sacred texts, &amp; 
+adopting vegetarianism. E.g. Reddy from Andhra, Nayyar from Kerala and Marathas, 
+Yadavas seized political power and claimed Kshatriya status.  
+• 
+Desanskritization/de-ritualization – DN Mazumdar: observed that higher castes 
+imitating practices of lower castes and dropping several rituals. Rajasthan study by 
+Shyam Lal argues original Brahmins, Thakur, Rajputs, Punjabi Khatris, Sunars, Sindhis 
+all of them converted to Dalit castes. 1930 Self-respect movement refused the role of 
+Brahmin priest in their marriage ceremonies and rejected Sanskritization process.  The 
+process of De-sanskritisation is very much in fashion nowadays in contemporary India 
+due to its advantages.  
+• 
+Census : also a source of mobility. In one census, caste claimed to by Vaishya, in the 
+next census they laid claims to Brahmins or Kshatriya. They emulated the lifestyle of 
+respective castes to legitimize their proclamation. 
+• 
+Westernization Changes brought about in Indian culture as a result of 150 years of 
+British rule. Changes like technological institutional, ideological and hence had a 
+bearing upon caste mobility also. 
+• 
+Land became a salebale commodity: low caste who could afford land got upward 
+mobility, and upper caste who lost their rights to land suffered downward mobility. 
+• 
+Meritocracy: School, college, army, bureaucracy, business enterprise provided 
+ample opportunities and sources of mobility. E.g. Noniyas of Western UP and Kolis of 
+Surat coast benefitted from new employment opportunities resulting from railway and 
+canal construction. The Telis all over Odisha became wealthy on account of larger market 
+and trade for oil. 
+• 
+Legal system: Before Britishers, the traditional law punishment varied according to the 
+caste of the person committing the offence, while the British laws treated everyone 
+equally. Caste disabilities removal act &amp; positive discrimination has improved beneficial 
+for lower rung. Principle of Universal adult franchise, adoption of Panchayati raj have 
+altered distribution of power 
+• 
+Liberal reformers like rammohan roy, saraswati, KC sen and vivekanada got the evil 
+practices like sati,child marriage, human sacrifice abolished. They did this by infusing 
+elements of rationality and modernity into hindu religion. 
+(e) Conversion to other religions like Islam, Christianity or to Buddhism, Jainism or other 
+heterodox sects  
+(f) Secularization: Traditionally, education as monopoly of Brahmins and twice born castes. 
+with increasing emphasis on rationality and modern education, the notion of purity and pollution 
+weakened and today it is common to see people of different castes work together in factories and 
+even dine together in restaurants. 
+(g) Migration &amp; urbanization: After Industrialization, place of residence and food habits are 
+influenced more by individual’s workplace and occupation than by his or her caste or religion. 
+Also, a person who might be a Brahmin by caste may work in a shoe factory. 
+(h) Renouncing the world and taking to the life of mendicant, i.e., becoming a Sanyasi or a 
+Preacher. 
+In Conclusion, no Society is absolutely open, no Society is absolutely closed. It is a matter 
+of Degree, not of Kind. 
+Thank You ! 
+Benzene
+
+11/22/23, 1:59 PM
+Educational Inequality In India In 2022: How To End Disparity In Education | Her Circle
+https://www.hercircle.in/engage/get-inspired/achievers/educational-inequality-in-india-in-2022-how-to-end-disparity-in-education-3075.html#:~:text=Why does educational inequality exist,collectively responsible for ed…
+1/3
+Get-Inspired
+Educational Inequality In India In 2022: How To End Disparity In
+Education
+Team Her Circle  |  Jul 30, 2022
+When it comes to our very own country, unfortunately, the disparity in education has no bounds even in this day and age. India’s
+education landscape is highly uneven. Differences based on caste, class, and gender are examples of how these inequities show up and
+end up in our very own society. Children in India, especially rural India, have substantially lower chances of having access to schooling
+in English. Geographical differences can make these disparities worse. It also has to do with the incapacity to instil a passion for
+learning in the younger generation. Lastly, the purpose of education for most children is carrying forward one’s family legacy, getting a
+secure job and supporting their family until one reaches retirement. There obviously can be so much more value added to this
+purpose. 
+Why does educational inequality exist?
+Not one but various factors have led to educational inequality in India. Factors such as lack of infrastructure, class, linguistic exclusion,
+. Additionally, in
+geography, gender inequality, caste discrimination and so on are collectively responsible for educational inequality
+contrast to attempting to make the kids like learning and let them take it from there, the majority of teachers believe they simply need
+to teach children in order to achieve good test scores. Due to income inequality in our nation, many young people have no choice but
+to work in order to support their families and cannot devote all of their time to studying. Given below is a detailed analysis of the
+various factors leading to inequality in education in India. 
+Class
+According to data conducted by Oxfam in 2020, the richest 10 per cent of Indians controlled approximately 74 per cent of the nation's
+wealth. The disparity between the rich and the poor has always played a huge role in inequalities in education in India. India is a
+developing nation, with most of its opportunities cushioned in the urban cities. On the other hand, children from rural areas and
+socially disadvantaged groups such as SC, ST, and OBC do not receive fair chances or an equal number of opportunities in the
+educational system to succeed at the top of their abilities. Numerous governmental programmes have been developed throughout the
+years to reduce the gap between various socioeconomic categories. 
+Linguistic Exclusion
+While it is probably a major contributor to issues with educational access and socioeconomic mobility in multilingual emerging
+cultures, language has been generally ignored in studies of inequality. In post-colonial countries, it is typical for elites to hold onto their
+positions of authority while disenfranchising the majority of the population, which communicates in local languages, through the
+employment of European languages in formal education, government, and the economy.
+The case of linguistic minorities has received the majority of attention in studies of language-based inequality thus far, while the
+developmental implications of a more equitable environment for widely spoken languages in education, training, and access to
+livelihoods have received much less attention. Additionally, despite the recent rise in interest in the economic implications of language,
+the management of multilingualism in the economic sphere and its implications for economic growth has not yet received enough
+attention. 
+Due to Geography home
+help
+videos
+connect
+goals
+Link copied!!
+LevelUP IAS
+Benzene
+Sociology Foundation 3.0 
+Handout#13 
+
+11/22/23, 1:59 PM
+Educational Inequality In India In 2022: How To End Disparity In Education | Her Circle
+https://www.hercircle.in/engage/get-inspired/achievers/educational-inequality-in-india-in-2022-how-to-end-disparity-in-education-3075.html#:~:text=Why does educational inequality exist,collectively responsible for ed…
+2/3
+First, let's talk about geographical disparity, often known as the inequality that students and teachers experience based on geographical
+circumstances. The main factor for geographical inequality in India is the disparity in development levels between urban and rural
+areas. In India, all significant development initiatives take place in cities, which encourages the establishment of brand-new, state-of-
+the-art educational facilities in metropolitan areas. Urban educational institutions have superior amenities with nicer furnishings,
+smarter facilities, playgrounds, clean water availability, medical facilities, competent teachers, counselling, more job options, and much
+more. Rural institutions not only lack all these amenities, but also even the most fundamental sanitation and hygiene provisions.
+Unfortunately, numerous government schools in India lack basic amenities including adequate classroom space, clean water, and
+preparations for good lighting. These deficiencies contribute to growing inequality.
+Gender inequality 
+When we think of gender inequality in India, health, educational, economic, and political disparities between men and women in India
+are naturally factored in. The profoundly rooted patriarchal structures are primarily to blame for gender inequality. Systemic
+subordination is the practise of discriminating against women from before conception. Men and women are both impacted by the
+complex issue of gender inequality in India. Since the goal of education is to create knowledge makers who can utilize their acquired
+information to the greatest financial advantage, gender equality and equity in education are closely tied to the democratic growth of
+society. 
+Caste Discrimination 
+Education disparity has been further exacerbated by the unequal allocation of opportunities based on social class and caste. One of the
+main causes of educational inequality in India is the caste system. India is a diverse nation with many different social groupings, each
+with its own set of ideals and principles. They operate in accordance with their values, and anything that goes against their values is
+unacceptable to them.
+The rigidity of various socio-cultural groupings is creating problems in our nation’s very own educational system. The prospects for
+education for the youth of this nation are strongly impacted by the significance of social ideas and the function of caste in every
+individual's life in India. Caste has a significant impact on decisions about children's schooling. Children from Dalit communities in India
+frequently must travel further to attend the village's main school, which may be caste-segregated as they prefer studying in schools
+with a higher percentage of single teacher and schools with poor infrastructure.
+How does educational inequality affect the disabled?
+Even in today’s world, where technology and our very own perspectives have evolved significantly, educational inequality in India still
+happens to affect the disabled. The Indian education system is not well designed to suit the disabled. Inclusionary education is
+described as 'a system of education where students with and without disabilities learn together and the system of teaching and learning
+is suitably adapted to meet the learning needs of different types of students with disabilities' by the national Rights of Persons with
+Disabilities Act, 2016 (RPWD Act). For children with special needs, the states of Andhra Pradesh, Bihar, Uttar Pradesh, and Rajasthan
+have created a road map for implementing residential Bridge Courses that would help them build readiness skills, academic
+competencies, and enthusiasm for effective integration into regular schools.
+COVID-19
+The issue of educational inequality in India and other countries got worse because of COVID-19. The drive for online-based learning in
+India's quest to establish a 'new normal' wasn't viable in the long run according to India TODAY's report. There is much too much
+diversity and difference among students across the nation whilst the access to the internet and technology is on the lower end.
+home
+help
+videos
+connect
+goals
+Link copied!!
+Benzene
+
+11/22/23, 1:59 PM
+Educational Inequality In India In 2022: How To End Disparity In Education | Her Circle
+https://www.hercircle.in/engage/get-inspired/achievers/educational-inequality-in-india-in-2022-how-to-end-disparity-in-education-3075.html#:~:text=Why does educational inequality exist,collectively responsible for ed…
+3/3
+According to data conducted by Oxfam in 2020, the top 10 per cent of the nation's wealthiest families have access to digital learning
+tools, while more than 320 million young people do not. By striving to get children back into classrooms as quickly as possible, we can
+stop the imbalance from COVID-19 from getting worse.
+How to counter educational inequality?
+The government policies have had and will always have a huge role to play in overcoming educational inequality in India. Government
+policies could change the course of infrastructure, facilities, and job opportunities as well as educate the citizens of India about the
+importance of quality education. A few suggested solutions to bring about a positive change and improvement in the condition of
+families with lower levels of income include making public transportation easily accessible, improving sanitation facilities, providing
+clean water and surroundings, and giving special consideration to educational institutions.
+It’s safe to conclude that economic, social, technical, geographical, and ownership factors all contribute to the disparity in education.
+The signs and the root reasons for India's uneven educational system are well known and comprehended. Some of the actions that
+must be taken to address educational equity include concrete modifications to legal provisions, initiatives to educate and train teachers,
+improvements to government implementation, monitoring, and enforcement capacities and increased funding for education.
+FAQs:
+1) Is there inequality in education?
+Absolutely. For adults from lower-income households, the rise in inequality is accompanied by a statistically negligible decline in the
+number of years spent in school. These two estimates, when combined, suggest that rising economic disparity was linked to rising
+inequality in educational attainment.
+2) Can proper and equal education reduce inequality in India?
+Equal access to formal education may significantly reduce inequality in our nation. Schools may be locations where children from
+affluent and low-income households can make friends and overcome barriers to inequality. They may fight the laws that maintain
+economic injustice in society at large and provide young people with the skills they need to go out into the world and create more just
+societies.
+home
+help
+videos
+connect
+goals
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+POLITICS &amp; SOCIETY 
+Sociologists have a distinctive approach to studying governmental power and authority that 
+differs from the perspective of political scientists. For the most part, political scientists focus 
+on studying how power is distributed in different types of political systems. They would 
+observe, for example, that the United States’ political system is divided into three distinct 
+branches (legislative, executive, and judicial), and they would explore how public opinion 
+affects political parties, elections, and the political process in general. Sociologists, however, 
+tend to be more interested in the influences of governmental power on society and in how 
+social conflicts arise from the distribution of power, and in what way power is distributed in 
+the society and who is affected by that power in what way.  
+SOCIOLOGICAL THEORIES OF POWER 
+MARXIAN THEORY OF POWER:  
+MARX : Power is a zero sum game (gains for some entailing equivalent losses for others) 
+and there is a direct link between Power and wealth.  
+ 
+Society always consist of classes and the 
+state always represent the interest of 
+powerful classes.  
+ 
+Political power is a function of economic 
+power and political leaders run system in 
+the interests of more powerful people. 
+ 
+Marx 
+gave 
+monocausal 
+&amp; 
+economic 
+determinist explanation for the relation 
+between three. Class defines status and 
+power. Power and status are product of 
+class position. 
+ 
+The implication is that there has to be a 
+party or a group which will work in the 
+interest of working classes. They are called 
+socialists.  
+WEBERIAN THEORY OF POWER (CONSTANT SUM): 
+Power can be legitimate and illegitimate. When power acquires legitimacy or justification it is 
+understood as authority.  
+He distinguished 3 Ideal types of authority  based on 3 different sources of legitimacy: 
+Power: the chance (he is not being determinist) of a man or a group of men to realize 
+their will in spite of the resistance by others. To have power in society, one doesn’t 
+have to be wealthy, educated, or a king as ordinary people with little or no 
+wealth/education can also exercise power. 
+Benzene
+Sociology Foundation 2024 
+Batch - 3.0 
+Handout#14
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Traditional authority: Power legitimised by respect 
+for long-established cultural patterns .  
+o 
+Traditional Authority declines as societies 
+industrialise &amp; traditions weaken. A U.S. 
+President would never claim to rule ‘by the 
+grace of God’ as many rulers in the ancient 
+world did. 
+o 
+Around the world, there are still hereditary 
+rulers who claim a traditional right to rule. But 
+this claim is increasingly diluting in modern 
+society. 
+o 
+Traditional authority is also a source of 
+strength for patriarchy, the domination of 
+women by men. 
+o 
+For example, 
+ 
+Chinese emperors in the past were 
+legitimized by tradition 
+ 
+Hereditary family rule of nobles in 
+medieval Europe,  
+ 
+Kshatriya rule according to ancient 
+culture of India. 
+ 
+Charismatic 
+authority: 
+power 
+legitimised 
+by 
+extraordinary personal abilities that inspire devotion 
+and obedience. 
+o 
+Unlike traditional and legal rational authority, 
+charismatic authority depends less on a 
+person’s ancestry or office and more on 
+personality. 
+o 
+Charismatic leaders have surfaced throughout 
+history, using their personal skills to turn an 
+audience into followers. 
+ 
+For example, Hitler, Jesus Christ, 
+Napoleon, Lenin, Nehru, Gandhi, Mao 
+all had power to influence us. 
+ 
+Legal-rational authority: This is power legitimated by 
+legal rules and regulations.  
+o 
+Unlike traditional authority, rational-legal 
+authority comes not from family background 
+but from a position in gvernment organizaton.A 
+traditional monarch rules for life, but a modern 
+president or prime minister first accepts and 
+later on gives up power according to law. 
+o 
+It is found in modern organizations and 
+bureuacracies and in formal organizations.  
+ 
+Authority of deans and classroom teachers rests on offices they hold in 
+bureaucratic colleges and universities. 
+ 
+Head of department of a University has power to issue letter of 
+termination to professors.  
+Unlike Marx, Weber believed that Power need not emerge only from class position, rather it 
+may emerge from status or party (associations of people with similar interests) too. 
+CRITICISM of WEBER: STEVEN LUKES: considers Weber’s power as too narrow. He argues 
+Power has 3 Dimensions/faces/sources, rather than just one. 
+ 
+First Dimension: DECISION MAKING--&gt; Open face of power Ability to make and 
+implement decisions (Authority). E.g. Parliament introduces a bill which is debated in 
+the house of parliament, and eventually becomes the law.Weber addressed only this 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+particular face of power. This open face is most democratic and transparent as citizens 
+can see the decision making process for themselves. 
+ 
+Second Dimension: AGENDA SETTING--&gt;Secretive face Power to set agenda and 
+limit what is being discussed. Issues are avoided from discussions. Decisions set  
+behind clsoed doors. E.g It is not parliament which is powerful, rather those who made 
+parliament debate over the issue. 
+ 
+Third Dimension: SHAPING DESIRES:  Insidious facePeople are manipulated 
+into believing that government is acting in their best interests (Ideological 
+manipulation/hegemony). Feminists argue men exercie power over them by 
+persuading them that being a mother and housewife are most desirable roles for 
+women. We were persuaded into believing that  Iraq had weapons of Mass destruction, 
+Korea is undemocratic nation, &amp; Congress is not fit to rule. 
+ 
+Marx and Weber =  Power is a zero sum game.  
+ 
+Parsons (Functonalist) = Power is a variable sum. Lets see how. 
+FUNCTIONAL THEORY OF POWER  
+(variable sum-both mutual gains and mutual losses of power are possible) 
+Parson: Power is functional for the system as a whole. 
+ 
+Power is a resource used for the realisation of collective goals(like economic 
+expansion &amp; higher living standards, and eradication of poverty) in society. This 
+theory assumes that people share a consensus on central concerns like freedom , 
+protection from harm, economic expansion policies &amp; raising standards of life. 
+ 
+The more collective goals are realized, the more cooperation exists in human 
+society, system is maintained, and thus the greater is the power that resides in 
+the social system and vice versa. 
+ 
+This theory views state’s exercise of power to be legitimate rather than coercive, since 
+it is held to be based upon the acceptance and cooperation of the population. 
+ 
+People deposit their in political leaders just like money is temporarily deposited in 
+banks. Just like money develops interest, the power generates benefit for the collective 
+whole. This way power resides ultimately with members of society as whole. 
+ 
+Variable Sum: power in society can increase/decrease depending upon the degree of 
+realisation of colelctive goals. 
+ 
+So Parson comes close to Weber as Weber also talked about legitimate 
+authority (leader’s authority is not arbitrary or based on coercion). 
+CRITICISM  
+ 
+Parson failed to appreciate that power may be used to further sectional interests 
+rather than to benefit society as whole.  
+ 
+Parsons assumed that society as  a whole has collective interests.  
+Pluralist theory(discussed in next page) came as a critique of Functional theory of power. 
+PLURALIST THEORY (Politics is a free market) 
+ 
+Classical Pluralist (Robert Dahl and Polsby) 
+ 
+Elite Pluralist (David Marsh) 
+Pliralist theory developed in response to Parson’s Functional theory of power. Parson believed 
+that people as a whole possess the power. Pluralists, on the other hand, argued that a select 
+interest group, and not people as a whole, possess the power and share influence in the 
+governemnt. The public acts as bystanders in the pluralist model of power. 
+Power is distributed among many competing groups: Trade and professional associations, 
+environmentalists, civil rights activists, business and financial lobbies. The democratic 
+activity is provided by Pressure Group. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Pluralist view of Society  
+ 
+As society becomes larger, it becomes more differentiated which is expressed through 
+sectional interests. 
+ 
+Society is made up of competing interest groups &amp; Power is widely dispersed 
+throughout many competing interest groups (Dahl).  
+ 
+Whilst various divisions in society clearly exist along class, age, gender, religious 
+and ethnic lines, no one division is seen to dominate an individual's life. Each 
+group is assumed to have equal access to the power structure, and can influence 
+influence decision. 
+ 
+State is neutral and negotiates between these groups and state officials. State serves 
+neither its own interests nor those of any single group or class 
+Examples: 
+ 
+Farmers group: Mazdoor kisan 
+Samiti, Bharatiya Kisan Union: 
+interest is to secure minimum 
+support price, loan waivers, power 
+cost waiver, rebates in electricity 
+dues. 
+ 
+Drivers association: Indian 
+Federation of App Based Transport 
+Workers 
+ 
+Teachers group: Delhi university 
+teachers association: to absorb 
+Adhoc and contractual teachers. 
+ 
+Students group: Students union: 
+DUSU demand refund of fees for 
+students who lost parent sin covid. 
+ 
+Lawyers group: Indian Lawyers 
+association: 
+demand 
+insurance 
+coverage and pension. 
+David Marsh : Criticism of Dahl’s Classical pluralist theory. 
+Elite pluralists agree with classical pluralists that there is “plurality” of power, however this 
+plurality is not “pure” as some people and groups have more power than others.  
+ 
+Not all Pressure groups are equal- some have more influence over government than 
+others. 
+ 
+State cannot act as honest broker as it is impossible to govern without using 
+power and without favoring certain groups. For example, Famers and Banks have 
+competing interests. Farmers want loan waiver, and Banks want the loan back in 
+order to prevent rise  of NPAs. Raymond Aron argues, ‘govt becomes a business of 
+compromise’. 
+ELITE THEORY OF POWER 
+It came mainly in response to the Marxian theory of power and differs from both functionalism 
+and pluralism theory. Whereas Marx’s focused on the role of the masses, Pareto offered an 
+elite theory: society inevitably is dominated by a small elite (even in supposedly democratic 
+societies) that operate on the basis of enlightened self-interest. Since masses are 
+dominated by non-rational forces, the masses are unlikely to be a revolutionary force. 
+Classical Elite :  
+Pareto and Mosca: 
+ 
+Elites: “a class of the people who have the highest indices in their branch 
+of activity.” They have following qualities:  
+ 
+superior personal qualities,  
+ 
+cunning and intelligent nature 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+leadership qualities 
+ 
+organisational capabilities 
+Elites are basically the most successful in their occupation.   
+ 
+Non-Elites: those who are inferior to elites in these attributes. 
+There are 2 types of Elite: 
+ 
+Governing Elites/Ruling elite: those who directly 
+or indirectly 
+play 
+considerable role in 
+the 
+functioning of government.  
+o 
+Lions : those who are brave, decisive, rule 
+by force, emphasize established ways, and 
+rule 
+through 
+small, 
+centralized 
+and 
+hierarchical bureaucracies. E.g. dictators 
+o 
+Foxes : those who rule by manipulation, co-
+optation, deceit, decentralisation, &amp; larger 
+bureaucracies. E.g. 
+Liberal 
+democratic 
+leaders. 
+ 
+Non governing elites: those who pursue their artistic or scientific passion and are 
+not in Political power. E.g. media elite, educational elites, financial elites, 
+credentialed elites. 
+Circulation of Elites: 
+He cautioned that Ruling/Governing Elites remain dynamic and not a constant.  
+ 
+The current governing elite starts to decline and is replaced/challenged by a 
+non governing elite or higher element of the masses (non elite) through wars 
+and revolutions. 
+ 
+Secondly, we may see replacement of one governing/ruling elite, due to its 
+degeneration or decay, by another governing/ruling elite due to rise in its 
+possession of attributes required to rule. 
+ 
+Thirdly, through assimilation, the new elite merging with elements of the old. 
+He used the metaphor of a river to make his point. Most of the time, the river flows 
+continuously, smoothly incorporating its tributaries, but sometimes, after a storm, it floods 
+and breaks its banks. 
+History is all society is about Circulation of Elite between  
+ 
+Governing elite and non-governing elite.  
+ 
+Lions and Foxes within Governing elite. 
+Social change occurs when Instead of proletarian revolution, we see elite from masses 
+replacing ruling elite. This is cyclical theory of social change (circulation of elites).  
+Circulation of elite is necessary for healthy social change.  
+Social change occurs when current governing elite becomes corrupt, complacent, and 
+increasingly concerned with maintaining their own interests. As a result, a period of decline 
+sets in. At this point, a new elite group emerges to challenge and replace the existing elite. 
+The new elite is characterized by its dynamism, energy and a willingness to take risks. The 
+circulation of elites occurs as the old elite is replaced by the new elite. 
+These theories reflected on the time when fascism and nazism promised people's rule but 
+ended up as elite rule.Well, even in a democratic society, the decisions usually reflect the 
+concerns of the elite rather than the wishes of the people. 
+Relevance of Pareto’s classical elite theory in contemporary times 
+ 
+Election cycle: when countries experience democratic elections, it involves 
+displacement of the existing elite and the rise of new political leadership. E.g. Fall of 
+a leader and rise of new one. 
+ 
+Corporate cycle: corporate takeovers show circulation of elites. We see many 
+established companies losing their dominance to budding startups. E.g. fall of a 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+business tycoon and rise of unicorns, Flipkart vs traditional retailers, Ola &amp; Uber bs 
+traditional taxi services, Paytm vs Banking, Makemytrip bs traditional travel agencies. 
+Bihar’s case study on Circulation of Elites (Badri Narayan): 
+Robert Michels studied socialist parties in Europe and found that all parties tended to 
+develop a dominant elite at the top of their organisation even though all were advocating a 
+socialist idoelogy that claimed that power should be widely spread.He called it Iron law of 
+Oligarchy to explain that political parties develop bureaucratic tendency of concentrating 
+power in the hands of a few. 
+Power Elite  
+C.W. Mills explained Elite rule in institutional rather than psychological terms. Power elite" 
+are those that occupy the dominant positions in the dominant institutions”. 
+The 3 dominant positions in the 
+dominannt Institutions are : 
+ 
+The 
+major 
+corporations 
+headed by corporate rich 
+ 
+The 
+military 
+headed 
+by 
+Military leaders 
+ 
+The 
+federal 
+government 
+headed by Executive branch. 
+Features of Power elite 
+ 
+Similar social backgrounds: 
+They are born of the same 
+upper class, are Protestant, 
+native born Americans, from 
+urban areas in the eastern 
+USA. 
+They 
+ensure 
+their 
+sons/daughters manage similar positions of the same status (Elite self-
+recruitment).  
+ 
+They control key decision making process in USA. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+They attend the same preparatory schools and Ivy League 
+universities.  
+ 
+They practice endogamy 
+ 
+CW Mills called them ‘Quasi-Hereditary castes’. 
+ 
+Their close assoication help them promote their own 
+interests at the expense of ordinary people. 
+ 
+Interchange of the personnel among the three elites(a 
+corporation director might become a politician and vice 
+versa).  E.g. 
+o 
+Colin Powell moved from a top position in the US 
+military to become secretary of state 
+o 
+Vice President Dick Cheney has moved back and 
+forth between powerful positions in the corporate 
+world and the federal government. 
+ 
+They have unprecedented power and manipulate masses. 
+For example, American entry into Second World war, Iraq invasion, atomic bomb on 
+Hiroshima, Demonetization in India, Introduction of CAA and NRC all over India had 
+no reference to the people in decision making. People were manipulated to consider it 
+right. 
+Significance of Power elite: 
+ 
+Governing elites protect fundamental rights, economic elites provide employment 
+opportunitirs and innovation, whereas the military elites protect national security of 
+democracy. 
+ 
+They make trunk decisions: Trunk decision represent basic choices (welfaring the 
+budget, aid to families, healthccare, foreign policy, nuclear policy. 
+ 
+They govern global social order and rate the democracies all over the world. 
+ 
+They represent the voice of the masses. 
+POLITICAL ELITES IN INDIA 
+Yogendra Singh:  
+ 
+Before independence: High degree of cultural and status homogeneity. All of them 
+came from upper caste, urban, middle-class background of English education. The 
+top group was exposed to foreign culture and was educated there. 
+ 
+Post-Independence: Low degree of homogenity equality and equal opportunity has 
+given rural, middle/lower class, and breakdown of in the hegemony of upper caste. 
+By and large Indian political elite still comes from upper-middle class.  
+R. Ahuja:  
+ 
+Pareto’s Circulation of elite refers to movement in which individuals circulate between 
+elite and non-elite, this theory does not hold good in the context of Indian society. In 
+India, the governing elite at a higher political level (national) are recruited not from 
+non-governing elite at the same level, but from governing elite at lower level (state, 
+district or block level). Once these elite rise from state or district level, they never go 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+back to the old level but continue to function at higher level as long as they are active 
+in politics. It means there is no circulation between governing and non-governing 
+elites, rather we have upward movement of the elite within the group of 
+governing elites. 
+Elite theory and Communist societies 
+ 
+Raymond Aron and Milovan Djilas : In USSR political, economic, and military power 
+concentrated in the hands of unified elite which has absolute power. Politicians, trade 
+union leaders, generals, managers all belong to one party (Communist party). Ruling 
+minority in communist societies employ power primarily for self enrichment 
+rather than for the benefit of society as a whole. 
+ 
+David Lane:  criticized self enrichment claim by Aron. He argues that principal 
+aim of Soviet Elite  has been industrialization and economic development of USSR. 
+Ruling elite do not enjoy absolute power. Leading scientists, managers have 
+influenced the policies and decisions of political rulers. 
+SUMMARY: 
+POST MODERN THEORY OF POWER 
+Postmodern approach to politics involve wider range of activities than state and political 
+parties. They tend to see a difference between modern politics and postmodern politics. All 
+the previous theories of the state are known as structural theories because it sees people as 
+being controlled or determined by external structures. 
+Foucault : Power relations are not localised in the relations between the state and its 
+citizens,or  between classes or between men and women only. Power is not even exercied by 
+the people, rather is exercised through the people.  
+ 
+People are embedded in a web of power relations. It means power is not possessed by 
+people, rather power circulates in a  web. 
+ 
+Power doesn’t operate through structures but discourses.  
+ 
+One of Foucault’s aims was to undermine the notion that the emergence of modern 
+political liberalism and its characteristic institutions (e.g., individual rights and 
+representative democracy) in the late 18th century resulted in greater freedom for the 
+individual. He argued to the contrary that modern liberal societies are oppressive, 
+though the oppressive practices they employ are not as overt as in earlier 
+times. Modern forms of oppression tend to be hard to recognize as such, because they 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+are justified by ostensibly objective and impartial branches of social science through 
+a process of normalization. 
+ 
+Disciplines are produced to normalize or abnormalise certain behavior as rational or 
+irrational, legal or illegal, acceptable or non-acceptable. 
+ 
+Foucault viewed modern bureaucratic institutions as exuding a spirit of rationality, 
+scientific expertise, and humane concern but as really amounting to an arbitrary 
+exercise of power by one group over another. 
+ 
+Knowledge comes from dominant figures like judges, doctors, psychiatrists who, due to 
+their knowledge, have the authority to establish conversations about a social 
+issue.Think of the way we discuss Dalits(undeserving,untouchable, impure, 
+women(emotional,homemaker, and irrational), muslims(jihadi,fundamentalist).This 
+knowledge is shaped by the discourse. Similarly, how we explain  insanity is influenced 
+by the way powerful groups  define it, how we understand the normal sexual behavior 
+is also defined by the dominant groups. There is no such things as universal normal 
+sexual behaviors. We have rather marginalised other sexual behaviors to the extent that 
+dominant one becomes normal.  
+ 
+Basically, he suggested Knowledge cannot be separated from power.Therefore, it is 
+meaningless to speak in name of reason/truth.  Knowledge, instead of being 
+connected to universal idea, is connected to Power. 
+FEMINIST APPROACH TO POWER 
+Shulasmith firestone: history of societies has been history of sexual struggle: Power 
+struggle between men and women at home, in the workplace, education and in wider society. 
+Many feminists separate the power men have over women into two “spheres”, the public and 
+the private spheres.  
+ 
+In the public sphere such as the workplace and politics, the balance of power is 
+becoming more equal. For example, government laws and legislation mean both men 
+and women must be paid equally. 
+ 
+In the private sphere that the greatest inequality lies; government laws and 
+legislation can’t directly affect the family. For example, women normally have the 
+childcare duties, and will often perform the ‘triple-shift’.  
+Feminist Carol Pateman said that this inequality in the private sphere directly stopped 
+women from gaining power in the public sphere. 
+STATE-CENTERED THEORY OF POWER 
+Theda Skocpol:  Argues that functionalists, Marxists, pluralists, and neo-marxists have all 
+tended to see the state as shaped by external pressures and have neglected the possibility 
+that the state can shape society. She has theorized state centric theory of power and 
+rejected society centered theories. 
+The goals of the state may not always be in the interest of either classes or corporate or PGs, 
+for states can have their own goals. The contemporary Big Tech vs States clearly how that 
+state is trying to serve its own interest (accountability of citizens). 
+Sources of Power  
+ 
+Different scholars have different ideas of sources of power. 
+ 
+Robert Michel &amp; Vilfred Pareto- Inherent in the personality and the organization. 
+ 
+Marx: in economic structure  
+ 
+Weber: Class, status group and party all are sources of power  
+ 
+Parsons: Value consensus and common goal achievement  
+ 
+Pluralists like Dahl- Pressure Groups (minorities) 
+ 
+Michael Mann would identify 4 sources of power-ideological, economic, military, &amp; 
+political.  
+ 
+Other: number, Skills and abilities, Media, Resources, organisation etc. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+PRESSURE GROUP 
+Any interest group whose members share common beliefs,opinions and goals and try to 
+influence policies of the govt.to promote a cause and further their goals. They mobilize 
+popular opinion of the masses in their favor by campaigns in order to change the law or 
+legislation.. E.g. Campaign against arms trade, Greenpeace, &amp; Naz foundation. 
+PG is a Pluralist concept as it represents sectional interest. 
+Functions of PG: 
+ 
+Checks authoritarian tendencies in the government. 
+ 
+Political socialization: Promotes orderly political participation of citizenry in 
+government by staying outside party politics. 
+ 
+Promotes sectional intersts (environmentalists, business associations, human rights 
+association, gender rights association) 
+ 
+Influencing legislation: They influence the political power to a great extent and that is 
+why they are termed as ‘Anonymous empire’. E.g. VHP and RSS. 
+Pressure applied by PG in four ways : 
+ 
+Electioneering :By contributing to the funds of political party and by placing in public 
+offices persons who can favor them. 
+ 
+Propagandizing:   Influencing public opinion and thereby gaining an indirect 
+influence over government, since the government in a democracy is substantially 
+affected by public opinion. 
+ 
+Lobbying: They influence policymakers, judges, legislators, and also civil servants. In 
+other words, they are the people who influence the government bodies 
+ 
+Provision of expertise: Govts can’t operate without specialised knowledge of PGs. 
+This way , PGs influence policies of the govt. Richard Lambaert calls them 
+‘unofficial government’, which implies that no governemnt can run without taking 
+their view into consideration. 
+ 
+Traditional means: like violent activities, Satyagraha, vandalism, or even well 
+organised strike or Bandh. 
+Almond and Powell: Classification of PGs 
+ 
+Assosiational PG(registered body)- Organised groups formed to pursue limited goals. 
+E.g. Trade Unions like AITUC, Teachers association (DUTA), Lawyers association, 
+doctors assoiation (regarding pension, provident fund, insurance etc) 
+ 
+Non assosiational PG : These are informal groups based on ascriptive features like 
+Kinship, ethnicity, status, and religion. E.g.  Caste groups(harijan sevak sangh and 
+Marwari associations), Tribal groups (NSCN, Jarkhand Mukti Morcha), language 
+groups (Hindi sahitya sammelan and Tamil sangh), women rights organization 
+ 
+Institutional PG They are strictly part of the government machinary and strictly 
+raises its protests with constitutional means. E.g. Political parties, legislatures, 
+armies, bureaucracies and churches. An example of institutional group can be the 
+West Bengal Civil Services Association 
+ 
+Anomic PG : some PGs are alienated from the political system and they take law 
+into their own hands. Moist, terrorist organization and criminal gang. E.g. NSCN-
+K,Khasi students union, Kashmir liberal front,ULFA, All assam students union 
+(AASU)etc. 
+In a new world democracies(transitional democracy),Anomic and non associational PGs 
+predominate over assosiational &amp; institutional PG. 
+Maurice Duverger: What is of utmost concern is the rise of Pseudo-Pressure group 
+(specialists who use pressure politics not for themselves, but for others usually for monetary 
+considerations). E.g. Mass media  
+Eckstein:  Pressure groups play the role of hide and seek in politics. They gain political 
+power without electoral means.Pressure group politics represents something less than full 
+politicisation of groups and something more than utter depoliticisation: the role of PGs 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+dwindles between the poles of full politicisation like that of political parties and also non 
+politicisation like that of economic or cultural organisation. 
+Myron Weiner argues that in India, 
+ 
+PGs are viewed as vote banks by the governments. Governments patronise them to 
+serve their own interests. For example, VHP, Cow vigilante groups and Bajrang dal 
+are patronised by the governments.Due to such groups, issues like marital 
+rapes,LGBT rights,and even plights of flood victims go unreported (PGs representing 
+them are low in numbers). The former represents the appeal that can be exploited, 
+while the latter represents appeal from the exploited.   
+ 
+PGs are of 2 types:  
+o 
+Community associations: membership is ascriptive 
+ 
+Based on Caste, religion, tribe, and language. E.g. Brahmin Sabha, 
+Nair society, Sanatan Dharma sabha, Parsee Anjuman, Anglo-Indian 
+christian association 
+ 
+Religious &amp; tribal associations have resulted from fear of being 
+culturally obliterated in the process of modernisation. E.g. Akali Dal 
+has agitated for creation of sikh majority state. 
+ 
+PGs are organized mainly around traditional loyalties to caste,religion, 
+community 
+and 
+also 
+with 
+regional, 
+linguistic 
+and 
+ethnic 
+loyalties.Weiner terms them ‘community associations’. Rajput sabha, 
+Jat organizations, Jain sabha are engaged in the process of 
+protecting their caste/religious interests rather than promoting 
+a larger social, economic, cultural or environmental cause 
+beneficial for the whole society. 
+o 
+Mass organisations: membership is voluntary (achieved) 
+ 
+Association of peasants, industrial workers, businessmen and 
+students. 
+o 
+The number of community associations 
+ 
+is likely to increase as the pace of social change increases," and  
+ 
+the increase in such associations is likely to have a stabilizing effect. 
+Western PGs 
+Indian PGs 
+Mass 
+association 
+dominate 
+over 
+community associations 
+Community associations dominate over 
+mass organizations, Caste groups play 
+significant role 
+organized to safeguard economic, social, 
+cultural interests, 
+Indian PGs are organized for protecting 
+religious, 
+caste, 
+regional 
+and 
+ethnic 
+interests 
+In USA, PGs take interest in foreign 
+policy issues 
+In India, PGs do not seem to have interest in 
+foreign policy, but in domestic policy issues 
+POLITICAL PARTIES 
+Pressure Group 
+Political Party 
+Pressure 
+group 
+do 
+not 
+participtate 
+directly in acquisition of power. They 
+seek to influence men who wield power. 
+Political party strive to acquire power by 
+electing and choosing ministers 
+A group of people with common interest, 
+opinions, 
+or 
+aspirations 
+and 
+come 
+together to achieve common objective. 
+A group of people who come together to 
+contest elections  
+Membership  base &amp; interests are narrow 
+Membership base &amp; interests are wide. 
+Parties can’t represent just a sectional 
+interest as they need mass support during 
+elections . 
+Informal &amp; need not be registered 
+Formal 
+&amp; 
+registered 
+with 
+Election 
+commission 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+They are self appointed members and 
+therefore not accountbale to people. 
+They are elected by the people to power and 
+therefore accountable. 
+They may use extra-constitutional means 
+to get their way. 
+They rely on constitutional mechanisms to 
+influence the government. 
+May dilute on completion of interest. 
+They emerge &amp; dissipate based solely on 
+necessity 
+Keeps growing and evolving 
+PGs do not require ideology. 
+A party requires an ideology which enables 
+it to have an identity.E.g. Congress party-
+Socialism, secularism, democracy 
+Communists- Interest of workers, peasants 
+etc. 
+Dynamic Relationship between the two: 
+PGs may become or giv rise to political parties.  
+ 
+In Maharashtra, Shiva sena was a PG and it has now become a political party. 
+ 
+In Karnataka, Karnataka Rajya Sangha (KRRS) was a PG and it has now become 
+a political party in karnataka. Name is Sarvodaya Karnataka Party (SKP). 
+ 
+Congress emerged as a pressure group of Intellectuals, professionals and 
+commercial classes. 
+ 
+Cultural &amp; Religious group RSS gave rise to establishment of Bhartiya Jana sangh 
+in1951 
+ 
+India Against corruption gave rise to AAP. 
+Caste no longer have a local base but have spread out horizontally with development of 
+commucations, urbanisation, and UAF. 
+ 
+Mahars organised themselves into Scheduled Castes Federation. 
+ 
+Palli caste organised TamilNad Toiler’s party and Commonwealth party to demand 
+greater educational opportunities and power. 
+ 
+DS4 gave rise to BSP.  
+Political Parties (opposition) may act as Pressure Groups: 
+ 
+In 1952, CPI and Bhartiya Jan Sangh acted better as Pressure groups rather than 
+opposition parties. 
+Political parties may have corresponding students organisations PGs 
+ 
+ABVP 
+ 
+AISF 
+ 
+NSUI (National student union of India) provide futue leadership to congress 
+ 
+Seva Dal ( grassroot front organisation of INC) 
+ 
+VHP a unit of BJP 
+ 
+AITUC a unit of CPI 
+ 
+Congress ‘Syndicate’ (Group of congress leaders who were in control of party’s 
+organisation) in 1967. 
+Political parties can’t be seen as the sole transmission belts on which political ideas 
+are conveyed from citizens to legislature and executive. PG is another mechanism 
+through which ideas are conveyed, and parties keep adapting to the pressures and demands 
+of such groups. 
+Types of political party systems 
+ 
+Uni-party system : In China- CPC, Vietnam, Cuba (Communist party of Cuba), and 
+Korea (Workers party of Korea). This isn’t a democratic option coz at least two parties 
+must be allowed to give choice to voters.  
+ 
+Two-party system : USA and UK. Power shifts between two main parties. Several 
+other parties may exist and contest election but only the two main parties have a 
+serious chance of winning majority of seats. Two party system in India from 1977-80. 
+ 
+Multi-party system:  India, Pakistan, Brazil, Canada, and Russia(United Russia, 
+Communist party of Russian federation, In such a system, various political parties 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+join hands in coalition to form a government. Multi-Party system is messy and 
+politically unstable, but allows a variety of interests and opinions to enjoy political 
+representation. 
+Each country develops a party system that is conditioned by its context and culture.  
+Poltitical Parties in India: Their evolution &amp; Growth 
+Pre-Independence: 
+ 
+1885: Establishment of INC. It represented interest of all sections of society. 
+Formative phase dominated by Moderates like Dada Bhai Naoroji, Surendra Nath 
+Banerjee, GK Gokhale &amp; Extremists like Lal Bal Pal. 
+ 
+Post WW1: INC led by Gandhi, and formation of other parties like Muslim League, 
+CPI, Hindu Mahasabha. 
+Post-Independence: 
+4 Phase of Post-Independence Party System in India. 
+ 
+1947-67: ONE PARTY DOMINANT PARTY SYSTEM:By general election of 1952, 
+Indian national Congress was the pre-dominant party. Its biggest asset was that it 
+drew people from all walks of life. It had Brahmins, leftists, rights, dalits, backward 
+classes, upper castes, farmers-both rich &amp; poor, industrialists, workers, minorities, 
+adivasis and women. Along with Nehru, it had leaders like Kamaraj &amp; Jagjivan ram 
+representing OBCs and dalits. Remained dominant political party till 1967 at 
+centre as well as states.  
+o 
+This period is called One Party Dominant system. Although a number of 
+other political parties existed and operated politically (Jana Sangh &amp; CPI), yet 
+the central space of politics was occupied by the Indian National Congress 
+only (Dominance co-existed with competition).  
+o 
+Jana Sangh was formed in 1951 by SP Mukherjee in response to the 
+dominance of Congress party. Jan Sangh was right wing political party &amp; a 
+political arm of RSS. Jan Sangh existed from 1951 to 1977. 
+o 
+However, at state level some parties were able to challenge the supremacy of 
+congress. E.g. CPI in Kerala and West Bengal. 
+ 
+1967-77: DECLINE OF DOMINANT PARTY SYSTEM  
+Rajni Kothari argues that changes in the nature of party system in the decades 
+after 60s was the consequence of changed socio-economic and demographic 
+profile of polity: decline in agricultural production, serious food shortage, depletion of 
+foreign exchange reserves, failure of land reforms, sharp rise in defense expenditure, 
+devaluation of rupee, increase in price of essential commodities, &amp; growing 
+unemployment.  
+ 
+Acute factionalism &amp; Congress Split: The growing differences over the 
+Presidential elections in 1969, after the death of Zakir Hussain. Indira Gandhi 
+Rajni Kothari &amp; W.H. Morris Jones: The party 
+system 
+during 
+the 
+first 
+two 
+decades 
+after 
+independence was termed as the Single Dominant 
+Party system. As per their classic studies, a 
+dominant party system is a multi-party system, in 
+which INC enjoyed dominant position despite free 
+competition among parties. 
+Maurice Duverger: A party is dominant if it 
+ 
+Outruns its rival over extended period 
+ 
+It identifies itself with the nation as a whole 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+supported VV Giri and Syndicates supported Neelam Sanjeeva Reddy. The 
+Syndicate expelled Mrs. Gandhi for violating party discipline. When she left, 
+more than 400 congress supporters walked out and came to be regarded as 
+the Congress (R), where ‘R’ stood for Requisitionists. It came to be regarded as 
+the New Congress and projected itself to be pro-poor in nature. 
+ 
+Increased mobilisation of regional, ethnic, and communal groups.E.g. 
+DMK, a regional party in TamilNadu secured clear majority by leading 
+massive anti-Hindi agitation against the centre on the issue of imposition of 
+Hindi as official language. DMK won 1967 assembly election. 
+o 
+Rise of Dominant castes: By the beginning of the seventies, the land-
+owning socially dominant sections belonging mainly to the 
+backward castes had attained sufficient economic strength (in the 
+backdrop of land reforms) to demand a share in political power. 
+The entry of these backward castes challenged the domination of 
+traditional political elite (congressmen). OBCs no longer accepted 
+Savarna leadership of congress.  
+o 
+Congress-opposition System: Non Congressism (Coalition of non-
+congress parties at state level): came together to form joint legislative 
+parties (called Samyukt Vidhayak Dal) that supported non-Congress 
+governments. They felt that the inexperience of Indira Gandhi and the 
+internal factionalism within the congress provided them an opportunity 
+to topple the congress. In the other eight States, coalition 
+governments consisting of different non-Congress parties were 
+formed.  
+ 
+Dravida Munnetra Kazhagam (DMK) came to power in Tamil 
+Nadu. 
+ 
+The Communists in Kerala came to power on their own. 
+ 
+The Communists in West Bengal came to power as part of a 
+coalition. 
+ 
+In Uttar Pradesh, Madhya Pradesh and Bihar, an alliance of 
+Congress rebels, Jan Sanghis, and Socialists got together to run 
+state governments. 
+o 
+Choudhary charan singh left congress in 1967 and 
+formed Bhartiya Kranti Dal (Alliance of AJGAR) which 
+initiated coalition politics at state level. He formed Lok 
+Dal party to cater agricultural issues in 1979. 
+o 
+Chowdhary Devi lal left congress in 1971 and formed 
+Bhartiya Lok Dal in 1974 (Haryana) opposed to the 
+rule of I.Gandhi. 
+o 
+In the politics of numbers, the lower castes and Dalits 
+were brought into politics, initially, in the context of 
+the patron-client relationship. As clients of the locally 
+dominant castes, their numerical strength was used in 
+the interest of their patrons. However, as the momentum 
+to the participatory politics was created, the nature of 
+lower caste politics was also changed who later formed 
+their own parties. 
+ 
+Y.Yadav: called upsurge of other backward castes (OBC) into politics as “first 
+democratic upsurge”: monopoly of the Congress and the Savarna castes was 
+challenged for the first time in North India. Democracy was deepened through 
+a greater assertion of non-elite groups.The upsurge brought a great many new 
+entrants from the ‘middle’ castes or the OBCs into the game of electoral politics 
+and turned it truly competitive.  
+ 
+Lucia Michelutti: Yadav’s ethnographic study of Yadavs of Mathura. ‘we are 
+caste of politicians’ 
+ 
+C.Jeffrelot: Called the rise of lower castes in North India as India’s Silent 
+Revolution. Today India's most populous state, Uttar Pradesh, is controlled 
+by lower-caste politicians, as is Bihar, and lower-caste representation in 
+national politics is growing inexorably. Jaffrelot argues that this trend 
+constitutes a genuine "democratization" of India. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Morris-Jones: declared this phase as emergence of 'a market polity' in which 
+the number of opposition parties were brought 'fully into the market place, 
+and competition that had previously occurred intra-party(conflcit), was 
+now brought into the realm of inter-party conflict.' 
+ 
+1977-89: India moved towards Two party system- 
+o 
+1975-77 was the period of emergency in India.  
+o 
+When emergency was lifted &amp; new elections called in 1977, opposition political 
+parties like Congress (O), Bhartiya Jan Sangh, Socialists, Congress for 
+democracy and Bhartiya Lok Dal combined to form Janta party.  
+o 
+Constitutive elements of Janta Party were: 
+ 
+Socialist Party of India- led by Raj Narain and George Fernandes 
+ 
+Congress for democracy –founded by Jagjivan Ram (Leader of SC 
+communities) in 1977 against the rule of I.Gandhi. 
+ 
+Bhartiya Jana Sangh-founded by SP Mukherjee in 1951 against 
+Congress dominance. 
+ 
+Bhartiya Lok Dal- founded by Chowdhary Devi Lal in 1974. 
+ 
+Congress (Organisation)- led by Kamaraj  
+o 
+SAD, DMK, CPI (Marxist) also supported Janta Party 
+o 
+All these had different ideologies but they forged coalition (Janta party) because 
+they shared common interest: interest was to oust congress. 
+o 
+In 1977, Janta party defeated the congress and the Janta leader Morarji Desai 
+became India’s first non-congress PM. However, unlike Congress’s one-party 
+dominance, Janta party was a coalition system at the centre.  
+o 
+Later on, the continuous in-fighting and ideological differences made the 
+Janata government unable to effectively address national problems. Morarji 
+Desai was forced to resign &amp; his successor Chowdhary Charan singh also 
+failed to retain support.  
+o 
+Eventually Neelam Sanjeeva Reddy called fresh elections in 1980. At this point 
+of time, BJP was formed from the Jan Sangh. 
+o 
+The Janata split once again gave advantage to the Congress. 
+o 
+Congress (I) returned to power at the Centre in 1980 and remained there until 
+1989. 
+ 
+1989-2014: Coalition politics (UPA &amp; NDA): MULTI-PARTY COALITIONS replaced 
+the ONE PARTY DOMINANCE: Instead of single party majority governments at the 
+national level, India seemed to be moving towards a minority coalitions &amp; 
+multiparty system’. 
+o 
+National Front/ Third Front (1989-90): colition of political parties led by VP 
+Singh, convenor of Janta Dal (another coalition). It formed the government in 
+1989-90. It offered a third option to indian voters. ChandraShekhar was PM 
+after VP Singh. 
+o 
+Yogendra Yadav: The almost simultaneous and sudden occurrence of three 
+events – the extension at the Central level of affirmative action to OBCs, the 
+BJP’s Rath Yatra movement to demolish the Babri Masjid and replace it with 
+a Ram temple &amp; the dismantling of the license-permit-quota Raj and the 
+onset of economic liberalization all together created an extraordinary 
+opportunity for reworking the established political alignments.  
+ 
+Mandalisation &amp; Dalitisation of Politics: New political parties in 
+parts of India emerged campaigning with direct reference to the status 
+and well-being of Scheduled Castes (SC) and/or Backward Castes (BC, 
+also called OBC). 
+ 
+Consequence: Congress lost dominance in North &amp; West India. 
+Muslims joined SP and RJD, Dalits joined BSP, section of Hindus 
+joined BJP. India seemed to be moving to multiparty system at national 
+level. 
+o 
+United Front (1996-1998): coalition government of 13 political parties formed 
+in India after the 1996 general elections led by Janta Dal leaders like IK Gujral 
+and HD Dewe Gowda. This coalition was replaced in 1998 by another coalition 
+led by the Bharatiya Janata Party (BJP).  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+o 
+Y. Yadav: Called this India’s second democratic upsurge: Trends of 
+Bahujan Participation in Electoral Politics in the 1990s. Adivasis, Dalits and 
+Muslims in villages and small towns more likely to exercise their franchise 
+than wealthy upper-caste Hindus in the cities. 
+ 
+Samajwadi party founded in 1992- mainly a party of Yadavs 
+ 
+Lalu Yadav founded Rashtriya Janta Dal (RJD) in 1997- entirely 
+Yadav caste-dominated political party, most prominent in Bihar. He 
+mobilized Yadav, Muslims, and some other castes and formed a 
+formidable equation to win elections. He raised a popular slogan 
+against upper caste people: “bhoora baal saaf karo” (Removing the 
+Brown Hair)—a Hindi slogan referring to acting against upper caste—
+to win elections. After becoming the Chief Minister of Bihar, Yadav gave 
+special attention to the Yadav community and used democracy as a 
+tool in their socio-economic uplift. The Yadav were given preference in 
+government jobs. There used to be special wards for Yadavs in public 
+hospitals, where they received free treatments. A caste that had been 
+unheard 
+of 
+and 
+unrepresented 
+in 
+Indian 
+democracy 
+since 
+independence suddenly started ruling one of the largest states in India. 
+ 
+The political rise of Yadav also influenced other castes as well.  
+ 
+Ram Vilas Paswan founded Lok Janshakti Party - a 
+Scheduled caste-dominated political party--in 2002 
+ 
+Nitish Kumar founded Janta Dal United—largely a Kurmi-
+based party—in 2003. The power dynamics shifted from upper-
+caste people to historically disadvantaged castes. 
+ 
+2014: Second One Party System. 
+IDEOLOGY POLITICS VERSUS IDENTITY POLITICS 
+Ideology politics 
+Identity Politics 
+It refers to competititon of political 
+parties and individuals based on different 
+set of ideologies about how society 
+should be organised and governed. 
+It refers to the mobilization of political 
+support based on experiences of certain 
+social groups, such as race, gender, sexual 
+orientation, religion, or ethnicity.  
+Ideology 
+politics 
+revolves 
+around 
+differing political and economic theories. 
+role of government, economic systems, 
+individual rights, and more 
+Identity politics centers on the experiences 
+and rights of specific social groups. 
+homosexuality, 
+women’s 
+rights, 
+tribal 
+rights, minority issues, dalit rights etc. 
+Examples: 
+Capitalism 
+vs 
+Socialism, 
+Globalisation 
+vs 
+Self 
+reliance, 
+Surveillance 
+vs 
+right 
+to 
+privacy, 
+Environmentalism 
+vs 
+developmental 
+agenda. 
+Examples: LGBTQ+ movement, Dalit 
+Politics, Mandal Politics, Civil rights 
+movement, Dalit movement, Demand 
+for reservation, separate state based on 
+linguistic 
+identity. 
+Identity 
+politics 
+emerged in India in 50s and 60s. It was 
+associated with Caste associations, ethnic 
+groups, linguistic groups, and religious 
+organisations. 
+Functional theory 
+Pluralist theory 
+Overlap: There can be intersections between ideology and identity politics. For instance, a 
+feminist movement may address both gender-specific issues and broader ideological debates 
+about societal structures. In practice, these two types of politics are not mutually 
+exclusive and often intersect, as political issues are complex and interconnected. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+DEMOCRACY 
+Democracy is a form of government in which political power is vested in the hands of the 
+people, either directly or through elected representatives 
+Types of Democracy: 
+ 
+Direct democracy: Direct democracy is a form of democracy in which citizens have 
+the ability to participate directly in the decision-making process rather than relying 
+solely on elected representatives. 
+ 
+Referendums: Referendums are a common form of direct democracy where 
+citizens are asked to vote on specific issues or proposed laws.  
+ 
+Examples include the Brexit referendum in the United Kingdom, where 
+citizens voted on whether the UK should leave the European Union, and 
+the Swiss system of frequent referendums on various policy matters. 
+ 
+Initiatives and Propositions: In some countries, citizens can propose new 
+laws or changes to existing laws through initiatives or propositions. If a certain 
+number of signatures are gathered, these proposals are put to a vote.  
+ 
+California in the United States, for instance, is known for its use of ballot 
+initiatives. 
+ 
+Citizens' Assemblies: Some regions or countries convene citizens' assemblies, 
+which are randomly selected groups of citizens who deliberate on specific 
+issues or policies. Their recommendations may influence or directly shape 
+government decisions.  
+ 
+Ireland's Citizens' Assembly on issues like abortion and marriage 
+equality is a notable example. 
+ 
+Town Hall Meetings: At the local level, town hall meetings or community 
+forums allow residents to discuss and vote on local issues. These meetings 
+often involve town or city officials and are a direct way for citizens to have a 
+say in local governance. 
+ 
+Digital Democracy: The internet has enabled various forms of direct 
+democracy, such as online petitions and e-voting on specific issues.  
+ 
+Platforms like Change.org and participatory budgeting initiatives in some 
+cities allow citizens to voice their opinions and make decisions directly 
+online. 
+ 
+Elite democracy: form of governance in which political power and decision-
+making are concentrated in the hands of a small, privileged group of individuals 
+or organizations, rather than being widely distributed among the general 
+population.  
+ 
+Corporate Interests: In some democratic systems, corporations and 
+business interests have a significant impact on policymaking through 
+lobbying &amp; financing. 
+ 
+Party Elites: In multi-party systems, the leadership of political parties can 
+wield considerable power, often without much input from the rank-and-file 
+members of the party.  
+ 
+In every organisation that seems democractic, small group of dominant 
+figures make decision rather than having deliberation with rank &amp; file 
+(ordinary people) of organisation.  
+ 
+Participative democracy: democratic system where citizens actively participate 
+in the decision-making processes of the government and have a direct influence 
+on policies and governance. It is a form of democracy that goes beyond the basic 
+concept of representative democracy, where citizens elect representatives to make 
+decisions on their behalf. Participative democracy seeks to involve citizens in a 
+more direct and active manner. 
+ 
+Panchayati Raj System: The Panchayati Raj system in India is a 
+decentralized form of local self-governance that allows people at the 
+grassroots level to participate in the decision-making process. It involves 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+elected representatives at the village, intermediate, and district levels 
+(Gram Panchayat, Panchayat Samiti, and Zila Parishad) who have the 
+authority to make decisions on various local issues. 
+ 
+Right to Information (RTI): The Right to Information Act in India allows 
+citizens to access government information, which promotes transparency 
+and accountability.  
+ 
+Social Movements and Protests: Assembly, protest, and movements 
+help people to raise their voices and influence government decisions. 
+ 
+Citizen Engagement: Various mechanisms, such as public hearings, 
+consultations, and feedback systems, are used to involve citizens in the 
+decision-making process at different levels of government.  
+ 
+At the district level, citizens can participate in District Development 
+Coordination and Monitoring Committee (DISHA) to voice their opinions 
+and concerns.  
+ 
+They also conduct Social Audit. 
+ 
+At national &amp; state level, various ministries have set up Citizen Charters to 
+increase public participation.  
+ 
+MyGov facilitates Participatory Governance, Digital Democracy or Jan 
+Bhagidari by- 
+ 
+Two-Way Communication: Two-Way Communication is one of the 
+core aspects of Participatory Governance.  
+o 
+MyGov facilitates the same through ChatBots, Social Media 
+Engagement and Innovative Platform. 
+o 
+Suggestions from Citizens for Union Budget, Draft Education 
+Policy, Draft National Youth Policy and so on are obtained for 
+understanding the aspirations of the last person standing in 
+line; this enables conversations and acts as Feedback Loops 
+for Policy Initiatives.  
+o 
+Infusing Collaborations: MyGov enables Citizen-Citizen 
+and Government-Citizen Collaborations. Like-minded 
+citizens can work on Ideas together; Citizens can portray their 
+Ideas. They can participate in Government campaigns – Logo 
+Design, Theme Design, Merchandise Design and other 
+Creative Spaces. This facilitates – Creative Disruption and 
+Out-of-the-box Ideation. 
+B.R.Ambedkar: Democracy is “a form and a method of government whereby revolutionary 
+changes in the economic and social life of the people are brought about without bloodshed.” 
+Democracy in itself is a form of “associated living”. Associated living refers to the vision of a 
+society where individuals from diverse backgrounds and communities come together to live 
+in harmony, equality, and cooperation.  
+B.R. Ambedkar : “on the 26th January 1950 we are going to enter a life of Contradictions". 
+“In politics, we will have equality, and in social and economic life, we will have inequality. In 
+politics, we will be recognizing the principle of one man-one vote-one value. In our 
+social and economic life, we shall, by reason of our social and economic structure, 
+continue to deny the principle of one man, one value. 
+Social &amp; economic democracy as precondition to Political democracy:  
+Social &amp; economic democracy refers to the Tissues &amp; Fiber of political democracy:  
+ 
+It means a way of life which recognises liberty, equality and fraternity as the core 
+principles.  
+ 
+It means introducing special safe guards for the depressed classes who had 
+been historically marginalized based on principle of humanism.  
+ 
+It can be done via affirmative action, promoting inter-dining, and inter-
+caste marriage. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+o 
+Examples of affirmative action:  
+ 
+Access to education: If students in schools come from disadvantaged families, social 
+democracy would mean that school offers scholarships, extra tutoring, and 
+support to help these students to catch up and excel in their studies. 
+ 
+Access to Healthcare: affordable heathcare available to everyone irrespective of class 
+position. E.g. Jan Arogya scheme: providing a health cover of Rs. 5 lakhs per family 
+per year for secondary and tertiary care hospitalization to over 12 crores poor and 
+vulnerable families (approximately 55 crore beneficiaries) that form the bottom 40% 
+of the Indian population. 
+ 
+Access to Housing: providing affordable housing for all citizens. E.g. PM Awas Yojna: 
+People who own a kutcha houses and not pucca houses anywhere in India are 
+applicable for PMAY 2023 
+ 
+Access to job opportnities &amp; women empowerment: job opportunities available to 
+everyone irrespective of caste, gender, religion etc. 
+ 
+Access to Land: implimenting land reforms for equitable distribution. 
+ 
+Anti discrimination laws: enacting laws that prevent discrimination based on caste, 
+sex, religion. E.g.  
+ 
+Protection of Civil rights act, 1955 
+ 
+SC &amp; ST PoA,1989 
+ 
+Political Democracy: refers to the idea of citizens having right to participte in 
+the decision making processes of the government irrespective of their status. 
+o 
+It includes everyone gaining right to vote, keeping bills open for 
+stakeholders 
+opinion, 
+protection 
+of 
+minority 
+rights, 
+right 
+to 
+express,independent judiciary, accountability of leaders, constitutional 
+limits. 
+o 
+It is essential to give every individual a voice, prevent powerful groups 
+from dominating &amp; ensure that the government serves the interest of all 
+citizens, not just a few. 
+o 
+Political democracy cannot succeed without social &amp; economic 
+democracy. Universal human rights and fundamental rights can be 
+realized in the true sense only by ensuring a righteous social life. 
+ 
+This needs to be backed up by acceptance of constitutional morality. 
+Constitutional Morality 
+It refers to adherence to the core principles of constitutional democracy even when public 
+opinion or personal interests might suggest otherwise. 
+It emphasizes that people should prioritize the constitution’s principles over personal 
+beliefs or prejudices when making decisions. 
+Practicing constitutional morality would imply: 
+ 
+Affirmative action: Implementing affirmative action to ensure equal opportunities 
+even if it may seem unfair to majority. 
+ 
+Press Freedom: Supporting freedom of press even if government officials disagree 
+with story. 
+ 
+Right to life: Supporting marriage rights to LGBTQ even if heterosexuals are 
+against it. 
+ 
+Right to privacy: Supporting right to privacy even if security concerns might tempt 
+them to invade our privacy. 
+Basically constitutional morality requires individuals and institutions to uphold principle 
+of constitution even when personal beliefs may differ. 
+Abolition of sedition, decriminalization of homosexuality, freedom to women to enter temple 
+premise. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+What factors prevent people’s participation in democracy?  
+ 
+Socioeconomic Inequalities: Socioeconomic disparities can limit people's ability to 
+participate in democracy. For instance, poverty, lack of access to education, and 
+limited economic opportunities can make it difficult for individuals to engage in the 
+democratic process effectively. This can be particularly challenging for marginalized 
+communities in India. 
+ 
+Illiteracy and Lack of Education: Low levels of literacy and education can hinder 
+political participation. Individuals who cannot read or write may struggle to 
+understand complex policy issues, navigate the voting process, or critically evaluate 
+political candidates and their platforms. 
+ 
+Geographical Barriers: In India, geographical barriers can prevent participation, 
+especially in remote and rural areas. Limited access to transportation and the sheer 
+size of the country can make it challenging for some citizens to reach polling stations 
+or participate in political events. 
+ 
+Electoral Fraud and Voter Suppression: Allegations of electoral fraud and voter 
+suppression can discourage people from participating in the democratic process. 
+These issues can include voter intimidation, disenfranchisement, and manipulation 
+of electoral processes, which can erode trust in the system. 
+ 
+Caste and Religion-Based Divisions: India has a complex social fabric with a history 
+of caste-based discrimination and religious tensions. These divisions can deter people 
+from participating fully in the democratic process, as they may fear reprisals or may 
+not feel adequately represented by political institutions. 
+ 
+Gender Disparities: Gender-based inequalities can also limit political participation. 
+Women, in particular, may face barriers in terms of social norms, safety concerns, 
+and discrimination that discourage their involvement in politics. 
+ 
+Corruption and Criminalization of Politics: The presence of corruption and 
+individuals with criminal backgrounds in politics can undermine trust in the political 
+system. People may become disillusioned with democracy when they perceive that 
+their representatives are corrupt or have criminal affiliations. 
+ 
+Lack of Access to Information Technology: In the digital age, access to the internet 
+and information technology is essential for political engagement. Those without access 
+to these resources may face challenges in staying informed and participating in online 
+political activities. 
+Three warnings: 
+ 
+Abandon unconstitutional methods (revolution, civil disobedience, violent 
+strikes) &amp; hold fast to constitutional methods of achieving our social and 
+economic objectives.  
+ 
+He warned against hero-worship and said that a personality cult prevails if the 
+citizens commit to a hero. Bhakti in religion could be the path to soul salvation, Bhakti 
+in politics was a road to degradation and eventual dictatorship. 
+ 
+Don’t be content with mere political democracy. We must make our political 
+democracy a social democracy as well.  
+DEMOCRATIC BACKSLIDING &amp; RENEWAL 
+Levitsky &amp; Ziblatt: In the past, democracies broke down due to Fascism, communism, or 
+military coup. In the present, democracies breakdown is caused by different means: elected 
+leaders &amp; government. 
+ 
+Democratic Backsliding: is defined as subversion of democracy in a legal fashion. 
+Many government efforts to subvert democracy are approved by legislatures or courts. 
+What is legal may not necessarily be democractic.  
+o 
+E.g. Equating dissent with sedition,  
+o 
+Regular invokation of preventive detention,  
+o 
+Human rights violation by imposition of AFSPA,  
+o 
+High tech surveillance on social media,  
+o 
+Hate speech &amp; Communal actions,  
+o 
+Internet ban,  
+o 
+Curbing press freedom, 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+o 
+Suspension of labor laws. 
+ 
+Factors causing democratic backsliding: 
+ 
+Populism &amp; majoritarianism 
+ 
+Cult of individual (Charisma) 
+ 
+Westoxification &amp; cultural conservatives 
+ 
+Polarisation, hate speech and misinformation. 
+ 
+Democratic Renewal: restoration of democracy is led by : 
+ 
+Citizen engagement(civil society &amp; Pressure groups) 
+ 
+Accountability (RTI &amp; PIL) 
+ 
+Social &amp; Economic inclusion 
+ 
+Independent Press 
+ 
+Judiciary. 
+However, such arguments fail to ignore Indianness of India’s dmeocracy. As India becomes 
+more democratic, democracy will become more India. Western standards to evaluate 
+democracy in India would be authoritarian in nature. Since there is no uniform mdoel of 
+democracy &amp; dismissing other forms as undemocratic itself is undemocratic. 
+CITIZENSHIP 
+Definition: Full participation of an individual within a political,economic &amp; social space. 
+Liberal approach : 
+ 
+TH Green: Citizenship without basic sustenance is a meaningless concept. E.g. If you 
+are poor, you can’t have access to basic education, literacy, better standards of living 
+and will influence life-chances accordingly &amp; citizenship becomes meaningless.  
+ 
+Amartya Sen: Poverty is not lack of money alone. It is more about lack of access to 
+money. It is about lack of capability/freedom to make money. Therefore, Development 
+should imply enhancing capabilities (Freedoms) and not merely distribution of 
+wealth. Example: Imagine higher GNP but lower life expectancy, and higher morbidity, 
+infertility, mortality  
+Such a perspective shifts policy attention away from  
+ 
+mechanically expanding income to ensuring that people’s capabilities to exercise 
+their choice is enhanced freedom.  
+ 
+Economic growth as ends to means of development. 
+ 
+Structural to individual agency focused 
+Even Ambedkar believed social &amp; economic democracy should be worked upon. 
+Evolutionary approach 
+TH Marshall saw citizenship as emerging alongside industrialization as a fundamental 
+feature of modern society. It was  extended to people in a phased manner in europe.  
+He gave evolutionary theory of citizenship and argued that as societies evolved, citizens 
+gained different types of rights.  Development of welfare state is intertwined with development 
+of citizenship rights.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+He discussed 3 types of citizenship rights: 
+ 
+Citizenship ensures equality while capitalism breeds class inequality. It thus 
+facilitates the creation of a better-integrated and harmonious community. 
+ 
+Extension of citizenship rights is a feature of modern society. 
+ 
+Citizens are internally differentiated due to ascribed statuses like gender, caste, 
+language, religion, which leads to discrimination &amp; unequal opportunities. Therefore, 
+affirmative action by state can ensure social justice and help the unequals to be at 
+par with equals. 
+ 
+Why affirmative action? Civil and political rights would be meaningless if social rights 
+are not granted.  
+o 
+E.g. Right to freedom of speech would be meanignless if one speaks 
+meaninglessly due to lack of education. 
+Probems with T.H. Marshall’s analysis:  
+ 
+It is based on a single case study- Britain.  
+ 
+Marshall saw society stratified only in terms of class, and ignored other forms of 
+inequalities. This is not so suprising as he was writing in 1940s, when society was 
+seen straitified only in terms of class, and labor movement was prominent in 
+campaigning for expansion of social rights of welfare state. 
+ 
+His evolutionist theory has been challenged with the rollback of welfare provisions in 
+many developed societies. 
+ 
+He assumed full citizenship would be available to all, when in reality this is not true. 
+The very social location of an individual restricts him to exercise his rights (Refer 
+Social exclusion). 
+The notion of evolving expansion of rights and responsibilities has given us a new form of 
+citizenship. 
+Contemporary Dimensions: 
+Today, the New social movements like civil rights, anti-racist movements, feminism, LGBT 
+movement, environmental movement, human right movement, anti terror movement, have 
+gained strength and fight against sexual, racial, digital discrimination. 
+Such movements challenge informal criteria of citizenship that define some individuals as 
+“other”, as belonging to a group that  makes them unworthy of equal rights in civil sphere. 
+Social movements, thus, help in gaining universal citizenship rights. 
+•developed in 18th
+century 
+•associated with 
+modern institutions 
+of civil &amp; criminal 
+courts of justice
+•Includes: liberty of 
+person, freedom of 
+thought, speech, &amp; 
+faith, right to own 
+property,and the 
+right to justice)
+•This leads to…
+Civil rights
+•developed in 19th
+century
+•associated with 
+Parliament &amp; 
+Political parties
+•Includes: Right to 
+vote, hold office, 
+form association, 
+and political 
+participation,trade 
+union. 
+•This leads to....
+Political rights
+•Developed in 20th
+century following 
+World War II
+•Associated with rise 
+of ‘Welfare state’
+•Includes: rights to 
+have minimum 
+standards of life like 
+education, wage, 
+employment 
+conditions, health, 
+hosuing, pension, 
+social service.It may 
+be called as Social 
+justice
+Social rights
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Post-national citizenship: It involves resident non - citizens gradually winning 
+approximately the same rights as citizens (Kate Nash) 
+ 
+Changes within states: Citizenship no longer involves rights for nationals to 
+the exclusion of those who do not have nationality. It means that states are 
+granting rights to non-citizens too.  
+ 
+Paradigm case of non-citizens given citizenship in Europe is “guest 
+workers” (Temporary wokers, who were residents within state 
+territories), asylum seekers and refugees or illegal migrants, who have 
+been give citizenship rights.  
+ 
+Changes between states: In addition to changes within states, the European 
+Union today, confers European citizenship on individuals within its borders. 
+ 
+Maastricht treaty created citizens of Europe stating ,”every citizen 
+holding nationality of a member state shall be a citizen of the union.”. 
+Post - national citizenship involves a proliferation of citizenship statuses: 
+ 
+Super-citizens= Global elites 
+ 
+Quasi-citizens: those who have formal rights but they are unable to 
+demonstrate that they “ belong ”to the majority culture or that they are loyal 
+to the state 
+ 
+Sub-citizen: excluded sections like elderly, victims of AIDS and Leprsoy, 
+LGBTs, Dalits since their identity makes it difficult for them to reap the 
+benefits of the development at par with other citizens 
+ 
+Un-citizens: long term residents who don’t have legal rights as citizens &amp; may 
+face deportation if the come to the notice of the authorities. 
+Intimate Citizenship:  
+ 
+A cluster of emerging concerns over “Right to choose what we do with our bodies, 
+feelings, identities, our relationships, genders, eroticism”. 
+Sexual citizenship:  
+Feminism challenged the assumption that normal citizens are white, heterosexual, male 
+heads of households, and women should enjoy the sameformal rights. Women are seen as 
+second class citizens due to dominance of men in political, economic and social spheres of 
+life. 
+o 
+Socialist feminists want expansion in areas like abortion, health faciltites, 
+toilets, safe &amp; secure working conditions, equal pay for equal work, and state 
+recognition of domestic labor. 
+o 
+Sexual minorities lack legal protection from discrimination or harassment. 
+Therefore, they have limited access to civil, political, social, cultural and 
+economic rights affecting their individuality.  
+o 
+The perspective of sexual citizenship could contribute to the transgender 
+policy as well as other structural changes in the society for sexual minorities.  
+Ecological Citizenship: 
+It includes rights and duties of people towards environment, future generations of human 
+beings. For example, working towards sustainability over a long period. This citizenship 
+demands us to take account of our ecological footprint (impact of human activity on natural 
+envt). We should look at ourselves as an ecological self. 
+Global Citizenship (Citizen without frontiers) :  
+If you were born in India, you are Indian citizen. But you were also born on Earth, so does 
+that automatically make you a global citizen?  
+o 
+Global citizenship transcends ideas of insiders and outsiders. 
+o 
+OXFAM describes global citizen as someone who: 
+ 
+Is aware of wider world 
+ 
+Respects and values diversity 
+ 
+Is willing to help others 
+ 
+Accepts responsibility for his actions 
+ 
+Helping out victims of Tsunami in Asia 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Showing solidarity for Blacks in USA # BlackLivesMatter 
+ 
+Spreading awareness on global warming 
+ 
+Rihanna speaking for farmers 
+ 
+New Social movements: Anti Terrorism, Global peace, 
+Environmentalism, Human rights, #MeToo ,LGBT movement, 
+Greenpeace is working around the world to bring end to 
+hunting of whales, PETA protest against wearing fur  (Civil 
+Society Organisations), Food water energy security, Vaccine 
+diplomacy 
+Documentary citizenship (Kamal Sadiq) : In the conext of nationwide register of 
+citizens in 2020,  he believed there is a greater likelihood of poor illegal migrants holding 
+proper document than of poor nationals. Migrants have to organize papers on 
+survival(through networks of kinship and profit) coz that’s the only condition for their 
+survival. Documented illegal may prove their citizenship even as documentary citizenship. 
+IDEOLOGY 
+Ideology has been defined in a large variety of ways: 
+ 
+As a set of political beliefs. E.g. socialism, liberalism 
+ 
+As the ideas and beliefs of a particular social class (ruling class, fundamentalist, 
+minority, majority).  
+ 
+As the ideas and beliefs of individuals. 
+Marx: See ideology as the set of ideas created by ruling class to  
+ 
+Manipulate subject classes &amp; to prevent rebellion. 
+ 
+To make the system appear fair and just. 
+Gramsci: 
+ 
+Cultural hegemony: When ruling class ideas become common sense, it is called 
+cultural hegemony. Hegemonic ideas don’t just rule-they dominate. Other values and 
+ideas still exist in society, but don’t get taken seriously. Ruling class ideas become the 
+common sense of the age. 
+Althusser:  
+ 
+Elements of society like the education system, media, and religion were Ideological 
+state apparatuses (ISAs). 
+ 
+The ISAs are a tool of ruling class to justify, maintain, and reproduce existing 
+inequalities. 
+ 
+Ideology Interpellates (internalization of dominant values) us or hails us as 
+subjects, and we lose our individual identity as we carry ruling class ideology. 
+Karl Mannheim describes 2 types of Ideology: 
+ 
+Ideology of the ruling group: is a set of ideas which justifies existing social order. 
+E.g. Functionalism 
+ 
+Utopian Ideology: is a set of ideas about how the world can be organised in the future. 
+Utopian ideologies tend to be formed by oppressed groups who want radical change. 
+E.g. Marxism. 
+Mannheim believed that just like ideologies of the ruling groups, utopan ideologies are a way 
+of seeing the world that obscures reality.  
+Karl Popper  discussed two types of ideologies: 
+Ideology: Antoine Destutt de Tracy first used the word ideology in 1796 to describe 
+what he called new set of ideas emerging after the French revolution. Since then the 
+term has been used in several different ways. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Closed system: totalitarianism, Marxism, Facism, authoritarianism since these belief 
+systems claim to have absolute truth. In these closed systems, the growth of science 
+is stifled.  
+ 
+Open system: Open societies are those based on liberal democracy since they 
+emphasise on falsification of knowledge, freedom of thought and free exchange of 
+ideas and rationality. Science thrives in these open societies where free expression 
+and challenge to ideas is accepted. 
+How Ideology brings social transformation? 
+ 
+Inspires collective action: French revolution, Nationalist movement etc 
+ 
+Shapes public discourse/forms public opinion: Protestant ethics 
+ 
+Influences public policy &amp; governance:  
+ 
+Empowers marginalise groups: Dalit movement, Feminist movement, LGBT movement 
+CIVIL SOCIETY 
+Civil society is generally defined as a space between government (state) &amp; private sphere 
+(individual lives) characterized by: 
+ 
+individuals coming together to form voluntary associations &amp; form public opinion on 
+societal problems,  
+ 
+freedom from coercion or intimidation by state 
+Types of Civil society organizations: 
+Trade unions: Labor unions represent workers' interests in negotiations with employers and 
+advocate for better working conditions, wages, and benefits. They are a form of civil society 
+that aims to balance the power dynamic between employers and employees. 
+ 
+NGOs:  
+o 
+Organizations like Greenpeace or the Sierra Club are examples of civil society 
+groups dedicated to environmental causes. They work to raise awareness 
+about environmental issues, lobby for eco-friendly policies, and engage in 
+activism to protect the environment.  
+o 
+Organizations like Human Rights Watch or the American Civil Liberties Union 
+(ACLU) work to protect and promote human rights. They monitor and report 
+on human rights abuses, provide legal support, and advocate for the rights of 
+individuals. 
+ 
+Women's and Youth Organizations: Civil society includes organizations focused on 
+specific demographic groups. Women's rights organizations, youth clubs, and student 
+associations are examples that advocate for the rights and interests of these 
+populations. 
+ 
+Non-profit Media organisations:  
+o 
+Watchdog Function: The media, including independent journalism, acts as a 
+"fourth estate" that keeps a check on government actions, exposes corruption, 
+and holds public officials accountable. 
+ 
+religious organizations: Religious groups and institutions that engage in charitable 
+work, community development, and social services,  
+o 
+Hindu Seva Pratishtan: Hindu Seva Pratishtan is a Hindu charitable 
+organization in India that engages in a range of social and community service 
+initiatives, including education, healthcare, and disaster relief. 
+o 
+Aga Khan Development Network: Supported by the Ismaili Muslim community, 
+this network operates in a variety of sectors, including healthcare, education, 
+and economic development, with a focus on improving the quality of life in 
+underprivileged communities. 
+Jurgen Habermass’s idea of Public sphere encapsulates civil society. 
+Public sphere: refers to a theoretical space or forum in a democratic society where citizens 
+come together to engage in open and rational discussions about matters of common interest. 
+This space allows for the free exchange of ideas, deliberation on political &amp; social issues, 
+formation of opinions, &amp; holding the people in power accountable. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Newspapers and Magazines: Traditional print media, such as newspapers and 
+magazines, have historically served as platforms for public debate and discussion. 
+Editorial sections, op-ed pieces, and letters to the editor provide space for citizens to 
+express their views on a wide range of topics. 
+ 
+Online Discussion Forums: Internet forums, social media platforms, and online 
+comment sections on news articles and blogs provide digital spaces for people to 
+engage in discussions and express their opinions on a wide range of topics. 
+ 
+Protest and Demonstration: Protests, rallies, and demonstrations are physical 
+manifestations of the public sphere where people gather to raise their voices and 
+advocate for various causes, often in public spaces. 
+ 
+Talk Shows and Radio Programs: Radio talk shows and television programs that 
+focus on current affairs and debates, such as political talk shows, provide 
+opportunities for experts, activists, and the public to discuss pressing issues. 
+ 
+Academic Conferences and Debates: In academic settings, conferences, panel 
+discussions, and debates bring together scholars, experts, and students to explore 
+and debate various topics, contributing to the public exchange of ideas. 
+Role of Civil society 
+ 
+Policy Advocacy: engagement with government in formulating policies in areas of 
+upliftment of weaker sections. E.g. Save the children India, JFM, 
+ 
+Bridge to government: Civil society organisations provide "grass roots model of mass 
+politics...”  
+o 
+educate the public about important issues, their rights, and the functioning of 
+the government. They raise awareness to encourage informed citizen 
+participation. 
+o 
+Citizens are mobilized to achieve the goals established by the state. E.g. 
+Swachha Bharat Mission -Role of Swacchagrahis, Swachhta pakwada, and 
+Swachha iconic place, in preventing open defecation practices in rural areas. 
+o 
+It attempts to democratize from below. E.g.  Lok Satta Movement started in 
+1996 to educate the citizens of India about voting, rights and government.  
+ 
+Engenders Solidarity: It helps people to come together across caste, class and gender 
+which engender solidarity for a cause. E.g. the cause may be environmentalism, 
+awareness about climate change, supporting needy children, safeguarding human 
+rights. 
+ 
+Service Delivery: Some civil society organizations provide essential services like 
+healthcare, education, and disaster relief, especially in areas where the government 
+may not be able to meet all needs. They bridge gaps in service delivery. 
+ 
+Keeps a check on authoritarian tendency or democratic deficit in governance: 
+They hold governments responsible for acts of omission and commission. E.g. Anti-
+emergency, anti-monarchy, Anti-military dictatorship. It includes, within its ambit, a 
+variety of contemporary social movements - such as, human rights movements, 
+ecology movements, women's movements and the peace movement. 
+ 
+Transforms individuals from subject to citizen. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Neera Chandhoke:  
+ 
+Civil society is heterogeneous in nature and in composition. Here we find chambers 
+of commerce alongside workers organizations, patriarchal groups existing alongside 
+groups fighting for women, caste and racist groups alongside democratic movements 
+fighting for dignity.  
+ 
+Uncivil society: These are closed organizations that single-mindedly pursue a 
+particular interest at the expense of other interests. Take the cadre-based root 
+organization of the religious right in India, the Rashtriya Swayam Sevak Sangh (RSS) 
+or the National Self Service Alliance. 
+Globalization &amp; Civil society:  In recent years a space has been created for the emergence 
+of global coalitions that speak for the poor and the oppressed the world over. E.g. Black Lives 
+Matter, Dalit Lives matter, MeToo, Red Cross, Peace International, Observer Research 
+Foundation and SIPRI etc. help in promoting disarmament, peace and the new global outlook 
+for future. Hence, the role of civil society in a peaceful world is equally important and peace in 
+the world will add to the prosperity of India. 
+CIVIL SOCIETY in India 
+Neera Chandhoke: The roots of civil society in India can be traced to Various religions in 
+India like Hinduism (Daan), Sikhism (Dasavand), Islam (zakat), Buddhism, and Jainism-all 
+stress on behavior that is ultimately beneficial to society.  
+ 
+Social reformist Phase(1830s-70s): ‘Brahmo Samaj,’ ‘Arya Samaj,’ ‘Theosophical 
+Society,’ ‘Ramakrishna Mission,’ worked for women’s education and widow 
+remarriage, and that opposed the caste order, ritualism, and idolatry, tried to 
+rationalise and restructure a hierarchical and discriminatory Hinduism 
+ 
+Gandhian Phase (1910): In this phase civil society organized nationalist movement 
+and constituted the middle class with the aim to decolonize India. Gandhian 
+organisations engaged in what was euphemistically termed the ‘social uplift’ of the 
+doubly disadvantaged castes and the poor (e.g., the Harijan Sevak Sangh).  
+ 
+1947-70: The custodians of civil society became the office bearers of independent 
+Indian nation-state.  
+Dynamic Interface between the state and civil society:  
+ 
+Rajni Kothari finds a dynamic relationship between civil society &amp; state. The decline 
+of one-party system and rise of regional parties and pressure groups increased the 
+grassroots movements like farmers movement, women’s movement &amp; Dalit movement. 
+Civil society had now become an alternative to state as a non-party political process.  
+ 
+Role of civil society was now taken up by factions within the political parties, 
+opposition political parties, social movements, media, ethnic groups, charismatic 
+intellectuals who articulated interest of agrarian sector, backward castes, women, 
+environmentalism taking on functions that the state is unsuited for, and  
+performing them with lower overheads, greater efficiency and motivation 
+(Structural differentiation). 
+ 
+Disenchantment with the state formed the backdrop to the revival of civil society. For 
+theorists of the Marxist persuasion, the post-colonial bourgeois state in India could 
+not accommodate the interests of the weaker sections of society.  
+ 
+The civil society was placed as the arena where the marginalized protested for their 
+essential human and democratic rights. Kothari pinned his hope on civil society 
+because the Indian state had failed: it has belied people's expectations and has been 
+an ineffective agent of social and economic transformation.  
+EXAMPLES 
+ 
+In 1974, the socialist leader J.P Narayan succeeded in launching a massive political 
+movement against the authoritarianism of the central government headed by Prime 
+Minister Indira Gandhi. 
+ 
+1970-80s:  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+o 
+Peasant leaders formed their own parties. 
+o 
+People’s Union for Civil Liberties &amp; Democratic rights is a human rights body 
+to defend human rights of all members of society, formed in 1976 by JP 
+Narayan 
+o 
+Ela Bhatt (Self Employed Women’s Association),  
+o 
+Armed insurrection of Naxalites 
+o 
+the movement for a sound environment (the Chipko movement),  
+o 
+the struggle against mega development projects that have displaced thousands 
+of poor tribals and hill dwellers (the Narmada Bachao Andolan)-1985 
+o 
+The campaigns for the right to food, to work, health, to information, for shelter, 
+for primary education, and for health have mobilised in civil society.  
+o 
+These movements confronted state policies. 
+ 
+1990s-2000s  
+o 
+Mazdoor Kisan Shakti Sangathan (1990)- association for empowerment of 
+labourers and farmers demanded minimum wages for workers leading to RTI 
+o 
+1990-Anti-Mandal agitation 
+o 
+Medha Patkar (Narmada Bachao Andolan)-1985 
+o 
+Naz Foundation -1994 by Anjali Gopalan to address issues of HIV/AIDS and 
+sexuality. 
+o 
+Anna Hazare (India Against Corruption). 2011 
+o 
+Nirbhaya movement 2012 
+o 
+Metoo movement 2016 
+o 
+CAA, NRC protest 2019 
+o 
+Farmers protest 2021 
+Prof. Amartya Sen State structures are criticised as being rigidly bureaucratic and corrupt, 
+and thus unsuited for performing either welfare or resource management functions, whereas 
+NGOs are seen as 'civil society' actors that are more accountable, responsive and committed 
+to bringing about social change. While NGOs are often critical of politicians and bureaucracy 
+for misusing and misappropriating public money earmarked for development, the NGO record 
+is not so exemplary. There are several instances of NGOs being started by bureaucrats (retired 
+or in service), academics, and politicians — sometimes for sincere contributions to social 
+development, and sometimes as a conduit for receiving funds with scant work to show for 
+them. 
+Partha Chatterjee in India civil society as a bourgeois sphere is restricted to a fairly small 
+section of citizens, notably the middle classes who speak the language of rights. The poor, 
+who negotiate the travails of everyday existence through the adoption of illegal means, and 
+clear violations of the law, occupy the space of political society. He sees CS irrelevant for 
+majority of Indians. 
+SOCIAL MOVEMENTS 
+Definition: It is an organised &amp; structured form of collective action that encourages or 
+discourages social change. 
+Preindustrial societies are tightly bound by tradition, making social movements extremely 
+rare. However, the many subcultures and countercultures found in industrial and 
+postindustrial societies encourage social movements dealing with a wide range of public 
+issues. 
+In today’s society, almost every important public issue gives rise to a social movement 
+favoring change and an opposing countermovement resisting it. 
+Theories of Social movement 
+Collective Behavior Theory (Ralph Turner &amp; Lewis Killian) 
+Assume that people organise into an organised group mainly due to anger, resentment, or 
+grievances. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Early scholars assumed collective behavior to be irrational and negative, they focused on 
+spontaneous events like panics, riots, and fads, and how they cause disruption to social 
+equilibrium and social order. 
+1970 onwards,  Collective action theory developed which tried to understand social 
+movement organisations instead of behavior of collectivity. 
+Resource Mobilization theory (McCarthy &amp; Zald): Social movements develop when an 
+organised group work towards generating resources. 
+Basically, deprivation cannot be turned into a movement with just anger &amp; resentment, it 
+requires proper organised group which can mobilise these resources. 
+Relative Deprivation theory (Merton &amp; Runciman): people who feel satisfied with their 
+current condition are less likely to seek social change whereas people who are deprived of 
+things deemed valuable in society, money, justice, status or privilege, join social movements  
+Political opportunity structure theory (Charles Tilly &amp; Doug McAdam): Some movements 
+may have insurgent consciousness and resources to mobilize, but because political 
+opportunities are closed, they will not have any success. 
+There are 3 important components for formation of social movement: 
+ 
+Insurgent consciousness: refers to 
+the collective sense of injustice that 
+movement members feel and serves 
+as the motivation for movement 
+organisation.  
+ 
+Organisational 
+strength/leadership: 
+social 
+movement 
+must 
+have 
+strong 
+leadership and sufficient resources. 
+This point falls in line with the 
+resource mobilisation theory. 
+ 
+Political opportunities: refer to the vulnerabilities of the existing political system due 
+to 
+o 
+Formation of internal factions within political parties &amp; growht of political 
+pluralism 
+o 
+Support of organised opposition by elites 
+o 
+Decline in effectiveness of repression 
+o 
+Increasing access to participation in political process. 
+Structrual-Strain theory/value-added theory: 
+Neil Smelser described 6 factors that must exist for the development of social movements. It 
+also explains which factors encourage unorganised mobs or riots and which encourage highly 
+organised social movements. 
+ 
+Structural conduciveness: The environment must be social-movement friendly.  
+o 
+Examples: 
+ 
+Environmental degradation and climate change can create structural 
+conduciveness 
+for 
+environmental 
+movements 
+advocating 
+for 
+sustainability and conservation. 
+ 
+Economic downturns and high unemployment rates can lead to 
+structural conduciveness for labor movements seeking better working 
+conditions and job security 
+Resources include: Money, skill, property, equipments, media attention, supporters, &amp; 
+social media network 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Structural strain: Social movements emerge in response to the structural 
+strain/relative deprivation experienced by groups due to racial segregation, 
+discrimiantion and inequality in the mid-20th century.  
+o 
+Example:  
+ 
+LGBTs experienced relative deprivation vis a vis heterosexuals.  
+ 
+Growth &amp; spread of a belief/opinion: Forming a well organised social movement 
+requires a clear statement of not just the problem but also its causes and its solutions. 
+If people are confused about why they are suffering, they will express their 
+dissatisfaction in an unorganised way through riots.  
+o 
+Examples: 
+ 
+The women's suffrage movement in the early 20th century developed 
+as a result of a generalized belief that women deserved the right to vote 
+and participate in political decision-making. 
+ 
+Widespread dissatisfaction with government policies or actions, as 
+seen during the Occupy Wall Street movement, can lead to a 
+generalized belief that change is necessary. 
+ 
+Precipitating factors: Discontent may exist for a long time befor some specific event 
+sparks collective action.A specific event or incident, such as a police shooting of an 
+unarmed civilian, can serve as a precipitating factor for the Black Lives Matter 
+movement. 
+o 
+Example 
+ 
+The Arab Spring was triggered by the self-immolation of Mohamed 
+Bouazizi in Tunisia, which acted as a precipitating factor for protests 
+and uprisings across the Middle East. 
+ 
+The #MeToo movement gained momentum following allegations of 
+sexual misconduct against influential figures in the entertainment 
+industry, serving as a precipitating factor. 
+ 
+Mobilization of participants: Once people share a concern about some issues, they 
+are ready to take action-to distribute leaflets, stgae rallies, build alliances with 
+sympathetic groups. Social media and the internet have played a significant role in 
+mobilizing participants for various movements, including the Arab Spring, which used 
+online platforms to coordinate protests and share information. 
+ 
+Lack of social control: It means that both too much of control or lack of control can 
+lead to development of social movement. Actions of the media, police, courts, 
+community leaders, and political officials can lead to success or failure of a social 
+movement. If the right kind of force is applied, a potential social movement may be 
+prevented, even if the first 5 determinants are present. 
+o 
+Example: 
+ 
+The anti-authoritarian and anti-government Yellow Vest movement in 
+France arose from a perception of ineffective social control and 
+dissatisfaction with government policies. 
+ 
+Weak or ineffective social control mechanisms can contribute to the 
+growth of anti-government movements or rebellions, as seen in various 
+countries experiencing political instability. 
+A social movement is caused by strain. But the only evidence of underlying strain is often the 
+social movement itself. What’s more, structural strain theory is incomplete, ovrelooking the 
+important role that resources like the mass media or international alliances play in the 
+success or failure of a social movement. 
+LIFESPAN OF A SOCIAL MOVEMENT 
+There are 4 stages in the life of a typical social movement (Blumer,Tilly and Mauss). 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Stage 1 (emergence): Social movements are driven by the perception that all is not well. 
+E.g. Civil rights movement and women’s movement were born of widespread dissatisfaction. 
+Stage 2 (Coalescence): A stage when movement engage in collective action, such as rallies 
+or demonstrations, to attract the attention of media and increase public awareness. 
+A stage when leaders determine policies, decide on tactics to be used, build morale, and 
+recruit new members. 
+Stage 3 (Bureaucratization): The bureaucratization stage refers to the process by which a 
+previously decentralized and loosely organized movement becomes more structured, 
+formalized, and institutionalized. This stage often involves the development of specific roles, 
+hierarchies, and formal procedures within the movement. Bureaucratization can lead to 
+greater efficiency and the ability to achieve specific goals but may also result in a loss of the 
+movement's initial grassroots and activist character. 
+Stage 4 (Decline): Eventually, most movements begin to deline. Reasons for decline are as 
+follows: 
+ 
+If members have met the goal, decline may simply signal success. E.g. women’s 
+suffrage movement disbanded after it won the right for women to vote. 
+The Civil Rights Movement in the United States: 
+ 
+In its early stages, the Civil Rights Movement was characterized by 
+decentralized grassroots activism, with leaders like Martin Luther King Jr. 
+mobilizing participants through grassroots campaigns and protests. 
+ 
+As the movement gained momentum, it became more bureaucratized with 
+the establishment of organizations like the Southern Christian Leadership 
+Conference (SCLC) and the Student Nonviolent Coordinating Committee 
+(SNCC). These organizations had formal structures and leaders. 
+ 
+Bureaucratization allowed for better coordination and resource management, 
+but it also led to tensions and disagreements within the movement. 
+The Environmental Movement: 
+ 
+The environmental movement started as a loose collection of grassroots 
+activists, often focused on local issues and causes. 
+ 
+Over time, many environmental organizations such as Greenpeace and the 
+Sierra Club have become highly bureaucratized, with formal leadership 
+structures, fundraising operations, and established advocacy programs. 
+ 
+Bureaucratization has enabled these organizations to exert more influence 
+and engage in larger-scale campaigns but has also led to criticism about 
+losing touch with the movement's original activist spirit. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+If leadership fails, or interest among the members of movement have waned, or poor 
+funding.  
+ 
+If the fragmentation/internal conflicts over goals and strategies manifest. E.g. 
+Students for democratic society, a student movement opposing the vietnam war, 
+splintered into small factions by the end of 1960s as memebrs disagreed over goals 
+and strategies for change. 
+ 
+If leaders are attracted by offers of money, prestige, or power from within the 
+system.  
+o 
+E.g. Vernon Joran, once head of the activist National urban league, became a 
+close adviser to president clinton and a rich and powerful washington insider. 
+o 
+Cooptation of movement leaders in India has been a common strategy 
+employed by the government to neutralize, control, or influence the direction 
+of various movements. Here are some examples: 
+o 
+Indian Independence Movement: 
+ 
+During the Indian independence movement, the British colonial 
+authorities attempted to coopt and influence leaders like Raja 
+Mahendra Pratap, who was offered financial incentives to support 
+British rule. These efforts were often made to divide the Indian 
+nationalist movement. 
+o 
+Farmers' Protests: 
+ 
+During the farmers' protests in India, some leaders of farmers' 
+organizations were accused of being coopted by the government to 
+weaken the movement. Critics argued that these leaders were offered 
+concessions 
+and positions in government committees, which 
+undermined the unity of the protest. 
+ 
+If the movement is repressed by the state authorities. Officials may destroy a 
+social movement by frightening away participants, discouraging new recruits and even 
+imprisoning leaders. 
+ 
+Fifthly, a social movement may go mainstream. It means some movements may 
+become accepted part of the system- typically, after realizing some of their goals- so 
+that they contribute to flourish but no longer challenge the status quo. E.g. The US 
+labor movement is now well established; its leaders control vast sums of money and 
+now have more in common with the business tycoons they opposed in the past than 
+with rank-and-file workers. 
+DIFFERENCE BETWEEN OLD AND NEW SOCIAL MOVEMENT 
+New Social Movement Theory developed initially in Europe to help explain a host of new 
+movements that emerged in the 1960s and 1970s that did not seem to fit a model of Marxian 
+class conflict that had been the predominant model in much European social movement 
+theory. NSMs theory suggests that recent social movements in postindustrial societies of 
+N.America and W.Europe have a new focus. 
+Old Social movement 
+New Social Movement 
+Time Period 
+Industrial 
+Post-Industrial 
+Sphere of Influence 
+Political &amp; economic 
+Social &amp; Cultural 
+Issues 
+OSMs are materialist. They 
+tend to challenge economic 
+and political order in society. 
+Political: national struggles 
+for 
+independence 
+from 
+colonial rule (India). 
+Economic: 
+Working 
+class 
+movements 
+aimed 
+at 
+improving 
+economic 
+conditions &amp; unequal power 
+relations.  
+NSMs are postmaterialist. 
+They are concerned mainly 
+with physical and social 
+surrounding in society. 
+They aim to advance animal 
+rights, 
+healthy 
+lifestyle, 
+quality of life,Peace, clean 
+environment, human rights, 
+sexuality, 
+consumer 
+protection, 
+social 
+justice, 
+terrorism. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+OSMs take the form of Trade 
+Unions. 
+E.g. 
+Welfare 
+of 
+workers, 
+job 
+security, 
+control at work 
+Habermas: NSMs advance 
+new politics, whereas OSMs 
+hovered around Old politics.  
+Examples: 
+Labor &amp; peasant movement 
+Malala Foundation, MeToo, 
+Anti-Apartheid,LGBT 
+movement, 
+Anti-Hijab 
+movement, 
+Amnesty 
+International, 
+Greenpeace, 
+EarthDay, UNFCCC, Eco-
+feminism, BlackLivesMatter, 
+AntiNuclear 
+Social composition 
+OSMs drew support from 
+lower middle or lower classes 
+like 
+depressed 
+classes, 
+workers, or peasants. E.g. 
+Women, dalits, &amp; working 
+class. 
+Since the issues in focus are 
+non-economic, NSMs draw 
+people from the middle and 
+the upper middle classes. 
+More affluent people tend to 
+be more conservative on 
+economic issues (because 
+they have wealth to protect) 
+butm ore liberal ons ocial 
+issues 
+(as 
+a 
+result 
+of 
+extensive education). 
+Role of state 
+Major 
+target. 
+OSMs 
+are 
+mainly 
+directed 
+at 
+influencing state policy. 
+NSMs are oriented more 
+towards civil society than 
+the state. 
+Organisation 
+Centralised 
+and 
+Bureaucratic 
+new collective actions are 
+locally based, centered on 
+small social groups and 
+loosely 
+held 
+together 
+by 
+personal or informational 
+networks such as radios, 
+newspapers, and posters 
+Scope 
+Regional/National 
+NSMs are global. NSMs draw 
+International participants &amp; 
+rely 
+on 
+transnational 
+networks to achieve goals. 
+Giddens: NSMs are response to globalization- globalization has resulted in risks which 
+transcend national boundaries. E.g. pollution, rising ocean levels, oil spills, nuclear 
+accidents. Since the risks are Global, people lose faith in governments to deal with such risks 
+and turn to NSMs as most effective form of political participation. 
+Pakulski &amp; waters: NSMs are indicator of the fact that lifestyle and issues around it have 
+become more important than economic issues. 
+Critiques of NSM theory include the fact that non- materialistic movements existed in the 
+industrial-era and materialistic movements persist in the post-industrial economy. The 
+women’s movement, for example, focuses on many of the same issues- workplace conditions 
+and pay-that have concerned labor organizations for decades. 
+Benzene</div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Social Mobility</div><div class="hchain"><div class="step">Vertical</div><span class="arr">→</span><div class="step">Horizontal</div><span class="arr">→</span><div class="step">Inter-generational</div><span class="arr">→</span><div class="step">Intra-generational</div><span class="arr">→</span><div class="step">Structural</div><span class="arr">→</span><div class="step">Sanskritization</div></div></div>
+</div></div></body></html>

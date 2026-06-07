@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Kinship, Family & Marriage – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Kinship, Family & Marriage</h1>
+<div class="def-box"><div class="label">Definition</div>Kinship is a system of social relationships based on descent (consanguinity) and marriage (affinity).</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Levi-Strauss</b></td><td>Alliance theory: exchange of women, incest taboo</td></tr><tr><td><b>Radcliffe-Brown</b></td><td>Descent theory: structural continuity</td></tr><tr><td><b>Parsons</b></td><td>Isolated nuclear family = functional fit for industry</td></tr><tr><td><b>Irawati Karve</b></td><td>4-zone mapping of Indian kinship</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Descent</span><span class="kw">Alliance</span><span class="kw">Endogamy</span><span class="kw">Exogamy</span><span class="kw">Patrilocal</span><span class="kw">Matrilineal</span><span class="kw">Joint Family</span><span class="kw">Nuclear Family</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Parsons: male breadwinner bias</li><li>Nuclear family not universal</li><li>Ignores LGBTQ+ and chosen families</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU1 (pp. 228–242)</div><div class="src-excerpt">228 
+TOPIC-09- Systems of Kinship 
+Family, household, marriage 
+• 
+What do you mean by marriage and family?  
+• 
+Note on kinship and social capital 
+• 
+Emerging forms of marriage &amp; family with ex of west &amp; east. Can there be family w/o 
+marriage? 
+• 
+Role of family in social control 
+• 
+Meanings and significance of culture in human society. It’s role in dev of personality.  
+Family 
+• 
+Giddens: Group of persons directly linked by kin connection adults of which assume caring of 
+children 
+• 
+Macionis: social institution, unites people into cooperative group, to oversee bearing &amp; raising 
+of children 
+• 
+Horton and Hunt: Defining family isn’t easy and may point to families of affinity too: 
+o Group of ancestors 
+o Kinship group united by blood or marriage 
+o Married couple with or without children 
+o Unmarried couple with/without children 
+o A single person with children 
+• 
+Types: 
+o Nuclear: 2 adults, living together, own/adopted children, in a household. 
+o Joint/extended: parents, children and other kinconsanguine; affection and 
+responsibilities widely diffused; shildren joint responsibility; personalities with less 
+individuality. Made of atleast 2 nuclear families- family of orientation &amp; family of 
+procreation. Partition not frequent. Prabhu- living members are trustees of ancestral 
+property. From pitris to putras. 
+o Srinivas stuy of joint family in Coorg: 
+ 
+Okka- patrilineal and patrilocal joint family is the basic group among Coorgs 
+ 
+People who don’t belong to okka have no social existence at all 
+ 
+Membership of okka is acquired by birth. His association with okka does not 
+end with death as then he becomes part of apotheosized ancestors who are 
+believed to look after okka. Okka has longer life than its members 
+ 
+Marital relations are forbidden between members of okka. Leviratic unions add 
+to strength of okka. Leviratic + traditional + cross cousin allowed= impregnable. 
+o Nuclear Joint debate: 
+ 
+Macionis: social mobility, industrialization, ectended turning to nuclear/conjugal 
+ 
+David Popenoe: family changes max where state policies max eg Sweden 
+ 
+IP Desai- Sentiment of Jointness does not vanish with residential separation. 
+Showed in study of Bombay that only 20% lived in small households and most 
+near to their kins. 
+
+229 
+ 
+Kapadia- showed in his study that majority prefer joint families. 3 grounds on 
+which members believe joint family is desirable: 
+• 
+Sharing of economic burden 
+• 
+Social security 
+• 
+Fosters certain desirable qualities in individuals 
+ 
+Paradoxically, joint family is both too broad and too narrow. Too broad as it 
+restrains and restricts the individual, esp women. Too narrow as it limits the 
+range of individual’s social relations and loyalties &amp; obstructs national unity &amp; 
+effort. Also, appear to encourage high birth rate- addl members, preserve 
+traditions; to perform religious rites etc 
+Household: Single individuals/group of people who are co-residents and commensal. Single 
+individual or group of individuals- sharing common residence, living room and essentials of life such 
+as food. 
+Marriage and marriage patterns:  
+• 
+Socially acceptable and approved sexual union b/w 2 adult individuals. 
+• 
+It is social arrangement by which individuals &amp; groups acquire certain rights &amp; obligations 
+• 
+Macionis: Legally sanctioned r’ship, inv eco coop, sexual activity,childbearing-&gt; expect to be 
+enduring 
+• 
+With marriage- new status, new privileges &amp; obligations &amp; recognition by others. Rituals to 
+publicize and dramatize this new change of status. 
+• 
+Endogamy &amp; Exogamy: 
+o Every society limits choice in marriageto chose outside specific groups. Builds 
+alliances and encourage cultural diffusion. Endogamy- positive concept, maintain 
+hierarchy. Incest not allowed universally (Malinowski says if incest there, then 
+nurturing &amp; socialising suffers) 
+o Eg: India: Anuloma (hypergamy) allowed and not pratiloma (hypogamy) 
+• 
+Marital choice- Romantic love, Arranged marriages and homogamy: 
+o Arranged: not just exchange of children but also wealth and favours; parents select; 
+or children may chose under parental guidance and veto- other ways in simple 
+socieites- exchange for gifts/capturing 
+o Love:Western mainly; macionis: lesser stable than arranged cuz based on only 
+emotion which wax &amp; wane- that’s why high divorce rate in west; Sociologists say 
+that even love arranged-many ways by encouraging homogamy- dos &amp; donts – 
+religion, race etc. Social influence indirectly; school, neighbourhood chosen 
+cautiously; Mare:educational homogamy. 
+• 
+Monogamy and Polygamy: 
+o Most High income families (except Islamic countries)rules of monogamy  
+o Samuel Johnson- Monogamy prevalent mostly coz ration 1:1. No man can have 2 
+wives but by preventing somebody else from having one. 
+o High level of divorce &amp; marriage- serial monogamy 
+o Polygamy can be polygyny or polyandry  
+
+230 
+ 
+Polygyny: Not a rule but an exception + for rich &amp; powerful. Tibet- rich 
+people practise polygyny; Sororal polygyny- sisters are wives; Levirate: 
+woman marries brother of deceased husband; Cocubinage: cohabits 
+ 
+Polyandry:Is so rare that Murdoch calls it ethnographic curiosity, Todas of 
+south India, Namib bushmen, Yaruro of Venzuela; resources ltd; avoid 
+Division. Mainly fraternal polyandry 
+ 
+Eg: Bhimsen joshi case of 2 wives &amp; property issues (prior hindu marriage 
+act,1955) 
+o Influence of religion: Hinduism &amp; Catholicism doesn’t allow divorce. Latter even 
+abortion (Savita Halappanavar death in Ireland). No other group more influenced by 
+religion than family. Economic, political, defence (nuclear wars) etc all concern of 
+religion but surprisingly family the most important issue.  
+o Rules of Residence :Where the wife goes to live with the husband in his parents' 
+home, residence is described as VIRILOCAL, PATRILOCAL, or PATRIVIFULOCAL, and 
+where the husband moves to iive with the wife, it is termed MATRILOCAL. Ifhusband 
+and wife set up their own independent home after marriage, as is usually the case in 
+modern western society, residence is said to be NEOLOCAL. Matrilineal descent 
+systems is also Combined with what is called AVUNCULOCAL residence, that is, 
+residence with the mother's brother. 
+Kinship 
+• 
+The kinship system social bonds based on blood (consanguinity), marriage (Affinity) or 
+adoption. 
+• 
+Social recognition of biological or affinity r’ships. Social recognition is very important. Eg: 
+Malinowski noted that in trobriand islands, sexual intercourse and child birth are unrelated. 
+There is sexual freedom and they believe that soul of a dead person enters mother’s womb. 
+Thus, they acknowledge relationship b/w mother and child and not father and child. 
+Similarly, adopted child has no biological relationship with parents but is recognised by 
+society.  
+• 
+Kinship relationships can be shared or direct. Shared- eg siblings- called collaterals; direct- 
+descent- eg: mother son etc 
+• 
+In most societies rules of descent, inheritance and group identity overlap. 
+Theories of family: 
+• 
+GP Murdoch:Studied 250 diff socities: Nuclear family is universal- either as sole prevailing or 
+as  basic unit of extended families ; essentially of man woman of opposite sex &amp; children. 
+o Counter:Haralambos- study of blacks, central Am- woman &amp; dependant children 
+better unit as family. Mother child r’ship is an atom of every society. john Bowlby 
+study of delinquent kids- revealed that all the delinquent kids lacked intimacy with 
+their mothers and had insensitivity towards pains of others, thus don’t hesitate 
+before violence. 2. Israeli Kibbutz- children don’t live with parents as collective 
+rearing in dorms. 
+• 
+Functional perspective: 
+o Ensure continuity and consensus functional I’ship of family with other social instis 
+
+231 
+o GP Murdoch and universal functions of family:sexual, reproductive, economic and 
+educational w/o repr funct there would be no humans &amp; w/o edu no human 
+culture; these functions though not exclusively performed by only family; serve both 
+individual &amp; society inseparably; inevitability of family as primary social insti DOL 
+as coop eco func b/w H&amp;W. 
+ 
+Criticism:  
+• 
+doesn’t look into alt instis which perform these functions 
+• 
+assumes family to be in absolute harmony which is not often the 
+case. 
+o Kingsley Davis-Fucntions of family:  
+ 
+Social (4)- Reproductive, Maintenance, Placement &amp; Socialization 
+ 
+Psychological: affection and security. 
+o Talcott Parsons:American Nuclear Family: Modern occupational system strips of 
+few tradl func of family like eco &amp; edu. Am society was witnessing culmination of 
+long term processes of isolation, differentiation &amp; specialization. Nuclear family 
+retains 2 irreducible functions: 
+ 
+Family first socializes but it does not originate the values which it imparts- 
+these come from religion, nation, caste or class 
+ 
+Primary socialization- culture &amp; structuring of personality  
+ 
+Stabilization of adult personalities 
+Criticism: idealising family with fully integrated DOL living in complete harmony. 
+Doesn’t give much attention to funct’l alt of family; Idealizes Am middle class as end 
+product of evl’n 
+o Vogel &amp; Bell artc ‘emotionally disturbed child as family scapegoat’.Analyze 
+dysfuntions 
+o Functions of family- Horton and Hunt-  
+o Acronym PASSERS 
+ 
+Protective function 
+ 
+Affectionate function 
+ 
+Sexual Regulation function 
+ 
+Socialization function 
+ 
+Economic function  
+ 
+Reproductive function 
+ 
+Status definition/social placement function 
+o Family- Social conflict/ Marxian perspective/critical view 
+ 
+Engels- origin of family- private property &amp; state 
+• 
+Need of men- to identify heirs- transmit property, monogamous 
+more effective, support concentration of wealth and reproduc’n of 
+class structure. 
+ 
+Edmund Leach: ‘A runaway world’- pessimistic view of Ind’l society 
+• 
+Domestic h/h isolated; emotional stress; overloaded electric circuit 
+• 
+Parents fight, child’n rebel; hate finds expres’n in wider society 
+• 
+Breeds suspicion and fear with narrow privacy and tawdry secrets 
+
+232 
+ 
+RD Laing- ‘politics of family’- form alliances &amp; play complex tactical game 
+study of schizophrenic girl-Jane- go-between for parents to communicate 
+with each other. Refers to family groups as nexus.  Highest concern of this 
+nexus is reciprocal concern. Offer mutual protection of each other from 
+each other 
+ 
+David Cooper- ‘the death of the family’- denies people to develop their own 
+individualities; its an ideological conditioning device in exploitative society. 
+Endlessly obedient and submissive citizens. Kills artist, visionary &amp; 
+revolutionary. 
+ 
+Feminist approach- unequal power relat’ns. Some benefit more. Domestic 
+violence, sexual DOL; cheap labour in market &amp; no cost labour at home.; 
+Margaret Benson: capitalists pay wage for one and get work done of two. 
+Woman to take care of present and future labour; Fran Asley: ‘Wife as 
+sponge’ 
+ 
+Amartya SenHousehold as a cooperative-conflict unit 
+• 
+H/H &amp; family orgn’d along lines of residence &amp; kinship 
+respectively.Two may not coincide with each other @ all times @ all 
+places. 
+• 
+Term-feminization of poverty- eco hardship of women headed h/h 
+• 
+Says, ability to negotiate and decide does not remain static and 
+varies with time with difference in experiences of household 
+members and invocation of norms, constraints and propriety. It is 
+here that h/h is visible in its coop’n conflict form  
+• 
+H/h faces 2 problems simultaneously 1) coop’n (adding to total 
+availabilities) and 2) conflict (dividing total availabilities). Who does 
+what &amp; who takes what responses to problem of cooperation &amp; 
+conflict. Sexual DOL is one part of such arrangement. 
+• 
+Sen adds new dimension than just economic &amp; income of Marxists. 
+ 
+Stephanie Coontz: ‘The way we never were’- trad’l family was not so 
+golden. High death rates; avg length of marriage 12 years. Most children saw 
+death of one parent by 21; strict authority of parents; women were meant 
+to be virtuous and men okay licentious. 
+• 
+Changing family functions: 
+o Parsons- primary socialization &amp; stability 
+o Ronals Fletcher- no other insti can substitute family can provide alt functions but 
+role of family has further increased by coming of such instis. May not me uint of 
+economic production anymore but certainly is a unit of economic consumption. 
+o Horton and Hunt- on acronym PASSERS 
+ 
+Eco functions greatly declined 
+ 
+Sexual reg’n function has reduced too 
+ 
+Reproductive func has declined in imp 
+ 
+Socialisation func’n hasgrown in imp 
+ 
+Affectional &amp; companionship func has grown in imp 
+ 
+Eco, physical prot’n func has declined 
+
+233 
+• 
+Young and Wilmott 
+• 
+Stage 1- Symmetrical family in agrarian societies: Family unit of prod’n with family members  
+• 
+Stage 2- Asymmetrical family in early Ind’n disrupted family unit with men working outside 
+&amp; women @ home- strict DOL 
+• 
+Stage 3- Symmetrical family- reunites but around family as a unit of consumption. Men 
+more leisure time &amp; spend with family 
+• 
+Stage 4- Asymmetrical family- empty shell and disoriented family cuz of too much career 
+orientation. 
+
+234 
+Types and forms of family. 
+• 
+Show how family is distinct from household 
+• 
+Short note on industrialization and changes in family structure 
+• 
+Nuclear family and industrial society 
+• 
+Kingsley Davis: Major items in variation of marital relation: no. of spouses; authority; 
+strength of bond, choice of spouse, residence etc 
+• 
+William Goode- World revolution in family patterns- did global survey of family instis 
+o Ind’ln tends to undermine extended family &amp; larger kinship groups 
+o High geog mobility decreases frequency &amp; intimacy of contact 
+o Many functions performed by family taken over by outside agencies  
+o Not just ind’ln but western idea of nuclear family further spreading nuclearity 
+o Role bargaining:individual tries to attain best possible bargain in r’ship with others 
+o Says, rate may differ but in all societies families moving towards same end- 
+institutionalising of conjugal family form or nuclear family. 
+• 
+Therborncounters Goode and denies convergence of diff family types into one, 
+ 
+Families not becoming increasingly similar but varied and diverse patterns 
+visible. 
+ 
+Families are ageing due to falling global birth rates 
+• 
+Young and Wilmott 
+o Stage 1- Symmetrical family in agrarian societies: Family unit of prod’n with family 
+members  
+o Stage 2- Asymmetrical family in early Ind’n disrupted family unit with men working 
+outside &amp; women @ home- strict DOL 
+o Stage 3- Symmetrical family- reunites but around family as a unit of consumption. 
+Men more leisure time &amp; spend with family 
+o Stage 4- Asymmetrical family- empty shell and disoriented family cuz of too much 
+career orientation. 
+
+235 
+Lineage and descent 
+• 
+Importance of lineage and descent in kinship and family 
+• 
+R’ship b/w rules of descent and inheritance of property. 
+Descent: Descent is the principle whereby a child issocially affiliated with the group of his or her 
+parents. 
+• 
+Types: 
+o Bilateral or cognatic:some societies child is regarded as a descendant equally of 
+both the father and the mother, except that titles and surnames are usually passed 
+down along male line.The individual belongssimultaneously to several descent 
+groups - those of two parents, fourgrandparents, eight great-grandparents, and so 
+on. This link is limited only by memory.EgYaho tribe of Nigeria (one side movable 
+property other side immovable). Saha tribe of Brazil- Females inherit from mother 
+and sons inherit from father. 
+o Unilineal:descent isreckoned UNILINEALLY, that is, in one line only. 2 types: 
+ 
+Patrilinal: The child is affiliated either with the group of the father,  
+ 
+Matrilineal: affiliated to group of the mother 
+o Double Unilineal:some societies ,child is affiliated to the group of either parent, 
+depending on choice, or to one parent for some purposes (for instance,inheritance 
+of property) and to other parent for other purposes (for instance, the inheritance of 
+ritual) 
+• 
+Clan as a descent group: believe to share same ancestor. May be mythical as in case of 
+gotra. 
+• 
+Functions of descent group: 
+o Exogamous: Strong sense of shared identity 
+o Cultural function: come together for ritual and ceremony functions 
+o Propertymanagement: descent group will have a built-in authority structure, with 
+power normallyexercisedby senior males, and it may well own corporate property 
+o Rolesharing:An individual's economicrights &amp; responsibilities defined by his/ her 
+position 
+o Jural Units: many societiesunilineal descent groups internally decide their own 
+disputes. 
+
+236 
+But unilineal descent is not the only reality. There are different kinds of relationships and institutions 
+which may be performing similar functions. For example as per principle of complimentary filiation, 
+significant ritual and social roles of the mother's brother(s) in the lives of their sister's children. 
+Descent and Inheritance: 
+• 
+Rules of inheritance co-ordinate with descent in most societies, but not always in a 1 to 1 
+manner 
+• 
+In most parts of India, in past, immovable property such as land wasinherited only by sons. 
+In absence of sons, except under rare circumstances, by nearest male relatives on the 
+father's side. One other hand, movable property inform of cash and jewellery was given to 
+the daughter at time of her marriage, with a certain amount of jewellery also passing from 
+mother-in-law to daughter-in-law. 
+• 
+In addition to property of various kinds, rights and obligations, esoteric knowledge,crafts and 
+skills, etc., might be passed on in accordance with kinship roles, successionto office to 
+chieftainship, kingship, dynasty politics etc. In such cases, individual's status is saidto be 
+'ascribed', not 'achieved'. 
+• 
+Though it’s not much of a feature of modern societies, oneshould not underestimate the 
+importance of kinship connections in modernsocieties too. Often one finds that in a family if 
+father is a doctor or lawyer the son ordaughter is also likely to choose the same occupation. 
+Patrilineal descent system: 
+• 
+North: A boy at birth becomes a member of his descent group, and a coparcener (partner) in 
+a joint estate. A girl, by contrast, is only a residual member of her natal group 
+• 
+number of social practices testify to fact that a woman's only legitimate roles areofwife &amp; 
+mother 
+• 
+Spinsterhood and widowhood are inauspicious and unenviableconditions. 
+• 
+Fairly substantial propertythat devolves on daughter at her marriage.however, insist that 
+this propertycannot be considered as daughter's 'inheritance', comparable to that ofson, 
+sincegreater portion of it is neither owned nor controlled by girl in her own right. Itis really 
+form of 'bridegroom price'-contract 
+• 
+South:Not so markedly patriarchal as those of the north.  woman after marriage continues 
+to have materially and psychologically important relations with members of her natal group.  
+
+237 
+Matrilineal Descent  
+• 
+Empirically, you never find matrilineal systems that are an exact inverse of the patrilineal-
+patriarchalModel. The reason: whatever the descent system, authority is usually exercised 
+by males 
+• 
+Nayars of Kerala: An Illustration 
+o Men resided in large and matrilineally recruited joint families, called taravad, along 
+with their sisters, sister's children andsister's daughter's children.  
+o They visited their wives in other taravads at night (called 'visiting husband' system).  
+o Their ownchildren resided with their mother in their mother's taravad.  
+o Bond between brother and sister was strongly emphasised, and that between 
+husbandand wife de-emphasised. Nayar women couldlegitimately have a number of 
+visiting husbands (polyandry), provided they were ofcorrect status (i.e. higher status 
+-Namboodiri Brahmans).  
+o Also, Nayarmen could live a number of wives (polygyny). In fact, the marital bond 
+was so Minimised among the Nayars that anthropologists have debated 
+ifNayarsociety had the institution of marriage at all! Anthropologists have also cited 
+that theNayar system disproves the proposition that the elementary or nuclear 
+family is a"universal" human institution.  
+o Nayar case is a useful one forillustrating the types oftensions that seem to be 
+coming into matrilineal systems. They had rather unique way ofcoping with what 
+anthropologists have called 'the matrilineal puzzle'. Effectively they ensured the 
+unity of the matrilineal at the expense of thesolidarity of the marital bond 
+between husband and wife. 
+• 
+Other Matrilineal Communities 
+o Khasis of Assam: matrilineal in descent, inheritance,succession, practise matrilocal 
+residence. Youngest daughter is heiress (ultimogeniture), lives in mother's house 
+alone with husband &amp;children. Older daughter moves out of matrilineal household &amp; 
+make new nuclear families 
+o Garos of Assam:Marriage is matrilocal forthe husband ofthe daughter who becomes 
+the head of the household and its manager 
+
+238 
+Patriarchy and sexual division of labour 
+• 
+Gender roles in changing structure of family 
+• 
+Distinguish between sex and gender issues with suitable examples 
+From work and economic life- Shulasmith Firestone - mothering role root cause; remove it &amp; gender 
+equality 
+State only talks of gender equality, not practised in reality. 
+Patriarchy and Matriarchy 
+• 
+to have a patriarchal structure when a number of factors coincide, i.e. 
+o when descent is reckoned patrilineally,  
+o when inheritance of major property is from father to son,  
+o when residence is patrilocal, and  
+o whenauthority is concentrated in thehands of senior males. 
+• 
+There is no society on earth whose features are exact reverse of these. For even 
+inmatrilineal, matrilocal systems, which are fairly rare, major property is usually controlledby 
+males.Forthis reason, term 'matriarchy', though often found in literature, is probably a 
+misnomer, &amp;there is no conclusive evidence to support that matriarchy was a universal early 
+stage in development of kinship systems. 
+GoranTherbon: Between sex and power 
+Studies 5 major family types across 20th century &amp; shaped by particular religions: 
+• 
+Sub Saharan- African (Animistic) 
+• 
+European/North American (Christian) 
+• 
+East Asian (Confucian) 
+• 
+South Asian (Hindu) 
+• 
+W.Asain&amp; N. Africa (Islam) 
+o Foll structure across families: patriarchy; marriage/non-marriage regulation of 
+sexual behaviour; fertility and birth control measures. 
+o Patriarchal power declines in 2 staegs: 
+ 
+After WW-1, Russian Rev’n promoted equality 
+ 
+Sexual rev’s of mid 70s, Internation women year-1975, second wave of 
+feminism and legislative powers to women in many countries and larger 
+public role. 
+• 
+Families not becoming increasingly similar but varied and diverse 
+patterns visible. 
+• 
+Families are ageing due to falling global birth rates 
+• 
+Hochschild: calls working women doing house work as second shift for women and stalled 
+revolution where house work still remains women’s duty. Also, men work like repairs, lawn 
+mowing etc are not regular but cooking etc are strictly time bound. 
+
+239 
+Domestic Violence: 
+• 
+Steinmetz: Family provides training ground of violence. 
+• 
+Child abuse 9sexual activity by adult with child for sexual gratification of former)most 
+common- not just physical injury but also emotional damage. 
+• 
+Some don’t attribute it to patriarchy but to dysfunctionality of families (Conversationists) 
+• 
+Giddens: 2 reasons for widespread domestic violence: 
+o Because relates to family- emotional intensity very high 
+o Certain level of violence accepted and even approved (control child) 
+• 
+Prevalant more in lower classes: reason: Goode: Poor have fewer other means of control like 
+higher income or education qualifications. Also stress may be induced due to cycle of 
+poverty. 
+
+240 
+Contemporary trends 
+• 
+Structural and Functional changes in modern society. 
+• 
+New trends in types and forms of family in contemporary India 
+• 
+Short note on changing structure of family 
+• 
+Changing structure of family and marriage in modern society 
+• 
+Rapoport Et Al argues diversification can happen on any of the five variables: 
+o Organisational- DOL 
+o Cultural- multi ethnic, religious etc families 
+o Class-variations along class structure 
+o Life course- diff types of families can be formed at different life courses 
+o Cohort- Connections between generations- ageing family 
+o Sexual Diversity (added by Giddens)- homosecuals, bi etc 
+• 
+Families in global contect- Giddens 
+o In developing countries widespread changes are occurring: 
+ 
+Spread of western culture 
+ 
+Development of centralized govt 
+ 
+Govt policies on families 
+ 
+Reproductive technologies 
+ 
+Large scale migration from rural to urban 
+ 
+Employmnt opportunities away from land 
+• 
+Therborn counters Goode and denies convergence of diff family types into one, 
+ 
+Families not becoming increasingly similar but varied and diverse patterns 
+visible. 
+ 
+Families are ageing due to falling global birth rates 
+ 
+He identifies some features of diversity common across societies: 
+• 
+Declining influence of kinship groups 
+• 
+Trend towards free selection of spouse 
+• 
+Increasing recognition of women rights 
+• 
+Higher levels of sexual freedom 
+• 
+General recognition towards children rights 
+• 
+Increase acceptance towards same sex partnership 
+
+241 
+• 
+Divorce/Marital breakdown: 
+o 3 main categories- divorce, separation &amp; shell marriages 
+o Macionis: Reasons for high divorce rates in west 
+ 
+Individualism on the rise 
+ 
+Economic independence- acquisitive spirit 
+ 
+Legally easier to get divorce 
+ 
+Social acceptance to divorce 
+ 
+Greater overall prosperity- easier to set individual h/h 
+ 
+Measuring scale for marriages tougher. 
+o Giddens- Divorce rate does not indicate rejection of a marriage but indicates to 
+rising expectation from married life. Parsons &amp; Fletcher also second him  by 
+indicating that increased rate of remarriage supports this argument 
+o Nicky Hart- ‘when marriage ends’- identifies 3 factors: 
+ 
+Affecting values attached to marriage: Increased expectation from marriage 
+ 
+Affecting degree of conflict: dual roles and strain on marital r’ship 
+ 
+Affecting opportunities to escape from wedlock: legally easier &amp; social 
+acceptance 
+Says, conflict between worker role of female and normative expectations of family 
+also lead to marital breakdown. 
+o Visits to kin reduced. Mobrien and Deborah stuy of East London families- 14% lone 
+parent families; 14 % step parent families; 62% dual career families. Visited parents: 
+60% financeial purposes and 80% babysitting purposes.  
+o Wilmottuses the term dispersed extended family 
+o Rapoport and Rapoport: Diversity in families: 
+ 
+Symmetrical nuclear (roles same- both go to work. Both take care of kids 
+etc) 
+ 
+1/3rdsingle parent families 
+ 
+Cohabitation without marriage 
+ 
+Reconstituted families 
+ 
+Homosexual families 
+ 
+Communal living families: increasing divorces. All living together 
+
+242 
+• 
+Remarriage, Blended/step/reconstituted families 
+o Difficulties i)biological parent elsewhere ii) cooperation issues iii) varying 
+expetations 
+• 
+Cohabitation: choose not to marry 
+• 
+Homosexuality:family by choice; grounded in personal commitment as legally not 
+acceptable; introduction of civil partnership to register union of homosexuals. </div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Kinship, Family & Marriage</div><div class="hchain"><div class="step">Descent</div><span class="arr">→</span><div class="step">Alliance</div><span class="arr">→</span><div class="step">Endogamy</div><span class="arr">→</span><div class="step">Exogamy</div><span class="arr">→</span><div class="step">Patrilocal</div><span class="arr">→</span><div class="step">Matrilineal</div></div></div>
+</div></div></body></html>

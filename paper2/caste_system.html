@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Caste System – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Caste System in India</h1>
+<div class="def-box"><div class="label">Definition</div>The caste system is a closed system of social stratification based on ritual purity, ascription, endogamy, hereditary occupation, and hierarchical ordering of social groups.</div>
+
+<h2>1. Thinker Perspectives – Comparison Grid</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Approach</th><th>Core Argument</th><th>Criticism</th></tr><tr><td><b>G.S. Ghurye</b></td><td>Indological</td><td>6 features of caste; textual Hindu framework</td><td>Brahmanical bias, ignores field reality</td></tr><tr><td><b>Louis Dumont</b></td><td>Structuralist</td><td>Binary of Pure/Impure; hierarchy ≠ power</td><td>Ignores material exploitation, static model</td></tr><tr><td><b>M.N. Srinivas</b></td><td>Structural-Functionalist</td><td>Sanskritization, Dominant Caste, field view</td><td>Ignores Dalit agency, focuses on upper-caste dynamics</td></tr><tr><td><b>Andre Beteille</b></td><td>Weberian</td><td>Caste, Class, Power partially decoupled in Sripuram</td><td>Limited to one village, questioned representativeness</td></tr><tr><td><b>B.R. Ambedkar</b></td><td>Radical critique</td><td>Graded inequality, caste = division of LABORERS</td><td>Sometimes essentialises caste divisions</td></tr><tr><td><b>Rajni Kothari</b></td><td>Political</td><td>Politicisation of caste; caste in politics vs politics in caste</td><td>Underestimates economic dimensions</td></tr></table></div>
+
+<h2>2. Ghurye's 6 Features of Caste</h2>
+<div class="card-grid"><div class="card"><div class="card-title">1. Segmental Division</div><ul><li>Society divided into closed groups</li><li>Each segment has own rules</li></ul></div><div class="card"><div class="card-title">2. Hierarchy</div><ul><li>Brahmins at top, 'untouchables' at bottom</li><li>Based on ritual purity</li></ul></div><div class="card"><div class="card-title">3. Restrictions on Feeding</div><ul><li>Commensal rules: who can eat with whom</li><li>Kachcha vs Pakka food distinctions</li></ul></div><div class="card"><div class="card-title">4. Civil & Religious Disabilities</div><ul><li>Lower castes restricted from temples, wells</li><li>Spatial segregation in villages</li></ul></div><div class="card"><div class="card-title">5. Occupation Fixed</div><ul><li>Hereditary occupational association</li><li>Jajmani system of exchange</li></ul></div><div class="card"><div class="card-title">6. Endogamy</div><ul><li>Marriage within caste = core boundary</li><li>Sub-caste (jati) as marriage circle</li></ul></div></div>
+
+<h2>3. Sanskritization – Process Flow</h2>
+<div class="vflow"><div class="node alt">Lower Caste identifies DOMINANT CASTE as Reference Group</div><div class="arrow">▼</div><div class="node">Adopts rituals, diet, customs of higher caste</div><div class="arrow">▼</div><div class="node">Claims higher status in Varna hierarchy</div><div class="arrow">▼</div><div class="node">Generational status uplift (collective mobility)</div><div class="arrow">▼</div><div class="node warn">Does NOT challenge the hierarchy itself</div></div>
+
+<h3>Sanskritization vs Westernization</h3>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Sanskritization</th><th>Westernization</th></tr><tr><td><b>Direction</b></td><td>Upward within traditional hierarchy</td><td>Adoption of Western lifestyle</td></tr><tr><td><b>Reference Group</b></td><td>Dominant/Twice-born castes</td><td>British/Western elite</td></tr><tr><td><b>Values</b></td><td>Religious, ritualistic</td><td>Secular, rational, individualistic</td></tr><tr><td><b>Critique</b></td><td>Reinforces hierarchy, ignores Dalits</td><td>Elitist, superficial, culturally alienating</td></tr></table></div>
+
+<h2>4. Caste-Class-Power Decoupling (Beteille)</h2>
+<div class="vflow"><div class="node neutral">Traditional: Caste = Class = Power (overlapping)</div><div class="arrow">▼</div><div class="node alt">Land reforms, education, democracy</div><div class="arrow">▼</div><div class="node">Partial Decoupling in modern India</div><div class="arrow">▼</div><div class="node">Brahmins may lack land; Non-Brahmins gain political power</div></div>
+
+<h2>5. Modern Caste Dynamics</h2>
+<div class="tree"><span class="root">CONTEMPORARY CASTE</span><ul><li><span class="branch">Politicisation</span><ul><li><span class="leaf">Kothari: 'Caste in politics' (caste shapes democratic competition)</span></li><li><span class="leaf">Mandal Commission → OBC mobilisation</span></li><li><span class="leaf">Vote bank politics & caste-based parties (BSP, DMK)</span></li></ul></li><li><span class="branch">Caste Associations</span><ul><li><span class="leaf">Rudolph & Rudolph: 'Modernity of Tradition'</span></li><li><span class="leaf">Caste associations as interest groups in democracy</span></li></ul></li><li><span class="branch">Untouchability & Dalit Assertion</span><ul><li><span class="leaf">Ambedkar: Annihilation of Caste</span></li><li><span class="leaf">Graded inequality prevents class unity</span></li><li><span class="leaf">Dalit Panthers, BSP, Dalit literature</span></li></ul></li></ul></div>
+
+<h2>6. PYQ & Revision</h2>
+<div class="kw-row"><span class="kw">Purity-Pollution</span><span class="kw">Dominant Caste</span><span class="kw">Sanskritization</span><span class="kw">Homo Hierarchicus</span><span class="kw">Graded Inequality</span><span class="kw">Jajmani System</span><span class="kw">Caste Associations</span><span class="kw">Politicisation</span><span class="kw">Endogamy</span><span class="kw">Casteism</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Caste System</div>
+<div class="hchain"><div class="step">Ritual Hierarchy</div><span class="arr">→</span><div class="step">Ghurye (6 features)</div><span class="arr">→</span><div class="step">Dumont (Pure/Impure)</div><span class="arr">→</span><div class="step">Srinivas (Field)</div><span class="arr">→</span><div class="step">Beteille (Decoupling)</div><span class="arr">→</span><div class="step red">Ambedkar (Annihilation)</div></div>
+<b>Modern:</b> Caste ≠ dead → politicised, identity-based, democratic mobilisation tool
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU2 (pp. 73–96)</div><div class="src-excerpt">73 
+TOPIC 04-  Caste System: 
+Perspectives on the study of caste system- GS Ghurye, MN Srinivas, Louis Dumont, Andre Beteille 
+1. GS ghurye 
+• 
+Indologist, Nationalist, Diffusionist, Historicist. 
+• 
+Studies caste from different sources- observes caste undergoing transformation from one 
+time to other because of internal compulsions and external influences. 
+• 
+Looks at understanding of caste by outsiders and looks at their limitations to explain caste 
+through historical and cultural approach. 
+• 
+Colonial studies westerners interested in caste because: pervasive, all inclusive (food, 
+dress, symbols etc) &amp; glaring contrasting differences in social organisation of India. 
+• 
+Diff colonial studies: 
+o Sir Herbert Risley: gave race theory of caste through his study of castes in Bengal 
+Aryans came from outside Caucasoid race and indigenous people- Australoids 
+inter micingGhurye calls it conjectural 
+o JH Hutton-Hutton had described the caste structure in his book Caste in India. 
+Huttoil held that thecentral feature of the caste system was endogamy. Around this 
+fact are built up the variousrestrictions and taboos. Interaction must not violate 
+these restrictions placed on the variouscastes. Another important feature of the 
+caste system as seen by Hutton was the taboo ontaking cooked food from any caste 
+but one's own. Such restrictions raise questions inthemselves: 
+ 
+i) Who cooks the food'? 
+ 
+ii) What type of pot was the food cooked in'? 
+ 
+iii) Is the food "kaccha" uncooked or (cooked in water) or "pakka" (fried oil). 
+Thelatter is acceptable from other castes as well. 
+ 
+iv) There is a hierarchy of food and vegetarian food is ranked higher thai lion 
+vegetarianfood. Brahmins are usually vegetarian but not everywhere in 
+Bengal and KashinirBrahmis eat non-vegetarian food as well. 
+o Nesfieldoccupation theory of caste rejected- occupation may be caste 
+construct but not basis of division 
+o Hocart Ritual theoryshudras- rituals glorify land, carpenter-tools, vaishyas-
+lakshmi, Brahmins-peace rejected- today no rituals, still caste+ Lakshmi by all 
+o Commensality theoryM. Senart based on kinshipeating together imp- 
+carries some weight- problem- region specific and not everywhere 
+• 
+GHURYE- structural features of caste: 
+o Segmental division of society: 
+ 
+India- society of societies 
+ 
+Eg: British period- inside camp- class; outside camp- caste 
+ 
+very powerful institution all pervasive &amp; punishments for not following 
+ 
+binds people at one level but contributes to segmentation of people  
+o Hierarchy 
+ 
+Refers to John Frayer- visited India 1670- so not biased - perpetuating rule 
+ 
+Vertically arranged. But not fixed caste origin maybe different from caste 
+destination- competitive hierarchy- but hierarchy nonetheless 
+o Restrictions on commensality 
+
+74 
+ 
+Parameters for accepting food fixed 
+ 
+Differentiate between kaccha food (prepared using water alone) and pacca 
+food (using ghee/oil)- ghee and oil further follow different rules. 
+ 
+Rules on preparation of food, kitchen to be used, who the cook will be etc 
+ 
+Strong correspondence between food and caste hierarchy 
+ 
+Lower castehighest number of food items from highest no. of caste 
+groups; highest caste lowest no. of food items from lowest no. of castes 
+ 
+regional variations present but restrictions nonetheless. Sometimes 
+sanskritized groups don’t acknowledge born caste groups &amp; restrict food. Eg. 
+Lingayat Brahmins of K’taka don’t take food from born brahmins 
+ 
+today food rules maynot be relevant but imp source of commensality 
+ 
+This point is also present McKimMariott’s interactional theory of caste 
+ 
+caste system product of inter-relation b/w and within castes 
+o Civil &amp; religious privilieges and disabilities 
+ 
+people with diff castes- differential rights- distance pollution, shadow polln 
+ 
+rajputs of rajasthan thorny bush for untouchables 
+ 
+Gujarat pot around neck to spit in it 
+ 
+S. Indiauntouchables o/s vill. in place called CHERRIE groom cannot ride 
+horse- house without windows, only mud structures- no dhoti below knee- 
+women to remain topless, no jewellery 
+ 
+UntouchabilityVs Dalit- Untouchable given identity; dalit- constructed 
+identity, proud concept. India’s come from untouchable to dalit identity 
+ 
+Punjab relatively less visibility- because intermixing with islam max but 
+present nonetheless beat drums announcing entry 
+o Lack of unrestricted choice of occupation 
+ 
+determined by birth and controlled by caste panchayats 
+ 
+mobility allowedeg only Brahmin village shashan had to agri too 
+ 
+but not totally unrestricted other Brahmins till the land- shudras trade etc 
+ 
+Ghurye mentions from census data 1911 that in Bengal there were 8 diff 
+castes who were potters, 12 – agriculturalists and 6 fishermen 
+ 
+Andre Beteille – caste old vs new Brahmins of pasts are university profs 
+today and Kshatriyas of past are armymen- rajputana regiment. 
+o Endogamy 
+ 
+Baniyas of Gujarat—&gt;shrimolis-porwals-modh {vis - das(surat&amp; Bombay)} 
+ 
+Das of Surat earlier marrying within own group, then vis too. but still wider 
+category under modhs and baniyas only. 
+ 
+Hypergamy (anuloma) and hypogamy (pratiloma) rules 
+2. MN srinivas 
+Questioned to indological approach—he’s open to historical approach though- thus gives emprircal 
+approach- 3 parts of his study (1) diff b/w varna and caste (2) distinction b/w ritual nd secular 
+hierarchy of caste- sanskritization &amp; dominant caste (3) contemporary relevance of caste 
+• 
+Varna Vs Caste 
+o (1)  caste is implicit in varna (2) caste is diff from varna (3) reg engaged in conflict 
+
+75 
+o (1) Varna is textual but caste is contextual- caste is all inclusiverigveda- arya and 
+dasyusvarnas. Purushukta (90th hymn of 10th book) of rigveda- Brahmin, Kshatriya, 
+vis, shudra no mention of UTbles; before Aryans hierarchy absent; religion gave 
+justification to social inequality; taittiryasamhita of yajurvedashudras from foot- 
+so like feet meant to serve all higher castes. 
+o (2) caste view diff from varna view caste much more complex- mobile. Egvarna 
+view considers shudras to be one community but within shudras difference  
+Kshatriyas not homogenized groups- even santhals demanded khsatriya 
+statusvarna says Brahmins at top but within Brahmins- lingayat Brahmins- not 
+Brahmins by birth? no food from born Brahmins. 
+o Why varna still present?- (i) offers mobility- easier to enter a varna than a caste (ii) 
+to facilitate inter-regional communication. 
+o Summary- Book view diff from field view competitive character of castes-  
+• 
+Distinction between religious and secular hierarchy 
+o Ritual birth, food, language, rituals 
+o Secular landholding, education, occupation, access to power 
+o Secular hierarchy creates aspiration for religious hierarchy 
+o studiedRampura Village, Tamil Nadu peasant caste like vokkaligas and lingayats 
+dominant in secular structure. 
+o Oscar Lewis- study of Rampur village , UP-&gt;rajputs and jats dominate in secular 
+sphere and look down upon Brahmins.  
+o Thus, India needs to be studies from competitive hierarchy than fixed hierarcy 
+• 
+Caste and politics: Dominant caste 
+o brought political sociology as a distinct branch of indian sociology 
+o british introduced reservation 
+o Periyar- anti-brahmanic movement- OBC caste cluster TN reservationseeked 
+69% reservation  
+o Karnataka- HAVANUR BACKWARD CLASSES COMMISSION  reported all minus 
+Brahmins backwards 
+o Ideology and interest bringing them together 
+o EgJats went for sanskritization earlier for mobilization (through AryaSamajists) and 
+now for secularization for political advantages-&gt;Jatmahasabha INLD 
+o Thus, 3 features of dominant caste- (i) numerical strength- caste constellation 
+coming together for political benefitsegOdisha non-brahmins of many castes coming 
+together under umbrella of KHANDAYATS to muster power (ii) secular ideology (iii) 
+economically prosperous (concept of OBC defeated as agriculture and small 
+business hard to determine (iv) aspire for power (v) education 
+o Srinivas contradicts Weiner and Myrdal who had believed that constitution, caste 
+free employment, rural devpgms , process of democratisation all will lead to 
+decline in caste in India. More India becoming modern, more castes homogenizing. 
+o TK OOMEN counters (ii) power reservoirs (ii) power exercisers  only latter 
+benefit dynasty politics etc 
+
+76 
+o YOGESH ATAL counters meaning of dominant caste diff from one area to other 
+concept of dominant families in villagesvarnization of caste at higher level and 
+castization of caste at lower levels. Thus caste becomes stronger. 
+o RAJNI KOTHARI- caste needs politics as much as politics needs caste. 
+o May it be politics, right over land, government employment or even psychic pride- 
+signature of caste present everywhere 
+• 
+‘20th century new avatar of caste’  
+o Reflects on changing caste structure of UP 
+o new role of castes and parties like SP and BSP , first joining hands- then parting- 
+even supporting congress- caste is going to stay, but only on basis of caste 
+mobilization not possible- caste being evoked only for need 
+• 
+Obituary to caste 
+o After seeing phenomenal rise of Bangalore after IT boom. Landlord not enquiring 
+caste of tenant.- caste playing dominant role only in pol. structure- otherwise dying 
+from private domain. 
+3. Louis dumont 
+French scholar- Rejected application of western ideology or MNSs Book Vs field view. He was a 
+culturologist by training and came across article of his teacher Bugle on caste- interested in caste- 
+studied it in 65-70 
+Influencers-(i) Durkheim, Marcel Mauss–can be studied through classifications—reductional analysis 
+(ii) caste driven by ideology (from german idealists) (iii) Levi Strauss- cultural anthropologist- 
+founder of structural theory of deep and super structurestrauss suggested go for universal type 
+than for Weber’s ideal type  deep structure of seemingly different super structures same—
+Dumont applied so many castes but still ideology similar- pure impure impressed by this 
+concept of opposite binaries &amp; combined with deep structure to form cognitive approach of caste 
+He fights for sociology of India. borrows only ideas &amp; not western theories . Believes- empirical 
+behaviour largely determined by cultural ideology- every r’ship legitimized by consciousness-  
+Bougle in his study of caste- identified few characteristics of caste: (i) hereditary transmission of 
+caste (ii)Every caste defines its status depending upon proximity/distance from Brahmins (iii) each 
+caste is different fom other caste and difference is unamendable.Thus Bougle identified three core 
+features of caste system, viz., hereditary occupation, hierarchy and mutual repulsion 
+Homo Hierarchicus 
+• 
+cultural ideologycaste consciousness caste roles- caste structure 
+• 
+Caste. Dumont argues, was above all an ideology, 'a system of ideas, beliefs and values'. 
+Itwas in the ideological aspect of the caste system that one should look for the 
+essentialstructure of the Hindu society. It was only via ideology that the essence of castes 
+could begrasped and true principle behind the system could be known. Ideology for him was 
+not aresidual factor or part of superstructure, as the term is understood in the Marxist 
+theory. Inhis framework, ideology was an autonomous sphere and could not be reduced to 
+any otherfactor or treated secondary to politico-economic factor. 
+
+77 
+• 
+Caste can never go unless ideology goes. Caste exists at conscious level. 
+• 
+Foundation of caste is centred around dichotomy between pollution and purityits not an 
+individual perception but a cultural perception. Culturally endorsed &amp; universally accepted 
+• 
+Pure-impure dichotomy is unamendable- Indians suffer from socio-centric bias and fail to 
+see unamendability of structural gap. Positions of Brahmins and dalits is fixed and structural 
+gap between the two can never be bridged 
+o When dealing with Brahmins- dharma &amp; status; when dealing with Kshatriyas- class 
+&amp; power. Ritual hierarchy is fixed like a mountain, even if secular hierarchy doesn’t 
+matter because at deep structure level unamendable secular hierarchy is 
+product of interest and ritual hierarchy is product of ideology. 
+• 
+When behaviour deviates from normal- guiltunchanging role of caste 
+• 
+Caste is hierarchical and cannot be compared to class 
+• 
+More caste is changing, more is it going for substantialism 
+• 
+He criticizes structural functionalists like MNS for going for superficial mobility- who believe 
+caste is changing @ economic &amp; political level. Homo-hierarchicuscan not be homo-equalis 
+• 
+Homo-hierarchicusslavish orientation towards culture; other worldly values, lack of 
+innovation, hierarchical; homo equalis optimistic; liberal; this worldly; stratified. 
+• 
+Every society is held together by values (bit of Durkheim) 
+• 
+To sum up Dumont's theory, we can identify the following core points that he makes: 
+o The Hindu caste system could not be explainedin terms of politico-economic 
+factorsCaste was not just another form of class or an extreme form of stratification.  
+o It should be explained in terms of its underlying structure of ideas and values. i.e. 
+ideology. 
+o The nature of the value system (ideology) and tile framework of social organization 
+inthe traditional societies were totally different fronm that of the modernsocieties 
+of the West. 
+o The ideology of Hindu caste system was that of hierarchy. the structure of hierarchy 
+was explained in terms of the dialectical relationship (unity and opposition)between 
+the "pure'' and "impure". Pure was superior to the impure. 
+o One of the core features of caste system was the distinction that it made between 
+status and power. It was the ideology of hierarchy (that allocated status to diff 
+groups insociety) that was moreimportant than the material position of a person in 
+the castesystem. Priest, at least in principle, was superior to the king. 
+Criticism: 
+• 
+Brahmanical viewpoint 
+• 
+Talks of what India ought to be than what India is 
+• 
+Ignoring continuous changes in Brahmanic values over time 
+• 
+Joan QuigleyKings were central to society &amp; not Brahmins. Power central to Indian history 
+• 
+Jonathan Perry purity is ascribed and achieved. New cults Hinduism (even Bhakti mvmnt) 
+• 
+JPS Uberoi, Beena Das, Beteille India 3 diff perspectives Raja/Brahmin &amp; Sadhu &amp; their 
+position not hierarchical. All bow to each other when rise. 
+• 
+G.D. BerremanStudied untouchables of Kumaon&amp;Garwhal. Caste not producing purity &amp; 
+pollution but subordination &amp; domination; security &amp; anxiety; privileges and disprivileges.  
+
+78 
+• 
+Harold Gould Harold Gould writes, often the motive force behind sanskritisation is not of 
+cultural imitation per se but an expression of challenge and revolt against the socioeconomic 
+deprivations. Thus, caste is fluid. 
+• 
+It does not correspond with the lived reality of caste 
+• 
+Status and power are: not independent of each other- Berreman insists, went together 
+everywhere and the Indian case wasno exception. Powcr and status were two sides of the 
+same coin. He cites the example of the integration of Gonds, a tribal group into the caste 
+system. They were included as untouchables but where they had land and power they were 
+treated differently 
+• 
+Dumont works with a false dichotomy between the "traditional" and "modem"societies 
+• 
+Dumont's theory gives no agency to the individuals who practice it 
+• 
+Dumont does not acknowledge the social movements against the caste ideology 
+4. Andre Beteille 
+Committed to sociology of India inequality is normatively defined can be legitimized by norms 
+or by rule of law. Studied Srioram village of ThanjavurDistt, TN. 
+3 books 1. Caste, class an power; 2. caste-old and new; 3. backward class and new social order. 
+Sees cultural reproduction of not just caste but also of poverty, family &amp; kinship.3 sources of social 
+reproduction- Caste, Family &amp; Kinship and Occupation.He believes, today’s generation carries caste 
+in a selective way, but not completely absent. Book wise summary: 
+• 
+Caste, Class and power 
+o Multi dimensional character of stratification. (Borrowing ideas from Weber) 
+o Can be caste, class or power. 
+o Sripuram village- 3 division- Brahmins, Non-Brahmins, Adidravidans 
+o Brahmins (acc to Louis Dumont would’ve been a homogenous unit with advantage 
+of purity) .Division between Vedic Brahmins and non-vedic Brahmins. Vedic 
+Brahmins of 2 types- Srivaishnambs (Iyengars- Vishnu worshippers) and Smartha 
+(Iyersshiva worshippers) . Non Vedic Brahmins of 2 types- Shiva temples 
+(Bhattachari) and Vishnu temples (Acharkars). Iyengars of 2 types- swadesi and 
+vaideshi and Iyers of 2 types- Panchasahasranam and AshtaSahasranam. 
+o Competitive hierarchy between diff kinds of Brahmins. 
+o He observes secular change happening in non-brahminseconomic upliftment. 
+Earlier caste dominant and now caste and class coming together. 
+o Go for education and identify themselves as Kala- a peasant caste becomes 
+Mudaliyars and not Brahmins.  
+o Thus he finds 
+ 
+Competitive and dynamic hierarchy 
+ 
+Class and caste together determine social ranking of commensality  
+ 
+Within caste system hierarchy and differences exist 
+ 
+Social distance b/w Brahmins &amp; non-brahmins is not absolutist 
+ 
+India should be studied from stratificationalpov than caste perspective 
+ 
+Caste today is not a product of value consensus 
+
+79 
+o In his study of Caste, Class andPower Changing Patterns of Stratification in a Tanjore 
+Village, Andre Beteille(1966) wrote that in pre-British period education was a 
+virtualmonopoly of the Brahmans who dominated this area. But at the time of 
+hisstudy, the educational system had become far more open, both in principleand in 
+practice. Many non-Brahman and even untouchable boys attended theschools at 
+Sripuram (the village stuied by Beteille) and the adjacent town ofThiruvaiyur. 
+Because of this education the non-Brahmans and the Adi-Dravidas(the lowest 
+castes) could compete on more equal terms with the Brahmans forwhite-collar jobs. 
+It helped them to participate in the political affairs. 
+• 
+Caste old and new 
+o discusses (i) system of hierarchical gradation of people (ii) vertical ties b/w 
+individual and family (iii) hierarchical gradation of values (Ghurye talks of value 
+consensus- AB talks of value diff) 
+o Study India within which caste is present and not just caste perspective. 
+o Change in all these happening and India changing 
+• 
+Backward class and new social order 
+o criticizing to extension of reservation policy to OBC 
+ 
+differently graded &amp; coming together as OBC 
+ 
+Initiated by progressive caste groups in search of vote bank 
+ 
+Anti-merit making caste consciousness stronger 
+ 
+offers compensation for historic discrimination- anti-democratic 
+ 
+Strengthening identity focus of politics 
+• 
+Article- pollution and poverty 
+o Poverty is more contagious than pollution 
+o Indian policies should be redesigned to address poverty, cutting across caste 
+• 
+Debate with Louis Dumon: 
+o Value consensus has always been challenged in Indian society 
+o Medieval Europe was hierarchical (feudalism)- revolutions turned fixed hierarchy to 
+competitive hierarchy. Similar stuff in India 
+o Values are not fixed and identical. Often contradicting. 
+o If Indian sociologists suffer from socio-centric bias, Dumonth has Euro-centric bias 
+o Concludes by saying man has a mind, who driven by contemporary interests 
+questions to existential inequality. No society absolutely closed/open and matters of 
+degree than of kind. 
+• 
+Social reproduction article 
+o There are hierarchical positions within stratificational system. (caste, family, kinship, 
+occupation) 
+o Reality is so dynamic that should go for empirical, historical, comparative approach. 
+o Thus, liberated Indian sociology from bondage of just caste, culturology, ideological 
+explanations and explains Indian society from dynamic &amp;stratificational perspective. 
+Caste associations 
+Nadars of Tamil Nadu, a low caste of toddy tappers, who through the efforts of their association, the 
+NadarMahajanaSangamformed in 1910, acquired not only higher status but a modern organisation 
+to serve their needs .According to Kothari (1970: 115), some of the objectives of this association are 
+
+80 
+• 
+To promote the social, material and general welfare of the Nadars 
+• 
+To take practical measures for the social, moral, and intellectualadvancement of the Nadars 
+• 
+To start schools and colleges for imparting western education to Nadarchildren and to help 
+poor but deserving pupils belonging to the communitywith scholarships, books, fees, etc. 
+• 
+To encourage and promote commercial and industrial enterprise amongthe members of the 
+community 
+Features of Caste System 
+The term "caste" is not of Indian origin. Its origin has been located in the Portuguese word casta, 
+meaning 'race' or 'pure stock'. Also it was outsiders, those who came from the West, who first used 
+the term "caste" to make sense of the social organization of the Indian society. 
+G.S Ghurye, a famous sociologist, identified six different features of the Hindu caste system. 
+• 
+Segmental division of society: Castes were groups with well-developed life-styles of their 
+own. The membership of the groups was determined by birth and not by choice. The status 
+of a person depended not on the amount of wealth he possessed but on the rank that his 
+caste enjoyed in the Hindu society. 
+• 
+Hierarchy: There was definite scheme of social precedence anlongst castes. Each group was 
+given a specific status in the overall framework of hierarchy. 
+• 
+Restrictions on feeding and social intercourse: There were minute rules as to what sort of 
+food or drinkauld be accepted by a person and from what caste. 
+• 
+Civil and religious disabilities and privileges of different sections: Segregation of individual 
+castes or groups of castes in the village was the most obvious mark of civil privileges and 
+disabilities. Certain sacraments could not be perfomled by any caste other than the 
+Brahmins. Similarly, shudras and other lower castes were not allowed to read or learn the 
+sacred scriptures. 
+• 
+Lack of unrestricted choice of occupation: Generally each caste considered a particular 
+occupation as its legitimate calling. To abandon the hereditary occupation in pursuit of 
+another, even it was more lucrative. was not considered right. 
+• 
+Restrictions on marriage: Caste groups obsewed strict endogamy. Members of a caste group 
+married only within their castes. However, there were a few exceptions. In some regions of 
+India, the upper caste man could nwry a lower caste woman. This kind of marriage alliance is 
+known as hypergamy 
+
+81 
+5. RISLEY: 
+According to Risley, “a caste may be defined as a collection of families or groups of families 
+bearing a common name; claiming common descent from a mythical ancestor; human or divine, 
+professing to follow the same hereditary calling; and regarded by those who are competent to 
+give opinions as forming a singly homogenous community. The name generally denotes or is 
+associated with a specific occupation. A caste is almost invariably endogamous in the sense that 
+a member of the large circle denoted by the common name may not marry outside that circle, 
+but within the circle there are usually a number of smaller circles each of which is also 
+endogamous”.  
+6. KETKAR 
+• 
+Ketkar definesa caste as a social group having two characteristics: 
+o membership is confined to those who are born of members and includes all persons 
+so born. 
+o the members are forbidden by an inexorable social law to marry outside the group. 
+Each one of such groups has a special name by which it is called. Several of such 
+small aggregates are grouped together under a common name, while these larger 
+groups are but subdivisions of groups still larger which have independent names. 
+Bougle, the French writer, concludes that the caste system divides the whole society into a large 
+number of hereditary groups, distinguished from one another and connected together by three 
+characteristics: 
+• 
+separation in matters of marriage and contact, whether direct or indirect (food); 
+• 
+division of labour, each group having, is theory or by tradition, a profession from which their 
+members can depart only with certain limits; 
+• 
+and finally hierarchy, which ranks the groups as relatively superior or inferior to one 
+another. 
+Theoretical perspectives of caste: 
+1. Interactional: The interactional approach is the more prevalent one today. However, the uni-
+dimensional model has been found inadequate, specially the orthodox Marxist model with its 
+economic reductionism, which seems hardly credible when the religious and political overtones of 
+caste are reduced to epi-phenomena in the super-structure. The classic multi-dimensional model of 
+Weber has greater potentiality for a better understanding of caste and has been frequently used 
+ever since Weber himself first applied it to caste. Beteille has applied the Weberian model in a 
+careful case study of a South Indian village. Beteille concludes to a trend towards a shift from a 
+closed to an open stratification system. Whereas fifty years ago the caste structure largely subsumed 
+e1:onomic and political gradations, today with the emergence of caste-free occupations and power 
+resources other than the ones tied to land, there is less status consistency. Between the three areas 
+of caste. class and power, and a trend to the autonomization of each. The Sanskritization that was 
+the chief channel of mobility in pre-independent lndia can very easily be described in terms of this 
+theory. But the socio-economic changes in post-independent lndia and particularly the new found 
+status of 'citizen' and 'voter' that lower caste groups have activated makes political participation 
+serve as a fundamental alternative towards mobility instead of Sanskritization. Indeed the whole 
+Buddhist movement among the navbudhs is rightly interpreted as a rejection of Sanskritization. 
+Lynch is emphatic "that political participation ... is the path that mobility movements will 
+increasingly follow in India." 
+
+82 
+2. Attributional: Ghurye, Hutton and Srinivas: The interactional approach to caste draws attention 
+to the structural aspect as opposed to attributional one. However, for an institution like caste the 
+'ideology' supporting it of critical importance to a proper understanding of caste and the identity 
+politics of today. In the Indian context Louis Dumont as made an incisive statement against the use 
+of a stratification model for caste in his Homo Hierarchicus and has forced attention to the 
+ideological approach once again.  
+Caste and Class 
+Caste stratificatibn has been deterrent to the development of "class conflict' or "proletarian 
+consciousness. Further, that most of the'"problems' created by the caste system are still of a class 
+nature. related to economic domination and subjugation, privileges and deprivations, conspicuous 
+waste and bare survival. 
+The view that caste and class are ideological opposites is not correct. The assumption that class can 
+emerge as a social reality when caste has been destroyed in an erroneous conception of the 
+relationship between the two. Both - inseparable parts of India's social formation, and hence study 
+of their nexus, continuity &amp; change. 
+Caste is a very conmplex system, for it is not simply a system of power relations and economic 
+activities in a nonlinal sense. If it gets weakened in one aspect, it also gets strengthened in another, 
+no doubt with certain alternations, additions and accretions. There is after all a class basis to rituals, 
+pollution -purity and other non-material aspects of social life. For example, an organization like Jat 
+Sabha is not a simple caste association, but in effect, it is an organization of peasants. Similarly, the 
+KisanSabha is not simple orgn of peasants, it is very much an association of castes engaged in 
+agriculture 
+• 
+caste- extremely effective mechanism of exploitation. Dominant class also acquires political 
+power &amp; social prestige which furthers consolidation of caste hierarchy 
+• 
+caste riots reflect conflict of class interests- The ongoing conflict between Ranbir Sena and a 
+workers left movement in Bihar has led to killings and counter-killings of the poor low caste 
+people and the upper caste Bhumihars in particular. 
+• 
+Caste also refers to relations of production as it controls the access of groups and individuals 
+to conditions of production . 
+• 
+BR Ambedkar- caste system is not just DOL of labour but also Division of labourers. 
+• 
+Caste and religion are also used to perpetuate class structure. 
+Four basic points for the understanding of caste and class relations and their transformations may be 
+noted. These are: (i) dialectics, (ii) history, (iii) culture, and (iv) structure. 
+• 
+Dialectics do not simply refer to binary fission in the cognitive structure of the society. It 
+refers to the effective notions which being about contradictions and highlights relations 
+between unequal segments and men and women.  
+• 
+History is not conjectural based on mythology, scriptures and idealistic constructions, but it 
+provides a substantial account of existent conditions of work and relationships. 
+
+83 
+• 
+Culture does not include just cultural practices, rituals, rites of passage etc., it defines the 
+rules of the game, the nature ofrelations between the privileged and the deprived, and 
+modes of resistance or consensus. 
+• 
+Structure is no doubt a product of dialectical contradictions, historical forces and certain 
+rules of the game, but it becomes 'formation' once it has emerged, and in return, becomes a 
+sort of 'force' to determine in some way the course of history. Thus structure refers to 
+relations between social segments as a point of time, but more as a historical product and 
+reality. Having these elements as the kernel of structural-historical approach, changes in 
+caste and class structure could be considered as "transformational processes". 
+The followingprocesses of structural changes emanating from the above paradigmatic  
+I. 
+Downward mobility and proletarianisation, 
+II. 
+Upward mobility and embourgeoisiement, 
+III. 
+Urban income for rural people and mobility in the village. 
+IV. 
+Rural non-agricultural income and mobility. 
+Untouchability- forms and perspectives 
+Dalits 
+• 
+“Dalit” in Sanskrit is derived from the root “dal” which means to split, break, crack, and so 
+on.  
+• 
+Jyotiba Phule, the founder of the Satya Shodak Samaj, used the term to refer to the 
+outcastes and untouchables as the victims of the caste-based social division of the Indian 
+society. 
+• 
+Dalits–earlier known- “untouchables” and “outcastes” for centuries.  
+• 
+replaced by British administration by “Depressed Classes” in 1919. Gandhiji called them 
+Harijans. 
+• 
+Ambedkar did not accept Gandhi s term- separate electorate demanded “Depressed 
+Classes”, and pro-posed term- “Protestant Hindus”. 1935-British- “Scheduled Castes.” Dalit 
+Panther Movement,1970sof Maharashtra popularized the term Dalit. Today, the term is 
+used for Dalit people of various religions and protest movements. 
+• 
+Dalits occupy the lowest position in the caste hierarchy based on ritual purity and 
+occupation-outside the Varna system-traditional name Panchavarna- oppressed- 
+occupations like disposing dead bodies, working with leather, cleaning toilets and sewage, 
+etc. 
+• 
+To this day, thousands of villages have a separate area for Dalit houses, separate wells for 
+Dalits, class rooms where Dalit children sit separately, and tea shops with separate glasses 
+for Dalits. Such discrimination occurs despite laws against such practices.  
+• 
+A large number of Dalits converted to religions including Buddhism, Christianity, Islam, and 
+Sikhism for equality and human dignity. Dr Ambedkar believed that neither Marxism nor 
+bourgeois nationalism nor republicanism provided any solution to the problem of caste. 
+• 
+So, he turned to religion. He rejected Christianity and Islam, because they did not originate 
+to fight the caste system.He chose Buddhism and converted to it along with millions of 
+
+84 
+Mahars. Ambedkar noted that the Buddha created his Sangha as a model of casteless 
+society. 
+Origin of Untouchability: 
+The two important theories pertaining to the origin of untouchability are as follows: 
+1. The first theory says that the discovery that the Indus valley people spoke a proto- Dravidian 
+language suggests that the people conquered by the Aryans were Dravidians. They subsequently 
+moved down south and subjugated the indigenous people there. When Aryan influence spread to 
+the South, the Varna system and the “untouchability” came into existence. Thus, the Dalits were 
+among the original tribes of South India, who became isolated from the rest of the world and so 
+were looked down upon by others. 
+2. Why the Aryans developed a social organization wherein the Chandalas occupied the lowest 
+position is answered by the “mixed caste” theory offered by Manu. This theory explains the 
+existence of the four Varnas as divinely-ordained and the other castes outside the Varna scheme as 
+a result of unlawful sexual alliances between men and women of different Varnas.The Chandala 
+resulted as the offspring of a Brahman woman and a Shudra man. Four other groups were also 
+included among the “untouchables”. In the years after 200 AD, “untouchability” came to include 
+more groups. 
+Dalits: Degradation of Dalits and Ameliorative Measures in India 
+• 
+Though our Constitution outlawed - Untouchability (Offences) Act of 1955 - yet since Hindus 
+still deeply -purity &amp; pollution, practice of untouchability - not completely up-rooted -social 
+&amp; religious life  
+• 
+Thus, untouchability may be understood from two angles: 
+o stigma attached to certain people because of ceremonial pollution they allegedly 
+convey, an 
+o set-practice by rest of society to protect itself - pollution conveyed by untouchables. 
+• 
+Though many dalits have given up -traditional caste-based occupations - good number is still 
+engaged  
+• 
+A large number of Harijans suffer from an inbred inferiority com-plex which makes them 
+sensitive 
+• 
+The changes among dalits have come through three avenues: 
+o state policy in regard to untouchable groups, 
+o reform movements at various periods of time, and 
+o process of sanskritisation and westernisation. 
+• 
+The two features observed about dalits in rural society are: 
+(i) Most dalits do not own land nor are they tenants, and 
+(ii) Most dalits earn their income by working on land of others and 
+Dalit Consciousness: 
+Legislation alone will not do away with their disabilities. Along with dalits’ own efforts for achieving 
+resources, change in the atti-tudes of the caste Hindus is equally important for banishing 
+untouchability. We agree with Sachchidananda (1976:172) who holds that the combination of 
+factors like ameliorative efforts of the government, the growing consciousness of the dalits and the 
+
+85 
+liberal attitudes of caste Hindus will diminish the disabilities and discriminations with the passage of 
+time. 
+Politically, dalits are becoming conscious -Janata Dal or the BSP, etc.,Religious and social, reformers 
+like Buddha, Ramanuja, Ramanand, Chitanya, Kabir, Nank, Tukaram and others, made great 
+efforts to eradicate it as far as possible.The BrahmoSamaj and the AryaSamaj, and other social 
+organizations by propaganda, education, and practical measures, did much to secure the social, 
+religious and cultural equality to them. The establishment and consolidation of the British RajAll 
+India Harijans Sevak Sangh founded by Gandhi in 1923. 
+Seven factors responsible for the rise of the modern Dalit movement are as follows: 1. Military 
+Service 2. Dalit Reform Movements 3.Dalit Education 4.Conversions 5.Missionary Activity 6.Islamic 
+Revivalism 7. Hindu Reformers 
+Dynamics of Dalit Movement 
+The strategies, ideologies, approaches of Dalit movement varied from leader to leader, place to 
+place and time to time. The ‘Dalit consciousness’ came to the fore in different forms and shades. 
+Thus, some Dalit leaders followed the process of’ Sanskritization’ to elevate themselves to the 
+higher position in caste hierarchy. 
+They adopted Brahman manners, including vegetarianism, putting sandalwood paste on forehead, 
+wearing sacred thread, etc. Thus Dalit leaders like Swami Thykkad (Kerala), Pandi Sunder Lai Sagar 
+(UP), MuldasVaishya (Gujarat), Moon VithobaRaojiPande (Maharashtra) and others tried to adopt 
+established cultural norms and practices of the higher castes. 
+Imitation of the high caste manners by Dalits was an assertion of their right to equality. Treating 
+Dalits as outside the fourfold Varna system, and describing them as ‘outcastes’ or ‘Panchama’ gave 
+rise to a movement called Adi-Hindu movement. Thus, certain section of Dalit leadership believed 
+that Dalits were the original inhabitants of India and they were not Hindus. That Aryans or Brahmins 
+who invaded this country forcibly imposed untouchability on the original inhabitants of this land. 
+They believed that if Hinduism was discarded, untouchability would automatically come to an end. 
+That Dalits began to call themselves Adi-Andhras in Andhra, Adi- Karnataka in Karnataka, Adi-
+Dravidas in Tamil Nadu, Adi-Hindus in Uttar Pradesh and Adi-Dharmis in Punjab. Dalits also 
+followed the route of conversion with a purpose of getting rid of untouchability and to develop their 
+moral and financial conditions. A good number of Dalits were converted to Christianity, especially in 
+Kerala. 
+They are known as Mazhabis, Namdharis, KabirPanthis etc. Dalits also got converted to Buddhism. 
+Dr.Ambedkar converted to Buddhism along with his millions of followers at Nagpur in 1956. As a 
+protest against Hinduism some of the Dalit leaders founded their own sects or religions. Guru Ghasi 
+Das (MP) founded Satnami Sect. Gurtichand Thakur (Bengal) founded Matua Sect. Ayyan Kali (kerala) 
+founded SJPY (Sadha Jana ParipalanYogam) and Mangu Ram (Panjab) founded AdiDharam. 
+Attempts were also made to organize Dalits politically in order to fight against socioeconomic 
+problems. Dr.Ambedkar formed the independent Labour Party in 1936. He tried to abolish the 
+exploitative Khoti system prevailing in Kokan part of Maharashtra, and Vetti or Maharaki system a 
+
+86 
+wage free hereditary service to the caste Hindus in the local administration. He tried to convince the 
+Government to recruit the Mahars in Military. Ultimately he became successful in 1941 when the 
+first Mahar Regiment was formed. 
+Dalit Movement in India After the Death of Ambedkar 
+Immediately after Ambedkar’s death, certain important developments took place in the Dalit 
+movement. One was the formation of the Republican Party of India and the other was formation of 
+Dalit Panther Movement. 
+The Republican Party of India replaced the All India Scheduled Castes Federation in 1957. Its founder 
+was N. Sivaraj, who remained its President till 1964. 
+The Republican Party of India worked in many areas such as: 
+• 
+To voice their concern against the atrocities committed to Dalits and to make them 
+conscious. 
+• 
+Revitalization of the SamataSainik, founded by Dr Ambedkar in 1928, to maintain discipline 
+in party. 
+• 
+All India/Women’s Conference was organized in 1957 at Nagpur. 
+• 
+It contributed enormously to the Dalit SahityaSangh, 
+• 
+All India Republic Students Federation was established by the Republican Party of India. 
+• 
+The Republican Party of India also spread the message of Lord Buddha. 
+Dalit Panther Movement:The Dalit Panther Movement was formed in 1972, when the Dalit youths 
+came forward and took up the task of bringing all the Dalits on to one single platform and mobilizes 
+them for the struggle for their civil rights and justice. They shattered the myth that harijans are mute 
+passive receivers. 
+1. Effects of Urbanisation on Caste System in India: 
+As regards effect of urbanisation on caste, scholars like Ramu , Hemlata Acharya, and D.A. Chekki 
+have pointed out both change as well as continuity in caste and kinship networks. A person in a 
+city derives his status not only from caste but also from other considera-tions. Broadly speaking, it 
+will not be wrong to say that caste identity tends to diminish with urbanisation. Urbanites 
+participate in networks which include persons of several castes. 
+According to Rajni Kothari, the structure of particularistic loyalties has been overlaid by a more 
+sophisti-cated system of social and political participation with crosscutting allegiances. Andre 
+Beteille has pointed out that among the westernised elite, class ties are much more important than 
+caste ties. 
+Kolenda has identified three kinds of fusion: 
+(i) Persons of different castes and sub-castes meet in their work-places and in newer neighborhoods 
+in the city. They are usually of approximately equal rank. Neighbourhood or office group solidarity 
+develops. This has been generally found in government housing colonies in big cities; 
+
+87 
+(ii) Inter-sub caste marriages take place, promoting fusion of sub-castes. This is because many a time 
+it is difficult to find a sufficiently educated groom for an educated daughter within one’s own sub-
+caste, but one may find it in neighbouring sub-caste; and 
+(iii) Democratic politics fosters fusion of sub-castes and of adjacent castes. For example, the Dravida 
+Munnetra Kazagam (DMK) and the Anna Dravida Munnetra Kazagam (ADMK) parties of Tamil Nadu 
+composed of members of higher non-Brahmin castes. 
+2. Relationship between Caste and Politics in India 
+The Awareness: The interest and awareness of various castes in politics may be studied in terms of 
+four factors: interest of castes in politics, political knowledge and political awareness of castes, 
+identification of castes with political parties, and influence of castes on political affairs. These four 
+aspects were studied by Anil Bhatt 
+Rajni Kothari examined the relationship between caste and politics by analysing the issue as to what 
+happens to political system because of the vote of castes. He found that three factors—education, 
+government patronage, and slowly expanding franchise (including 18-21 year old young persons in 
+electorate)—have penetrated the caste system because of which it (caste system) has come to affect 
+democratic politics in the country. 
+Kothari has talked of the third stage also in relationship between caste and politics. While in the first 
+stage, ‘entrenched’ high castes are first politicised and ‘ascendant’ high castes respond with 
+resentment and feeling? of relative deprivation (e.g., entrenched caste of Brahmins and ascendant 
+caste of Marathas in Maharashtra) and in the second stage fac-tions emerge within the competing 
+(entrenched and ascendant) castes and lower castes are also brought in for support, in the third 
+stage, identifica-tions other than those of caste are likely to become more important with advancing 
+education, urbanisation and adoption of modern achievement orientation. There, thus, emerge 
+cross-cutting alliances. 
+3. Caste System in India: Future of Caste System in India 
+here is no sign of caste system losing its grip. The only visible change is in the attitude of different 
+castes to rise in caste hierarchy and gain social prestige. While changes in the caste system are 
+continuous and regular, the (caste) system remains intact for all practical purposes. It must be held 
+that change is not in the direction of dissolving the caste system. Some sort of class consciousness 
+has crept into different castes. Electrified by the in-group feeling, they want to hold on to the caste 
+system all the more tenaciously. Nowadays, a caste tries to organise itself for social, economic, and 
+political purposes. Elections are being fought on caste basis. There are caste organisations like All 
+India Kshatriya Mahasabha, All India Mahar Sangh, All India Bhargava Organisation, etc. 
+Progressive Hindus take three distinct stands about the future of the caste system: 
+• 
+That caste is something evil and it should be abolished; 
+• 
+That the caste system has degenerated and efforts should be made to reinstate the 
+traditional four orders. The greatest exponent of this thought was Mahatma Gandhi (young 
+India) and 
+• 
+That the caste system should be continued but it should be rein-stated under totally 
+different conditions. 
+
+88 
+Two functions appear to be crucial today: 
+• 
+It provides opportunity for power, and 
+• 
+It makes so-cial mobility feasible (if we accept Srinivas’s view of the possibility of 
+sanskritisation) 
+Mobility—occupational, economic and so-cial—in modern societies depends on education, training, 
+material resources, nepotic networks available, personal influence, social refine-ment, as well as 
+caste rank. It may, thus, be concluded that the caste system will continue to be a reality in the years 
+and decades to come. 
+4. Difference between Caste and Varna 
+Though in Rig Veda, there is mention of two varnish— Arya and Dasa—and the division of society 
+into three or-ders—Bramha (priests), Kshatra (warriors) and Vis (common people) but there is no 
+mention of the fourth order, i.e., Sudras. However, there is a reference to groups despised by the 
+Aryans, like Ayogya, Chandal, and Nishad, etc. These four orders ultimately became four varnas. 
+Varna, thus, provided a framework which conditioned all Indian thinking about and reaction to caste 
+Srinivas also suggests that varna has provided a common social language which holds good for India 
+as a whole, i.e., it has enabled ordinary men and women to grasp the caste system by providing 
+them with a simple and a clear scheme which is ap-plicable to all parts of India. He further holds that 
+the importance of the varna system consists in that it furnishes an all India frame into which the jatis 
+occupying the lower rungs have throughout tried to raise their status by taking over the customs and 
+rituals of the top jatis. This has helped the spread of a uniform culture throughout the Hindu society. 
+5. Is Caste a Particularistic or a Universalistic Phenomenon? 
+Is caste a particularistic or a universalistic phenomenon? Is it a unique sys-tem found only in India or 
+it is found in other countries too? The main view is that caste when viewed as a cultural 
+phenomenon (i.e., as a matter of ideology or value system) is found only in India while when it is 
+viewed as a structural phenomenon, it is found in other societies too. 
+Singh has referred to four approaches to caste by distin-guishing between the two levels of 
+theoretical formulation, i.e., cultural and structural, and universalistic and particularistic. These four 
+ap-proaches are cultural-universalistic, cultural-particularistic, structural- universalistic and 
+structural-particularistic. 
+While Leach using structural-particularistic view of caste has maintained that caste system is 
+restricted to the Indian society, others who view caste as a structural-universalistic category hold 
+that caste in India is a general phenomenon of a closed form of social stratification. The third 
+position of sociologists like Ghurye who treat caste as a cultural universalistic phenome-non, 
+particularly in terms of hierarchy which forms the basis for ranking of persons or groups, maintains 
+that caste-like cultural bases of stratifica-tion are found in most traditional societies. 
+6. Caste Mobility: Caste Mobility in India 
+Yogendra Singh is of the opinion that the tradition-modernity dichotomy in the studies of social 
+mobility has often led to a confusion of perspectives. Such confusion was found among western 
+scholars. It led them to contend that mobility was absent in the social system of traditional India 
+which was said to have a closed system (ascriptive-oriented) of social stratification. 
+
+89 
+We will, thus, study caste mobility at different levels: 
+• 
+Through warfare: M.N. Srinivas and Pauline Kolenda have referred to caste mobility through 
+resort to warfare in Mughal period. Kolenda has said that until the British unification in the 
+first half of the nineteenth century, the most effective way to rise in the caste system was by 
+the acquisition of territory either through conquest or by peaceful occupancy of sparsely 
+populated or empty land 
+• 
+Through serving rulers: Another example of rise in caste through service to rulers is that of 
+Kayasthas, a caste of scribes (who, before the invention of printing, were professional letter- 
+writers, or who made copies of writing, or who kept records). The Kayasthas made 
+themselves useful first to the Moghuls, then to the British rulers. 
+• 
+Through census commissioners at different levels: Recording jati identities in census 
+enumerations from 1891 to 1931, many middle and low castes made efforts to get 
+themselves registered as mem-bers of the twice-born varnas. These claims reached a peak in 
+1901 census when Herbert Risley, the Census Commissioner, tried to rank all castes. 
+Hundreds of jatis tried to ensure a higher rank by claiming high varna ti-tles. For example, 
+the Kurmi cultivators of Bengal wanted to be Kurmi Kshatriyas 
+• 
+Through social processes of sanskritisation and westernisation, and 
+• 
+By use of politics:The Mahars of Maharashtra, constituting about 10 per cent of the 
+population of the state (out of the total 13 per cent scheduled caste popu-lation), initially 
+operated under conditions of social degradation but ultimately used politics for ameliorating 
+their social condition. Ambedkar organised them into a political force and formed a 
+Scheduled Caste Fed-eration which was ultimately used as a political tool for achieving the 
+goals of social equality and social mobility. 
+7. Difference between Caste and Sub-Caste 
+Difference between caste and sub-caste is not clear-cut. Both have similar attributes. However, a 
+sub-caste is a sub-division of a caste. Brahmin is des-ignated both as a Varna and a caste. 
+Kanyakubja, Suryupari and Gaur Brahmins are examples of castes, and Shrimali, Purohit and 
+Pushkarna Brahmins are examples of sub-castes, while Bhardwaj, Gautam and Kashyap Brahmins are 
+examples of gotras. Castes and sub-castes are endo-genous groups but gotra is an exogamous group. 
+According to Ghurya, the sub-castes came to be distinguished from castes due to territorial 
+separateness, mixed origin, occupational distinction, difference in technique of occupation, 
+dissimilarity of customs, and due to nicknames. Risley, Hutton and Majumdar have referred to sub-
+castes breaking away from the main castes/tribes to raise their status. 
+Castes and sub-castes today are assigned different functions and activi-ties. The three functions 
+performed by sub-castes are: controlling marriages, restricting commensal relations, and regulating 
+behaviour or communal life in terms of subsisting within the larger society. The three functions 
+performed by castes are: assigning status, delimiting civil and re-ligious rights and determining the 
+occupation. 
+8. Relationship between Caste and Class 
+Caste and class are both ‘status groups’ in Max “Weber’s phraseology. A ‘status group’ is a collection 
+of persons who share a distinctive style of life and a certain consciousness of kind. While caste is 
+
+90 
+perceived as a heredi-tary group with a fixed ritual status, a social class is a category of people who 
+have a similar socio-economic status in relation to other segments of their community or society.The 
+individuals and families who compose a social class are relatively similar in educational, economic 
+and prestige status. Those who are classified as part of the same social class have similar life 
+chances. 
+Caste system is characterised by ‘cumulative in-equality’ but class system is characterised by 
+‘dispersed inequality’. The members of a class have a similar socio-economic status in relation to 
+other classes in the society, while the members of a caste have either a high or low ritual status in 
+relation to other castes. 
+Andre Beteille on the basis of his study of caste and class in Sripuram in South India found that 
+classes do not constitute a basis for communal and political action. 
+Yet another difference between caste and class is that caste has an organic character but class has a 
+segmentary character. In caste system, upper castes compete with each other for the services of the 
+lower castes but in the class system, lower classes compete with each other for the favour of the 
+upper classes. 
+Further, in the caste system, status of a caste is deter-mined not by the economic and the political 
+privileges but by the ritualistic legitimation of authority, i.e., in the caste system, ritual norms 
+encompass the norms of power and wealth (Dumont) 
+Maclver says, “When status is wholly predetermined, so that men are born to their lot without any 
+hope of changing it, then class takes the extreme form of caste. According to Sangeetha Rao, if 
+castes are detached from religion, class may run parallel to castes. 
+To conclude, there are sociologists like Y. Singh and K.L. Sharma who take the synthetic view of caste 
+and point out the class dimension of caste and caste dimension of class. There is no doubt that all 
+the high castes are property owners. But there are also exceptions. According to Bailey, division of 
+wealth no longer followed the same lines as caste divisions. In his study of Bisipara village in Orissa, 
+Bailey also maintains that although there was an internal reshuffle of positions, the caste system 
+continued to order political relations between the groups concerned and to reflect their economic 
+status. 
+Caste has inhered in class and class is also inhered in caste for centuries in the Indian context, and 
+Indian society continues to have this inseparable mix even today .Role of caste and class in elections 
+is an evidence of this mix. However, caste operating as a ‘marriage circle ‘ is a different way from the 
+way it functions in other arenas. 
+Hypergamy explains the role of status and wealth within caste. Class-like distinctions within caste 
+and caste-like styles within a class are part of the people’s life situations. Class has been an in-built 
+mechanism within caste, and therefore, caste cannot be seen simply as a ‘ritualistic ‘system, and 
+class cannot be seen as an open system as it has often been influenced by the institution of caste. In 
+order to go deep into such a phenomenon the structural-historical perspective becomes 
+inescapable. 
+
+91 
+9. Casteism: Meaning, Causes, Solution and Suggestion 
+Casteism leads the members of one caste to exploit the members of other caste for their own vested 
+interest in the name of superiority or inferiority. According to R. N. Sharma, ‘casteism is a blind 
+group loyalty towards one’s own caste or sub-caste, which does not care for the interests of other 
+castes, and seeks to realize the social, eco-nomic, political and other interests of its own group’.  
+There are many causes of casteism. Some of them are as follows: 
+i. Casteism increases, when a particular group tends to improve the status of its own caste.  
+ii. Marital rules such as endogamy, i.e., marriage within the group is another factor. Under the caste 
+system, which allows casteism to perpetuate, such restrictions placed on marriage forces an 
+individual to marry within his own caste group, which brings about cohesion within the group, 
+thereby increasing casteism. 
+iii. Communication between rural and urban areas became easy through urbani-zation. The feelings 
+of caste were easily carried through the members from rural areas to urban areas through 
+migration. 
+iv. Easy access to means of transport and communication is another factor 
+Solutions to casteism 
+i. According to G. S. Ghurye, the conflict originating in casteism can be removed by encouraging 
+inter-caste marriages. Co-education should be introduced at the primary level and boys and girls 
+should be given the opportunity to come together. This will lead to improvement of behaviour 
+between different sexes simltaneously, with which casteism will be actively refuted. 
+ii. According to Dr. V. K. R. V. Rao, in order to put an end to casteism and to deprive it of its very 
+basis, the creation of some optional groups is neces-sary through which the communal tendencies of 
+the individuals can be mani-fested and organized. As these increase, casteism decreases because the 
+indi-viduals will have the chance to express their instincts and motives outside the caste. 
+iii. According to Mrs.IrawatiKarve, in order to put an end to the conflicts aris-ing out of casteism, it is 
+necessary to create economic and cultural equality between the castes. 
+iv. Professor P. N. Prabhu is of the opinion that the conflicts created by casteism can be ended only 
+when the internal aspects of conduct are influenced. For this, it is necessary to try and develop new 
+attitudes in the people 
+10. Jajmani system:Definition, Function and Other Details 
+Jajmani system- socio-economic institution of the pre-industrial self-subsistent village economy. 
+The term ‘jajmani’ is derived from a Vedic term ‘Yajman’ which means a patron- essentially based on 
+caste system. 
+The system has two institutional connotations—religious and economic. Religiously, a jajman is 
+one, who employs a Brahmin for the performance of any solemn or religious ceremony. 
+The relationship between the ‘served’ castes and the ‘serving’ castes was not based on contract, 
+nor was it individual and temporary. It is a permanent relationship, which is caste-oriented.  
+
+92 
+In the jajmani system, the high caste landowning families are rendered services and products by the 
+lower castes. The serving castes are called kamins, whereas the served castes are known as jajmans. 
+The kamins are paid in cash or kind for their services (Ram Ahuja, Indian Social System, p. 322). 
+Definitions of the Jajmani System: 
+• 
+Harold Gould has described the jajmani system as an inter-familial, inter-caste 
+relation-ship pertaining to patterning of superordinate-subordinate relations b/w patrons 
+&amp; suppliers of services.  
+• 
+Y. Singh - a system governed by a relationship based on reciprocity in inter-caste relations in 
+villages. 
+According to VidyaBhushan and Sachdeva, some of the important features of jajmani system are as 
+follows: 
+• 
+Jajmani Relations are Permanent: 
+• 
+Jajmani System is Hereditary: 
+• 
+Barter System 
+Functions, Roles, Norms and Values Involved in the Jajmani System: 
+Jajmani system is important as it performs important functions and roles both eco-nomic and social. 
+Its role is to regulate the division of labour and economic interde-pendence of castes. It serves to 
+maintain the Indian village as a self-sufficing unit. It distributes the agricultural produce in exchange 
+for menial and craft services. 
+Disintegration of the Jajmani System: 
+The challange in the jajmani system came when India was under the British rule. Here, the Britishers 
+were more interested in developing their economy at the cost of Indian economý. –Industrialization 
+gave economic opportunities etc 
+Rao, Kolenda, Orenstein and Gould have also maintained that condemning jajmani arrangements as 
+brutally exploitative is too sweeping and obfuscating a generalisation. 
+11. Tribe and caste 
+• 
+Castes - regulated by the hereditary division of labour, hierarchy, principle of purity and 
+pollution, etc.  
+• 
+Tribes on other hand -seen as one characterized by the absence of features attributed to the 
+caste. 
+• 
+Said: kinship govern the tribal society. Each individual ishence considered to be equal to 
+others; in contrastinequality, dependency and subordination is an integral feature of caste 
+society; tribes: maintain similar forms, practices and behaviour pattern for both function of 
+the religion; also shown to be different in respect of thepsychological disposition of its 
+members (said to take direct, unalloyedsatisfaction in pleasures of the senses whether in 
+food, drink, sex, dance or song) 
+• 
+Assumptions misleading In India , hardly any tribes which show all of these characteristics. 
+May be relatively homogenous as compared to castes but not devoid of inequalities &amp; 
+differences. 
+
+93 
+• 
+The only thing in common is, as Beteille puts it, - they all stand more / less outside Hindu 
+civilization. 
+• 
+Transformation to castes 
+o Sinha- tribes-dimension of little tradition - cannot be adequately understood unless 
+seen in relation to the great tradition. Thus, viewed in constant change &amp;tribals not 
+static group. 
+o Large no. of anthropological works of post independence era-&gt; study phenomena 
+of tribe being assimilated by Hindu caste system 
+ 
+Kosambi has referred to tribal elements being fused into the general society 
+ 
+Roy Burman classified tribes as (1) those incorporated in Hindu society (HS), 
+(2) positively oriented to HS, (3) negatively oriented and (4) those indifferent 
+to HS. 
+ 
+Elwin even wrote- whole aboriginal problem was one of how to enable the 
+tribesmen of the first and the second classes to advance direct into the 
+fourth class without having to suffer the despair and degradation of the 
+third. 
+o Sanskritisation is also seen as a method through which tribes- absorbed into Hindu 
+society 
+o other significant method - what Sinha (1962, 1987) calls as the state formation. 
+o At times anthropologists –terms as Kshatriyisation &amp; Rajputisation instead 
+Sanskritisation. 
+o Hinduization is more closely linked to Tribals- though scholars argue- not possible 
+to be hindu without being engulfed in caste stratification-but that not empirical 
+reality- Theoretically it is possible to become Hindu in sense of embracing a form of 
+Hindu faith and practices w/o becoming part of HS in the sense of Hindu social 
+organization viz. caste. 
+o Paradox of hinduization of tribes- not whole groups - in sections. So, Same tribe 
+both sides 
+o Bhagat movement-tribes even when they have been hinduized donot describe 
+themselves as Hindus but as Bhagats. It is outsiders who describe them as ‘Hindus’. 
+o Similarly language-not possible -into castesociety without first - into linguistic 
+community 
+• 
+Basis for misconstruction: Elsewhere in the world where tribes are not linked with the 
+civilization complex, such problems does not arise as studied in own rights &amp;against the 
+backdrop of process. 
+o tribes have not been studied in their own right but only in relation to the general 
+Indian society, which was marked by overriding features of caste, peasant and social 
+differentiation. 
+• 
+tribal studies are not to be categories as caste, peasant or social heterogeneity but groups or 
+communities such as those of the regional communities- the Bengalis, Assamese, Gujratis, 
+etc. The counterparts of tribes are not as case sofar but communities or societies 
+incorporating castes. 
+• 
+Till today scholars have not been able to arrive at a systematically worked out criterion 
+towards distinguishing tribe from caste 
+
+94 
+12. Scheduled Castes elites: 
+• 
+The SC is a politico-legal-term. It was first coined by the Simon Commission and then GOI, 
+Act, 1935. 
+• 
+Scheduled Castes do not constitute a homogeneous group 
+• 
+Reservations in government appointments, admission to educational instis and LS, Las 
+• 
+Scheduled Castes and Social Mobility: Yogendra Singh, in his book Social Stratification and 
+Change in India has argued that there are two kinds of social movements. One is with the 
+integrative orientation (sanskritization) and the other is with the alienating orientation 
+(conversions) few caste groups like Nadars in Tamil Nadu, Ezhavas in Kerala and the Jatavs of 
+Agra in Uttar Pradesh who have somehow been able to organise themselves to fight against 
+the oppression meted out to them. 
+o SOCIAL MOBILITY DURING PREINDEPENDENCEPERIOD: 
+ 
+During the Ancient Period: during the ancient period were (a)Sanskritisation 
+(b) conversion to Buddhism, Jainism and other heterodox sects,(c) migration 
+and (d) renouncing the world and taking to the life of mendicantand 
+preacher. 
+ 
+During the Medieval Period:Bhakti movement, sk’tization , migration 
+o SOCIAL MOBILITY DURING THE BRITISHRULE 
+ 
+Sanskritization: Jatavas and the Nadars startedclaims to Kshatriya status by 
+Sanskritising their way of life. The Jatavas tracedtheir origin to the gotra of 
+Siva and stopped eating beef. Similarly,Nadars began to tie dhoti in fashion 
+of Brahmins 
+ 
+Religious: the SatnamiSect, GorakhPanth, RamanandPanth and KabirPanth. 
+Sri Narayana Guru ofKerala started organising his sect around Izhava priests 
+ 
+Westernisation: SunandaPatwardhan observes: “The Mahar werethe first 
+people to serve the British officers and their wives as butlers. Being beef-
+eating themselves, the Mahar did not mind working forthe foreign, beef-
+eating master. 
+ 
+Conversion 
+o POSTINDEPENDENT INDIA 
+ 
+Policy of Protective Discrimination 
+ 
+Vertical Mobilisation- Reservation 
+ 
+Horizontal Mobilization- Republican Party of India 
+ 
+Sanskritization: Tiya of WB call themselves Rajbanshior Suryabanshi 
+ 
+Urbanisation: Srinivas: Rural barbers when they migrate to towns, work in 
+hair cuttingsaloons, washermen start laundries, smith work in furniture 
+shops,oilmen sell oil, if not press oil, Malis work as gardeners, Chamars work 
+in shoe-shops and Brahmins are cooks, teachers and lawyers 
+o Present Situation: 
+ 
+I.P. Desai: under-represented in Class I and II services but over-represented 
+in Class III and IV services. Educationally, they are still backward. The literacy 
+rate is 21 per cent.“trickle down approach” of the planners and “social 
+
+95 
+mobility approach” in academics for raising the status of the scheduled 
+casteshave been a failure. 
+13. Castes among muslims 
+The Muslim converts of Indian origin are generally called by their caste names. 
+• 
+Converts from High Castes: In the social hierarchy of the Muslims in India, converts from 
+high castes ofthe Hindus are placed below the rank of Ashraf. By and large these converts 
+still follow some of the Hindu practices,e.g., they do not marry first cousins, either cross or 
+parallel. 
+• 
+Clean occupation castes:Clean castes are those, which are permitted contact with higher 
+castes under certain rules.The castes, belonging to clean occupations rank below the Ashraf 
+and MuslimRaiputs, comprise the bulk of Muslim population in India. Ansari includes the 
+following castes of Uttar Pradesh in this group. Atishbaz (firework maker), Bhand (jester), 
+Bhishti(water carrier), Gaddi (grazier), Julaha (Muslim weaver), Mirasi(Musician), Qassab 
+(butcher), and Faqir (beggar), Darji (tailor), Rangrez (cloth printer) 
+• 
+Unclean Castes:Muslim untouchables, occupying bottom place in theMuslim social 
+hierarchy.In theory, it is possible for a Muslim Bhangi to pray in amosque, but in practice his 
+entry into a mosque is disapproved. On the otherhand, an untouchable Muslim is permitted 
+to learn Quran while an untouchableHindu is not supposed to learn religious texts. 
+• 
+Castes and kinship: 
+o Endogamy: Zat and biradari- Muslims use the term zat (equivalent of caste) to 
+express the purity of descent. The zat is, therefore, primarily an endogamous unit of 
+society. The households belonging to each zat in the village conceive of themselves 
+as a collectivity and designate themselves as bhai-band or biradari (literally caste-
+brotherhood). 
+o Occupational Specialisation Biradari, which resembles the Hindu caste, is their 
+association with a traditional occupation.. But in the case of many others groups the 
+various names are indicative of the respective traditional occupations. 
+o Hierarchical Ordering: The Ashrafs, almost by common consensus, are assigned the 
+highest position in the ranking strata by virtue of their supposed descent from 
+Prophet Mohammad. 
+o Restrictions on Social Intercourse and Commensality: several restrictions on 
+commensal relations with the rest of the caste groupings who are considered 
+inferior to the Ashrafs 
+o Social Control: direct control through a governing body, such as a council, and 
+indirect control through public opinion. The most frequent punishment among them 
+is a strict social boycott which is termed as huggapani band/biradari bahar. 
+14.  Race theories of caste 
+• 
+The word is derived from the Latin word ‘Castus’, which means ‘pure’. The Portuguese word 
+‘Casta’ which means race, lineage or pure stock. 
+• 
+Ghurye (1932) has described the caste system as Brahminical system and believes that the 
+conquered non-Aryan race becomes the shudras- debarred from religious and social activity 
+of the Aryans. 
+
+96 
+• 
+Majumdar (1957) believes that clash of culture and contact of races led to social groupings. 
+• 
+European writers on the subject of caste origins knew about the racial difference between 
+castes, high and low, and consciously and unconsciously linked their findings to race.  
+o Weale wrote that the whole history of India, form the earliest times, had been one 
+long story of colour prejudice and that more cruelty had probably been displayed 
+there than in the rest of the world, believed that the Aryans races who were ‘white’ 
+simply devised their on system of caste to prevent the under mixing of a dominant 
+race with a ‘black’ inferior race. 
+o W.J.Thomas finds marked physical contracts in the population, correlated with 
+superior and inferior cultures and this according to him is the basis of caste 
+distinctions. 
+o Sir Herbert Risley: gave race theory of caste through his study of castes in Bengal 
+Aryans came from outside Caucasoid race and indigenous people- Australoids 
+inter mixing 
+• 
+Karve, however does not accept the view that the original meaning of varnawas ‘colour’. She 
+argues that in the early scanned literature and in grammatical works varna meant ‘class’. 
+Karve continues that ‘at a later time the word varna to mean ‘colour’ and the fourfold 
+division of the ancients was then taken to be based on physical feature, namely colour. Even 
+Ghurye calls it conjectural in many ways. 
+15. Caste associations: 
+Emergence of Caste Association: 
+The nature of a caste association is different, in more than one sense, from caste as such. 
+Organizations like KayasthaSamaj, Kshatriya Sabha, Teli association, Vaishya Mahasa8'ha, JatSabha, 
+Bhumihar-Brahmin Mahasabha -examples of caste association. Emergence of various castes such as 
+Mahars and Reddis in Andhra Pradesh,Lingayat and Okkaliga in Karnataka as political groups - 
+examples of caste association. 
+The main purpose of a caste association has always been to safeguard the interests of their 
+members by building hostels, hospitals, colleges, schools, houses on a cosperative basis, banks, and 
+by founding journals and endowing schoIarships. In their proceedings caste associations claimed 
+backwardness in politico-economic field and a high status in cultural or ritual sphere. Therefore, 
+after Independence caste associations tended to become political pressure groups demanding for 
+their members electoral tickets. 
+Caste associations contribute to fundamental structural and cultural change in Indian society by 
+providing an adaptive institution in which both the traditional as well as modern features of society 
+meet and fuse. </div></div></div></body></html>

@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Rural & Agrarian Structure – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Rural & Agrarian Structure</h1>
+<div class="def-box"><div class="label">Definition</div>Agrarian social structure refers to land ownership, control, and labour patterns in rural agricultural societies.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Thorner</b></td><td>Malik-Kisan-Mazdur classification</td></tr><tr><td><b>Desai</b></td><td>Colonial land commodification, parasitic landlords</td></tr><tr><td><b>Breman</b></td><td>'Patronage to Exploitation' in Gujarat</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Zamindari</span><span class="kw">Ryotwari</span><span class="kw">Land Reforms</span><span class="kw">Green Revolution</span><span class="kw">Thorner</span><span class="kw">Breman</span><span class="kw">MSP</span><span class="kw">Agrarian Distress</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Economic reductionism ignores gender in agriculture</li><li>Feminisation of agriculture undertheorised</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU2 (pp. 66–72)</div><div class="src-excerpt">66 
+TOPIC 03- Rural and Agrarian Social Structure 
+Idea of Indian Village and village studies  
+Introduction: 
+• 
+Village occupies an important place in the social&amp; cultural landscape of contemporary India.  
+• 
+Apart from it being an important demographic and structuralrealitycharacterising 
+contemporary India, village has also been an important ideological category 
+• 
+As Andre Beteillewrites, ‘The village was not merely a place where people lived; it had a 
+design in which were reflected the basic values of Indian civilisation’ 
+Historical Background&amp; context 
+• 
+Metcalfe, in his celebrated remark stated that ‘the Indian villagecommunities were little 
+republics, having nearly everything they wanted within themselves, and almost independent 
+of foreign relations. They seemed to last where nothing else lasted. Dynasty after dynasty 
+tumbled down; revolution succeeded revolution but the village community remained the 
+same.’ 
+• 
+The stereotypical image of the Indian village as a self-sufficient community was challenged 
+by many 
+o Beteille, for example, argued ‘atleast as far back in time as living memory went, 
+there was no reason to believe that the village (he studied) was fully self-sufficient in 
+the economic sphere  
+o Similarly Srinivas too contested the colonialnotion of the Indian village being a 
+completely self-sufficient republic. The village, he argued, ‘was always a part of a 
+wider entity. 
+• 
+India, it was the ‘unity’ of the village that was underlined by most anthropologists. While 
+villages had horizontalities, it was the vertical ties within the village that governed much of 
+the life of an average person in the village. 
+• 
+Srinivas argued that individuals in his village had a sense of identification with their village 
+and an insult to one’s village had to be avenged like an insult to oneself, one’s wife, or one’s 
+family. 
+• 
+Dube: The village settlement, as a unit of social organisation, represented a kind of solidarity 
+which was different from that of the kin, the caste, and the class. 
+• 
+Jajmani system: Reciprocity implied, explicitly or implicitly, an exchange of equal services 
+and non exploitative relations 
+• 
+F.G. Bailey, for example provided a radical critique of the ‘unity-reciprocity’ thesis: sasys: 
+those who find the caste system to their taste have exaggerated the harmony with which 
+the system works 
+• 
+Gandhi was careful enough not to glorify the decaying village of British India, he 
+nevertheless celebrated the so-called simplicity and authenticity of village life, an image 
+largely derived from colonial representations of the Indian village. 
+
+67 
+Social Structure of the Village: Caste, Class and Gender 
+i) The Caste System:The legitimate occupations - by people -major categories (varnas) - defined by 
+tradition. Some believed caste to be fixed while others mobile. Dube identified 6 factors - status 
+differentiation in the village community of Shamirpet: religion and caste; landownership; wealth; 
+position in government service and village organisation; age; and distinctive personality traits. 
+Position was negotiated b/w these elements 
+ii) Land and Class: There was a certain amount of overlap between the twin hierarchies of caste and 
+land.Harijans contributed a substantial number of landless labourers. 
+iii) Gender Differences:Srinivas- The social world of the woman was synonymous with the 
+household and kinship group while the men inhabited a more heterogeneous world’. Dube-‘It was 
+considered a mark of respectability in women if they walked with their eyes downcast’. The rules of 
+patriarchy were clearly laid out. After caste, gender was the most important factor that governed 
+the division of labour in the village 
+Different views 
+Sociologist like Dipankar Gupta says that — “The village is shrinking as a sociological reality, 
+though it still exists as space. Nowhere else does one find the level of hopeless disenchantment as 
+one does in the rural regions of India. In urban slums there is squalour, there is filth and crime, but 
+there is hope and the excitement that tomorrow might be quite different from today. Rarely would a 
+villager today want to be a farmer if given an opportunity elsewhere. Indeed, there are few rural 
+institutions that have not been mauled severely from within. The joint family is disappearing, the 
+rural caste hierarchy is losing its tenacity, and the much romanticised harmony of village life is now 
+exposed for the sham it perhaps always was. 
+B.R. Ambedkar’s analysis of the Indian village that strikes the truest of all. It was Ambedkar who said 
+that the village was a cesspool of degradation, corruption and worse. 
+Village studies: 
+Economic Integration in Modern Times: 
+• 
+The first full length study of an Indian Village by S.C. Dube -increasing economic ties of 
+Shamirpet village with the city of Hyderabad, even for groups like the washerman. 
+• 
+Mckimmarriot (1955) gives a graphic description of interaction between the people of 
+different villages around KishanGarhi in Aligarh district of UP. He writes “Brahman priests, 
+Barbers, Potters, Carpenters, Washermen and Sweepers who live in KishanGarhi go out to 
+serve hereditary patrons in some fifteen other villages and derive about 1/2 of their income 
+from these outside patrons 
+• 
+In the case of Rampura in Karnataka, studied by M.N. Srinivas, WW-II brought increased 
+cash for dominant landowning Okkaliga caste - wartime rationing &amp; shortages,-encouraged 
+black marketing. 
+
+68 
+• 
+In the case of Yadavpur, a village situated on the fringe of Delhi, studiedby M.S.A. Rao , the 
+growth of the metropolitan city of Delhicreated diversified opportunities of market 
+gardening, diary and poultryfarming, trader and transport and urban employment 
+• 
+M.S.A. Rao identified three types of urban impact on the villages in India.  
+o sizable number of people have taken employment in Indian cities &amp; even overseas 
+towns 
+o villages, which are situated near industrial town. - lands totally or partially acquired. 
+-influx of immigrant workers, - stimulates demand for houses &amp; a market inside 
+village. 
+o impact on the village is the growth of metropolitan cities. As the city expands it 
+sucks in the villages lying on the outskirts. Many villages lose their land, - used for 
+urban development 
+The village and the wider caste and kinship system 
+The village consists of a vertical interdependence of castes, i.e., relationships among different castes. 
+It is reflected in the jajmani system. But these vertical ties are cut across by the horizontal ties of 
+caste and kinship, i.e., the relationships within the caste, which extend beyond the village to other 
+villages and even towns. Ethnographic Examples:  
+• 
+Oscar Lewis , - study of a north Indian village-Rani Khera,-basically a part of a larger inter-
+village network based upon kinship ties. Other villagers -often relatives, and entire villages - 
+classified by the kinship terminology -mother’s brother’s village, grandfather’s village, 
+grandmother’s village 
+• 
+Similarly in the case of a U.P. village KishanGarhi, Mckim Marriott observed that there were 
+forty six local lineage groups in KishanGarhi, each wholly separate from every other in 
+descent. There was no marriage inside the village within or among any of these groups. 
+• 
+Little &amp; Great tradition: Mckim Marriott, taking the concepts of ‘great tradition’ and ‘little 
+tradition’ from Robert Redfield  points out that certain elements of ritual and belief are 
+contributions from village life which spread upward to the formation of India’s great 
+Sanskritic tradition. Marriott has given the terms universalization and parochialisation 
+respectively to refer to the two aspects of this double process of interaction between the 
+little and great traditions 
+o Universalisation: Marriott mentions the festival of RakshaBandhan as an example 
+ofupward universalization. This festival coincides and blends in KishanGarhiwith the 
+festival known regionally as Saluno, a festival which marks the end of that annual 
+fortnight during which most young wives return for a visit to their parents and 
+siblings. On the same day along with the ceremony of Saluno, the ceremony of 
+Charm Tying (RakhiBandhan) is also held. The Brahman domestic priests of 
+KishanGarhi goes to each patron and ties a polychrome thread with tassels upon his 
+wrist 
+o Parochialisation: Parochialisation or the downward spread of elements from the 
+‘great tradition’to the ‘little tradition’ and the transformation or modification it 
+undergoes canbe seen in the festival of Cow Nourisher Worship as it is celebrated in 
+KishanGarhi. The story concerns Krishna’s adventureswith his cowherd companions 
+at a hill named Gobardhan. In KishanGarhi the celebration of this festival has taken 
+
+69 
+on some homelydetails which have no mention in the Sanskritic myth. meaning of 
+‘Cow Nourisher’ (Go + vardhana) they explain it as Gobar +dhan or ‘Cow-dung 
+Wealth’. Hence the women and children of each house hold construct a small ‘hill’ 
+made of cowdung with straw and cotton on top to represent ‘trees’ 
+1. Village in pre-British India:The relation between the king and his subjects was a complex 
+one. The king performed several duties towards his subjects. He built roads, tanks and canals 
+for irrigation. He also built temples and gave gifts of land to pious and learned Brahmins. 
+Villages were certainly concerned about who sat on the throne. They would prefer a king 
+who would protect them from thugs and marauding troops. Thus the relation between the 
+village and the ruler was a complex one and it is wrong to describe the village in pre-British 
+India as a ‘little republic’. It must however be pointed out that due to the absence of roads 
+and poor communication, the village did enjoy a considerable amount of autonomy as well 
+as discreetness from the higher levels of the political system. 
+2. The Village in British India:The British established a system of law courts. Major disputes 
+and criminal offences had to be settled in court. This greatly reduced the power of the 
+village panchayat 
+3. The Village in Contemporary India: democratisation, schemes etc. 
+Field study: 
+• 
+An anthropologist typically selected a single “middle” sized village where he/she carried-out 
+an intensive fieldwork, generally by staying with the“community” for a fairly long period of 
+time, ranging from one to two years,and at the end of the stay he/she was supposed to 
+come out with a “holistic”account of the social and cultural life of the village people. 
+• 
+The most important feature that qualified these studies to be calledwas the fieldwork 
+component and the use of “participant observation”. Anthropologists criticised economists 
+and official planners view because theytended ‘to treat people like dough in their hands. 
+Qualitiative study 
+• 
+However, despite this ‘self-image’ of a scientist and a repeated emphasis on“value-
+neutrality” towards the subjects being studied, a close reading ofwhat these students of 
+Indian village have written about their experiences of fieldwork provides a completely 
+different picture: 
+o Betelle, was “permitted” to live in a Brahmin house in the agraharam (the Brahmin 
+locality), ‘a privilege’, he was told, ‘never extended to an outsider and a non-
+Brahmin before. 
+o Underlining the role gender played in “fieldwork”, Leela Dube, -, “I was a Brahmin 
+and a woman, and this the village people could never forget” 
+o Srinivas: The older villagers gave him the role of a Brahmin and a landowner. By so 
+doing they were able to make him behave towards them in certain predictable ways 
+• 
+Conclusion: The studies of Indian villages carried-out by social anthropologists during 
+the1950s and 1960s were undoubtedly an important landmark in the history of Indian social 
+sciences. However, village studies were also constrained by a number of factors but still 
+useful insights. 
+
+70 
+Other notes: 
+• 
+Village India - from Caste, kinship, demographical, Division of labour, modes of Prod’n 
+perspectives 
+• 
+Marxian approach to village study no technology, no industry, no class exploitation, no 
+surplus, son following father’s occupation never have class consciousness. Thanks to 
+British- took lands- consolidated- surplus- stagnating to market economy- now liberation 
+possible. 
+• 
+MN Srinivas- villages not self sufficient as envisaged by colonialist and nationalists village 
+exogamy, land village distance, jajmani system, specialized markets (cattle, vegetable, cloth), 
+cultural connectivity (dhamyatras, festivals), not politically autonomous- gram sabha (village) 
+&amp;jatisabha (across territorial boundaries of village) 
+• 
+Village studies tradition in india 
+o Credit to Srinivas. Influenced by Radcliffe Brown (Book- Andamans in India) and 
+Ghurye teacher WH Rivers had studied Todas of nilgiri hills.  
+o Srinivas wrote remembered village- from his memoirs of Rampura Village. Others 
+who followed suitMcKimMariott- Village India, SC Dubey- Indian Villages, RS 
+Chauhan- Rural profiles; BN Mishra- My village my life; Andre beteille- Encounter 
+and experience. 
+o Criticism- Yogendra Singh believes village studies to microscopic to understand 
+larger macro issues that India experienced. Two changes-orthogenetic and 
+heterogenetic.  Debate still on. Louis Dumont also believes, deep structure needs to 
+be studied instead of different descriptions of relaities driven by same ideologies. 
+Feminists like Uma Chakravarty and Tulsi Patel highlight the gender angle which was 
+amiss in Indian village studies till recent times.  
+ 
+Uma Chakravarty- Book- Gender in Caste Brahmin woman- cultural 
+exploitation (fast, last to sleep first to wake, malnourished, family centred) 
+&amp; Dalit woman (relatively equalitarian in economic sphere but fruits of 
+labour grabbed plus physical exploitation). Go for gender studies 
+ 
+Tulsi Patel- Studies villages in Rajasthan. A woman is mother in law at age of 
+36. Believes son will stand as buffer to neutralize physical abuse of husband. 
+o Politics and village study: 
+ 
+Anand Chakravarty- study of DEVISAR village , speaks of political change in 
+village from traditional domination to mix of traditional, LR &amp; charismatic 
+domination not shifted from traditional to modernity as in west 
+ 
+Rudolph and Rudolph- 20 villages of UP voting behaviour not just on 
+caste lines but also family, kinship, personal contact, quality of l’ship. 
+ 
+FG Bailey- study PRIs and how behaviour of Panchayats caste &amp; gender 
+driven 
+o Development and village study 
+ 
+BS Baviskar- study of cooperatives of maharashtra 
+ 
+Shanti George- book ‘operation flood’ 
+ 
+Susan Wadley- study of cooperatives in LizzatPapad 
+o Village becoming centre of studies- Bank sathi programme, SHGs, ASHA workers, 
+MGNREGA, PMGSY etc all centred in village.  
+
+71 
+Agrarian social structure - evolution of land tenure system, land reforms 
+Scarlett Epstein- impact of irrigation project &amp; green revolution 2 south indian villages- relation 
+between landholdings and caste. 
+Kathleen Gaugh- Kumbapetta village- Agrarian modernity has consolidated class division big 
+bourgeois, rich farmers, petty bourgeois, semi proletraiat, pure proletariat.  
+Daniel Thorner- green revolution and land reforms did not help the poor- linkage between caste and 
+class in agrarian India- capitalist agriculture- Malik(upper caste), Kisan(middle caste), mazdoor(lower 
+caste). 
+Colonial Land tenure system- Zamindari-Ryotwari-Mahalwari- exploitation by British- ignorance 
+among people aggreavated the situation-poverty. Forceful cash crop cultivation-Economic interest 
+by British- destruction of artisan industry- surplus labour for agriculture- British exploited.--&gt;Moplah 
+rebellion-Kheda Satyagraha- Champaransatyagraha- Bardoli movement- Kisansabha movement. 
+Imapct of tenure system : 
+Gandhian- relation between land lords and peasants- they should come together and give extra 
+lands to the land less peasant.--&gt;Nationalist- State should take the responsibility to improve 
+agriculture via cheap loans, credit, education etc.--&gt;Marxian-State should not take steps in reforming 
+the land. Peasants should self mobilise themselves and carry arms and they should go for naxalite 
+movement. WB and Kerala land reforms was successful due to communist govt. 
+Implication of land reforms of system: 
+After 20 years of implementation of land reforms- no change in landholdings of the upper class- 
+strong link between caste and class- development of capitalist agriculture.--&gt;Benami transfers 
+supported by state administration- claste and class strong nexus- primary source inequality. 
+GS Bhalla and GK Chadha- study on impact of green revolution in 20 villages of Punjab- both LR or 
+GR have not helped land less and poor farmers- the benefits of GR and LR pocketed by rich farmers 
+who have control over seed cooperatives, credit cooperatives and irrigation cooperatives. 
+Inequalities mass movements- maoist movements and naxal movements- rural development 
+programmes should be reoriented to address the issues of poor. 
+Social Consequences of LR: Bhomiars of Bihar ,Jats of Haryana and Punjab- emerged as dominant 
+class- more inequality and more polarisation. 
+Sir notes: 
+Rural economy grounded on landcan be understood in two phases pre-british and post british 
+1. Pre British-(a)  dual ownership of King as well as village (b) land grants were given for religious 
+purposes (c) also nishkar lands or tax free lands given to royals. (d) Tax collectors in form of 
+taluqdars, Majumdars, Zamindars existed who had no ownership rights (e) under muslim also 
+lakhiraj system (donating land for religious purposes) and waqf land donations continued.  
+
+72 
+2. British Phase- (a) Zamindari (b) Ryotwari (c) Mahalwari systems 
+Do land reforms from GS-3 
+Daniel Thorner Book – Agrarian prospects in India on impact of LR  absentee landlordism, benami 
+Dandekar- LR lead to no socialism- implemented with diff intensities in diff regions. Thus, lead to 
+semi-feudal, feudal, semi capitalist, capitalist growths . </div><div class="src-title">Source: TUSHARANSHU2 (pp. 108–113)</div><div class="src-excerpt">108 
+TOPIC-06- Social classes in India 
+Agrarian class structure 
+Different divisions 
+Revenue assessment of land- Zamindari, Ryotwari, Mahalwari. 
+Zamindari- Zamindar, tenants and agricultural labours ;Ryotwari- landlord and peasants; Agrarian 
+class-Feudal character- Zamindars collected tax- non working owners of the land- peasants were 
+having no security of tenure. 
+o Daniel Thorner Marxian approach- Even after land reforms measures- peasants continue to 
+suffer more and the Maliks are enjoying the dominant position- has social relationships- the 
+lower caste works as land less labourers- the landowning belongs to higher caste. 
+o PC Joshi 3 trends in agrarian class- declining feudalistics and customary tenacy- rising of 
+commercially oriented landlords- it increased the efficiency and productivity, but the conflict 
+between the poor peasantry and the agriculture labourers are in rise. 
+o TK Oommen- 5 Categories of classes in rural agrarian India- landlords- rich farmers- middle 
+peasants- poor peasants- landless workers. 
+o Andre beteille- Liberal point of view- Ownership- Control- Use of land. 
+o Ownership: Entrepreneurial landlords- big owners- found in green revolution belt- profit 
+motive. 
+o Medium land lords- land is family property- for namesake they keep themselves attached to 
+the land- absentee landlords 
+o Small owners- dont go for self cultivation for culturl bondage- Cultural landlords 
+o Controller- Some one who sees the land in the absence of the actul landowner-one can be 
+owner, controller and user at the same time. 
+o Users- No ownership- no controlling rights- work there for earning livelihood. 
+o Beteille pointed out how in bengal after land reforms the number of small and marginal 
+farmers expanded, who were earler share croppers. 
+o Marxist -classes- conservative and radical- radical can bring revolution. 
+o ARDesai upper class- middle class- lower class. 
+o Utsa Pattnaik- studied Punjab and Haryana- 5 types- big land lords, rich farmers, middle 
+peasants, small peasants, agricultural labourers. Big landlords- 50 acres or more, profit 
+motive, technology, politically active, use hired labour. Rich farmers- 20 to 40 acres, highly 
+ambitious, hired labours, at times family labours. Middle Peasants- 10 to 20 acres, family 
+labour, little surplus. Small farmers- 5 to 10 acres, marginalised farmers. Agricultural 
+labourers- land less labourers. The first 2 types big land lords and the rich farmers are 
+controlling all the means of production and conslidatingthem.development of capitalist 
+agriculture. In the GR belt polirisation becoming more prominent. 
+o Neo Marxist view: Agrarian class structure cant be studied in isolation with the non-agrarian 
+class. Money lenders, merchants, traders living in urban areas-linkage with the village land 
+lords- procurements in the harvesting season from the small and medium peasants- they 
+dont have voice to raise against them- - Exploitation Migration- suicide. 
+o AnandChakravarty- under class- cant fight against hegemonistic domination of landlords, 
+police and legal courts- they accept inequality and start rebellion. 
+
+109 
+o Liberal sociologist- consider the elements like feudalism, semi feudalism, semi capitalist, 
+capitalist and caste class nexus- Nexus between agarian class and non-agarian class makes 
+the situation complex- government programmes should take the holistic view before coming 
+up with any plan. 
+Agriculture structure contd.. 
+Like all other economic activities, agricultural production is carried out in a framework of social 
+relationships. Those involved in cultivation of land also interact with each other in different social 
+capacities.For example, in the old system of jajmani relations in the Indian countryside. 
+The most important aspect of the institutional set-up of agrarian societies is the patterns of land 
+ownership and the nature of relationships among those who own or possess land and those who 
+cultivate them.The terms of employment of labour also vary. 
+Marx and Weber on Class 
+Marx: “Marx’s philosophical outlook was largely influenced by both Hegel and Hegel’smaterialistic 
+successor Ludwig Feurbach. Thus Marx put forward a view of history known as economic 
+determinism. ‘Classes’, in the Marxian framework, are thus defined in terms of the relationships that 
+a grouping of people have with the ‘means of production’. Further, in Marx’s model, economic 
+domination is tied to political domination. Control of means of production yields political power. 
+Weber: Unlike Marx, he argues that classes develop only in the market economies in which 
+individuals compete for economic gains. Thus, class status of a person, in Weber’s terminology, is his 
+“market situation” or, in other words, his purchasing power. The class status of a person also 
+determines his “life chances”.  
+Notions of Agrarian Societies: The nature of agrarian class structure varies a great deal from region 
+to region.Thus, no single model of agrarian class structure that can be applied to all societies. 
+The Classical Notion of Undifferentiated Peasant Society:Peasantry, in this anthropological 
+perspective, was essentially an undifferentiated social formation. In terms of their social and 
+economic organisation, peasants were all similar to each other.Robert Redfield, - pioneered 
+anthropological research on peasantry, argued - “the peasantry wa universal ‘human type’. They - 
+attached to land through bonds of sentiments and emotions. 
+Following this “classical discussion”, Theodor Shanin developed an “ideal type” of peasant society. -
+defined peasants as ‘small agricultural producers, - with the help of simple equipment and the 
+labour of their families, produced mostly for their own consumption, direct or indirect, and for the 
+fulfilment of obligations to holders of political and economic power’. 
+But reality not same everywhere: For eg: India- the rural society was divided between different caste 
+groups and only some groups had the right to cultivate land while others were obliged to provide 
+services to the cultivators. 
+Feudalism as a Type of Agrarian Society 
+Compared to the concept of ‘peasant society’, the term feudalism conveys a very different notion of 
+agrarian class structure. Cultivators in feudal societies were seen as a subordinate class. The land 
+they cultivated did not legally belong to them. They only had the right to cultivate. The distinctive 
+
+110 
+feature of the agrarian class structure in feudalism was the structures of “dependency” and 
+“patronage” that existed between the cultivators and the “overlords”.The cultivating peasants had 
+to show a sense of “loyalty” and obligation towards overlords. System of begar popular in many 
+parts of India until some time back would be an example of such a system. 
+Contemporary Agrarian Societies 
+Two important changes in agrarian economy that came with industrialisation and development.First, 
+agriculture lost its earlier significanceand became only a marginal sector of the economy.In India, for 
+example, though a large proportionof the population is still employed in the agricultural sector, its 
+contributionto the total national income has come down substantially. The second important change 
+that has been experienced in the agrarian sector is in its internal social organisation. The growing 
+influence of market and money meant that the relations among different categories of population 
+become formalized, w/o sense of loyalty or obligation. 
+Class Analysis of Agrarian Societies 
+Over the years, the writings of Lenin and Mao have become the basis for understanding agrarian 
+class structures in different societies.Dev of capitalism in agri diff classes rich landlorsetc- 5-6 
+classes. but only transitory classes later polarize &amp; form 2 classes- big capitalist landlords &amp; rural 
+proletariats little evidence to support 
+Agrarian Social Structure and Change in India 
+Traditional Indian “rural communities” and the agrarian social structures were organised within the 
+framework of ‘jajmanisystem’. This was a peculiarly Indian phenomenon. Participation in this system 
+of reciprocal exchange was not on an equal footing. The caste system in turn provided legitimacy . 
+Agrarian Changes during the British Colonial Rule 
+agrarian policies of the British colonial rulers are regarded as among the most important factors 
+responsible for introducing changes in the agrarian structure of the sub-continent. These changes 
+led to serious indebtedness. peasants losing their lands to moneylenders and big landowners. 
+peasants had no motivation for working hard to improve their lands. -agricultural production 
+declined.big landowners gained at the cost of the small peasants. 
+Agrarian Changes after Independence 
+only in those parts of the country where peasants were politically mobilized and the local state 
+government had the right kind of ‘political will’, the land reforms could be effectively implemented. 
+These included the Community Development Programme (CDP), the Co-operatives and the Green 
+Revolution technology. Thorner:Capitalistic agricultural dev in socialist India 
+‘Green Revolution’ and Social Mobility: Yogendra Singh points out that the “Green Revolution” 
+signifies not merely growth in agricultural production but also the use of new technology and new 
+social relationships in production processes.resultedin social mobility, emergence of new power 
+structures and modes of exploitation of the deprived classes. -generated new contradictions in 
+society. 
+
+111 
+Agrarian Class Structure in India:  
+Though agricultural land in most parts of India is still owned by the traditional cultivating caste 
+groups, their relations with the landless menials are no more regulated by the norms of the caste 
+system. 
+D.N. Dhanagare, ‘the relations among classes and social composition of groups that occupy specific 
+class position in relation to land-control and land-use in India are so diverse and complex that it is 
+difficult to incorporate them all in a general schema 
+Ashok Rudra, while analyzing the class composition of the Indian agricultural population, observes 
+that there are only two classes in Indian agriculture -the big landlords, and the agricultural labourers.  
+I. David Thorner suggested that one could divide the agrarian population of India into different class 
+categories by adopting three criteria. First, type of income earned from land (- ‘rent’ or ‘fruits of 
+own cultivation’ or ‘wages’). Second, the nature of rights held in land (such as ‘proprietary’ or 
+‘tenancy’ or ‘share-cropping or ‘no rights ’). Third, the extent of field-work actually performed 
+• 
+Maliks: property rights- keep rent high &amp; wages low. 2 categories 1) big landlords-2) rich 
+farmers 
+• 
+Kisans: working peasants- own small plots can be 1) small farmers or 2) substantial tenants 
+• 
+Mazdoors:Donot own- work as wage labourers or sharecroppers. 
+Not very popular- most regions maliks- enterprising farmers-tenants/sharecroppers as wage 
+earners – midlle level cultivators swelled (come from upeer castes but own+family labour) 
+Landless labourers: Last category- poorest of poor- Pb&amp;Hry 20-30% of workforce &amp; AP-
+50%.Though the older type of bondage is no more a popular practice, the dependence of 
+landless labourers on the big farmers often makes them surrender their freedom, not only of 
+choosing employers, but invariably also of choosing their political representatives. 
+II. Andre Beteille: Liberal approach -: On basis of ownership, control and use of land 3 categories:  
+• 
+Owners- (a) Traditional L/L (b) enterprising L/L (c) Absentee L/L 
+• 
+Controllers- managers/munims- mabe part owner/controller or contractual 
+• 
+Users- Agricultural labourers working for rest 
+III.Marxist Approach: 1) Leninist (Kulak, Strendik, Bendik) 2) Neo Marxists 3) Marxist 
+1) Leninist: based on who’s using what kind of labour- level of exploitation 
+• 
+Kulaks: Hired labour 
+• 
+Strendiks- family labour 
+• 
+Bendiks- hire themselves out. 
+UtsahPatnaik in Republic of Hunger and Bondage and servitude Initial phases of green 
+revolution middle class expanded. Later rich farmers took over all the benefits. 
+2) Marxist: Kathleen Gough: Village Kumbapettie (Thanjavur, TN) 1. Bourgeois (Rich farmers) 2. 
+Pettybourgeois 3.Semiproletariat 4.Proletariat. 
+
+112 
+3) Neo-Marxists:Duzerfedt and Lindsberg:Debt trap- small farmers loan from bigger farmers- 
+distress sell produce to big farmers in return- they hoard and ask for higher MSPs.Thus, paradox of 
+development &amp; benefitssuicides, unrest. tension&amp; anxiety. Telangana last 5 months- 316 farmers 
+have died.  
+IV-Women and Land- 40 crore women live in villages and 79% women work in agricultural sector as 
+compared to 63% men. – feminization of Indian agriculture- Indian govt. recognizes farmer as 
+someone who owns the land and not worker on the land- Only 13% of women own land. Credit 
+schemes etc can be availed only by owner and someone with residence. Thus, women need to have 
+land- self respect&amp; empowerment. What stops women from owning land? 1) patriarchal setup 2) 
+share in natal property seen as greed 3)stridhan at time of dowry only property 4) UN Women study 
+- 9 years after passage of Hindu succession amendment act- neither women, nor revenue admin 
+aware of it. Women Farmers Entitlement Bill, 2011  which makes wife half owner of husband’s land 
+pending. 
+Agriculture- Land Leasing in India- Either restricted or banned in India. Like j&amp;K and Kerala ban 
+leasing out. 2) Punjab, Haryana, Gujarat, Assam not legally banned. Research studies- restrictive 
+tenancy laws have prevented optimum allocation of land resources and denied rural poor access to 
+land. Also, led to concealed tenancy.Why lease?? 
+• 
+Population pressure 
+• 
+Better outside employment opportunities 
+• 
+Fills demnd supply gap 
+• 
+Acc to NSSO, 60th round- 36% tenant farmers are landless while 56% of tenant households 
+are marginal farmers (&lt;1 hectare of land) 
+K.L. Sharma elaborates the second position, “caste incorporates the element of class and class has a 
+cultural (caste) style, hence the two systems cannot be easily separated even analytically”. They 
+were the three classes of the landowners (zamindars), the tenants and the agricultural labourers. 
+The landowners (zamindars) were tax gatherers and non-cultivating owners of land. They belonged 
+to the upper caste groups. The agricultural labourers were placed in a position of bondsmen and 
+hereditarily attached labourers. They belonged to the lower caste groups. 
+Land reforms led to the eviction of smaller tenants on a large scale. But the intermediate castes of 
+peasants, e.g., the Ahir, Kurmi etc. in Bihar and Uttar Pradesh benefited 
+P.C. Joshi  has summarised in the following manner the trends in the agrarian class structure and 
+relationships. 
+• 
+It led to the decline of feudal and customary types of tenancies. It was replaced by a more 
+exploitative and insecure lease arrangement. 
+• 
+It gave rise to a new commercial based rich peasant class who were part owners and part 
+tenants. They had resource and enterprise to carry out commercial agriculture.  
+• 
+It led to the decline of feudal landlord class and another class of commercial farmers 
+emerged for whom agriculture was a business. 
+Kotovsky  has noted the process of increasing proletarianisation of the peasantry in villages. The 
+process of social mobility and transformation in rural India has been explained by sociologists by the 
+terms embourgeoisement and proletarianisation. Embourgeoisement refers to the phenomenon of 
+upward mobility of the intermediate class peasantry i.e., their emergence as new landlords. 
+
+113 
+Proletarianisation describes the process of downward mobility, i.e., depeasantisation of small and 
+marginal peasants and a few landlords and their entry into the rank of the rural landless agricultural 
+labourers. 
+Industrial class structure 
+• 
+St. Simon first to use word class for estates. Thus, pre-marxian idea 
+• 
+Classes originated in society due to number of reasons. Some of the importantones being : 
+o i) Expansion of productive forces beyond the level needed for subsistence. 
+o ii) The extension of division of labour outside the family 
+o iii) The accumulation of surplus wealth 
+o iv) The emergence of private ownership of resources. 
+• 
+There are specific characteristics of class: They are : 
+o i) Vertical order of social classes - heirarchy in terms of privileges anddiscrimination. 
+o ii) There is also a permanent idea of class interest. 
+o iii) Idea of class-consciousness, awareness of class, hierarchy, identity &amp; solidarity Is 
+present 
+• 
+Marx, Aristotle, Webe, giddens on class 
+• 
+Industrialization -term that is specifically employed to indicate use of machines in 
+production process. 
+• 
+what role colonization had on development of industries or de-industrlisation of existing 
+industries. 
+• 
+Colonisation of India and Industrilisation: Before British, Habib speaks of‘multitudes of 
+artisans, peons and servants found in the towns … in 120 bigcities and 3200 townships (in 
+the second half of the 16th century)’. He addsthat ‘Agra &amp;FatehpurSikri (twin cities) were 
+each larger thanLondon. 
+• 
+‘Economic Drain’ from India” 
+• 
+Very few Indian entrepreneurs started manufacturing business as British policesdid not 
+favour them and they were reluctant to enter in to unknown fields 
+• 
+There were however several business communities who were initially thecollaborators and 
+middlemen with the British, like the Parsis and Marwaris whoventured in to setting up 
+industries. The Marwaris of Calcutta moved frombeing traders to industrialist in the jute 
+business. 
+• 
+The birlas started their first jut emill in 1919, whereasGoenka and Bangur started theirs after 
+WW-II 
+• 
+part of the Parsee community was fast to recognise thatis was very useful to learn English, to 
+adopt British customs and to intensifytheir relation with the British in order to improve the 
+socio-economic positionof the community in West India. 
+• 
+The Indiancapitalist organized themselves in to Federation of Indian Chambers of Commerce 
+and Industry (FICCI) in light of stiff competition. 
+• 
+Industrialisation in Post-independent India: 
+o Nehru who was inspired by Fabian socialism and by the Russian example decidedto 
+adopt a socialist pattern of economic development. </div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Rural & Agrarian Structure</div><div class="hchain"><div class="step">Zamindari</div><span class="arr">→</span><div class="step">Ryotwari</div><span class="arr">→</span><div class="step">Land Reforms</div><span class="arr">→</span><div class="step">Green Revolution</div><span class="arr">→</span><div class="step">Thorner</div><span class="arr">→</span><div class="step">Breman</div></div></div>
+</div></div></body></html>

@@ -1,0 +1,3427 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Social Stratification & Mobility – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Social Stratification & Mobility</h1>
+<div class="def-box"><div class="label">Definition</div>Social stratification is the hierarchical arrangement of individuals or groups into social layers based on unequal distribution of power, wealth, prestige, and status.</div>
+
+<h2>1. Dimensions of Stratification</h2>
+<div class="tree"><span class="root">STRATIFICATION</span><ul><li><span class="branch">Economic</span><ul><li><span class="leaf">Class (Marx: ownership; Weber: market situation)</span></li><li><span class="leaf">Wealth & income distribution</span></li></ul></li><li><span class="branch">Social</span><ul><li><span class="leaf">Status/Prestige (Weber)</span></li><li><span class="leaf">Caste (ascriptive, endogamous, ritual hierarchy)</span></li><li><span class="leaf">Race & Ethnicity</span></li></ul></li><li><span class="branch">Political</span><ul><li><span class="leaf">Power (Weber: Party)</span></li><li><span class="leaf">Elite theory (Pareto, Mosca, Mills)</span></li></ul></li><li><span class="branch">Gender</span><ul><li><span class="leaf">Patriarchy & sexual division of labour</span></li><li><span class="leaf">Glass ceiling, feminisation of poverty</span></li></ul></li></ul></div>
+
+<h2>2. Theoretical Perspectives</h2>
+<div class="table-wrap"><table><tr><th>Theory</th><th>Proponent</th><th>Core Argument</th><th>Criticism</th></tr><tr><td><b>Functionalist</b></td><td>Davis & Moore</td><td>Stratification is universal & necessary; rewards motivate talent</td><td>Tumin: blocks talent, assumes merit, ignores inheritance</td></tr><tr><td><b>Marxist</b></td><td>Karl Marx</td><td>Class is based on ownership; exploitation drives inequality</td><td>Economic reductionism, ignores status & gender</td></tr><tr><td><b>Weberian</b></td><td>Max Weber</td><td>Multidimensional: Class + Status + Party</td><td>Descriptive rather than explanatory</td></tr><tr><td><b>Bourdieu</b></td><td>Pierre Bourdieu</td><td>Economic + Cultural + Social + Symbolic Capital</td><td>Western-centric, hard to operationalise</td></tr><tr><td><b>Feminist</b></td><td>Sylvia Walby</td><td>Patriarchy is a separate stratification system</td><td>Over-generalises women's experience</td></tr></table></div>
+
+<h2>3. Open vs Closed Systems</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Open System (Class)</th><th>Closed System (Caste/Estate)</th></tr><tr><td><b>Basis</b></td><td>Achievement</td><td>Ascription (birth)</td></tr><tr><td><b>Mobility</b></td><td>Individual, competitive</td><td>Collective (Sanskritization), restricted</td></tr><tr><td><b>Boundaries</b></td><td>Fluid, permeable</td><td>Rigid, endogamous</td></tr><tr><td><b>Legitimation</b></td><td>Meritocracy ideology</td><td>Religious/ritual ideology</td></tr><tr><td><b>Example</b></td><td>Modern industrial democracies</td><td>Traditional Indian caste, feudal estates</td></tr></table></div>
+
+<h2>4. Social Mobility – Types</h2>
+<div class="tree"><span class="root">SOCIAL MOBILITY</span><ul><li><span class="branch">Vertical</span><ul><li><span class="leaf">Upward (promotion, education, wealth)</span></li><li><span class="leaf">Downward (job loss, illness, bankruptcy)</span></li></ul></li><li><span class="branch">Horizontal</span><ul><li><span class="leaf">Change without status change (lateral job move)</span></li></ul></li><li><span class="branch">Inter-generational</span><ul><li><span class="leaf">Parent to child comparison</span></li></ul></li><li><span class="branch">Intra-generational</span><ul><li><span class="leaf">Within one's own career</span></li></ul></li><li><span class="branch">Structural</span><ul><li><span class="leaf">Due to changes in occupational structure (industrialisation)</span></li></ul></li></ul></div>
+
+<h2>5. PYQ & Revision</h2>
+<div class="kw-row"><span class="kw">Davis-Moore</span><span class="kw">Tumin's Critique</span><span class="kw">Class-Status-Party</span><span class="kw">Cultural Capital</span><span class="kw">Social Closure</span><span class="kw">Sanskritization</span><span class="kw">Dominant Caste</span><span class="kw">Life Chances</span><span class="kw">Meritocracy</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Social Stratification</div>
+<div class="hchain"><div class="step">Inequality</div><span class="arr">→</span><div class="step">Marx (Economic)</div><span class="arr">→</span><div class="step">Weber (3D)</div><span class="arr">→</span><div class="step">Davis-Moore vs Tumin</div><span class="arr">→</span><div class="step">Bourdieu (Capital)</div><span class="arr">→</span><div class="step green">India: Caste-Class Nexus</div></div>
+<b>Key Debate:</b> Is stratification functional necessity or structural exploitation?<br>
+<b>Indian Link:</b> Beteille (Sripuram: partial decoupling of caste-class-power), Srinivas (Sanskritization)
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 148–168)</div><div class="src-excerpt">148 
+TOPIC – 05- Stratification and Mobility 
+Concepts 
+Social Stratification- Intro, concepts equality, inequality, hierarchy, exclusion, poverty,deprivation 
+Social stratification is a process through which groups and social categories in societies are ranked as 
+higher or lower to one another in terms of their relative position on the - scales of prestige, 
+privileges, wealth and power.(#ranking#relativeposition#scale) 
+Organizing principle: 
+1. 
+Status: Relative position in terms of honour &amp; respect. Inherited t birth and ascribed. Status 
+groups go for exclusivity. (#honour &amp; respect # status group # exclusivity) 
+2. 
+Wealth: changes in different societies in time &amp; space; Can be acquired but usually linked 
+with status 
+3. 
+Power: Relatively diffused attribute because not exclusive. As per Weber, it is ability of a 
+person to impose his will over others even against their resistance. Legitimate power is 
+authority. It is usually linked to status but in modern societies status, wealth and power may 
+not be in great tandem. 
+Equality-inequality: Meaning views of different scholars significance todayconclusion 
+The state of being same is equality and opposite of that would be inequality. Based on the tolerance 
+to inequalities societies can be divided into pluralistic, multi-cultural and uni-cultural. Social 
+inequality has been an area of interest of man due to its pervasive nature and is one of the major 
+basis of social stratification. Often, social differences are sourced from natural differences and with 
+time they may take a more concretized form of inequality eg race, ethnicity or gender. Some 
+scholars have defended to inequality and some of them have strongly opposed it.  
+• 
+Classical scholars like Plato and Aristotle justified social inequalities on the basis of natural 
+inequalities. To Plato, inequalities could be coercive and legitimate and legitimate inequality 
+is instrumental for social progress. Aristotle supported limited citizenship based on gender 
+&amp;wealth. 
+• 
+Vilfredo Pareto propounded that every person is naturally endowed with different kinds of 
+residues eg sex residue, power residue, wealth residue and justifies social inequalities on 
+such basis. 
+• 
+J.J. Rousseau believed that there is a difference between social inequalities and social 
+differences and former should give way to latter in modern society. Believedbiologically 
+based inequalitiesrelatively unimportant as basis of social stratification. 
+
+149 
+• 
+Tocqueville, vouches for competitive inequality as against perpetual inequality. 
+• 
+Marx envisioned a society which he thought would be completely equal but Weber 
+challenged that with studies indicating that economic equality does not necessarily lead to 
+social equality. Andre Beteille talked of distributive dimension of inequality and relational 
+dimension of inequality. The former is a quantitative aspect as against latter which is 
+qualitative. According to him, biological differences can become biological inequalities only 
+when culture endorses them. He shows, in his study of Indian society that very often 
+distributive inequality turns into relational inequality. 
+The most important aspect of inequality is that factors that define equality change across societies. 
+According to AmartyaSen, equality of opportunity determines the equalitarian nature of a society. 
+But some scholars argue that hidden behind the veil of equality are certain barriers of entry which 
+can only be experienced.  
+- For example, right to free legal aid in a society where private lawyers are better than public lawyers 
+brings in certain degrees of inequality.  
+Social inequality is characterized by the existence of unequal opportunities and rewards for different 
+social positions or statuses within a group or society. It contains structured and recurrent patterns of 
+unequal distributions of goods, wealth, opportunities, rewards, and punishments.There are two 
+main ways to measure social inequality: inequality of conditions, and inequality of opportunities. 
+Functionalist theorists believe that inequality is inevitable and desirable and plays an important 
+function in society. Conflict theorists, on the other hand, view inequality as resulting from groups 
+with power dominating less powerful groups 
+Though all societies vie for egalitarianism, it remains a figment of imagination because power, 
+prestige and wealth are unequally distributed among people. Also, in societies, differences and 
+inequalities can both mutually co-exist. For example, there may be a difference between two 
+Brahmins and inequality between Brahmins and dalits. Hence, complete identity is rare in social 
+phenomena and equal usually means ‘roughly similar’. 
+Hierarchy: 
+Hierarchy refers to a situation where social positions are fixed and ranked above one another. A 
+hierarchical system is usually closed to mobility and change. According to Louis Dumont, Hierarchy is 
+feature of social system, where normative principles determine the utilitarian and instrumental 
+principles in the affairs of the society. In other words, in a hierarchicalsystem it is not the economic, 
+political and other secular factors which define the standards of evaluation of the normative or value 
+aspects of society but it is the other way round. Hierarchical system is different from Stratificational 
+system on the basis of its flexibility. Hierarchical setup is relatively closed and doesn’t allow mobility. 
+
+150 
+Whereas, stratification does, though not without barriers. Hence, hierarchy is marked by exclusion 
+and inclusion whereas stratification is marked by differences and inequalities.  Within a stratification 
+system, hierarchy may be present and vice versa. For example, in the caste system as a stratification 
+system, hierarchy of prestige mirrors hierarchy of power. 
+Poverty: Poverty is a relative condition of absence of some desirable component in society. Mostly, 
+the term is used in an economic sense. A condition of lacking vital resources- is often qualified as 
+relative and absolute. Absolute poverty- means lacking the truly basic necessities for living- food, 
+water, shelter. Relative poverty, on the other hand,means lacking those things which most people in 
+the society possess.It is a matter of debate if poverty is a result of social divisions and hierarchies or 
+vice versa.  
+In modern societies, poverty is generally relational of which Merton talks about in his reference 
+point theory. Even Marx talks about pauperization, by which he means increasing mismatch 
+between exchange value of labour and use value of labour. Functional perspective endorses to such 
+inequalities &amp; calls it a social necessity.  
+Condition of poverty generally entails lack of opportunities &amp; mobility, even in most open of 
+societies Exclusion/Inclusion: 
+• 
+Weber’s status groups 
+• 
+Elite theory-self exclusion versus forced exclusion 
+• 
+Sources of exclusion: punishment, Ethnicity, Sexuality, Disease (HIV etc), caste, race 
+• 
+Scope of coming back- open vs closed systems; permanent vs temporal exclusion- 
+uprooting of apartheid, reservation policy in India. 
+• 
+Repercussions of exclusion- deviance,retreatists, rebellion, crime. 
+• 
+Difference between exclusion &amp; inequality and exclusion &amp; alienation 
+Hierarchy Vs Stratification 
+Dipankar Gupta has sought to clarity that the common textbook analogy of stratas to geological 
+layers within the earth's crust is misleading. But Gupta argues not all systems of stratification are 
+hierarchical. Some are, but many we not. Differences rather than hierarchy are dominant in some 
+stratificatorysystems. In other words, the constitutive elements of these differences are such that 
+any attempt to see them hierarchically would do offence to the logical property of these very 
+elements. The layers in this case are not arranged vertically or hierarchically, but horizontally or even 
+separately. For example, It would be futile, and indeed capricious, if any 
+attempt was made to hierarchize languages or religions or nationalities. Similarly, Secular India again 
+provides an example of religious stratification where religions are not hierarchized or unequally 
+
+151 
+privileged in law, but have the freedom to exist separately in full knowledge of their intrinsic 
+difference. 
+Theories of social stratification 
+Social Stratification- Different theories 
+1. Functional perspective-  
+• 
+There are certain functional prerequisites which must be met 
+• 
+Assume that parts of society form an integrated whole 
+• 
+Concerned with role of SS in integration &amp; continuance of society. SS is a dynamic system 
+characterized by social mobility and continual restructuring of the rules of consensus 
+building 
+• 
+It recognizes the role of competition and conflict but also postulates existence of 
+institutional mechanism like socialisation, education, empowerment by democratic 
+participation etc through which aspirations of social mobility may be realized. 
+• 
+This theory postulates analogy between social order and organism; both have internal 
+mechanisms for self-regulation and self-corrections. 
+Talcott Parsons: 
+• 
+Order, stability and cooperation in society are based on value consensus.  
+• 
+SS derive from such mutually acceptable values. 
+• 
+There is no conflict as highly placed individuals fulfil the criteria developed by consensus 
+• 
+Organization &amp; planning- between diff stratathat of cooperation &amp; interdependence 
+• 
+Power difference, as drawn from legitimate authority. Used to achieve goals set by society 
+• 
+Thus,(i) SS is in inevitable in every society as from shared values(ii) it is functional. 
+• 
+Criticism: other sociologists think it to be divisive and not integrative 
+Kingsley Davis and Wilbert E. Moore- role allocation &amp; performance: 
+• 
+One of the functional pre-requisite for survival of system- effective role allocation: 
+o All roles must be filled;by those- perform best ; after training; do conscientiously  
+• 
+All societies need some mechanism for effective role allocation and that mechanism is SS 
+• 
+Higher rewards for certain people are necessary in order to build higher motivations 
+• 
+Criteria to measure importance of a position (i) functionally unique (ii) dependence. 
+• 
+Thus functionally necessary- solution to problem faced by all social systems. 
+Melvin M. Tumin- Critique of Davis &amp; Moore 
+• 
+Importance-Questioned adequacy of measurement of functional importance of positions. 
+Many occupations that are little rewarded can be very important to society. Cannot say if 
+doctors more important than farm labourers 
+• 
+Power &amp; rewards: influence &amp; bargaining power also play a role which was ignored by D&amp;M 
+
+152 
+• 
+Talent Pool- D&amp;M said only most talented will occupy positions. No effective measure to 
+measure talent till date. 
+• 
+Motivation: D&amp;M- SS motivates talented. Tumin- more often barrier to motivation. Also, 
+certain groups form status groups &amp; impose barriers to entry to maintain high rewards Eg 
+American Medical Association. 
+• 
+Inequality of opportunity: SS are inherently antagonistic to equality of opportunity 
+• 
+Divisive- SS encourages suspicion, mistrust and therefore divisive &amp; not integrative. 
+2. Marxist Perspective/Dialectical perspective: 
+• 
+Class- a social group whose members share the same relationship with factors of prodn. 
+• 
+Classes 
+historically 
+(diff 
+modes 
+of 
+prodn)- 
+primitive 
+communismancientfeudalcapitalist 
+• 
+Classes did not exist in primitive commn as same rship with FOP, but as society expanded 
+beyond level of subsistence, classes emerged &amp; diff became most stark in capitalism 
+• 
+R’ship b/w 2 classes is that of conflict &amp; interdependence however dependence is not 
+propotion8 
+• 
+Polarization: (a) homogenisation of working class (b) income gap, thus, pauperization (c) 
+competition will drive petty bourgeois towards proletariat. 
+• 
+False consciousness-class in itself (same defn as class) becomes class for itself (by realization 
+of true nature of exploitation) true class consciousnessrevolutionnew non-
+antagonistic strata/order no strata of inequalities 
+• 
+Marx treats social order as a product of historical materialistic conditions: these are defined 
+by modes of production and relations of production, and are continually undergoing change 
+due to technological innovations and attempts within the society to resolve various social 
+conflicts which are universal. 
+3. Weberian perspective: 
+• 
+Like Marx, saw class in economic terms- social group, sharing similar position in market 
+economy 
+• 
+SS resulted from struggle for limited resources in society 
+• 
+Major class division b/w those who owned resources vs those who did not 
+• 
+Difference- saw a property less groups in the middle expanding, Therefore no polarisation 
+• 
+Believed that market situationcollective social action but only one of the several 
+possibilities 
+• 
+Disagrees with Marx on political power necessarily being a function of economic power. 
+• 
+Status situation: difference in distribution of social honour. Occupations, ethnic &amp; religious 
+groups and lifestyles are accorded diff degrees of esteem &amp; prestige by society members. 
+• 
+Status group: A group whose members are awarded similar amount of social honour &amp; thus 
+share same status situation. Eg: Caste groups distinct honour and lifestyles 
+• 
+Usually class and status groups mirror each other but sometimes same class situation will 
+not necessarily belong to same status groups eg: Noveaux Riches (newly rich) are sometimes 
+excluded from status groups because of their tastes and mannerisms.  
+
+153 
+• 
+Parties include groups which are interested in influencing policies for self interest of its 
+members. They, like status groups may cut across class boundaries.  
+• 
+Hence, Weber’s analysis of classes, status groups and parties suggest that no single theory 
+can explain their relationship and SS is an interplay between these three factors. 
+4. Darhendorf and Coser- Conflict Theory:  
+• 
+Like Marx believe conflict present within different levels of  the stratification system  
+• 
+but do not believe that it will polarize classes and lead to revolution.  
+• 
+Conflict is present because of inherent differences in organizing principles of social 
+stratification and in search of upward mobility.  
+• 
+They believe that such dynamics create porosity within the stratification system and conflict 
+leads to internal adjustment rather than complete supplanting of the system, as envisaged 
+by Marx.  
+• 
+It is closer to functional perspective rather than dialectical materialism interpretation. 
+5. Erik Olin Wright’s theory of class: 
+• 
+Combines aspects of both marx and Weber’s theory 
+• 
+There are 3 dimensions of control over economic resources in modern capitalist production 
+and these allow to identify difference classes present in society 
+o Control over investment or money 
+o Control over physical means of production (land, factories, offices etc) 
+o Control over labour power 
+• 
+Members of capitalist class have control over each one of them, whereas working class have 
+control over none of them.  
+• 
+Between two classes lies a group of managers, white collared workers etc whose positions 
+are ambiguous and Wright calls them contradictory class locations. 
+• 
+They sell their expertise and skills. 
+
+154 
+Dimensions 
+Dimensions – Social stratification of class, status groups, gender, ethnicity and race. 
+Ques (SS of classes, problem of gender, what’s class, note on ethnicity &amp;dev, note on caste within 
+class &amp; class within caste, caste as a class, status consistency vs status inconsistency) 
+Social Stratification of class:  
+What is a class (diff perspectives) SSSS and classscope of mobilityconclusion 
+What is class? 
+• 
+Among, scholars, there is a difference of opinion on what constitutes class. Thus, naturally, 
+there would be difference between which are the classes. 
+• 
+Class is largely considered an industrial phenomenon as expansion of production forces 
+beyond needs of subsistence, created stark distinctions between people, both economically 
+and politically. 
+• 
+But class is a pre-marxian idea. Aristotle divided society into 3 classes- upper, middle and 
+poor but this term was first used by St. Simon as a synonym for estates.  
+• 
+There are particular characteristics of class: 
+o Classes are arranged in a vertical order 
+o There is an idea of permanent class interest among the members of classes 
+o Idea of class consciousness and solidarity is present among the members 
+• 
+Thus class, endorses to the idea of social distance and class distinctions get expressed in 
+form of social inequalities and social boundaries. 
+• 
+Marx defines it as ‘a social group sharing same relationship with the means of production’. 
+Hence, he historically identified different antagonistic classes across modes of 
+production.Acc to him 2 classes stand opposite to each other in ancient, feudal and capitalist 
+mode of prodn. Primitive communism doesn’t have any concept of classes as the rship with 
+MOP is same. He believed classes drift away from each other and true class consciousness 
+leads to class struggle which will establish a state of communism with no classes at all.  
+• 
+Like Marx, Weber also talks of classes- propertied and propertyless. But there were more 
+classes in property-less category and differentiated on the basis of their skills, capacity and 
+talent which are identified in terms of their economic relationship in a market situation. 
+These classes are: 
+o Propertied upper class 
+o Property less white collar workers 
+
+155 
+o Petty bourgeois 
+o Manual working class 
+• 
+He talks about how classes affect ‘life chances’ and ‘lifestyle’ of members. Also, he gave the 
+concepts of status closure and status groups which create sense of exclusion and inclusion in 
+society. With increasing division of labour and increased role of govt., it was observed in the 
+‘50s that embourgeoisement was actually happening leading to expansion in the middle 
+class.  
+• 
+Ralf Dahrendorf , unlike Marx, argues that classes will became more and more 
+heterogeneous with time and working class will get further divided into –unskilled, semi-
+skilled and skilled.  
+• 
+Similarly, Anthony Giddens suggests that there are 3 classes- upper- who hold means of 
+prodn; middle- who hold technical means and lower- who hold manual labour. Frank Parkin 
+was another scholar who classified SS on similar lines. (He said Middle class doesn’t aspire 
+for either upper or lower class and acts as a buffer against polarization as envisaged by 
+Marx) 
+• 
+Pierre Bourdieu suggests horizontality in stratification in form of different capitals in society. 
+Those who hold economic capital are industrial capitalists, those who hold cultural capital 
+are knowledge capitalists and those who hold symbolic capital are power capitalists. 
+• 
+Classes vary in consistency, depending on weightage given to ascription or achievement. In 
+tradition societies, societies were more consistent but less mobile because of high ascriptive 
+associations whereas modern societies are market by more fluidity in classes owing to 
+achievement orientation. 
+• 
+Class and social mobility- in next section 
+• 
+Conclusion: Hence, classes stratify societies and answer to certain kind of sociological 
+questions on poverty, exclusion, deviance, social inequalities, social mobility, social change, 
+status, power, life chances and life styles. Criteria of identifying classes may differ among 
+different scholars but a sense of class is ingrained in the minds of members of the class and 
+hence influence on every aspect of society. With increasing economic development, there is 
+a persistent effort to re-distribute wealth, income through progressive taxation, estate 
+duties and taxes on capital gains. Therefore, there is equality of living standard, growth of 
+middle class. But, to Marx’s disappointment, it seems classes are here to stay for a long time 
+to come in one form or the other. 
+
+156 
+Social Stratification of Status groups: 
+What are status groups Factors affecting SGs SS based on SGsConcl 
+• 
+While class is dependent particularly on economic variables, status groups are founded on 
+the differences in honour and prestige differences. 
+• 
+Status is one of the most ancient system of social stratification where ranking is done on the 
+relative position in terms of honour and respect. In traditional societies it was attached to 
+birth, hence was ascriptive, but in modern societies it is more achievement oriented. 
+• 
+Status group is a Weberian concept which he defined as a social group who are awarded a 
+similar amount of social honour and therefore share the same status situation. 
+• 
+Unlike class members who are more disunited, status groups share same lifestyle, identify 
+with their social group and place restrictions in the ways outsiders interact with them. 
+• 
+Status groups are more closed and try to influence their idea of superiority or difference by 
+maintaining status boundaries and imposing certain qualifiers on other people, which Weber 
+called Social Closure. 
+• 
+For example, Caste system is most prominent form of status group classification, where 
+social honour, lifestyles and prestige were sharply differentiated. 
+• 
+In many societies class and status groups are closely linked to each other but that is not 
+always the case. For example fire fighters and doctors for the highest status groups in US, 
+despite there being richer businessmen economically above them. Similarly, nouveaux riches 
+may not get the kind of equal status treatment as compared to other elites. 
+• 
+Hence, status groups may not necessarily be linked to economic or political status of a 
+person. Today, it is also a question of legitimacy that is accorded to a person’s status by the 
+way of his deeds. With rise of civil society, status is getting attached with nobility, 
+transparency of deeds. More philanthropic one are respected more. It is a different matter 
+that philanthropy maybe again linked to the economic and political milieu of a person. Thus 
+status group, today is a dynamic system of social stratification which needs to be 
+continuously needs to be proven by deeds and is less ascriptive as it was in the past. 
+Social Stratification of Gender: 
+Natural vs social diff sex vs gendergender as basis of inequalitythinkersconcl 
+• 
+Gender is one of the most pervasive and prevalent social characteristics upon which social 
+distinctions are made between individuals. Gender distinctions are found in economic-, 
+kinship- and caste-based stratification systems. 
+
+157 
+• 
+The United Nations Report (1980) declares that Women constitute half the world's 
+population, perform nearly two thirds of its work hours,receive one tenth of the world's 
+income and own less than one hundredth of the world's property 
+• 
+Social role expectations are often formed along sex and gender lines. Entire societies may be 
+classified according to the rights and privileges afforded to men or women, especially those 
+associated with ownership and inheritance of property. In patriarchal societies, such rights 
+and privileges are granted to men over women; in matriarchal societies, the opposite holds 
+true.According to Kabeer (1995:37) ‘biology is gendered as well as sexed’. Male and female 
+aretranslated as man and woman based on mutually exclusive traits of masculinityand 
+femininity. 
+• 
+Growing up of a female child is marked by severe controls, idealization offamilial roles, and 
+emphasis on female modesty and strong value attached tovirginity of female.The pre-
+pubertal phase is looked upon as intrinsic purity stage and it iscelebrated in a number of 
+ways, like worshipping and feeding virgin girls on8th day of Navaratri. 
+• 
+Sex- and gender-based division of labor is historically found in the annals of most societies 
+and such divisions have increased with the advent of industrialization. Karuna Ahmad finds 
+four trends in women’s employment:(a) clustering of women in a few occupations (b) 
+clustering either in lowstatus occupation or in the lower rungs of the prestigious profession, 
+(c)women receive lower salaries than men, (d) high proportion of highly educatedand 
+professionally trained unemployed women. 
+• 
+Gender, as a form of stratification, difference and inequalities found mention in the 
+literature since 70s when feminism started taking shape. It was observed that gender 
+differences were present in every sphere of society in terms of status, wealth and power. 
+Matrilineal societies like theKhasisare often cited to rebuff the idea that women in 
+allsocieties are discrinlinated. Recent writings have shown how even among a 
+matrilinealsociety like the Khasis, control of property and decision makingwithin the family 
+(theprivate domain) often resides with the male head-the brother instead of the husband.  
+• 
+Rousseau argued that biological inequalities matter least in form of social stratification, but 
+feminists argue that most ancient form of system of SS is based on gender. They aren’t 
+incorrect as Plato placed reproductive role of women higher than their productive roles. 
+Similarly, Aristotle was against citizenship for women.  
+• 
+In modern societies, recognition of the fact that sex is biological and gender is cultural got a 
+push as feminists studied gender. Their studies generally focussed on the exploitation, 
+inequalities and stigmas that come attached to gender. Not only is she supposed to be 
+
+158 
+shorterthan 'her' men folks, be weaker, weigh less but also dress, walk, speak, 
+gesticulatedifferently.  
+• 
+There are different streams of Feminism which study gender differently:  
+o 
+Radical Feminism: They see society as patriarchal and blame man for exploitation of 
+women. 
+o Marxist &amp; socialist Feminism: They see capitalists as main beneficiaries of women 
+exploitation as in pursuit for profits either they hire women at lower wages or gain 
+from women’s unpaid work indirectly as men are able to work at costs of their 
+wives. Also, at this time the question of sexual inequality treated interms of division 
+of labour (Marxist approach) considers women as ‘reserve army’. 
+o 
+Liberal feminists are most moderate of them all and believe that it is culture that is 
+culprit for women’s plight and not men. They aim for gradual changes in political, 
+economic and social systems. 
+• 
+ShulamithFirestone, is a radical feminist who traces origins of gender stratification in 
+biological differences. She believes that women are disadvantaged by their biology due to 
+which their dependence on man increased, which provided the blueprint for different forms 
+of exploitations meted out to her. 
+• 
+Michelle Rosaldo was the first to argue that it is division between the private (domestic) 
+world which is reason for women subordination to men. Through example of Mbuti pygmies 
+of Africa, she argued that where men and women share domestic lives, those societies are 
+relatively egalitarian. 
+• 
+Marxist scholar, Fredrick Engels, puts a theory which says that in primitive communism 
+women had a higher position than men but as society developed and forms of private 
+property underwent changes, men control over these increased, putting gender equality on 
+the backburner. He believed that capitalist society, despite all its issues, provided an 
+opportunity for women to work at par with men and gain som equality. But, observed that 
+bourgeoisie women were still forced to submit to male control. 
+• 
+Hartmann believes that capitalism and patriarchy are very closely connected- and describes 
+them as intertwined, but she does not believe interests of men as identical to capitalists. For 
+eg: Capitalists may want them to work at low wages but men may want them to be at home 
+to perform services for them. 
+• 
+Sylvia Walby in her book ‘theorizing Patriarchy’ says that patriarchy is indispensable for an 
+analysis of gender inequality and identifies 6 patriarchal structures which help men to 
+
+159 
+maintain dominance over women- paid work, patriarchal culture, sexuality, violence , state 
+and relations within household. 
+o Paidwork- male dominated unions ensured that women interests are kept at bay.  
+o Culture- key sign of femininity today is sexual attractiveness of a woman. 
+o Sexuality- Young women who are sexually active are tagged by males as slags 
+whereas for young men it is a sign of virility 
+o State- State policies, though have undergone changes, are still anti-females in many 
+aspects 
+o Relations within household- At many points don’t recognize the work of women and 
+relations patrilocalnature of marriage give women a very disadvantageous start. 
+o Violence- final form of manifestation of dominance of man on woman. 
+• 
+Even religion has been portrayed as one of the factors promoting patriarchy. Eg: In 
+Christianity, as an afterthought, projects Eve as produced from Adam’s spare rib and origins 
+to all human sufferings are held to have their source in her actions. 
+• 
+When gender is combined with other forms of prejudices like race, ethnicity and poverty, 
+then it becomes worst form of exploitation.  
+• 
+Different scholars suggest various ways to end such prejudices where androgyny or placing 
+men and women at par has gained most popularity. 
+• 
+With development, many societies are giving high priority to gender in every aspect of 
+planning- right from law and order, to budgeting and from households to parliament. 
+Concepts like gender budgeting lay emphasis on gender equality. In India, we see gender 
+inequalities present in every sphere of life and totally different rules for women, but more 
+and more are coming to realize the cultural angle to such prejudices and awareness on such 
+issues is getting gaining spread. 
+RACE as a form of Social stratification 
+RaceRace and inequalityContemporary significance, mobility and change. Extra- Race vs Caste 
+• 
+From early in human history we see a move to classify and categorize people on the basis of 
+their perceived differences. In the 17th century, with European expansion to new parts of 
+the world, we see a rise of the ideology of racial stratification with Europeans placing 
+themselves at the top of the scheme. 
+• 
+Following Darwin’s biological theories of natural selection, the concept of Social Darwinism 
+arose in the 1800s arguing that certain social or racial groups were more successful &amp; thus 
+superior than others. 
+
+160 
+• 
+Racism as a word entered oxford only in 1910. 
+• 
+Racism as a system of stratification is loaded with both prejudice and discrimination based in 
+social perceptions of observable biological differences between peoples. 
+• 
+It often takes the form of social actions, practices or beliefs, or political systems in which 
+different races are perceived to be ranked as inherently superior or inferior to each other, 
+based on presumed shared inheritable traits, abilities, or qualities. 
+• 
+In a given society, those who share racial characteristics socially-perceived as undesirable 
+are typically under-represented in positions of social power, i.e., they become a minority 
+category in that society. 
+• 
+This minority status does not necessarily have to do with population. For eg: 
+Demographically speaking, whites were a minority in South Africa before 1994, but 
+sociologically speaking, they were in majority. 
+• 
+Minority members in such a society are often subjected to discriminatory actions resulting 
+from majority policies, including assimilation, exclusion, oppression, expulsion, and 
+extermination. 
+• 
+There can be two kinds of racisms in systems of social stratification- Overt and covert 
+• 
+Overt racism usually feeds directly into a stratification system through its effect on social 
+status. For example, members associated with a particular race may be assigned a slave 
+status, a form of oppression in which the majority refuses to grant basic rights to a minority 
+that are granted to other members of the society. 
+• 
+More covert racism, such as that which many scholars posit is practiced in more 
+contemporary societies, is socially hidden and less easily detectable. 
+• 
+Covert racism often feeds into stratification systems as an intervening variable affecting 
+income, educational opportunities, and housing. 
+• 
+Both overt &amp; covert racism can take the form of structural inequality in a society in which 
+racism has become institutionalized. 
+• 
+Different sociologists argue how class forms stratification but race forms hierarchy. Studies 
+at diff points of times have indicated how race is a factor that hinders social mobility. Eg: 
+Blacks are generally concentrated in limited areas. Immigration-host theories further the 
+ideas of immigrations being responsible for problems of the hosts &amp; hosts are generally 
+perceived to be of a particular race. In his book ‘Invisible Man’, Ralph Ellison talks about the 
+atrocities blacks face on account of their colour. 
+
+161 
+• 
+Robert K Merton and Gunnar Myrdal advocated that every coloured American is following 
+institutionally prescribed means to pursue culturally prescribed goals but still they are 
+subjected to inequalities.  
+• 
+John Rex and Paul Hirst, see race as a product of capitalism, where economic opportunities 
+were seen in outside labour and acts like slave trade brought down the costs. Discrimination 
+meted out to them, is attributed to the lowly tasks that they performed in the past. This 
+view has been contradicted by scholars like Kenan Malik who rejected the connection 
+between the two. 
+• 
+Today, Greater openness and diversity among ethnic groups has led to the questioning of 
+concept of race on the basis of the growing number of individuals identifying as multiracial, 
+multiethnic, or even multinational.The lines between ethnicity and race are getting blurred 
+and contemporary stratification cannot be explained independently on any one line of race, 
+ethnicity or even class for that matter. But injustices in many parts, are also developing new 
+shapes and kinds, keeping pace with such changes. 
+• 
+Apology was rendered by whites during the Durban conference but when we see Ferguson, 
+US killings on the basis of perceived race, it becomes clear that race as a factor of 
+stratification may have been declared illegal but it still pervades the minds of many. One can 
+argue that lynching of North eastern student Nido Tania in New Delhi last year can be 
+categorised as a form of racial hatred born out of stereotyping. 
+Extra- Caste Vs Race 
+Dalit sociologists consider both largely similar- Both grounded on social justification of inequality, 
+both seen through lens of natural inequalities, both a form of discrimination. 
+Andre Beteille and Dipankar Gupta point out historical differences between the two. Brahmanic 
+supremacy has always been questioned in form of Jainism, Buddhism, Bhakti etc and white 
+supremacy remaind unchallenged for a long time. Caste is a dynamic system, and allows for 
+movement within, but race is more rigid for that matter. They also consider caste more complex that 
+race where within caste there can be number of sub-castes carrying different statuses, but race is 
+much macro in nature. 
+ETHNICITY as a form of Social stratification 
+• 
+It is derived from the Greek word ethnos meaningnation which is not depicted as a 
+political entity but as a unit of persons with commonblood or descent. 
+• 
+An ethnicity, or ethnic group, is a socially-defined category of people who identify with each 
+other based on common ancestral, social, cultural, or national experience. 
+
+162 
+• 
+In English, the term referred for a long time tosomeone who was neither Christian nor Jew, 
+i.e., a pagan or heathen. In other words,ethnics were those 'others' who are not 'us'. 
+• 
+A look at the literature reveals three popular conceptions of ethnicity: biological, culturaland 
+psychological. The biological conception is based on a common genetic descent. Inthis sense, 
+ethnicity has been treated as synonymous with race.The second conception of ethnicity 
+involved a new thinking which differentiated race from ethnicity. This view treated race as a 
+cultural phenomenon. The third conception of ethnicity defines it in terms of the 
+consciousness of a commonidentity. Instead, awareness among the members of a group 
+regarding their similarity to each other. 
+• 
+Depending on which source of group identity is emphasized to define membership, the 
+following types of ethnic groups can be identified as ethno-racial, ethno-religious, ethno-
+linguistic, ethno-national or ethno-regional group. 
+• 
+Ethnicity as a basis of social stratification is concerned with how people are ranked 
+differently on basis of rewards and privileges in a society.Hence, the focus of ethnicity is not 
+just on the people of a particular ethnicity, but also the context in which they are places as it 
+is then that ethnicity assumes significance. 
+• 
+Ethnicity is much more elastic a concept as compared to race or caste and is usually used for 
+invoking political milieu. Though some forms of ethnicity are much more ingrained a 
+complex than others, however, by way of language shift, acculturation, adoption, and 
+religious conversion, it is possible for some individuals or groups to leave one ethnic group 
+and enter another. 
+• 
+According to Karl Deutsch, ethnicity has been instrumental for balkanisation and rise of so 
+many nations in Europe, post-World War.  
+• 
+Gellner and Wallerstein advocate that merit-based nature of modern societywill dissipate 
+any divisions on basis of ethnicity and abilities will spell out class positions. They believe that 
+modern principles lead to more homogenization and thus disappearance of cultural and 
+ethnic identities. But critical theorists like Habermas and primordial theorists like Borris and 
+Richmond argue that ethnicity becomes more prominent in modern times to preserve itself 
+from drastic changes and is present in covert forms even in modern socities. Writers like 
+Glazer (1975) have contended that not only does ethnicity not ceaseto exist in a modern 
+society, but is actually 'revived' and what's more, the increasing importance of ethnic 
+identities or ethnicization can be attributed to the very conditions of modernisation. 
+• 
+Paul Hirst applying Marxist ideology, advocates that ethnicity is used by capitalists to keep 
+working class divided, so as to prevent any revolution from happening 
+
+163 
+• 
+Paul Brass (1991) discusses three ways of defining ethnic groups: a) in terms of objective 
+attributes, b) by reference to subjective feelings and c) in relation to behaviour. The first 
+definition implies that there are some distinguishing objective cultural features that 
+separate one group from the other-language, territory, religion, dress etc. All these arecalled 
+ethnic markers. The second aspect, i.e., presence of subjectivefeelings implies the existence 
+of an ethnic self-consciousness. ourselves.-The third dimension, namely, the behavioural 
+one,points to the existence of concrete, specific ways in which ethnic groups do or do not 
+behave in relation to, or in interaction with other groups 
+• 
+The Various studies have established how ethnicity plays a role in social privileges allotted in 
+a society.  
+• 
+Ethno-violence are seen in areas where immigration host model sees crisis as instead of 
+acknowledging to differences and providing space for inclusive developments, hosts expect 
+immigrants to fit into their cultures, smoothly and invisibly as far as possible. 
+• 
+Eg: Nuer and Dinkatribes war in South Sudan which ravaged the country, was primarily 
+ethnic in nature. Indian states were cut out on ethno-linguistic basis are still more demands 
+are coming in. Crimea was taken away by Russia from Ukraine justifying large Russian 
+population in Crimea. Hitler’s holocaust was also a form of ethno-religious war.  
+• 
+Hence, we see wide manifestations of ethnicity ranging everyday prejudices to formation of 
+nations. 
+• 
+Ethnicity as a system of social stratification, both integrates and disintegrates societies and 
+hence, is of great interest to contemporary sociologists. 
+
+164 
+Social mobility 
+Social mobility- open &amp; closed system, types of mobility, sources &amp; causes of mobility 
+• 
+Social Mobility means change from one social position to another. It normally entails 
+changes in the life-chances and lifestyles. (Life chances- chances of obtaining those things 
+defined as desirable by the society). Having said that, it is important to note that social 
+mobility may not just be limited to class. For example, simply adapting to a new language or 
+mannerisms may increase mobility of a person in a relatively open structure.  
+• 
+Implicit in invoking the concept of social mobility is the recognition of social hierarchy and 
+gradation in society. This gradation is usually in terms of power, wealth and prestige.  
+• 
+Strata sub-cultures tend to be particularly distinctive when there is little opportunity to 
+move from one stratum to another. This opportunity to move decided whether a system of 
+stratification is open or closed. 
+Types of social mobility: 
+(a) Horizontal versus Vertical 
+Horizontal social mobility means movement by individuals or groups from one position to another in 
+society which does not involve a shift into a higher or lower stratum. For example, from one 
+citizenship to another, from one family (as husband or wife) or another by divorce and remarriage, 
+from one factory to another in the same occupational status, are all instances of horizontal social 
+mobility.More contemporary sociologist Anthony Giddens considers that there is a great deal of 
+mobility along the lateral direction in modem societies. He prefers to define horizontal mobility as 
+lateral mobility. 
+Essentially vertical mobility involves a movement which ensures enhancing or lowering of rank. 
+According to Pritrim Sorokin, the direction of the transition there are two types of vertical social 
+mobility: ascending and descending, or 'social climbing' and 'social sinking' respectively.Anthony 
+Giddens refers to vertical mobility as movement up or down the socio-economic scale. According to 
+him, those who gain in property, income or status are said to be upwardly mobile, while those who 
+move in the opposite direction are downwardly mobile 
+Interestingly, Giddens comments that in modem societies vertical and horizontal (lateral) mobility 
+are often combined. For instance, on individual working in a company in one city might be promoted 
+
+165 
+to higher position in a branch of the firm located in another town, or even in a different country. In 
+fact mobility is being considered as a factor of promotions in modern societies. 
+(b) Intra-generational and iner-generational mobility 
+Intra generational mobility talks about individual’s own career-how far they move up or down the 
+social scale in the course of their working lives. It is also often popularly called career mobility. 
+Alternatively, one can analyse how far children enter the same type of occupation as their parents or 
+grandparents. Mobility across the generation is called Intergenerational mobility. Since it just covers 
+one lifetime, it throws less light on the openness of the society as a whole. 
+Studying the American occupational structure, Blau and Duncan have found that a person's chances 
+of moving up the occupational ladder are strongly influenced by (i) amount of education (ii) nature 
+of first job (iii) father’s occupation. 
+(c) Absolute and Relative mobility 
+(d) Structural and Circular mobility 
+(e) Upward and Downward mobility 
+Open and Closed system-  
+• 
+Weber talks of social closure by different status groups, eg caste exogamy crime. 
+• 
+Open systems permit flow of statuses, powers and prestige both horizontally and vertically.  
+• 
+Most open societies tend to be highly industrialised. Additionally,urbanization contributes to 
+vertical social mobility because ascriptive criteria become lessimportant in the anonymity of 
+the city. 
+• 
+Very little vertical mobility is possible in a closed society. Pre-modem Colombia and 
+Indiamore or less approximate such type. In contrast, an open society allows for greater 
+vertical social mobility. 
+• 
+However, even in open societies people cannot move from one stratum to another without 
+resistance. 
+• 
+Blau and Duncan in their study on mobility of different societies that most open societies 
+have fairly high degree of vertical social mobility but the social distance travelled is not very 
+long. 
+• 
+Every society has established criteria - which might be propermanners, family lineage, 
+education, or racial affiliation etc., which must satisfied beforepeople can move to a higher 
+social level. 
+
+166 
+• 
+What makes mobility a reality is a change in occupation structure, enlarging the range and 
+proportion of middle - and upper-level occupations while reducing the proportions of 
+lowerones. Mobility created by changes in the occupational structure of the society is called 
+structural mobility. 
+• 
+Lipset&amp;Bendixstudy on social mobility confirms that rate of mobilitydisplay a basic similarly 
+across industrial societies. But they also point out that the highmobility of industrial societies 
+is less an effect of greater openness of these societies. "Instead they consider the high 
+mobility as primarily caused by structural change of thesesocieties. 
+3. Sources of mobility: Stratification system, Economic criteria, Role of state and Value system. 
+Causes of mobility 
+According to Russian sociologist, Sorokin, there are certain primary factors that affect mobility-in all 
+societies, and secondary factors that are specific to particular societies at particular times. He listed 
+four primary factors, namely the  
+• 
+demographic factor,  
+• 
+the abilities of parents and children,  
+• 
+the faulty distribution of individuals in social positions, and  
+• 
+the change of the environment. 
+1. 
+Demographic factor: In general, it has been observed that the birth rate of higher groups is 
+lower than that of lower groups. Even though the death rates of the lower groups are higher, the net 
+reproduction rate is such that there is usually some room at the top for members of lower 
+groups.This is true not only in terms of higher and lower groups, but also in terms of urban and rural 
+populations. The latter usually have higher net reproduction rates. Despite this, urban populations 
+have been growing much more rapidly than nlral ones. This is due largely to migration, rather than 
+due to a natural increase in population.From the mobility angle, this means that new kind of 
+vacancies are created which must then be filled. 
+2.Talent and Ability:Sorokin notes that usually, abilities of parents and children do not match. In 
+ascriptive societies, children may not always be as suited to their inherited status positions as their 
+parents.Lipsetand Bendix state that there are always new supplies of talent which must be absorbed 
+somewhere or the other. Even in societies with inherited status positions, there were always 
+opportunities for talented individuals to be upwardly mobile. Forexample under feudalism's first 
+age, individuals with military prowess could rise. But critics argue that that’s not always the case, as 
+satire on "The Rise of the Meritocracy" by Michael Young, effectively debunks the myththat the 
+
+167 
+'open' societies are really responsive to talent and ability.The class of origin still matters in that the 
+topmost positions and the lowest positions are largely self-recruiting. 
+3. Faulty distribution of individuals: Pareto says that ‘history is graveyard of aristocracies’.He 
+contended that over time generations lose their innate qualities, or persons from lower strata might 
+exhibit those qualities, and thus a change in the personnel of the elite would take place. 
+4. Change in social environment: Changes of various kinds, economic, social, political, legal, 
+technological, and other, have an effect on social mobility. 
+5. Lipset and Bendix, list five main points, the factors of social mobility in industrial societies. 
+These are: 
+• 
+Changes in the number of available vacancies 
+• 
+Different rates of fertility 
+• 
+Changes in the rank accorded to occupations 
+• 
+Changes in the number of inheritable status positions 
+• 
+Changes in legal restrictions pertaining to potential opportunities. 
+6. Goldthorpecities the work of Miller, who, using more data than Lipset and Bendix, shows that in 
+factthere is a lack of convergence between the rates of mobility of industrial societies. This shows 
+that perhaps it is not industrialization per se, but also other factors, such as cultural factors, the 
+education system etc., which also have a bearing on social mobility 
+7. Barriers to mobility:Marxian viewpoint 
+8. Subjective factors: Aspirations, motivation of people, degree of exclusivity. Merton has also 
+written about the importance of the reference group in determining social behaviour. He states that 
+the individual who seeks to be mobile has as a reference group a non membership group, rather 
+than his own group, goes for anticipatory socialization. 
+Causes for downward mobility: 
+• 
+Downward mobility can occur because certainoccupations have lost in prestige through a 
+reranking of positions, and thus their occupantshave moved down. 
+• 
+In a number of cases however, it may not merely be a case of demotion,but rather, that 
+those very positions cease to exist.For example the coming of polyester and other synthetic 
+fabrics in India has drastically reduced the demand for cotton.  
+Social Mobility &amp; Social Change: Giddens criticizes conventional discussions of mobility which look 
+at classes as fixed categories which can be populated by different people at different times. 
+Schumpeter for example likens classes to buses, which have different passengers at different times. 
+
+168 
+Merton's work on social structure and anomie, sheds more light on this. He differentiates between 
+socially accepted goals and means of achieving these goals. The goals refer to the values of society. 
+Those who accept the goals and the means of achieving them are Conformists. But there may be 
+those who-reject the goals, i.e. The values, as well as the means of achieving them. These people 
+may either retreat from social life, Retreatism, or may rebel against society, Rebellion. In the latter 
+case, they may, as referred to earliest, postulate a new structure of society, rather than seek 
+advancement within the given structure. 
+Give examples like- top 20% control 80% wealth, Scotland wanted to go for vote for independence 
+as 432 individuals controlled 50% of property in Scotland.  </div><div class="src-title">Source: LEVELUP (pp. 203–239)</div><div class="src-excerpt">2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+5. STRATIFICATION AND MOBILITY 
+In one of his best-known children’s books, Dr. Seuss 
+writes of the Sneetches, birds whose rank depends on 
+whether or not they have a large star on their 
+stomachs. Star-bellied Sneetches have high status, and 
+plain-bellied Sneetches have low status.  
+Similarly, in the classic novel Animal Farm, George 
+Orwell creates a barnyard society where the animals 
+overthrow their human master to form their own soon-to-
+be stratified society in which pigs ultimately take over 
+the previously classless animal society. The animals’ 
+motto changes from ‘All animals are equal” to “All animals 
+are equal- but some animals are more equal than others”. 
+Both the classic books mock the tendency of humans 
+to form ranks. 
+Why should we study social Stratification? Social stratification can influence your life 
+chances.  
+(b)THEORIES OF SOCIAL STRATIFICATION 
+Social stratification can be examined from different sociological perspectives—functionalism, 
+conflict theory, and symbolic interactionism (This one is not in the syllabus) 
+The functionalist perspective states that inequality exists in society for good reasons. They 
+examine the purpose of important positions &amp; high salaries in such positions, while conflict 
+theorists observe that stratification promotes inequality, such as between rich business owners 
+and poor workers &amp; the exorbitant salaries are seen as unfair distribution of money. Symbolic 
+interactionists examine stratification from a micro-level perspective. They observe how social 
+standing and the concept of “social class” is constructed and maintained through everyday 
+interactions. 
+Functionalist Theory:  
+ 
+Argue that stratification is fair and functional since it is based on meritocracy &amp; helps 
+the system by placing bright individuals in important positions.  
+Life-chances: refer to level of opportunities, advantages or disadvantages people may have 
+in relation to their education, health, employment, income and housing. Life chances are 
+not distributed equally because factors such as class, gender, age and ethnicity affect a 
+person’s life chances. 
+Social Stratification refers to the division of 
+society into layers (strata of people who possess 
+unequal shares of scarce resources) 
+Meritocracy: people in the top strata of society are there because of 
+their talents and efforts, not because of the class of their parents. 
+Benzene
+Sociology Foundation 2024 
+Batch - 3.0 
+Handout#12
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Stratifying the population on the basis of merit ensures effective role allocation  
+ 
+Some positions are highly rewarded &amp; some industries are more appealing than others 
+and therefore individuals feel privileged to be part of these positions &amp; industries.  
+ 
+Parsons believed that most people don’t object to people in powerful positions getting 
+extra status and rewards, and this shows that they support values underpinning the 
+system. 
+ 
+If value consensus is an essential part of all societies, then ranking of few people on top 
+and few at bottom is inevitable. For example, American society place a high value on 
+individual achievements and skills, and therefore Business executive is placed at top. 
+ 
+There is no denial that there will be conflict between those at top and those at bottom, 
+but conflict is kept in check by the common value system which justifies the unequal 
+distribution of rewards. 
+ 
+No group is sufficient in its own, and therefore exchange goods and services with the 
+other group. Hence relationship between social groups is one of cooperation and 
+interdependence. In industrial societies, some member will specialize in organization 
+and planning, others will follow their directives. But this power relation serves the interest 
+of society as a whole. 
+Overall, stratification is both inevitable, unconscious and functional device for society. 
+Inequality of power and prestige ultimately help further collective goals which are based on 
+shared values. 
+Inevitable- because it derives from shared values which are part of all societies. 
+Unconscious- because nobody is consciously planning to create inequality. The 
+requirement of society (efficient &amp; hardworking labor in important positions) is creating 
+divisions between people. 
+Functional- because it serves to integrate various groups in society (just like Durkheim 
+said that specialized DOL creates interdependencies).Unequal positions would make 
+people cooperate and work together. 
+Value consensus: general agreement among all of us regarding 
+good and bad. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+DAVIS AND MOORE 
+ 
+The thesis states that social stratification 
+is 
+beneficial 
+consequences 
+for 
+the 
+operation of society. How else, do we 
+explain the fact some form of social 
+stratification has been found in every 
+society?  
+ 
+Modern 
+societies 
+have 
+hundreds 
+of 
+occupational 
+positions 
+of 
+varying 
+importance.  
+o 
+Certain jobs- washing windows, 
+cutting 
+glass, 
+or 
+answering 
+a 
+telephone- are fairly easy &amp; can be 
+performed by almost anyone. 
+o 
+Other jobs like designing new 
+generation 
+of 
+computers 
+or 
+transplanting organs- are difficult 
+and demand skilled people with 
+training &amp; expertise. 
+ 
+Some positions are valued more due to their importance. Greater the importance of a 
+position, more rewards a society attaches to it.  
+ 
+Importance of a position can be measured in two ways; 
+o 
+Rarer the skill, longer the education, greater the reward, and greater its 
+functional importance. Thus, it could be argued that a doctor is functionally 
+more important than a nurse. Since his position carries with it many of the skills 
+necessary to perform a nurse role, but not vice-versa.  
+o 
+If others are dependent on the one in question. Thus, it may be argued that 
+managers are more important than routine office-staffs. Since the latter are 
+dependent on direction from management. 
+ 
+Rewards help in drawing most talented &amp; qualified individuals to fill these important 
+positions. Role Allocation. 
+ 
+Strategy of unequal reward promotes excellence, productivity, and efficiency among 
+people to do these jobs better, longer, and harder. It benefits society as a whole. 
+ 
+Unequal distribution of society’s rewards is necessary to encourage people to take on the 
+most important work that requires rigorous training. E.g. Without the incentive of higher 
+pay and better benefits, why would someone want to become firefighter and be willing to 
+rush into burning buildings? If pay levels were the same, the firefighter might as well 
+work as a grocery store cashier.  
+In conclusion, Social stratification is functional necessity as it insures important positions are 
+filled by talented people. 
+Role allocation: Those who work hardest gets the best 
+Imagine our professors giving all the student the same 
+grade. Would you feel motivated enough to study? 
+Rewards- income, prestige, power, &amp; leisure. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+MELVIN TUMIN 
+In 
+1953, 
+Tumin 
+came 
+up 
+with 
+Principles 
+of 
+Stratification and criticized Davis and Moore’s ideas on 
+stratification. 
+ 
+How do we assess the importance of a 
+particular occupation? Whether one considers 
+IAS more important than doctor is simply a 
+matter of opinion.  
+ 
+Do rewards actually reflect the contribution someone makes to society?  
+o 
+There are many occupations which afford high prestige or economic reward but 
+they may not be that vital to society, whereas many other occupations exist which 
+afford little prestige or economic reward but can be seen as vital to society.  
+ 
+E.g. Oprah Winfrey earns 230 million $, more than President of the US 
+makes.  
+ 
+A CEO of a company makes millions, whereas a soldier earns in 
+thousands. Would anyone argue that hosting a talk show or leading a 
+private company is more important than leading a country or defending 
+the territory?  
+ 
+If inequalities of rewards, wealth, and power are based solely on degree of 
+skills and functional importance of position in the society, then how do we 
+explain a basketball player making millions of dollars a year when a doctor 
+who saves lives, a soldier who fights for others’ rights, and a teacher who 
+helps form the minds of tomorrow will likely not make millions over the 
+course of their careers.  
+ 
+Social stratification can act as a barrier to the motivation and recruitment of talent: 
+According to Davis &amp; Moore the major function of unequal reward is to motivate talented 
+individuals and allocate them to the functionally most important positions. Tumin rejects 
+this view &amp; suggests that class, caste, racial, &amp; sexist elements of social stratification can 
+prevent the development of individual talent. Social inequality is rooted in the system and 
+system rewards those who come from privileged backgrounds. 
+ 
+We tend to overestimate the importance of high-paying work as if they are the only 
+ones contributing to the society. It is difficult for us to see the value of work that is not 
+oriented toward making money like parenting, creative writing, playing music, or just 
+being a good friend to someone in need. 
+ 
+Since stratification is dysfunctional to those born to lower strata &amp; a hindrance to 
+the equality of opportunity, it may promote conflict and even outright revolution. 
+Differential rewards can encourage hostility, suspicion and distrust among the various 
+segments of society by giving members of the lower strata a feeling of being excluded from 
+participation in the larger society.  
+Some labor force of unskilled workmen is 
+as important and as indispensable to the 
+factory as some labor force engineers. The 
+differences in pay and rewards between 
+occupational groups may be due to 
+differences in their bargaining power rather 
+than their usefulness. 
+From this viewpoint stratification is a divisive rather than an integrating 
+force. This is opposite to Davis &amp; Moore who argued Stratification is 
+beneficial to society as a whole since it integrates the system. This leads us 
+to the social-conflict approach, which provides a very different explanation 
+for social inequality. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SUMMARY 
+Davis &amp; Moore 
+Melvin Tumin 
+Some positions are valued more due to 
+their importance 
+How do we assess the importance of a 
+particular occupation? 
+The greater the importance of position, more 
+rewards a society attaches to it. Rewards- 
+income, prestige, power, &amp; leisure. 
+Do rewards reflect the contribution someone 
+makes to society? There are examples of 
+both high rewards, low contribution and low 
+rewards, high contribution to society. 
+major function of unequal reward is to 
+motivate talented individuals and allocate 
+them to the functionally most important 
+positions. 
+Class, caste, racial, &amp; sexist elements of 
+social 
+stratification 
+can 
+prevent 
+the 
+development of individual talent. Social 
+stratification can act as a barrier to the 
+motivation and recruitment of talent.  
+Unequal distribution of society’s rewards is 
+necessary to encourage people to take on 
+the most important work that requires 
+rigorous training 
+Differential rewards can encourage hostility, 
+suspicion and distrust among the various 
+segments of society by giving members of 
+the lower strata a feeling of being excluded 
+from participation in the larger society.  
+Davis &amp; Moore argued Stratification is 
+beneficial to society since it integrates the 
+system. 
+Since stratification is dysfunctional to those 
+born to lower strata &amp; a hindrance to the 
+equality of opportunity, it may promote 
+conflict 
+and 
+even 
+outright 
+revolution. 
+Stratification is a divisive rather than an 
+integrating force. 
+SOCIAL-CONFLICT APPROACH 
+Social conflict analysis argues that rather than benefiting society as a whole, social stratification 
+benefits some people and disadvantages others. This analysis draws heavily on the ideas of Karl 
+Marx and Max Weber. 
+KARL MARX: CLASS CONFLICT 
+ 
+Class is the main strata in all societies &amp; one’s class position is determined on the basis 
+of his relation to the means of production. 
+ 
+There are two major social classes:  
+o 
+Ruling class: Ruling class owns the means of production (land, capital, labor 
+power, buildings and machinery), 
+o 
+Subject class: own their labor power for others. 
+ 
+Different productive roles arise from different social classes.  
+o 
+E.g. In medieval Europe, aristocratic families, including high church officials and 
+titled nobles, owned the land on which peasants labored as farmers. In Industrial 
+class systems, the capitalists (or the bourgeoisie) own the factories, which use the 
+labor of workers (the proletarians).  
+o 
+Marx lived during the 19th century, a time when a small number of industrialists 
+in US were amassing great fortunes. E.g. Andrew Carnegie, J.P Morgan, John D 
+Rockfellar, John Jacob Astor lived in fabulous mansions staffed by dozens of 
+servants. 
+ 
+Ruling class exploits the subject class and appropriate surplus value.  
+ 
+Capitalist society reproduces the class structure in each new generation. This happens 
+as families gain wealth and pass it down from generation to generation. 
+ 
+Ruling class ideology becomes common sense and prevents workers from rising up 
+against them. 
+ 
+He predicted that oppression will eventually drive the working majority to come together 
+to overthrow capitalism in favor of a socialist system that would end class differences.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+What does Marx have to say on ‘unequal rewards as necessary tool to place talented 
+people in the right jobs’? Well, the defenders of Marxism argue ‘why we assume that 
+humanity is inherently selfish rather than social’, noting that individual rewards are not 
+the only way to motivate people to perform their social roles. 
+WEBERIAN PERSPECTIVE 
+ 
+Weber agreed with Karl Marx that social stratification caused social conflict, but he 
+viewed Marx’s economics-based model as simplistic. Instead, he claimed that social 
+stratification involves three distinct dimensions of inequality. The unequal 
+distribution of 3Ps (Property, Prestige and Power) form the basis of social stratification. 
+ 
+Weber portrays social stratification as a multidimensional ranking which reflects the 
+interplay among property, prestige, and power rather than a hierarchy of clearly defined 
+classes. In line with Weber’s thinking, sociologists use the term socioeconomic status 
+(SES) to refer to a composite ranking based on various dimensions of social inequality. 
+Property/Wealth: 
+ 
+Weber noted that owning the means of production was not the only way of achieving 
+upper class; a person could also accumulate Income and wealth: assets, real estate, 
+stocks, bonds, mutual funds. E.g. think of shareholders of Microsoft and Facebook. 
+Class: a group of people having similar market position, by virtue of which they 
+enjoy similar life chances. Market position meaning how much money you are able 
+to earn. Market position affects your social class which affects life chances &amp; 
+lifestyle.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Weber did not see class as haves or have nots, but as a continuum ranging from high to low 
+with a lot of people in the middle. Those who have substantial wealth will enjoy superior life 
+chances. 
+Weber formed an Ideal Type of Classes: 
+ 
+The propertied upper class: Propertied upper class are able to purchase expensive 
+consumer goods, control other people’s opportunities to acquire wealth and property, and 
+monopolize status privileges (such as education) that provide contacts and skills for their 
+children. E.g. Rentiers. 
+• 
+The white-collar professionals: They have a good market position from owning shares. 
+Weber saw differences in the market position of this group in society. 
+• 
+The petty bourgeoisie: may have some property (small shop). 
+• 
+The manual working class: lack property and share ownership. 
+• 
+Life chances: can be defined as level of opportunities an individual has to acquire 
+material, social &amp; cultural rewards to improve one’s lifestyle E.g.  Wealth 
+possessions, employment &amp; healthcare, healthy &amp; affordable food, better quality housing, 
+a good life expectancy, education &amp; avoiding criminal record. 
+• 
+Marx would have believed that life chances are affected by economic factors alone 
+(class position).  
+• 
+According to Weber, one’s life chances are influenced by one’s class position, 
+status (social standing-ascribed/achieved) &amp; party (power through trade unions 
+&amp; other organizations). Basically, life chances are influenced by one’s position 
+in social stratification. 
+• 
+Due to uneven distribution of life chances or opportunities, we have inequality 
+in health, wealth, education, life expectancy, and employment prospects (GGG 
+report) 
+Prestige: 
+Prestige: Respect, honor, esteem with which a person or position is regarded by others is 
+Prestige/status. It is to be noted that it is culture &amp; context specific too. 
+Sources of Prestige: Occupation, wealth, social positions of power, ethnicity, Lineage, and 
+lifestyles are common source of prestige. E.g. White-collar occupations (doctors, ministers, 
+schoolteachers) enjoy higher prestige than blue-collar jobs (carpenters, plumbers, mechanics). 
+Status Group: people who are accorded prestige/honor regardless of their levels of wealth 
+&amp; have a certain lifestyle which is honored. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Examples of Status Group: 
+ 
+Professionals: Doctors, lawyers, engineers, and other highly-educated and credentialed 
+individuals form status groups based on their shared educational and occupational 
+backgrounds. They often have distinct lifestyles, social networks, and levels of prestige 
+associated with their professions. 
+ 
+Artistic and Creative Communities: Artists, musicians, writers, and other creative 
+professionals often form status groups. These individuals share a passion for their craft 
+and have distinct cultural and social connections within their respective artistic 
+communities. 
+ 
+Academics and Intellectuals: Academics, scholars, and intellectuals who work in 
+universities and research institutions can be seen as a status group. They often share 
+common values, interests, and access to intellectual resources, and they have a distinct 
+cultural and social identity. 
+ 
+Tech Industry Professionals: Individuals working in the technology industry, 
+particularly in Silicon Valley, can form a status group. They often share a tech-centric 
+lifestyle, interests, and social networks, and they may have a higher social standing based 
+on their association with cutting-edge technology. 
+ 
+Social Media Influencers: In the age of social media, influencers can be considered a 
+modern status group. They have a following, a distinct online presence, and a unique set 
+of lifestyle and interests. Their status is often determined by their online reach and the 
+communities they build. 
+Features of Status Group: 
+ 
+They socialize with one another &amp; marry within their own group. 
+ 
+They practice social closure: They safeguard their position and privileges by monopolizing 
+resources and opportunities for their own group while denying access to outsiders. 
+o 
+Barriers are set up to social intercourse between status groups, such as the ban 
+on inter-caste marriage.  
+o 
+In contemporary society, with great geographic and social mobility, it may be 
+difficult to maintain this closed nature.  In contrast, where there is little social or 
+geographic mobility, Weber notes that social status groups may solidify into 
+castes. Weber said that status groups reach their most developed form in the caste 
+system of traditional Hindu society in India. Castes/sub-castes are distinguished 
+largely in terms of social Honor. 
+ 
+They are aware of their common status situation. 
+In addition, the presence of different status groups within a single class can weaken class 
+solidarity and reduce the potential for class consciousness. These points are illustrated 
+by Weber’s analysis of ‘Parties’. 
+Power: 
+Probability to exercise one’s will even against the resistance of others. 
+ 
+Parties tend to be a feature of modern societies, where power is exercised in a more formal, 
+rational, and planned manner than in traditional societies.  Parties do not operate in 
+traditional societies, where personal relations or patronage may dominate.    
+ 
+The party is likely to have a constitution, a set of officers, and means of filling these 
+positions with people most suited for them. 
+ 
+Parties often represent the interest of classes or status-groups.  
+ 
+Examples: Political parties, Trade unions, professional associations, political parties, 
+ethnic organizations, and religious institutions are examples.  
+Party: Group of people having common interests and concerned with gaining 
+political/social power. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+o 
+Some people belong to political parties like Labour or conservative while others 
+belong to pressure groups like extinction rebellion, Black lives matter, LGBT 
+Foundation, Fathers for justice, Animal Aid, and confederation of British Industry. 
+o 
+Such varying degree of membership of different parties may weaken cohesion or 
+common collective consciousness of the group. 
+Relationship between property, prestige, and power 
+Weber stated that property, prestige, and power are separate continuums on which people 
+can be ranked from high to low. Individuals may be high on one dimension while being low 
+on another.  
+LIFE-CHANCE 
+LIFE-STYLE 
+Refer to the opportunities and resources that 
+an individual has access to in society 
+Refers to the way individuals choose to live 
+their lives, including their values, beliefs, 
+preferences, and habits. It includes likes, 
+dislikes, leisure activities and consumption 
+pattern 
+Opportunities 
+are 
+defined 
+by 
+objective 
+structural factors which are external to 
+actors. E.g. race, gender, income are external 
+to actors. 
+Pertains to the subjective and cultural choices 
+individuals make in how they live their lives. 
+E.g. clothing choice, body language, &amp; diet are 
+all individual specific. 
+People sharing similar life-chances form a 
+class 
+People sharing similar lifestyle form a status 
+group. 
+Lifechances shape economic inequalities, 
+gender inequalities, and racial inequalities 
+Lifestyle shape status inequalities. 
+Marxist Theory 
+Weberian Theory 
+Class is the primary division which influences 
+power and status distribution.  
+Primary division has never been fixed. 
+It was prestige in ancient society, 
+wealth in industrial society and with 
+rise of bureaucratic state, it is the 
+power.  
+The 3 (power, prestige, and property) are 
+necessarily correlated. 
+The 3 dimensions may or may not be 
+correlated.  
+ 
+People may be very wealthy 
+but command little or no 
+prestige in the society. E.g. 
+Criminal gangster 
+ 
+People may be very wealthy 
+but have little political power. 
+E.g. 
+a 
+recluse 
+who 
+has 
+inherited 
+a 
+large 
+sum 
+of 
+money.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+People may have prestige but 
+not 
+wealth. 
+E.g. 
+college 
+professor 
+who 
+receives 
+teaching 
+excellence 
+awards 
+but live on a relatively low 
+income, Poets or saints may 
+have huge influence on society 
+with 
+often 
+little 
+economic 
+worth 
+ 
+People may lose wealth but 
+still retain prestige.  
+ 
+People may have great power 
+but little wealth or prestige. 
+E.g. a local official might 
+exercise great power yet have 
+little wealth or social prestige. 
+Power and Status is the result of one’s class 
+position. 
+Power emerged from non-economic 
+sources too, i.e. not just from class 
+but status groups and parties. 
+Some people may not have enough 
+money, but they may have potential to 
+gain power, by being accepted into a 
+particular status group. 
+ 
+Expert knowledge can be used 
+to expand power, too. E.g. 
+Many lawyers convert their 
+expertise 
+into 
+substantial 
+amounts of political power. 
+• 
+Status 
+(Fame) 
+is 
+another 
+source of power. E.g. Albert 
+Einstein 
+was 
+offered 
+the 
+presidency of Israel. 
+• 
+Social position in Bureaucracy 
+is another source of power. 
+Elected 
+officers 
+in 
+organizations 
+have 
+more 
+power 
+than 
+rank-and-file 
+members.  
+• 
+Charisma to mobilize people 
+can also be source of power.  
+Social media influencers also have 
+power to influence social life, even if 
+they do not have wealth. 
+Major source of class formation is ownership or 
+non-ownership of the means of production.  
+Major source of class formation is 
+market position &amp; life chances.  
+Marx developed mono-dimensional approach of 
+economic determinism. 
+Weber replaced it with a multi-
+dimensional approach. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Reduced all forms of inequality to social class 
+and believed that classes formed the only 
+significant group in society. 
+Considered multiple dimensions of 
+inequality like property, prestige, and 
+power. Reismann claims that Power 
+was 
+the 
+ultimate 
+source 
+of 
+stratification. Class and status are 2 
+different 
+dimensions 
+of 
+unequal 
+distribution of power. 
+There are 2 classes (capitalist &amp; proletariat) 
+Developed 4 ideal types of classes. 
+There are many more possible classes 
+than just capitalists and workers. 
+Weber considers each of financiers, 
+debtors, professional groups such as 
+lawyers or doctors, landless, and 
+workers to be classes. 
+Class is a community 
+Weber does not consider classes to be 
+groups or communities. It means 
+members of a class are not aware of 
+their common situation. He rather 
+considers 
+Status 
+Group 
+as 
+a 
+community 
+&amp; 
+party 
+as 
+an 
+organisation. 
+Marx thought societies could eliminate social 
+stratification 
+by 
+abolishing 
+the 
+private 
+ownership of productive property. 
+Weber doubted that overthrowing 
+capitalism 
+would 
+lessen 
+social 
+stratification. 
+It 
+might 
+reduce 
+economic differences, but socialism 
+would 
+increase 
+inequality 
+by 
+expanding 
+government 
+and 
+concentrating power in the hands of 
+Bureaucratic officers.  
+Common class situation will necessarily form 
+the basis for social action. 
+Those who share similar class 
+situation 
+will 
+not 
+necessarily 
+belong to the same status group or 
+even party. E.g. the nouveaux riches 
+are sometimes excluded from the 
+status 
+groups 
+of 
+the 
+privileged 
+because their tastes, manners, and 
+dress are defined as vulgar.  
+How people from same class may be 
+a 
+member 
+of 
+different 
+status 
+groups? 
+Margaret Stacey found that members 
+of the working class distinguished 
+three status groups within them:  
+ 
+the 
+‘respectable 
+working 
+class’,  
+ 
+the ‘ordinary working class’,  
+ 
+the ‘rough working class’. 
+How people from same class may be 
+a member of different parties? 
+Different groups organized around 
+helping to solve the problems of 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+specific diseases (Cancer Society, 
+Arthritis Society), groups such as the 
+Wildlife society, or even sporting and 
+recreation organizations.   
+Middle class gets depressed into proletariat &amp; 
+Polarization of class becomes inevitable 
+White collar middle class expands as 
+capitalism 
+develops. 
+Capitalist 
+enterprises and the modern state 
+require 
+a 
+rational 
+bureaucratic 
+administration that involves large 
+numbers 
+of 
+administrators 
+and 
+clerical staff. So the working classes 
+become diversified.  
+Proletarian revolution is inevitable 
+There is no reason why those sharing 
+similar 
+class 
+situations 
+would 
+necessarily 
+develop 
+a 
+common 
+identity and take collective action to 
+further those interests. 
+Andre Beteille: Systems of social stratification can be broadly divided into two types: harmonic 
+and disharmonic. Social inequality is a feature of both types of social systems, but they are 
+characterized by differences between existential conditions and normative order. 
+• 
+Harmonic social system: Traditional caste system in India is a classic example. It is 
+a system wherein social inequalities are not only present but also considered legitimate 
+through an elaborate set of rules and accepted as a natural condition. 
+• 
+Disharmonic social system: contemporary western societies constitute a case of 
+disharmonic social systems. It is a system wherein inequality exists in practice but is not 
+supported by the norms of society which promote equality. 
+• 
+Beteille shows that inequality is a condition of social life in all human societies, whether 
+traditional or modern. The difference lies only in the nature of inequality. 
+• 
+Traditional society is characterized by Hierarchical inequality, whereas Modern society is 
+characterized by Competitive inequality. 
+Traditional society 
+Modern Society 
+Hierarchical inequality 
+Competitive inequality 
+• 
+It was critique against Louis Dumont’s distinction between hierarchical and equalitarian 
+societies, or between the hierarchical and equalitarian man.  
+It is this inconsistency which would largely explain the large-scale social ferment experienced by 
+some of the western societies in recent years. Beteille argues that this kind of ferment is 
+increasingly becoming a characteristic of traditional societies as well. For example, with the 
+constitutional declaration of equality and social justice as the norms of national life and the 
+spread of’ equalitarian values, certain under-privileged sections of Indian society who previously 
+accepted their social conditions as natural, are now trying to secure greater share in resources 
+and power and asserting their claims to social equality with the erstwhile superior social groups. 
+This has naturally resulted in the emergence of new forms of social conflicts and tensions. 
+All societies are, however, stratified to a lesser or larger extent. Simple societies are less stratified 
+than complex societies that are characterized by a large number of social classes, ranks and 
+groups differentiated on the basis of economic, social and political criteria.  
+Egalitarian societies are only theoretically real, for all societies do afford differences in status and 
+privileges to some individuals. Social inequality continues to remain relevant in society and in 
+sociological writings too. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Concepts- Equality, Inequality, Hierarchy, Exclusion, Poverty and Deprivation 
+Equality 
+Equality literally means equal or similar in the terms of privileges and disadvantages, whereas 
+inequality is unequal treatment in terms of opportunities, advantages &amp; disadvantages. But the 
+issue of equality and inequality is largely complex because it is guided by the concept of ideologies 
+of different societies. 
+ 
+Liberal ideology believes that equality lies in equality of opportunity i.e. any social 
+system which has absence of any form of hurdle for the individual to ensure social 
+mobility, on the basis of merit, can be called as equal society.  
+ 
+Marxist or Socialist ideology do not accept the definition of equality given by liberal 
+ideologies. They believe that the real equality lies in “system of distributive justice” i.e. 
+when the economic resources of the society is equally distributed in all the members of 
+society. Hence, the absence of private property will ensure class equality.  
+o 
+Never ever in history any single reformer was born who opposed inequality in all 
+forms. Only, they have opposed some form of inequality. For example,  
+ 
+Dr. Ambedkar opposed inequality based on caste,  
+ 
+Feminists in western society opposed gender inequality,  
+ 
+Martin Luther King opposed inequality based on colour. 
+Inequality  
+Many scholars of different political persuasions regard equality of opportunity as a pre-condition 
+for a fair society. Of course, equality of opportunity does not guarantee equality of outcome. In 
+economics, as soon as the concept of inequality is confronted, most economists reach out to the 
+Lorenz curve or Gini coefficient, Atkinson’s index, Sen’s index and so on. The sophistication has 
+been reached but rarely an economist entered into the intricate features of inequality and 
+perpetuation of inequality. 
+ROUSSEAU in book ‘Discourse on Inequality’ identified two kinds of inequality among people: 
+ 
+natural or physical inequality referring to difference of age, health, bodily strength, and 
+mental abilities; 
+ 
+moral or political inequality referring to differences in privileges that are established or 
+authorized by the consent of people themselves e.g. power, honour. 
+o 
+In an industry, division of Labor only implies people working in different position, 
+but when some positions are given more prestige and wealth, it becomes social 
+inequality. 
+Unlike biologically created inequality, socially created inequality 'consists of the different 
+privileges which some men enjoy like being more rich, honored, &amp; powerful'. He believed that 
+biologically based (natural inequalities) were small and relatively unimportant whereas socially 
+created inequality provides the major basis for systems of social stratification. 
+Andre Beteille: 
+DID YOU KNOW? 
+Even nations can be stratified in terms of their 
+development. 
+Luke Martell says that there are 3 levels of global 
+stratification. 
+ 
+Developed world 
+ 
+Developing world 
+ 
+Underdeveloped world 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+In real situations, pure hierarchy or equality does not exist. All systems are only ideal types. The 
+great paradox of the modern world is that everywhere men profess equality and practice 
+inequality. Equality of opportunity need not result in equality of outcome. In fact, it leads to 
+inequality of reward and reproduction of inequality in another form. 
+• 
+Concept of natural inequality is artificially created to justify social inequality. The scale 
+used in the gradation of qualities are socially constructed. E.g. Varna represent natural 
+order of Gunas. The notion of gun is arbitrary and socially constructed.  
+• 
+Reproduction of inequality: Earlier caste was the source of reproduction of inequality, 
+today, today it is the institution of family and school which play active role in the 
+reproduction of inequality. E.g. cultural, social, and material capital that the children 
+from the wealthy family enjoy gives them upper hand over the rest. That’s how inequality 
+is sustained and status quo is maintained. 
+• 
+Dispersed inequalities: when the link between caste and class is broken 
+• 
+Cumulative inequalities: link between caste-class has been called cumulative inequality 
+BR Ambedkar: the fundamental principle of the caste system is graded inequality. It vertically 
+ordered the classes and not on the horizontal plane. the division of labour is accompanied by 
+this unnatural division of labourers. They are not only different but unequal in status.  
+The process of graded inequality involves:  
+• 
+fixity of occupations according to hierarchy;  
+• 
+graded wage structure—higher wages for Brahmins per unit of work and lower to 
+Shudras;  
+• 
+forced immobility of labour and wages;  
+All have a grievance against the highest grade and would like to bring about their downfall but 
+will not combine together. The high wants to overthrow the higher who is above him but does 
+not want to join hands with the low and the lower. 
+• 
+Raewyn Connell: notion of ideal men (wealthy, tall, handsome, qualified) and ideal 
+women (fair, slim, beautiful, and docile) create their own set of inequalities within men 
+and women and are termed as Hegemonic masculinities and Essential femininities. 
+• 
+SM Channa: the notion of Devi-Dasi creates inequalities within women. 
+• 
+Tocquiville: distinguished between Aristocratic society (rigid estate system of Europe 
+before 19th century) and democratic society (class mobility of USA after 19th century). 
+Even though institutions were hierarchical, America had recognized equality as the 
+principle. 
+• 
+Marx: Economic inequalities 
+• 
+Weber: in addition to economic inequalities, inequalities of political power and social 
+structure cause conflict. unequal distribution of Wealth, Status and Power. 
+• 
+Dahrendorf: that Stratification lies neither in human nature nor in private property. It 
+lies in 'authority structure' of a society necessary for sustaining norms and sanctions. 
+Authority relations are always relations of superordination and subordination, hence 
+stratification. 'Institutionalized power' based on norms creates inequality and heirarchy. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+INTERSECTIONALITY OF GENDER, RACE, ETHNICITY &amp; CLASS 
+Earlier sociologists focused on social class only or gender only as the measure of inequality. But 
+in the latter half of 20th century, focus shifted away to explore other inequalities of gender, 
+ethnicity, racism, sexuality and disability together. Sociologists found ways of connecting 
+class with other inequalities. One attempt has been the concept of Intersectionality. 
+When we conduct intersectional analysis, no particular social division is primary to other (e.g 
+Class isn’t primary and race, gender aren’t really secondary to the class).  
+Instead, Intersectionality posits that race, class, gender, sexuality, and various aspects of identity 
+are constitutive. Taken together, they produce a way of experiencing the world as sometimes 
+oppressed and marginalized, and sometimes privileged and advantaged depending on the 
+context. e.g. When sociologists talk about the experience of 'Working class', who exactly are they 
+referring to? the lives of white, heterosexual, working class men may be very different from 
+those of black, working class, lesbian women and only empirical research hi batayegi ki which 
+of these identities is more important in specific socio-historical contexts. 
+P.H.Collins describe Intersectionality as particular forms of intersecting oppressions, for 
+example, intersection of race and gender, or of sexuality and nation'. It can be seen as 
+methodology bringing into focus interplay between race, gender, class, disability which aims to 
+generate more comprehensive account of experience of an individual. Black working-class women 
+may then be seen as multiply disadvantaged, on the basis of their color, gender and social class 
+position. 
+HIERARCHY 
+Hierarchy is the form of social inequality but unlike social stratification posts/ranks are 
+vertically divided in the chain of command and obedience. In stratification, the groups are divided 
+into the privileged and disadvantaged group whereas in hierarchy it has nothing to do with any 
+individual or group. It is vertically divided on the basis of post and according to the post rights, 
+responsibilities, and privileges are attached. Generally, the system of hierarchy is the concept of 
+formal organization which forms a pyramid shape. Many sociologists use the term hierarchy and 
+stratification interchangeably which is not true. 
+Louis Dumont(to be covered in Paper 2) in his book ‘Homo Hierarchicus’ called the Hindu 
+caste system as the hierarchy because he believed that Brahmin, Kshatriya, Vaishya and 
+Shudras are not a group or community, rather it is a post based on “purity and pollution.” But 
+except Louis Dumont other sociologist believed that caste system is the form of social 
+stratification and not hierarchy. 
+The term hierarchy is largely used to understand the unequal privileges in professional 
+organization where every post is vertically divided and mutually joined with a system of command 
+and obedience. In this system, individual does not get privileges or disadvantages. It lies in the 
+post. Hence, any individual moves up in the hierarchy they get the same privileges. Hierarchy, 
+since is a form of inequality, is a subject-matter of sociology and also of political science and 
+public administration, but sociology only studies in social hierarchy 
+and not the hierarchy of formal organization. 
+DISCRETE CASTES and Muddled Hierarchies (Based on article written by Dipankar Gupta 
+in EPW) 
+The caste system is considered to be a graded hierarchy based on purity and pollution ( Louis 
+Dumont and BR Ambedkar) . While there is agreement over hierarchy, there is no agreement 
+over how this hierarchy is quantified, along which scale, and what kind of scale is it? Brahmins 
+Intersectionality refers to complex interweaving of diverse inequalities which shape 
+individual lives and complicate the earlier class analysis. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+are universally acknowledged as most superior. But There are powerful Kshatriya who consider 
+themselves most superior. In fact, even among Brahmins, there is no consensus on their status. 
+Moreover the cultural scale of Purity and pollution is highly problematic for it is understood 
+differently in different contexts. e.g. Vatalia, a subcaste of Kumhars is a polluted Brahmin. Also, 
+when it comes to eating, again a scale of purity is observed when there is no unanimity as to who 
+can accept water or food from whom. It also refuses to acknowledge castes who refuse to accept 
+low status and claim elevated origins of their own. 
+SOCIAL EXCLUSION 
+Definition: Social exclusion refers to ways in which individuals may become cut off or 
+prevented from full involvement/having opportunities in the wider society. 
+In order to live a full and active life, individuals must not only be able to feed, clothe and house 
+themselves, but should also have access to essential goods and services such as education, 
+health, transportation, insurance, social security, banking and even access to the police or 
+judiciary.  
+Social exclusion is not accidental but systematic – it is the result of structural features of society. 
+Banks might refuse to give a current account or credit card to people living in a certain areas. 
+Insurance companies may reject a policy application because of applicant’s personal history 
+Voluntary exclusion: some choose to drop out of education, turn down a job offer, abstain from 
+voting in elections. 
+Veit Wilson: Strong and Weak version: Weak version (actor based) focus on inclusion of 
+excluded, and strong version (structural based) focuses on the process and tackle the processes 
+through which powerful social groups exclude people. Version adopted by govt will shape their 
+policies towards social exclusion. e.g. In drop out cases, weak approach would focus on how 
+children can be schooled again or mainstreamed, while strong would focus on potential problems 
+within the school systems and the role of powerful groups which have power to exclude. 
+Types of Social exclusion: 
+• 
+Exclusion from adequate income : BPL, EWS, INFORMAL (poverty), women 
+• 
+Exclusion from labor market: can lead to exclusion from income and exclusion from 
+social relations and service exclusions. Jobless, unemployed, retired, domestic and caring 
+activity workers, disabled people who can’t work, and students. Labor market exclusion 
+can’t be seen as a sign of social exclusion, but it can risk of wider social exclusion. 
+• 
+Exclusion from basic services: electricity, oxygen, water supply, transport, financial 
+services.  E.g. unelectrified and unbanked areas, slums, villages, hilly areas.  
+• 
+Exclusion from social relations: result of people lacking civic engagement (voting, 
+involvement in national politics) and when you have no one to talk to, or Marx’s 
+alienation, Hinduism had excluded Avarnas, debtors, women, slaves, Exclusion from  
+Citizenship, public sphere, species being (Alienation of housewives), victims of AIDS, 
+leprosy, homosexuals, Physically handicapped, muslims 
+• 
+Exclusion on the basis of achievement: This exclusion is not imposed by the society, 
+rather it is a self-chosen form of exclusion, generally found among the celebrities. They 
+disconnect themselves from the larger involvement with the society because they believe 
+that they are no more common social being. They live in fenced houses and do not permit 
+individual to come to them easily. 
+Charles Tilly and Grusky: used the term “opportunity hoarding” for situations in which actors 
+monopolize valuable positions or resources for people like themselves. Inequalities that we 
+confront today are ‘durable’ and multigenerational. Durable means those categorical pairs 
+have been institutionalized.  
+Murphy: We socially close our professions. Since it is socially acceptable to exclude an 
+incompetent person from a job, educational background thus becomes a socially acceptable 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+means of enacting one’s unconscious biases toward racism, sexism, or exclusion for other 
+factors not actually related to competence. 
+POVERTY &amp; DEPRIVATION 
+Poverty can be defined as “a socio-economic condition of an individual in which individual are 
+deprived from the basic &amp; essential things”. 
+The cause and effect of poverty is multi-dimensional in which following causes are 
+considered as important: 
+• 
+Culture as cause of poverty (Oscar Lewis): living in poverty creates its own culture which 
+is learned and shared and transmitted among groups. It creates a cycle of poverty which 
+makes it difficult to escape. They internalize the values of their culture. They make little 
+use of institutions like banks, hospitals &amp; museum. They are separate part of society. 
+• 
+Lack of opportunity due to overpopulation 
+• 
+Natural disasters prone society 
+• 
+Religious dominance which discourages individuals not to go for worldly achievement 
+(Weber) 
+• 
+Concentration of wealth or resources in the hands of a particular group (Marx) 
+• 
+CULTURE OF CLASSISM: Based on deficit theory. Poor are poor because of their own 
+moral and intellectual deficiencies. They are unintelligent, inarticulate and overtly 
+emotional. 
+• 
+Feminization of Poverty: Think of Horizontal and Vertical segregation of workforce in 
+labor market and see how poverty is feminized. Think of Bina Agarwal’s article on 
+women’s absence from ownership of land. 
+There are two types of poverty identified: 
+Absolute Poverty – Absolute poverty refers to the inability of a person or a household to provide 
+even the basic necessities of life. It refers to conditions of acute physical wants, starvation, 
+malnutrition, want of clothing, want of shelter, total lack of medical care. In broader sense it 
+suggested that one should go beyond the physical need and also include cultural needs—
+education, security, leisure and recreation. 
+Relative Deprivation/Poverty – Poverty according to this concept is to be measured according 
+to standards of life at a given time and place. The idea is that standards of society can be 
+changing standards. Definition of poverty should therefore be related to the needs and demands 
+of changing societies. For example, in India in 1960 those who had a per capita income of Rs.20/- 
+or less per month in rural areas were considered to be below the poverty line. In 2011-12 those 
+who have an income of less than Rs.816/- per month in rural area and Rs.1000 (Tendulkar 
+Committee) in urban area are considered to be below the poverty line. 
+The poverty and deprivation have various socio-economic consequences: 
+• 
+It may lead to class conflict and proletariat revolution (Marx) 
+• 
+Poverty leads to moral corruption, law and order problem, bad habits etc. 
+• 
+Concentration of population at the place of emerging opportunities which on the one hand 
+will lead to over population of one place and under population at the another. 
+• 
+It develops a sense of retreatism and pessimism. 
+• 
+It may cause social movements, civil wars, communal tensions, separatist movements, 
+etc. 
+Thus, in socio-economic dimension, poverty and deprivation is always considered as 
+dysfunctional for the society, especially, the conflict theorists in sociology consider that the 
+poverty and unequal distribution always create tensions, conflicts which leads to social changes 
+but functionalists like Parsons do not agree with. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Solution to fight deprivation, exclusion, poverty 
+SOCIAL JUSTICE: used to ensure wellbeing of the people irrespective of their sex, religion, 
+gender, age, race, belief, sexuality, disability, &amp; class. 
+ 
+We can ensure wellbeing of the people when everybody gets equal opportunity (just 
+distribution of resources like education, health, housing, wage, welfare schemes. 
+Basically you ensure social justice through just distributive system. Thinkers are 
+divided on what is called just distribution. Some say ‘to each according to his rights’, to 
+each according to his labor, and to each according to his capability.  
+ 
+Generally we tend to equate poverty with poor living having low income. What if its more 
+than that? A person may be having enough money but is not able to vote in his community 
+or maintain healthy lifestyle.  
+ 
+Poverty is lack of capability. Capability is what you can do, and functioning is what you 
+are doing. Take away freedom to choose, and two things become one. 
+Suppose your capability is to become IAS, but you are functioning as a worker of MGNREGA. 
+Then development would be not to raise wages of MGNREGA but focus on individual’s 
+capabilities which can be increased by adequate and supportive facilities. Lack of such facilities 
+is an unfreedom and constraint to development. In the capabilities paradigm, poverty is 
+understood as deprivation of basic capabilities. People’s capability is constrained by several 
+factors 
+ 
+Bundle of unfreedoms: oppressive state policies, lack of financial resources, ill health, 
+lack of proper education, sudden accidents, gender, inequality, social exclusion, 
+disability, environmental conditions, high inflation, corruption, urban violence, child 
+labor. All these can possibly influence human capabilities which is the prime measure of 
+human well-being 
+• 
+That means development goes beyond income. Development is basically enhancing people 
+’freedom to become what they want (right of choice). Poverty that way is not material 
+deprivation. Rather it is deprivation of capabilities. 
+• 
+Hence Anti-poverty programs must not focus on reduction of income-poverty alone. 
+Enhancement of human capabilities (for example, by promoting education and 
+healthcare) must also go hand in hand with the expansion of earning opportunities for 
+the anti-poverty programs to be sustainable. 
+• 
+The basic objective of development should be to create an enabling environment for people 
+to live long, healthy, and fulfilling lives. This goal is lost when the immediate concern 
+becomes accumulation of commodities and financial wealth. In reality, they are only 
+means to expand people’s capabilities and freedom of choices, not ends in themselves. 
+• 
+he CA is perhaps best known for having inspired the creation of the Human Development 
+Index (HDI) in 1990 by the United Nations Development Program (UNDP) in order to gauge 
+countries’ level of human development or people’s well-being. The HDI offered an alternate 
+measure of human progress in terms other than GDP growth and has played a key role 
+in advancing alternative ideas about development and welfare. The HDI covers 
+dimensions of material well-being, health, and education.  
+• 
+The fact that the per capita GDP has no direct correlation with people’s well-being is 
+clearly observed in the development status of different states of India. Kerala is a unique 
+state in India; it has only a moderately developed economy but has achieved significant 
+poverty reduction. It did so through the expansion of basic education, healthcare facilities 
+and equitable land distribution. In comparison, Punjab with much higher per capita GDP 
+also has higher poverty. Therefore, people’s well-being is not directly related with 
+economic growth. Basic essentials like education and health directly improve the quality 
+of life and capabilities; they also improve the ability to earn more. 
+(c) Dimensions- Social Stratification of Class, Status Groups, Gender, ethnicity 
+and race 
+CLASS 
+Sociologists typically use three methods to determine social class: 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+• 
+Objective method: measure and analyses hard facts 
+• 
+Subjective method: asks people what they think of themselves 
+• 
+Reputational method: asks what people think of others. 
+Marx: defined class in terms of its relation to the means of production.  
+Weber: defined class in terms of market position/life chance. 
+Like Marx and Weber, most modern sociologists use economic factors as the basic criteria 
+for differentiating social classes. 
+Eric Olin Wright: believed that Bourgeoisie and Proletariat are very broad categories.  
+ 
+In post-Industrial society, many top executives, managers, and supervisors have emerged 
+who are capitalist and workers both at the same time. They are called petty bourgeoisie. 
+ 
+They may own shares (part-ownership of modern means of production) but may also lose 
+their livelihood at the will of the ruling class (e.g if they lose their job, or the share price 
+falls). 
+ 
+This middle class experience contradictory class location- It has things in common with 
+both classes at different times.  
+Franc Parkin: defined class on the basis of strategy employed by a group to control resources. 
+Groups can both exclude certain groups ‘below’ them as well usurp the power of groups ‘above’ 
+them. 
+On the basis of this definition, he described three classes having 3 different strategies to gain 
+resources: 
+Class 
+Strategy to gain resources 
+Dominant class 
+Exclusionary strategy 
+Intermediate class 
+Dual closure 
+Subordinate class 
+Usurpationary strategy 
+Dominant class: who practice exclusionary social closure: practice of excluding group below 
+them. 
+ 
+Discriminatory hiring practices: An example could be a company that refuses to hire 
+individuals from a particular racial or ethnic group, considering them inferior, and 
+preferring to employ individuals from other groups. 
+ 
+Gender-based exclusion: A women's group excluding men from participation in their 
+events or discussions due to a belief that men wouldn't understand or are inferior in some 
+aspects. Gender prejudices may prevent her career promotional avenues, and she may 
+confront glass ceiling. 
+ 
+Class-based exclusion: A wealthy neighborhood association erecting barriers or 
+implementing strict regulations to prevent individuals from lower-income backgrounds 
+from purchasing homes in their area. A university erecting rules and regulations 
+preventing individuals from lower classes from enrolment.  
+Subordinate class: who practice usurpationary Social closure: Usurpation is a strategy 
+adopted by underprivileged groups to gain resources which monopolized by dominant groups.  
+ 
+Political activism: A grassroots movement mobilizing to challenge established political 
+elites, seeking to gain political power or influence typically held by those in higher 
+positions within the government. E.g. Civil rights movement, Feminist movements, &amp; 
+Dalit movements.  
+Social closure is a “process of subordination whereby one group monopolizes 
+advantages by closing off opportunities to another group of outsiders”. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Intermediate class is the one who practice Dual closure. 
+Some groups both exclude and usurp, or engage in dual closure, which contributes to a manifold 
+complexity to the Marxist thesis of class polarization.  
+ 
+The usurpationary efforts of workers against capital while the skilled seek to exclude the' 
+unskilled, male workers to exclude females, white South African workers to exclude 
+blacks, and Protestant workers in Ulster their Catholic counterparts 
+Charles Murray- Underclass- The idea that the most disadvantaged groups are a separate group 
+from the working class isn’t new. Marx referred to them as Lumpenproletariat (beggars &amp; 
+pickpockets) and the relative surplus (people who are not part of the regular market), but who 
+do casual labour when needed. This class is called Underclass. 
+Welfare payments encourage young girls to get pregnant (to access lone parent benefits), young 
+fathers not to be responsible for their children, and people not to go to work. Murray argued,’ we 
+tried to provide more for the poor, and produced more poor instead. We tried to remove 
+the barriers to escape poverty and inadvertently built a trap. 
+David Rothkopf the leaders of the globe’s top multinational companies overlap to such a degree 
+that they form a small circle, that we call as the ‘Superclass’- the global power elite, and at the 
+very bottom we have the underclass (slum dwellers, street children, refugees in the developed 
+world). The Superclass is not only extremely wealthy, but also extremely powerful. These people 
+have access to the top circles of political power around the globe. 
+Malcolm waters and Pakulski: in their book ‘Death of Class’ argue that Class as a form of 
+stratification isn’t as important as it used to be. 
+Society has changed from economic class society to a status society. Individuals define their own 
+social status through symbolic consumption. The things they buy, talk about, and music they 
+listen to define their identity. Basically, it is the lifestyle and beliefs that divides individuals today 
+more than their class position. 
+Identities are increasingly based on Lifestyle based on individual choice rather than class 
+background. At one time people tended to follow traditional class-based leisure pursuits. The 
+middle class may have enjoyed golf while working class enjoyed gambling. Today, it is difficult to 
+guess the class background of gamblers, golfers,  
+People are less likely to vote along class line- e.g. manual workers don’t always vote for left wing 
+parties. 
+In his Chanukhera village study, Y.singh simply found that instead of poverty alleviation 
+schemes, villagers wanted the government to create space for them- build roads, and provide 24 
+hour electricity so that they could be linked to the outside world, to the market. 
+NEW MIDDLE CLASS 
+Abhijeet Banerjee and Duflo: New Middle classes are those whose consumption and 
+expenditure based is set at 2 $ expenditure per day. However, this is more of an economic 
+dimension, and not a sociological dimension to new middle class. 
+Underclass: Charles Murray &amp; Runciman define them as long term unemployed, 
+dependent on state welfare benefits, marginalized, and socially excluded. They are 
+uneducated, work-shy and delinquent. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Features of New Middle class: 
+ 
+Banerjee and Duflo: high entreprenual spirit in them (startup culture) 
+ 
+They drive both consumption as well as savings in the national and global economy. 
+ 
+Social composition of the New Middle class: In terms of social composition, they are 
+still dominated by upper caste Hindus (included in other castes category), while lower 
+castes are mostly found among poor. In 2011-12, The table shows that when 50 % of 
+India was in new middle class, 67 % of them were from upper caste hindus. Whereas 
+lower castes are underrepresented in the new middle class. The difference among 
+religious groups (hindus and muslims) aren’t as stark as among caste groups/. 
+ 
+What’s New about this New middle class? Das and Jeffrolet and Van der veer: view 
+newness in terms of more socially inclusive middle class that has transcended traditional 
+caste barriers. 
+ 
+Fernandes, fuler and Upadhyay: Newness in the new middle class lies in its employment 
+in service activities brought forward by LPG post 90s.they have made a shift from earlier 
+public sector occupations to IT and Mostly found in IT and BPO industries. 
+ 
+At a personal level, they aspire to live in their own houses, and many of them closer to 
+the lower end of the threshold fondly look forward to owning their first refrigerators, 
+washing machines and two-wheelers. 
+ 
+They want their children to be better educated them, and are ready to spend amounts 
+they can scarcely afford on their education in English-medium schools. This is because 
+they see proficiency in English as a passport to success. 
+ 
+They prefer simple laws and hassle-free processes. They frown on subsidies financed out 
+of taxes they pay. Like taxpayers the world over, they want to see the fiscal connection 
+between the taxes the government collects from them and the benefits they get in return. 
+Voluntary compliance often suffers when they fail to make this connection. As such, they 
+are 
+unlikely 
+to 
+happily 
+pay 
+taxes 
+for 
+large-ticket 
+dole 
+schemes 
+such 
+as 
+the Congress party’s NyuntamAayYojana (NYAY). 
+ 
+No political party can really afford to take these people for granted. Since they are 
+educated, they cannot be easily manipulated as a vote bank. In Delhi, many of them 
+supported 
+Anna 
+Hazare’s 
+crusade 
+against 
+corruption, 
+and 
+later Arvind 
+Kejriwal’s AamAadmi Party. But when the latter failed to deliver on its anti-corruption 
+agenda, many of them withdrew support to this party. 
+ 
+What is much more likely is that, as in developed countries, with time, they will enter 
+different political parties and begin to influence political agendas as well as electoral 
+outcomes, much more decisively, decisive influence this class will have in moulding 
+public opinion on many national issues. 
+GENDER –form of stratification 
+Gender refers to set of expectations &amp; behaviors which are seen as 
+natural to a sex. It reflects our notions about what is appropriately 
+masculine or feminine. It is taught, learned, emulated, and enforced. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Masculinity and femininity refer to traits believed to be characteristic of males and females. 
+ 
+Masculinity refers to traits like aggressive and competitive and  
+ 
+Femininity refers to traits like emotional, loving and nurturing.  
+Sex refers to male or female, and gender refers to masculinity or femininity. Gender expectations 
+differ around the world so greatly that some sociologists suggest that we replace the terms 
+masculinity and femininity with masculinities and femininities. 
+In short, we inherit our sex, but we learn gender as we learn the behaviors and attitudes as 
+culture asserts are appropriate to our sex. 
+How is Gender conceptualized? 
+ 
+Essentialist approach: They see gender as biological and a two-category binary system. 
+This system classifies gender into two distinct, opposite categories. One is either male or 
+female from birth to death and there are no other options. 
+ 
+Constructionist approach: They see gender as a social construction &amp; appreciate 
+cultural differences/socially created differences between men and women. Today, an 
+increasing number of people are opting out of the gender binary. Constructionist scholars 
+acknowledge the possibility that binary male-female categories are not the only way to 
+classify individual’s gender. 
+o 
+Cisgender: People who live as gender conforming 
+to their sex. When our sex and gender identity 
+match up, we are cisgender (cis means same).  
+o 
+Transgender: People who live as a gender 
+different from the one assigned at birth. When our 
+sex and gender identity do not match up. E.g.  
+Naaz 
+Joshi 
+is 
+India’s 
+first 
+transgender 
+international beauty queen, whereas Aryan pasha 
+is India’s first transgender man to become a 
+bodybuilding champion. They are also called 
+gender non-conforming persons. Not all gender 
+conforming individuals identify themselves as 
+transgender. Other non-binary are: 
+ 
+Nadle: In Navajo society of Native Americans, there are 3 genders: 
+masculine men, feminine women, and the Nadle. Nadle performs both 
+masculine and feminine tasks and dress for the moment. They have 
+freedom to marry people of any gender. They are Bigenders.  
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Berdaches or Two spirit people:  
+ 
+They are biological men who dress as 
+women and take on types of work we think 
+of as feminine, such as cooking and 
+domestic labor.  
+ 
+They could be biological women who dress 
+as men and take on types of work we think 
+of as masculine, such as hunting, warfare. 
+ 
+Hijras: Hijras are biological men who wear female 
+clothing and ideally, renounce sexual desire and 
+practice by undergoing a sacrifice- excision of the 
+penis and testicles. They are referred to as daughter, sister, grandmother, 
+or aunt. It is considered a good luck to have a hijra at a wedding or at birth 
+of a male child. They worship goddess Bedhraj Mata, confer fertility to 
+newlyweds and newborns, quite dedicated entry into prostitution, 
+communal living, self-sacrifice and poverty. 
+ 
+Bacha Posh: means a girl who is dressed and disguised as a boy. When a 
+wife fails to produce a male baby, it brings shame to the family. 
+Consequently family may choose to turn one of the girls into a bacha posh. 
+Bacha posh girl is raised as a boy, acts like one, viewed and accepted as 
+boy, can leave the house without escort, go to school, drive a car, &amp; even 
+get a job.  
+Why are most males more aggressive than most females? Why do women enter “nurturing” 
+occupations, like teaching young children and nursing, in far greater numbers than men? To 
+answer these questions, many people respond with statement “They are just born that way”. 
+Certainly, biology plays a significant role in our lives. 
+Sociologist’s reply: If biology were the principal factor in human behavior, all around the world 
+we would find women behaving in one way and men in another. However, ideas of gender vary 
+greatly from one culture to another- and, as a result, so do male-female behaviors. 
+Margaret Mead Mead studied three societies in New Guinea &amp; found gender roles vary across 
+cultures: 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Arapesh: both sexes were involved in 
+child rearing, were cooperative and 
+sensitive to each other. They were what 
+our culture defines as feminine. 
+ 
+Mundugumor: both sexes described as 
+Masculine. 
+Both 
+were 
+involved 
+in 
+headhunting, cannibalism, both were 
+aggressive and war-like; traits that we 
+call masculine. 
+ 
+Tchambuli: 
+gender 
+roles 
+reverse 
+standards. Men adorned themselves, 
+wearing curls and make up, sat around 
+looking beautiful while women were 
+dominant, rational and hardworking. 
+Ann Oakley:  
+ 
+Australian aborigines of Tasmania: women responsible for seal hunting, fishing and 
+catching mammals. 
+ 
+Mbuti Pygmies, both men and women share responsibility for the care of children. 
+ 
+In China, countries of former USSR, Cuba and Israel women form important part of armed 
+forces. 
+ 
+In India, women work on building sites 
+We can therefore conclude that there are no natural male and female differences but only 
+culturally constructed. What one society defines as masculine another may see as feminine. 
+Why to study Gender as a dimension of stratification? 
+Till 1970s, the class stratification was the only stratification system to be studied &amp; Gender 
+Stratification was not a theme of analysis. The social class was based on occupation of the head 
+of household who was nearly always a man.  
+Goldthorpe once argued that women should not be included separately in a class analysis as 
+they take the class of their father first and of their husband later on.  
+However, the issue was that this Class based stratification system could not reflect the gender 
+stereotypes and the consequent unequal distribution of income, power and status between men 
+&amp; women.  
+Therefore, many feminists decided to treat men &amp; women as two separate classes and analyze 
+the inequality between the two and study Gender as a dimension of stratification.  
+Gender Stratification can be seen in the world of : work, education, politics, household. 
+Every year, World Economic Forum publishes a report on the global gender gap, defined as 
+the disparity in opportunities available for men and women. The report considers the 
+situation of women relative to men in 4 areas: economic participation, health, education, 
+and political empowerment. In doing so, the World economic forum is considering gender 
+stratification. 
+HOUSEHOLD 
+• 
+inside the family (domestic unpaid labor, domestic violence, adultery, marital rape): 
+Before Feminism, these things were seen as personal matters between husband-wife. 
+Gender stratification refers to unequal distribution of wealth, 
+power, and privilege between men and women. In short, Gender 
+affect the opportunities and constraints we face throughout our lives. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+• 
+Shulasmith Firestone Inequalities between women and men are direct result of 
+their biology – pregnancy, childbirth, breastfeeding, &amp; childcare. The inequality 
+can be fixed only when women take control of the reproduction process. She is an 
+advocate of Abortion &amp; ARTs. 
+• 
+Christine Delphy regarded household as a factory system of its own type. Men 
+are the owners of household and control decisions involved, but unlike employer, 
+he does not purchase labour power by the hour or week and give her payment in 
+kind (new coat or holiday).  
+Workplace(s):  
+Sex segregation of labor market: at two levels  
+ 
+Horizontal  
+ 
+Vertical 
+o 
+Horizontal: Some jobs are seen as masculine and some as feminine. 
+ 
+Feminine jobs (Jobs with highest concentration of women): Child-care 
+worker, vocational nurse, school teacher, Dental assistant, receptionist, 
+speech-language pathologist, airhostess 
+ 
+Masculine jobs (Jobs with highest concentration of men): police officers, 
+engineers, physicians, surgeons, lawyers, corporate managers 
+o 
+Vertical: Some positions within the same job are likely to be held by man than 
+woman. Higher we go up the ladder, fewer women we find (Glass ceiling). 
+Gender pay gap: refers to percentage difference between average earning of all working men and 
+women in jobs of equal worth. It is attributed to the following factors: 
+ 
+Type of work women do (largely clerical and service jobs). In effect, jobs and gender 
+interact. Women have borne the brunt of the recession, widely dubbed the 'shecession', 
+largely because they work in sectors that were most impacted, such as retail and 
+hospitality," it stated. "The pandemic recession has hit women harder than the 2009 
+financial crisis impacted male workers". 
+ 
+Family responsibilities: women prefer flexible hours to avoid status conflict, juggle 
+between home and workplace (dual burden) second shift at home and she may also have 
+biological compulsions. Companies often base promotion on continuous services, which 
+favours men (since women tend to take time out for domestic responsibilities). 
+ 
+Biological compulsions: Pregnancy and child rearing keep many young women out of 
+the labor force. When they return to the labor force, they have less job seniority than their 
+male counterparts. 
+ 
+Discrimination against women (covert one): Gender prejudices in the workplace might 
+involve bosses assuming that women’s main priority will be to get married and have 
+children. This may prevent her career promotional avenues, and she may confront Glass 
+ceiling &amp; sexual harassment of women at workplace. All men at work benefit from 
+Patriarchal Dividend (Connell). 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+It seems on the surface that patriarchy affects life chances of women. However, there is another 
+side to it. Patriarchy, at times, is tweaked by women to her advantages through a strategy called 
+Patriarchal bargain.  
+Patriarchal bargain: Sociologist Lisa Wade states that patriarchal bargain is "an individual 
+strategy designed to manipulate the system to one’s best advantage, but one that leaves the 
+system itself intact.”Women choose to conform to the patriarchal system because they feel that 
+the benefits that they receive by conforming exceed the benefits that would come from 
+challenging or changing the system.  
+ 
+Career Advancement: In a male-dominated workplace, a woman might choose to adopt 
+a more assertive or competitive demeanor to gain recognition or to be taken seriously by 
+male colleagues. 
+ 
+Marriage and Family: Some women may enter into or stay in traditional, patriarchal 
+marriages or relationships in exchange for financial security and stability. This can 
+involve accepting or tolerating unequal gender roles within the relationship to ensure 
+material well-being for themselves and their children. 
+ 
+Silencing Feminist Views: In professional or social settings, women may choose not to 
+express feminist viewpoints or challenge patriarchal norms openly, as doing so could lead 
+to backlash, discrimination, or social exclusion. They may keep their feminist beliefs 
+private to protect their careers or personal relationships. 
+Glass ceiling: a term used to describe a barrier that prevents women from rising past 
+a certain levels in an organization, especially for women who work in male-dominated 
+workplaces. 
+Glass cliff: a hypothesized phenomenon in which women are more likely to break the 
+"glass ceiling" (i.e. achieve leadership roles in business and government) during periods 
+of crisis or downturn when the risk of failure is highest. Since the term originated, its 
+use has expanded beyond the corporate world to also encompass politics and other 
+domains. 
+Glass escalator: a term used to describe invisible upward movement that puts men in 
+position of power, even within female-dominated occupations. In this case, management 
+singles out men for special attention and advancement such that men are encouraged 
+to move from school teacher to assistant principal to principal. 
+Glass Wall: Unlike Glass ceiling which refers to exclusion from vertical mobility, Glass 
+wall refers to phenomenon that hinders lateral mobility of women. Glass walls box 
+women into certain roles within a large field of employment. In national defense, for 
+example, women can join the military but are generally excluded from participating 
+directly in combat. 
+Glass floors: present invisible barriers limiting the entry of men into traditional 
+occupations of women, such as secretaries, receptionists, teaching associates, 
+administrative assistants, nursery-school teachers, home-health aides, eldercare 
+providers and hotel/motel room cleaners. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+Reproductive Choices: Women may make decisions about their reproductive health and 
+family planning based on societal expectations and pressures, even if those decisions do 
+not align with their personal desires. This can include having more children than desired 
+to fulfill the role of a "good mother" or undergoing certain medical procedures to meet 
+societal beauty standards. 
+EDUCATION 
+ 
+STEM field represent men more than women. 
+ 
+Higher education have men more than women. 
+ 
+School: women drop out more than men. 
+POLITICS: 
+ 
+Sexual politics 
+ 
+Missing women 
+ 
+Sarpanch-pati 
+ 
+Global Gender Gap Index 2021(WEF): India’s rank 140/156. Despite a string of state 
+elections, the share of women ministers has declined sharply from 23 to 9 per cent.  
+SYLVIA WALBY- Unlike earlier feminists who focused on single cause of patriarchy, Walby looks 
+into patriarchy as a complex phenomenon made up of 6 intersecting structures. When 
+patriarchy loosens its grip in one area, it only tightens in other arenas. 
+It means that in many aspects of life, such as politics, work, and family, men often hold more 
+important positions and make decisions, while women have less say and may face limitations 
+because of their gender. 
+• 
+Economy: Women experience lower pay and status than men. Employers discriminate 
+against women. Men continue to dominate in best paid jobs &amp; discriminate against 
+women (Glass floor ceiling). 
+• 
+Family/domestic life: The distribution of housework and childcare tasks within families 
+disadvantages females. Direct exploitation of women's unpaid labor. Now, easier divorce 
+means women are not as trapped as they were. restriction on widow remarriage, dowry, 
+male child preference, man- the breadwinner) 
+• 
+Mass Media: represents females in a narrow range of social roles. E.g. as sex objects 
+or as mothers, wives, and girlfriends rather than people in their own rights. 
+• 
+Sexuality: the sexual double standard is still alive. Males condemn young women who 
+are active sexually as 'sluts'. On other hand, males with many sexual conquests are 
+admired for their supposed virility. 
+• 
+Violence against women: Some men use a variety of violent techniques (domestic 
+violence, threat of violence &amp; rape) to control women  
+• 
+The state: acts in the interests of men, particularly with regard to taxation and welfare. 
+Laws protecting women from abuse or discrimination are weakly enforced.  
+Walby: There are 2 distinctive forms of patriarchy that exist in the social world: private patriarchy 
+and public patriarchy. 
+ 
+Private patriarchy: This form is found in the household. The individual patriarch 
+dominate the females (wife, daughter) and prevents them from taking part in public 
+sphere. 
+ 
+Public patriarchy: This form is found in the public world. Women are no longer exploited 
+by individual men but instead collectively by men in general through their subordination 
+Patriarchy is a social system or way of organizing society where men typically have 
+more power, control, and influence than women. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+in public arena. Walby argues,' women are no longer restricted to the domestic hearth, 
+but have whole society in which to roam and be exploited'. 
+INEQUALITY WITHIN GENDER 
+Raewyn Connell: some people become male and female role models. Role models display some 
+characteristics and actions which come to be seen as desirable. This creates gender hierarchy. 
+Hierarchy of masculinity 
+• 
+Hegemonic Masculinity: It is the 
+most socially valued and idealized 
+form of masculinity. It is associated 
+with 
+heterosexuality, 
+whiteness, 
+authority, 
+paid 
+work, 
+physical 
+toughness, 
+and 
+suppression 
+of 
+emotions. It dominates over other 
+forms 
+of 
+masculinities 
+and 
+subordinates 
+all 
+femininities 
+to 
+masculinity.  
+• 
+Complicit Masculinity: When men 
+neither fit into characteristics of 
+hegemonic masculinity, nor challenge 
+it, but conform to the standard. Men who reap benefit by complying with the notion of 
+hegemonic masculinity are called to have reaped patriarchal dividend. 
+• 
+Marginalized Masculinity: When can’t fit into Hegemonic Masculinity due to features 
+like race, disability, 
+• 
+Subordinated Masculinity: Homosexual, effeminate, over-expressive etc. 
+Hierarchy of femininity 
+ 
+Emphasized femininity: complements hegemonic masculinity and accommodates the 
+interests of men, by compliance, nurturance and empathy. Girls who’re raised with 
+emphasized femininity ideas grow up to become submissive women and do not seek 
+power in a relationship. They often find it unattractive for a man to treat them equal or 
+seek their opinion in making decisions since the idea is planted deep in their head that 
+it’s a man’s role to lead and woman’s to follow. 
+ 
+Subordinated Femininity: they reject emphasized femininities , resist convention, and 
+are not given voice. E.g. Feminists, lesbians, spinsters, midwives, witches, prostitutes 
+and manual workers. Experience of these RESISTANT FEMININITIES hidden from 
+history. 
+Race 
+What is Race?  
+A group of people with inherited physical characteristics that distinguish it from another group. 
+Humans do come in variety of colors and shapes. 
+Hegemonic 
+masculinity
+Complicit 
+masculinity
+Marginalized 
+masculinity
+Subordinated 
+masculinity
+Hegemonic masculinity and emphasized femininity is naturalized in the form of the 
+hero and heroines presented to you through books, advertisements, films and 
+television. Young girls are exposed to ideas of emphasized femininity in fairy tales 
+which tell them that their ultimate guide to living happily ever after is by finding the 
+prince charming. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+What is pure race?  
+Well, humans show such a mixture of physical characteristics-in skin color, hair texture, nose 
+shape, head shape, eye color, and so on- that there are no “pure” races. 
+Sociologists argue that no society contains biologically “pure” people. The skin color of people we 
+might call “Caucasoid” or Indo-Europeans” ranges from very light (Scandinavia) to very dark (in 
+southern India). There is more genetic variation within each category than between categories. 
+Then why so much fuss about race? 
+How many races are there? 
+Biologists and anthropologists have not yet agreed upon number of races. Some say there are 
+only two, while others have found as many as two thousand. . Racial diversity appeared in 
+different geographic regions of the world. Such differences are only skin deep. Human beings in 
+reality are members of a single biological species. 
+Is race a biological phenomenon or a social phenomenon? 
+Although we think of race in terms of biological elements, race is a socially constructed concept. 
+It is true that human beings differ in any number of ways involving physical traits, but a race 
+comes into being only when the members of a society classify people into a race. The way 
+people classify races varies from one culture to another. 
+ 
+In US, people tend to see 3 racial categories- Black, White, and Asians. 
+o 
+In US, the children born to same parents are all of the same race. E.g. the children 
+born to black and white parents are always called black (even if they are white in 
+color). This is due to one-drop rule. 
+o 
+In Brazil, the children born to same parents may be of different races- if their 
+appearances differ. 
+ 
+In Brazil, people classify one another by color of skin and eyes, breadth of nose and lips, 
+and color of hair. They use 7 terms for Black &amp; white. E.g. The same black child born to 
+black and white parents in US will not be called black in Brazil, rather she may be called 
+light skinned black or white. A large percentage of US Blacks would not be considered 
+Black in Brazil. 
+o 
+7 different classification in Brazil are: 7 Branca (white), parda (brown), Morena 
+(brunette), mulata, preta (black), and Amarela (yellow). 
+ 
+Scientists tend to see 3 racial categories- Caucasoid (people with lighter skin), Negroid     
+(people with darker skin), Mongoloid (people with yellow or brown skin). 
+In simple language, racial classification is fluid, not fixed. The race we are depends on our social 
+location- on who is doing the classifying. Race exists only because we say it exists. 
+Which race is superior? 
+As with language, no race is better than another. All races have their geniuses and their idiots. 
+Yet the myth of racial superiority abounds. 
+Adolf Hitler believed that Aryans were a superior race, destined to establish an advanced culture, 
+and he believed that it is the cultural duty of Aryans to destroy races that threatened the racial 
+purity of Aryans. The Nazi slaughter of those who were seen inferior: Jews, gypsies, homosexuals, 
+and people with mental disabilities. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Historical Context: Racial categories have been historically used to justify discrimination, 
+slavery, segregation, and unequal treatment based on physical characteristics. 
+So basically, irrespective of what biologists or anthropologists say, people always have perception 
+of their own race as superior and other races as inferior. Such a tendency is called 
+ethnocentrism.  
+Race as a dimension of Stratification 
+Race as a dimension would imply that there is unequal distribution of wealth, power, and prestige 
+across races all over the world and within a society. 
+Why is Race a dimension of stratification? 
+Race is a dimension of stratification in society because it plays a significant role in shaping 
+individuals' and groups' positions within social hierarchies. Race can be a source of advantage 
+or disadvantage, leading to disparities in various aspects of life. Basically Race defines your life-
+chances.  
+Here are some ways in which race functions as a dimension of stratification, along with examples: 
+Education 
+Although in USA it is said that everyone has equal access to education. In practice the playing 
+field is not that level. 
+ 
+Higher education 
+ 
+Drop-out rate 
+ 
+Asian Americans enjoy more success in the US educational system than African 
+Americans and Hispanics. 
+Work &amp; Income: 
+Work: 
+ 
+Bamboo ceiling &amp; sticky floor: Positions in higher management are held by whites, 
+while Asian Americans are prevented from rising to the top positions.  The sticky floor 
+refers to the phenomenon by which young professionals of Asian descent are often 
+trapped in low-level, low-mobility jobs. 
+o 
+ This process is visible across a number of fields, including business, academia,[ 
+and law 
+ 
+Canvass ceiling: Refugees are often faced with under-employment, unemployment and 
+employment in informal economy. In this sense, many researchers and practitioners call 
+for not just simple refugee employment, but a successful refugee workforce integration. 
+o 
+E.g. Low paid jobs like nursing, home health aides, postal clerks, farming, house 
+cleaners, waiters in café are held by people of color like Hispanics and African 
+Americans. 
+Income: 
+ 
+Indo-American&gt;White American&gt;Black American. Asian Americans, with a population of 
+around 1.8 crore, are the highest-earning ethnic group in the USA. The median household 
+income for Asian-Americans stands at $87,243. 
+Poverty level: 
+ 
+30 % of Afro-American&gt; Hispanics&gt; White Americans. This shows how race &amp; class 
+intersect to influence life-chances. 
+W.I. Thomas once said, “If you define something as 
+real, it is real in its consequences”. In other words, 
+people act on perceptions and beliefs, not facts. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Racism has many forms 
+ 
+Prejudice/discrimination: measured through Bogardus Social distance scale. 
+Stereotypes/prejudice: refers to prejudgment about a particular group of people. It can 
+become real to people who believe them and sometimes even to those who are victimized 
+by them. Such prejudice often push minorities into low-paying jobs, inferior schools, and 
+racially segregated housing. 
+o 
+Example: All Mexicans are lazy, All Asians are good at Math &amp; IT, Blacks are 
+criminal minds. 
+ 
+Microaggressions: racial microaggression are the small-scale racial insults and 
+misperceptions which play out in everyday interaction between people.  
+o 
+Example:  Sometimes these take the form of questions like “So, what are you? Or 
+“where are you really from”? 
+o 
+Sometimes we this in body language, such as when a white woman clutches her 
+handbag more closely when she passes by a group of Latino men, or when a white 
+person asks to touch a black person’s hair to see what it feels like. 
+o 
+It may include instances when persons of color are treated as second class 
+citizens, such as when they are mistaken for a service worker in retail store, or 
+when they are passed over by a taxicab driver who picks up a white person 
+instead. 
+ 
+Color-blind racism/Laissez-faire racism: When we claim not to see race, we are actually 
+just engaging in a new, more “civilized &amp; subtle” form of racism which is called color-
+blind racism. According to Eduardo Bonilla-Silva, colorblindness is a new form of racism. 
+Sometimes privilege is invisible to privileged, and it can blind them to the challenges faced 
+by members of nonprivileged groups.  
+o 
+High concentration of liquor stores in predominantly black urban areas,  
+o 
+high concentration of Asians in low-paying jobs,  
+o 
+high conviction rate against Asians,   
+o 
+Frisking of specific groups at the airport, &amp; environmental racism, 
+ 
+Cultural appropriation: is the act of members from dominant group adopting, co-opting 
+cultural elements from a marginalized group for their own advantage. It is often offensive 
+and insensitive. 
+o 
+Example: It is more visible in Hollywood when actors play minority characters 
+and portray them disgracefully. 
+o 
+Concept of "white-washing", where white actors and actresses are cast in roles 
+portraying people of color. In 2015, Emma Stone was cast as Allison Ng in the 
+romantic-comedy Aloha.  
+ 
+Institutional racism: a form of racism one racial or ethnic group by society’s existing 
+institutions like schools, hospitals, banks, police, and workplace. It is external to 
+individuals, and therefore institutional racism in Durkheim’s sense. It promotes racism 
+without racists 
+o 
+Banks reject home mortgage applications from minorities at a higher rate than 
+those from white people, even when income is held constant. 
+o 
+White Nationalism: groups like KKK (Ku Klux Klan), Neo-Nazis overtly express 
+white supremacy and believe that whites are innately superior to all other races 
+and should thus hold power &amp; control over all social institutions &amp; resources. 
+White nationalism has gained traction in recent years, becoming more visible 
+Environmental racism to describe the reality that minorities are often, forced to 
+live in unhealthy neighborhoods—perhaps next to landfills and hazardous waste 
+dumps. And when a new landfill is proposed, it’s much more likely to be located 
+next to a poor or minority neighborhood than a wealthier majority neighborhood. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+during the Trump campaign. Trump’s anti-immigrant ideas dovetailed with white 
+nationalist sentiments. 
+ 
+Many whites believe that country no longer represent their identity or 
+interests. E.g. blue collar whites see themselves as “waiting in line” for the 
+benefits of American life, and hence view immigrants   and other non- 
+whites as “line-cutters”- people who are snatching the resources. 
+Therefore, such people get more attracted to white nationalist ideas. 
+Ethnicity 
+Ethnicity: In contrast to race, which people use to refer to supposed biological characteristics 
+that distinguish one group of people from another, ethnicity refers to cultural characteristics.  
+Examples of Ethnic Groups: Irish, Chinese, Jewish, Hispanic, or Somali. Someone born in the 
+United States to Chinese parents might identify as Chinese American. 
+People often confuse the terms race &amp; ethnic group. E.g. Many people including many Jews 
+consider Jews a race. Jews, however, are more properly considered an ethnic group, for it is their 
+cultural characteristics (religion) which binds them together. Jews in China have Chinese 
+features, whereas Swedish Jews are blue-eyed blonds. 
+Some people feel an intense sense of ethnic identity, while others feel hardly any. 
+Ashley Doane described 4 factors which heighten or reduce our sense of ethnic identity. 
+ 
+Relative size 
+ 
+Power 
+ 
+Appearance 
+ 
+Discrimination  
+If your group is relatively small in size (ethnic minority), has little political representation, looks 
+different from most people in society, and is discriminated, you will have heightened sense of 
+Identity. Else, if you belong to the majority, have fair representation, look like most of people in 
+society, and feel no discrimination, you will start wondering why ethnic identity even matters. 
+Your group will be called dominant ethnic group who are the most advantaged ethnic group. 
+Ethnic Work 
+Ethnic work refers to the things that few ethnic groups, especially with heightened sense of 
+identity, do to maintain/enhance our group’s distinctions- from clothing, food, and language to 
+religious practices and holidays. 
+Why is Ethnicity a dimension of stratification? 
+Ethnicity is a dimension of stratification in society because it plays a significant role in shaping 
+individuals' and groups' positions within social hierarchies. Ethnicity can be a source of 
+advantage or disadvantage, leading to disparities in various aspects of life. Here are some ways 
+in which ethnicity functions as a dimension of stratification, along with examples: 
+ 
+Access to Education: Ethnicity can influence access to quality education. In some 
+societies, ethnic minority groups may have limited access to well-funded schools, 
+experienced teachers, and educational resources.  
+o 
+Modood et al (1997) describes that Black Caribbean boys in USA are the lowest 
+achievers, and Chinese and Indian pupils the highest achievers. This is due to  
+ 
+discrimination within education system, e.g. teachers labelling black 
+pupils are troublemakers,  
+Ethnicity refers to people who identify with one another on the basis of common 
+ancestry, cultural heritage, language, religion, music, food, customs and traditions. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+ 
+an ethnocentric curriculum. 
+ 
+Employment Opportunities: Discrimination in the job market based on ethnicity can 
+result in disparities in employment opportunities and wages. For instance, ethnic 
+minorities may be underrepresented in high-paying professions or face a sticky floor or 
+bamboo ceiling that limits their career advancement. 
+o 
+Barron &amp; Norris (1976) suggest that there are two types of job market and 
+two types of worker. 
+ 
+In the primary labor market, workers have secure jobs, good wages, and 
+opportunities for training and high status. 
+ 
+In the secondary labor market, jobs are less secure, wages are low, there 
+are few opportunities for training, and workers not valued. 
+ 
+Evidences suggest overconcentration of ethnic minorities in the secondary 
+labour market. 
+ 
+Income Inequality: Ethnicity can contribute to income inequality. Members of certain 
+ethnic groups may earn lower incomes on average compared to the majority population. 
+o 
+For example, in the United States, data has shown income disparities between 
+ethnic groups, with some Asian and White ethnic groups earning higher incomes 
+than Black or Hispanic groups. 
+ 
+Housing Segregation: Ethnicity can play a role in housing disparities. In some cases, 
+ethnic minority groups may experience housing segregation, limited access to quality 
+housing, or discrimination in housing markets. This can affect their overall quality of life 
+and access to resources. 
+Difference between Race &amp; Ethnicity 
+RACE 
+ETHNICITY 
+Race describes physical traits like skin, 
+hair, facial, body type etc 
+ethnicity refers to cultural traits like religion, 
+nationality, language, customs, food etc 
+Race is inherited 
+Ethnicity is learned &amp; maintained through 
+activities like festivals, religious gatherings, 
+celebrations &amp; symbolic items like dress, food 
+and crafts 
+someone might say their race is “Black 
+ethnicity might be Italian, Hispanic, Latino, or 
+Spanish descent 
+Individual belongs to one race (even if its 
+mixed race) 
+Individual may belong to multiple ethnic 
+groups. Jimi Hendrix was African American, 
+white and Cherokee, 
+Often used as a marker of superiority and 
+inferiority or to mark hierarchies 
+Often used as a way to celebrate diversity and 
+promote cultural understanding 
+Similarities between Ethnicity &amp; Race 
+ 
+Social Constructs: Both race and ethnicity are social constructs, which means they are 
+not based on objective biological or genetic differences but are products of social and 
+cultural categorization. 
+ 
+Influence on Identity: Both race and ethnicity play a significant role in shaping 
+individuals' identities and self-perceptions. People often identify with particular racial or 
+ethnic groups as part of their personal and social identity. 
+ 
+Impact on Social Interactions: Both race and ethnicity can influence how individuals are 
+perceived by others and can affect social interactions, including stereotypes, prejudices, 
+and biases. 
+ 
+Intersectionality: Both race and ethnicity can intersect with other social dimensions, such 
+as gender, class, and nationality. This intersectionality results in complex identities and 
+experiences for individuals. 
+ 
+Historical Significance: Both concepts have historically played a significant role in 
+shaping societies, often leading to social hierarchies, discrimination, and inequalities. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SL Sharma: Instead of diluting or undermining Ethic distinction, modernization has sharpened 
+ethnic diversities, association, mobilizations, and ethno-nationalism. 
+Examples: 
+ 
+Ethnic associations: Democracy eroded the traditional monopoly on power held by the 
+priestly &amp; landed castes. E.g. have been formed on parochial lines. At the time of 
+elections, castes, religion, language, and region play significant roles in the electoral 
+process of country. Caste associations, political parties, mobilization on ethnic lines to 
+demand reservation, defence forces, sports team are formed on primordial lines. 
+ 
+Ethnic diversities: more visibility of Durga Puja, Ganesh chaturthi, rath Yatra, Ravi das 
+Jayanti, &amp; Guru Parva’s processions. 
+ 
+Politicization of ethnicity &amp; Ethno-nationalism: Gorkhaland, Bodoland, Khalistan, 
+Dravidian movement, linguistic reorganization, Hindutva movement. 
+ 
+Traditionalization of secularism: Unlike western secularism, ours is equal respect for 
+all religions. 
+(d) Social Mobility-open and closed systems, types of mobility, sources and causes 
+of mobility 
+OPEN &amp; CLOSED SYSTEMS OF STRATIFICATION 
+Dipankar Gupta argues  
+Hierarchy is only one kind of stratification where the 
+stratas are arranged vertically.  
+ 
+Difference is another kind of stratification. 
+Although 
+differences 
+can’t 
+be 
+hierarchized 
+objectively, very often ranking is imposed on 
+differences.  
+ 
+Social stratification in society consists of both hierarchy and differences.  
+ 
+Some are open stratification systems, while some are closed ones. 
+o 
+Open system: in which hierarchy is legitimated on the basis of quantifiable 
+criterion. E.g. Class as an open stratification has wealth as an objective-criteria 
+which is quantifiable.  
+o 
+Closed system: in which differences based on race, caste, estate, gender are 
+hierarchized without objective criterion. This is where dimensions of political 
+power and prejudice takes over. E.g. Blacks are seen as inferior because in a 
+racist society the white population controls power and use color as an ideological 
+weapon of subjugation. Similarly, in the ancient caste society the Brahmin 
+population who controlled power decided which caste will be superior to which 
+other. 
+Marx was the champion of differences and 
+Weber of hierarchy in study of class, status 
+and party.  At first sight it seems 
+Bourgeoisie 
+and 
+proletariat 
+can 
+be 
+hierarchized but remember one is owner of 
+means of production and hence a class, 
+second is owner of labor, and hence another 
+class. They can’t be hierarchized. They are 
+completely different that way. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+Since differences automatically carry traces of hierarchy, it is impossible to think of differences 
+without surreptitiously bringing in hierarchy.  Hence -a society without hierarchy seems 
+implausible or utopian in nature. 
+Open systems of Stratification 
+Closed systems of Stratification 
+Systems in which Hierarchy is quantifiable 
+and legitimized on meritocratic grounds. 
+systems in which Differences based on race, 
+caste, 
+estate, 
+gender 
+are 
+hierarchized 
+without objective criterion (D.Gupta) 
+An open system is one in which different 
+components are recombined in diverse 
+ways. E.g. j2,c1p3,j1,c2p1 (A.Beteille) 
+j- status 
+c-class 
+p-power 
+A closed system is one in which different 
+components are combined in the same way. 
+E.g. j1c1p1,j2c2p2 (symmetrical) A.Beteille 
+Mobility is accepted feature of hierarchy in 
+open system 
+Mobility is strongly discouraged and is not 
+acceptable feature of hierarchy. 
+Mobility is at the level of individuals. They 
+can move up or down or horizontally within 
+system.  E.g. from clerk to manager, a 
+manager to ED and so on.  
+Mobility is at the level of group.  Since 
+hierarchy based on caste, race, gender can’t 
+be resisted/ countered by an individual 
+mobility. Sanskritization is not individual 
+mobility but a group mobility. 
+However, it doesn’t mean individual mobility 
+is absent here. According to Dumont, 
+Hinduism allows for individual mobility 
+provided one becomes sanyasi. 
+In open system, upward mobility does not 
+mean 
+that 
+somebody 
+else 
+would 
+be 
+displaced or must lose status.  
+When a group rises in ranks within a closed 
+system, it must necessarily displace the 
+superior position of some other group. E.g. 
+When a Harijan claims to belong to a 
+Brahmin caste, Brahmins undergo status 
+diminution. Murray Milner said Status 
+hierarchies are zero sum. 
+Such movements take place with relative 
+ease because the movement is at the level of 
+individual who is not marked by difference 
+but positioned according to quantifiable 
+attribute. 
+In such cases, ideological wars have to be 
+waged by the social groups in their bid for 
+upward mobility. E.g. Gender creates only 
+differences, but if it is hierarchized by 
+patriarchal structures, ideological war in the 
+name of feminism is the only solution. 
+Similarly, Caste creates difference only, but 
+if 
+it 
+is 
+hierarchized 
+by 
+Brahmanical 
+structures, ideological war in the name of 
+anti-brahmanic movement is waged. 
+Draws 
+sustenance 
+from 
+quantitative 
+hierarchies.  
+Draws 
+sustenance 
+from 
+Qualitative 
+differences. 
+Similarities between both open and closed systems of stratification 
+Open and closed systems are not always discrete categories and may intertwine.  
+ 
+In every open system, there is a point beyond which mobility is made extremely difficult.  
+ 
+Similarly closed systems have also witnessed tremendous dynamism. Dominating forces 
+of modernization and industrialization brought openness even in a closed system. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+SOCIAL MOBILITY 
+Sorokin was the first sociologist who wrote a book on mobility titled “Social and Cultural 
+Mobility”. He was of the opinion that  
+ 
+There is no society which is absolutely closed and no society which is completely open.  
+ 
+No two societies are exactly same in the amount of movement allowed or discouraged.  
+ 
+Further the speed of movement or change may differ from one period of time to another.  
+ 
+The rate of change depends upon the level of modernization of a given society. 
+Factors affecting social mobility (Sources of Social mobility) 
+The rate of mobility in modern societies is determined by structural &amp; individual factors  
+• 
+Motivation: Each individual has a desire/motivation to work hard and improve upon the 
+skills so that one can attain higher social status. 
+• 
+Education: Education facilitates upward mobility, whereas lack of education can lead to 
+downward mobility. It is through education that in modern India the members of 
+Scheduled Castes and Scheduled Tribes are not only able to change their traditional 
+occupation but have also started occupying jobs of higher prestige.  
+• 
+Skills and Training: skills and training facilitate in improvement of the position, this 
+leading to social mobility. 
+• 
+Migration People migrate from one place to another either due to pull or push factors. 
+These persons avail of these opportunities and improve upon their social position.  
+• 
+Industrialization: In the industrial society, the statuses are achieved, whereas in the 
+traditional society like India, the statuses are ascribed according to birth. Hence 
+industrialization facilitates greater social mobility.  
+• 
+Urbanization: Urban settlements offer lots of work and educational facilities to people 
+keeping aside their ascribed status.  
+• 
+Legislation: Enactment of new laws also facilitate social mobility. Legislations like right 
+to education to all, property rights to women, zamindari abolition and reservation 
+resulting in social mobility.  
+• 
+Modernization facilitates social mobility: With coming of Industrial capitalism, the link 
+between caste and occupation is broken, Jajmani system withers away &amp; recognition 
+based on a scribed status weakens. In other words, modernization facilitates social 
+mobility.  
+Anthony Giddens: When the rate of social mobility is high, class solidarity and cohesion will be 
+low 
+TYPES OF SOCIAL MOBILITY 
+Horizontal Mobility  
+According to Sorokin, “Horizontal mobility refers to territorial, religious, political party, family, 
+occupational and other horizontal shifting without any noticeable change in vertical position.” 
+• 
+Inter-religious Mobility 
+• 
+Inter-state mobility 
+• 
+Inter-occupational Mobility (occupation of same prestige, wealth): Certain occupations 
+like Doctor, Engineer, and Professor may enjoy the same status but when an engineer 
+changes his occupation from engineer to teaching engineering, he has horizontally moved 
+from one occupational category to another. But no change has taken place in the system 
+of social stratification. 
+Social mobility: The changes in social position with regard to variations in 
+occupations, prestige, income, wealth, power and social class are referred to as 
+Social mobility. Social mobility is a good indicator of life-chances for the individual. 
+Benzene
+
+2nd Floor, 45 Pusa Road, Opp. Metro Pillar 128, Karol Bagh, New Delhi-110005 
+VERTICAL MOBILITY 
+There are two types of vertical social mobility: ascending and descending or social climbing 
+and social sinking (Sorokin) 
+ 
+There has scarcely been any society whose strata were absolutely closed or in which 
+vertical mobility, in its three forms: economic, political and occupational, was not present. 
+o 
+E.g. a person belonging to a lower caste and occupying a lower position after 
+winning elections becomes a Minister and occupies a higher position. He may not 
+be able to change his caste but with his economic and political power, he may 
+move upward in class and power.  
+ 
+Proletarianization: refers to the process of non-manual middle class workers losing jobs 
+or getting deskilled due to technology, making them equal to working class in terms of 
+job security &amp; wealth.  
+ 
+Embourgeouisment: refers to process of working class becoming middle class in lifestyle 
+and values as their incomes increase. It was popularized by Clark Kerr in 1950s &amp; 60s. 
+There has never existed a society in which vertical social mobility has been absolutely free and 
+the transition from one special stratum to another has had no resistance. 
+HORIZONTAL AND VERTICAL CAN BE COMBINED AS WELL: If someone working in a 
+company in one city gets to a higher position in a branch of the firm located in another town, 
+this is an example of both horizontal and vertical. 
+INTERGENERATIONAL vs INTRAGENERATIONAL (lipset &amp; Bendix) 
+• 
+Inter-generational mobility: mobility between generations. 
+• 
+Intra-generational mobility: mobility within a person’s lifetime 
+RELATIVE vs ABSOLUTE MOBILITY 
+• 
+Absolute: When population or individual moves up or down in an absolute fashion. E.g. 
+2010- Income (30000), 2021-Income (300000). Absolute upward mobility. 
+• 
+Relative: When individual move up or down compared relatively E.g. You achieved 
+absolute upward in comparison to your own position 10 years back, but your friend has 
+made more than double relatively. 
+STRUCTURAL vs INDIVIDUAL MOBILITY 
+• 
+Structural mobility: Structural mobility refers to mobility that is brought about by 
+structural changes and not because of individual attempts. For example, with invention 
+of computers, people went from blue collar to white collar jobs, Demonetization, 
+Pandemic. An influx of immigrants may also alter class alignments -especially if the new 
+arrivals are disproportionately highly skilled or unskilled. 
+• 
+Individual mobility: Individual mobility is a micro view of social mobility. Individual 
+characteristics such as race, ethnicity, gender, religion, level of education, skills, 
+determination, occupation, place of residence and health determine individual mobility. 
+Opportunity for individual mobility can be restricted by several factors. For example 
+women, certain ethnic groups or disabled person, opportunities for upward mobility are 
+limited. 
+Long Range vs Short Range 
+• 
+Long Range Social mobility: movement from bottom strata to the top. E.g. Lower 
+working class to upper middle class.  
+• 
+Short Range social mobility: movement between strata that are close together. E.g. from 
+lower working class to upper working class. 
+SPONSORED vs CONTESTED (RH TURNER) 
+Theories on Social mobility: 
+Benzene</div></div></div></body></html>

@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Religion & Society – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Religion & Society</h1>
+<div class="def-box"><div class="label">Definition</div>From a sociological perspective, religion is a unified system of beliefs and practices relative to sacred things, uniting adherents into a moral community.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Durkheim</b></td><td>Sacred/Profane, totemism, collective effervescence</td></tr><tr><td><b>Weber</b></td><td>Protestant Ethic → capitalism</td></tr><tr><td><b>Marx</b></td><td>Opium of the people, ideological control</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Sacred-Profane</span><span class="kw">Totemism</span><span class="kw">Collective Effervescence</span><span class="kw">Protestant Ethic</span><span class="kw">Secularization</span><span class="kw">Fundamentalism</span><span class="kw">Communalism</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Durkheim: ignores divisive aspects (communalism)</li><li>Marx: ignores liberatory potential (Liberation Theology)</li><li>Secularization thesis challenged by global religious revival</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU1 (pp. 214–227)</div><div class="src-excerpt">214 
+TOPIC-08- Religion and Society: 
+Sociological theories of religion 
+ Previous Questions: 
+• 
+Short note on positive religion 
+• 
+Sc has empirical means to logical ends &amp; religion has non-empirical means to logical ends 
+• 
+Science without religion is lame, Religion without science is blind. Comment in light of 
+emerging sociological contexts in Europe, US and India 
+• 
+In what ways can religion be a force both for social stability and social change 
+• 
+Short note on religion and science 
+• 
+Origins of religious beliefs and practices in pre modern societies 
+• 
+Examine functional and dysfunctional aspects of religion in a pluralistic society taking US and 
+India as illustrative models 
+• 
+Examine functional and dysfunctional aspects of religion 
+• 
+Short note on fundamentals of religion 
+• 
+What is happening to religion in the face of challenges of science in modern societies? 
+• 
+Religion is said to have emancipated human beings on one hand but also alienates them on 
+other. Bring out paradoxical functions that religion plays in modern secular society 
+• 
+Discuss role of religion in world today. Has the super growth in science any demystifying 
+effect on religion 
+• 
+Short note on religion and society 
+• 
+Note on religious factor and economic development 
+Sociology and religion: 
+• 
+Sociologist definition: Durkheim 
+o Cultural systemcommonly shared beliefs provide sense of ultimate 
+meaningby creating idea of reality that is sacredall encompassing and 
+natural 
+• 
+Four characteristics of religion (ignou) 
+o Group phenomenon 
+o Concerned with supernatural or sacred 
+o Beliefs and practices 
+o Moral prescriptions- distinguishes b/w right &amp; wrong more strongly than other instis 
+o Thus, religionsystem of moral prescriptions, beliefs and practices which aids the 
+community of believers to communicate with supernatural 
+• 
+Giddens- what to study in religion 
+o Considers religion to be socially constructed and studies diff aspects to it 
+o Concerned with social organization of religion 
+o Often view religion as a source of solidarity 
+
+215 
+Sociology versus philosophy versus theology of religion: 
+i) Sociology of religion does not ask, whether god exists. Rather, sociology of religion asks, if people 
+believe that god exists, 'why do they believe', 'how do they come to believe?, 'how do they describe 
+their god?, and 'is there any relationship between their description of god and their social 
+conditions?' 
+ii) Philosophy has many specialisations like metaphysics, epistemology and ethics. Metaphysics is, 
+broadly put, the study of the abstract. As a metaphysician, a philosopher or religion has to deduce 
+arguments for and against the existence of god. Epistemology is a study of the 'basis' of knowledge. 
+Accordingly, as an epistemologist, a philosopher of religion examines the possibility of knowing god 
+through various means. 
+iii) Theologians are necessarily believers. They believe in the existence of god (in whatever from it 
+may be) and try to understand the nature of divine beings by studying the faith of its believers. By 
+analysing the people's experience of god, theologians try to understand god and god's plans. 
+Theories: 
+1. Naturism- Max MullerPg 6 Kannan 
+a. Belief that forces of nature have supernatural powers 
+b. Max Muller- Earliest form of religion 
+c. Nature contains suprises, terror, marvel and miracles. 
+d. Man personified nature and worshipped it- studied eastern religions 
+2. Ghost Theory- Herbert Spencer- Primitives: they get the idea of a person's duality from 
+dreams, which are considered as real life-experiences by the primitives. For them, the 
+dream-self moves about at night while the shadow-self acts by the day. This notion of 
+duality is reinforced by peoples' experiences of temporary loss of sensibilities. Pg 6 Kannan 
+a. Idea of ghosts grows into idea of God ghosts of ancestorsdivine 
+b. Ancestor worship is root of all religions 
+3. Animism/ Soul theory- EB Taylor: - Pg 7 Kannan 
+4. Magic and Religion- James Frazer- Imitative and Contagious.- Imitative- Eg thunder brings 
+rain rocks from hill top produce rumbling sound rainPg 7, Kannan 
+a. Frazer called magic- bastard sister of religion 
+b. 2 types of magic 
+i. Imitative 
+ii. Contagious- things in contact turn sacred/defile 
+c. Means of coming in terms with supernatural &amp; controlling environment. 
+5. Product of fear- Crawley 
+6. Product of emotion- Lowie 
+7. Functional perspective 
+a. Durkheim- Kannan 
+i. Book- Elementary forms of religious life. 
+ii. Rejects animistic and naturism theories of religion as they explain religion as 
+illusion 
+iii. Identifies totemism as most elementary for of religion as it was 
+
+216 
+1. Simple 
+2. Could be explained as stand alone 
+iv. All societies divide world into sacred and profane 
+v. Totem symbolizes society and society is being worshipped indirectly through 
+rituals, festivals etc impossible to exist without shared values and 
+conscience collective 
+vi. Even basics like space, time, number origin from religion. It glorifies society 
+vii. Modern socities religion is like to emerge in new form as societies need 
+cohesion which will reaffirm their values. 
+b. Criticism of Durkheim 
+i. Generalizes all religions from a few small societies 
+ii. Religion not necessarily uniting- but also dividing force 
+iii. Evans PritchardDk gives no weight to individual or emotional needs of 
+human beings in his study of religion. Thus more relevant to simple societies 
+alone. 
+c. Malinowski- Magic, Science and Religion- Kannan 
+i. Like DK sees religion reinforcing social norms &amp; values social solidarity 
+ii. But doesn’t believe in society as Godmore individual than social 
+iii. Collective and religiousnot synonymous as many groups collective but not 
+rel 
+iv. Trobriand islanders religion releases tension and anxiety &amp; emotions like 
+crisis 
+v. A funeral ceremony unites the family of bereaved. This reintegrates society 
+vi. Rituals reduce anxiety thus, religion promotes social solidarity by dealing 
+with situations of emotional stress which threaten the stability of society 
+d. Talcott Parsons- Notes 
+i. Human activity guided, directed and controlled by norms prov by social 
+system 
+ii. Cultural system provides more general guidelines for action beliefs, values 
+etc 
+iii. Norms of direct action provided by cultural system 
+iv. Eg: Ten Commandments Norms associated with ‘thou shall not kill’ 
+v. Like Malinowski addresses particular problems  crisis and uncertainties 
+vi. Parsonsparticular role of religion provides meaning to life &amp; its 
+contradictions 
+vii. Thus provides social stability 
+8. Dysfunctional perspective- Karl Marx- Notes 
+a. Stressed on dysfunctions of religion 
+b. Religion furthering interests of dominant class 
+c. Opium of masses allays and alleviates pain of exploitation 
+d. Also alienation dehumanizing effect as no control over social instidefers 
+happiness 
+e. Considers religion as a manipulative insti 
+f. Fredrick EngelsOppressed classes most fertile ground for religious movements 
+i. Makes suffering look like a virtue 
+
+217 
+ii. Justifies social order &amp; position in social strati 
+iii. Acts as cushion on one hand &amp; mode of oppression on other 
+g. Classless society will have no religion as wouldn’t be required. 
+9. Robert K Merton- Functions and dysfunctions-Relg is divisive too &amp; not just unifying 
+10. Religion and social Change- Weber- notes 
+a. religion not a conservative force but brings in many changes 
+b. In protestant ethics identifies virtues of Protestantism that ideal for capitalism 
+c. Further observedgap b/w elite &amp; masses visible in religion too 
+d. Religious ideasnew monastic orders quite extensive economic activities 
+11. Phenomenology of religion- Peter Berger- Notes 
+a. In Social Construction of reality- co-authored with Luckmann 
+b. World constructionevery human society task of constructing world around 
+them understanding reality of various phenomena. 
+c. Society is a product no other bearing than the one bestowed by human activity 
+d. R’tion b/w man &amp; societydialectical society product of man &amp; man product of 
+society 
+e. Man creates societyin turn influenced and shaped by its product. 
+f. This dialectic consists of 3 steps Externalization, Objectification, Internalization 
+g. Society 
+createdexternalisation;separateobjectification;subjectivelyapptdinternalisati
+on 
+h. Individuals who internalize these meaning not just possess themrepresent &amp; 
+express them 
+i. 
+Religion and world constructioninfluenced by world construction 
+j. 
+Society imposes on individuals discrete meanings meaningful orderNomos 
+k. Universe, sphere around individualswhich is completely enigmatic to 
+themCosmos 
+l. 
+All societiesconcerned with r’shipbwnomos and cosmos 
+m. Simple societies merging/tight coupling b/w nomos and cosmos 
+n. ReligionHuman enterprise by which sacred cosmos is estbcosmosization of 
+sacred 
+o. Sacrednessresides in objects of human experiencesacred rock, cloth etc 
+p. Believes sacred and profane dichotomy natural 
+q. Another dichotomy Sacred and chaossacred comes out of chaos &amp; then is its 
+antithesis 
+r. Thus, if fail to subscribe to sacred knowledge, would fall into chaos. 
+s. Universe of meaningshared knowledge of life &amp; worldsocially derived 
+t. Religion helps to maintain, build and legitimize universe of meaning 
+u. Religiongives order to chaoslocating them within sacred &amp; cosmic frame of 
+reference 
+v. Thus law located in religionlegal offencesin against god; authority of 
+kingswhen Gods 
+w. Universe of meaning grounded in a social basePlausibility structure 
+x. When plausibility structure changesuniverse of meaning undergoes change 
+y. Thus, universe of meaning is social construction reality 
+
+218 
+z. Universe of meaning is arbitraryrequires constant legitimacy 
+aa. Berger on secularization and pluralism 
+bb. Cosmos maynot always be considered as sacred thus, attempt to secularize cosmos 
+cc. Modern science has played crucial role in this process of secularization 
+dd. Book- Social reality of religion 
+ee. Berger linker pluralism to modernisation&amp; secularization &amp;estb link b/w both 
+ff. Pluralism undermined set of beliefs and weakenssacred canopy 
+12. Clifford Geerz- cultural analysis 
+a. Culturehistorically denoted patterns of meaningsembodied in symbols; 
+b. i.e. system of inherited conceptionsexpressed in symbolic forms by means of 
+which men communicate, perpetuate and develop knowledge about attitudes of 
+life. 
+c. idea of sacred represented thorough symbols 
+d. Religious symbolssynthesize people’s ethos and their world viewmoral &amp; 
+aesthetic styles 
+e. Definition of religion 
+i. System of symbols which act to 
+ii. Estb powerful, evasive and long lasting moods &amp; motivations in men by 
+iii. Formulating conceptions of general order of existence and 
+iv. Clothing these conceptionswith such aura of factuality that 
+v. Moods and motivations seem uniquely realistic 
+f. Why need symbols? 
+i. Inability to adapt to chaos 
+ii. Chaos can be brought by 3 situationsbafflement, suffering &amp; ethical 
+paradox 
+iii. These 3 lack not just interpretation but also interpretability. 
+iv. Thus no empirical regularity (bafflement), no emotional form (suffering), no 
+moral 
+coherence 
+(ethical 
+paradox)religion 
+celebrates 
+perceived 
+ambiguities &amp; denies religious experiences are unexplainable. 
+13. Gender, Feminism and Religion 
+a. Follow Marxists that religion is an instrument of oppression 
+b. Anthony Giddens Christian religion is a resolutely male affair in symbolism and 
+hierarchy 
+c. Karen Armstrong- None of religions have been particularly good to women 
+d. Steve Bruce- This is despite the fact that women participate more in organized 
+religion. Eg: acc to 1991 British Attitudes Survey, 65% regular church attenders in 
+Britain were women. 
+e. Gender inequality in religion- Historically women have not been subordinate. They 
+note, position of women began to decline as a result of invasions.  
+f. Feminists-Final death knell of goddesses came with acceptance of monotheism 
+g. Chinese female yin and male yang. But yang considered more important 
+h. Hinduism only men can become priests. Sikhism relatively more equalitarian 
+i. 
+Women 2nd class status ususally biological- not allowed to visit temples during child 
+birth &amp; menstruation. Women are deceived by religion by thinking them as equal 
+with evident inequality 
+
+219 
+j. 
+El Saadwi- talks of her tale oppression in form of female circumcision as one of the 
+interpretations of islam. 
+k. Reform-Women Rabbis in Judaism since 1972, sign of post-patriarchy,  
+l. 
+Watson study on veiling- 3 subjects where all of them told that burqa was 
+functional to them 
+m.  
+Science Religion debate- Pg 9, cliffordgreetz- why religion will stay- bafflement , suffering etc 
+Perhaps the earliest known conflict between science and religion occurred in ancient Babylon in 
+what is present-day Iraq. The priests had taught that lunar eclipses were caused by the restlessness 
+of the gods.However, armed with an accurate prediction of the next eclipse, they were able to 
+substitute a temporary king during the interval around the eclipse, thus giving protection to the real 
+king. The substitute was killed afterwards, so that omen was always fulfilled.Perhaps the most 
+famous conflict was between Galileo Galilei (1564-1642) and the Roman Catholic Church, largely 
+over the movements within the solar system 
+Current conflicts:Homosexuality, use of fundamentalism to instigate wars on humanity 
+
+220 
+Types of religious practices: 
+ animism, monism, pluralism, sects, cults. 
+• 
+Short note on cultural pluralism 
+• 
+Define sect, cult and religion. In what ways do Weber’s views differ from DK’s 
+• 
+Note on religious pluralism 
+Animism-EB Tylor 
+• 
+From the latin word- ‘anima’ means ‘soul’. Means belief in spirits 
+• 
+Tylor believes this to be earliest form of religion.  
+• 
+Religion is a product of curiosity of man in context of existential puzzles. 
+• 
+Experiences of death, disease, visions and dreams, according toTylor, lead the primitives to 
+think about the existence of immaterial power, i.e., thesoul. 
+• 
+Soul- spirit which leaves body temporarily during dreams and permanently after death 
+• 
+Born to satisfy human being’s intellectual need and to make sense of death, dreams and 
+vision 
+• 
+Definition of Tylor- Religion originated from the belief of spiritual beings. 
+2. Monism- 
+• 
+Monism philosophical viewvariety of existing things can be explained in terms of a 
+single reality  
+• 
+The wide definition states that all existing things go back to a source which is distinct from 
+them 
+• 
+In sociology monism is existence of one faith and one church 
+• 
+Simple society &amp; largely medieval societies follow monism 
+• 
+Monism strengthens religion and stands opposite to pluralism 
+• 
+Arguedwhen single religion has monopoly over trutheffectively reinforces social norms 
+3. Pluralism-  
+• 
+Berger on secularization and pluralism 
+o Cosmos maynot always be considered as sacredthus, attempt to secularize 
+cosmos 
+o Modern science has played crucial role in this process of secularization 
+o Book- Social reality of religion 
+o Berger linker pluralism to modernisation&amp; secularization &amp;estb link b/w both 
+o Pluralism undermined set of beliefs and weakenssacred canopy 
+• 
+Multiplicity of denominations interpreted as evidence of secularization 
+• 
+Bryan Wilson 
+o Number of denominationseach with own version of truthreligious values no 
+more community valuesceases to function traditional role of social solidarity. 
+• 
+Berge and Luckmann 
+
+221 
+o Pluralism weakens influence of religionno longer single universe of meaning 
+• 
+Roger Finke and Stark 
+o Called religious economistsand Contradict Berger and Bryan 
+o Study if American societyreligion becoming stronger 
+o More options of religions with peoplecompetition increases overall religious 
+involvement 
+o Establishment of religious tolerance in free market of religious economy 
+4.Religious organisation 
+• 
+Early theorists like Mx, WbReligious organisations fall along 
+continuumchurches @ one endcults at othersects somewhere in 
+betweenapplicability doubtful in non Christian religions 
+• 
+Eg: bhatt in India religious groupsmat, marg, sampradaya, sangh, panth, samaj, 
+ashram, akharaetc 
+• 
+Religious orgnusually out of charismatic leaderleadership vacuum filled by 
+institutionalisation 
+5. Church 
+• 
+Large well estb religious bodynormally formal bureaucratic structurehierarchy of 
+religious officialstend to represent conservative face of religion 
+• 
+Alongwith spiritualityDevelops interests in wealth and temporal power 
+• 
+Also estb interest in social order which legitimizes power, possessions, privileges and 
+interests 
+• 
+Involvement of church in secular mattersoften led to conflicts in secular-political world 
+• 
+Church accommodates itself into secular world &amp; more socially inclusive unlike sects 
+6. Sects 
+• 
+Small, voluntary group of members 
+• 
+Stands for those who dissent from interpretation of doctrines of estb church. 
+• 
+Leadership usually of lay people emergence from dissatisfaction of people of lower classes 
+• 
+Source of guidancereligious scriptures and personal experiences 
+• 
+Membership usually from lower classfeel alienated &amp; disinherited by society 
+• 
+Own rigorous standardsdon’t admit unless rules followeduncompromising, absolute, 
+demanding 
+• 
+Sects elicit greater commitments and stronger demands from people  
+• 
+Many arguesectarian charactershortlivedtransition to churchinstitutionalized 
+• 
+Thus, a successful sect transforms into church due to organisational requirements such 
+transformation may disaffect others and may form a separate sectfinke&amp; stark- church 
+sect process 
+7. Cults 
+• 
+Small, voluntary, exclusive religious groups that have created new religious systems 
+
+222 
+• 
+Sectsspin off of conventional religions but cult around charismatic religious leader 
+compelling message of new and very different way of life 
+• 
+Cults are not schismatic or splinter groups or rectify wrongful interpretation of religion like 
+sects 
+• 
+Form basis of new innovative religions. 
+• 
+Jeffery adden almost all religions of world including Christianity began as cult 
+8. Denominations 
+• 
+Grow out of sect &amp; sect grows out of church 
+• 
+Johnson line b/w church &amp; denomination not very clear denomination when sect 
+becomes respectfuland becomes large in terms of membersincludes middle &amp; upper 
+class  
+• 
+Macionis Denomination is church independent of state eg: Baptists, Lutheranians 
+9. Religious Movements 
+• 
+Sub type of social movements 
+• 
+People join together to form new religion or new interpretation of existing religion 
+• 
+Religious movements are larger than sects and less exclusivist. 
+• 
+All sects &amp; cults can be in a way considered as a religious movement 
+• 
+2 phases 1) from charismatic leaders till their death 2) after charismatic leaders 
+New Religious movements 
+o Broad range movements alongside mainstream religions 
+o Encompasses enormous diversity of groups 
+o M’ship usually from converts from well educated &amp; middle class background 
+o Response to process of liberalization and secularization within society 
+o WilsonReligious movements outcome of rapid social change 
+o Others by people who feel alienated from society 
+o 3 types 
+ 
+World affirming 
+• 
+kind of self help/ therapy groups, focus on spirituality 
+• 
+don’t reject outside values infact work on abilities by unlocking 
+potential 
+ 
+World rejecting 
+• 
+Critical of outside world , dd significant lifestyle changes from 
+followers 
+ 
+World accomodatig 
+• 
+Emphasize on more inner religious life over worldly concerns 
+• 
+Try to reclaim spiritual purity 
+
+223 
+Religion in modern society:  
+religion and science, secularization, religious revivalism, fundamentalism. 
+• 
+Factors leading to growing religious revivalism in contemporary world 
+• 
+Examine social dimensions of religious revivalism and fundamentalism in global context 
+• 
+Short note on secularization of societies in modern world 
+Religion and Science 
+Religion is a social phenomenon which broadly refers to a cultural system of commonly shared 
+beliefs and rituals that provides a sense of ultimate meaning and purpose by creating an idea of 
+reality that is sacred, all-encompassing and natural. 
+Science is a search for knowledge as well as method for solving problems in a value-neutral and 
+positivistic ways. Science and religion have intrigued the imagination of sociologists from the very 
+start. Both religion and science meet at certain places and depart at some. 
+Commonalities: 
+• 
+Understanding: Both religion and science are forms of human understanding. Both are 
+COGNITIVE 
+• 
+Cooperation: Religion is more collectively oriented than science, but science too emphasises 
+team-spirit and co-operation of the scientific community. 
+• 
+Wars: On many occasions in the past as well as present, in many a war, science and religion 
+have acted against humankind 
+• 
+Personnel: Both religion and science prescribe qualifications for their personnel. 
+• 
+Coming together- Science got legitimacy with rise of protestant ethics. 
+Differences: 
+• 
+Experimentation: Science is taken on face value through experimentation whereas religion 
+is taken on faith value 
+• 
+Precision and measurement: Science believes in precision and measurement, which is not 
+possible for religion. 
+• 
+Application: Scientific knowledge has more concrete application in the form of technology, 
+which might help in manipulating nature. Religion cannot establish such concrete and 
+immediate results 
+• 
+Universalism: Scientific knowledge and method are valid universally, whereas principles of 
+religious life differ from society to society. 
+• 
+Pritrim Sorokin- Religion based on unquestionable faith but science based on questionable 
+thesis. 
+• 
+Religion not only cognitive but also morAL. Tells right from wrong. Science makes no such 
+attempt. 
+• 
+Bergerscience played a major role in secularization of cosmos (discussed in secularisation) 
+
+224 
+• 
+Scholars with a positivist assumption, very often, tried to contrast religion with science. For 
+them, religion, when subjected to scientific analysis, ends up merely as something irrational. 
+They argued that under the impact of rapid industralisation, religion was losing its ground. 
+August Comte believed that the theological stage was the beginning, metaphysical stage 
+was the next and the scientific stage was the last in the evolution of human societies and 
+emphasized that religion will end after the further growth of science. 
+Intellectualism school tries to build bridges between science and religion by propounding that 
+religion is a reasoned or rational response of the individual to the natural phenomena. Weber and 
+Marx both predicted an end of religion with time but even if science is growing we see a resurgence 
+in religion in different forms. TO give an example A day before, when Mars Orbiter Mission was 
+about to enter Mar’s orbit, india’s ISRO scientists offered a model of the artificial satellite at a 
+temple. Thus, religion seems to be fulfilling some higher purpose for those scientists who go to 
+temple not in position of ISRO scientist but in position of a human being. 
+Science, Technology and social change: 
+• 
+Science is systematic body of certified and changing knowledge based on observable facts 
+and the methods used to acquire this knowledge.  
+• 
+Technology is applied science. Tools tend to be much more efficient when they’re made 
+using science. 
+• 
+Sociology was born out of response to rise of technology (ind’lrevn) 
+• 
+LH Morganone of the first to discuss role of tech human society passed thru’savagery, 
+barbarianism and civilization. These 3 stages rep diff levels of tech. His theory was economic 
+but he laid lot of emphasis on technology. 
+• 
+Parsons- talks about change in info flow or energy flow. In the system. Change in energy 
+flow is a result of change in technology 
+• 
+Leslie Whitetried to explain process of social ev’n in terms of technology. Has 3 
+components techno-economic, organisational and ideational. Said culture changes due to 
+change in tech.  Primitive man used muscular energy but not its more mental.  
+• 
+William Ogburnevery technological innov’n when absorbed by society needs a support 
+system. To absorb automobile education system, family system, occupational system 
+undergoes change. Chain reaction/domino effect 
+• 
+Change in demographics with rise of tech. 5 stages of demographic transition 
+• 
+Gender equality and technology-easier for women participation &amp; emancipation (services 
+sector) 
+• 
+Education seen as a form of investment 
+• 
+Ecology and environment. 
+• 
+Work and leisure undergoes change. 
+
+225 
+Secularization: 
+• 
+Wallace and Bruce- define sec’n as diminishing social significance of religion.  
+• 
+Macionis historical decline in importance of supernatural and sacred 
+• 
+Decline In the authority of religious institutions in beliefs, values, practices, and processes by 
+which religious institutions and symbols legitimize support and justify various aspects of 
+society &amp; culture 
+• 
+BergerSec’n occurs @ 3 levels social, cultural and individual; social separation of 
+religion and state; cultural – arts, literature and philosophyindividualsecularization of 
+individual. 
+• 
+Bryan Wilsonsec’n process by which religious thinking, practice, institutions lose 
+significance- marriages being solemnised by courts and attendance in church decreasing.  
+• 
+HaralambosProving/disproving sec’n tricky because of diff defn of religiosity. He divides 
+religion into 2 typesinstitutional religion and general religion of beliefs and values. 
+• 
+At institutional level– 4 distinct types of sec’n:- 
+o Participation decline as sec’n 
+o Disengagement&amp; differentiation as way of sec’n of church from wider society 
+o Religious pluralism as a cause of sec’n 
+o Sec’n of religious instisWill Herbergchurch spreads Am values &amp; not rel 
+valuesBerger &amp;LuckmannAm undergone change in plausibility structure. 
+• 
+At general level- beliefs &amp; systems- 4 trends of sec’n 
+o GeneralisationParsonsAs relinstis specialized become more generalized 
+o IndividualismRobert BellahRel increasingly individual affair 
+o Transformation Max Weber Change to seular guides to action- Protestantism 
+o De-sacralisationSupernatural not controllingWeberDisenchantment thru 
+rationaliz’n 
+• 
+Weberincreased rationalization result in disenchantment 
+• 
+Durkheim integrative functions of society will be replaced by m’ship of professional 
+communities 
+• 
+Luckmann With increasing modern’n religion will not have same authority as in traditional 
+times 
+• 
+Sec’n today balance b/w extensive empirical evidence of rel in public domain &amp; increasing 
+evidence of increasing selectivity among individuals over religious norms, values &amp; 
+authority 
+• 
+Cognitive role of religion been taken over by science.  
+• 
+Earlier attendances in church high in order to socialize. Now with technology, many other 
+means to socialize 
+• 
+Malinowski-&gt;Religion has social and psychological roles. Social role is being taken up by 
+secular ideas but it continues to grow at psychological level (answer to fear and anxiety) 
+• 
+Parson-&gt; Existential puzzles which cannot be answered by science are answered by religion.  
+• 
+Secularization far less in third world countries: People seek worldly goals but resort to 
+religion to enhance the chances of fulfilling those goals. 
+
+226 
+Religious Revivalism: 
+• 
+Secularization Sociological debate (Giddens) to be used in religious revivalism 
+o Michael Maffesoli We live in times of tribestoday neo tribesexistence based 
+on shared identities commitment towards neo tribes lose, weak and short lived 
+need to come together something eternal about religion. 
+o DavieSec’nprocess not that simple diff kind of rel Europe attendance low but 
+people believing w/o belonging. Nordic countries attendance high but belonging 
+w/o believing. 
+ 
+Cannot be measured thru existing churchesexcludes new religions 
+ 
+Eastern societies little evidence of sec’nreligious fundamentalism &amp; 
+revivalism 
+o Berger Growing imp of religion in politics, contemporary societies undergoing re-
+sacralisation or revivalism 
+o Eg: As a protest against injustice (with no communism in picture, hindutva coming to 
+fill ideological vacuum against inequalities); functional for lower class- rachis 
+,dussehra for money etc. 
+o Third world countries-  Only technological component of modernity absorbed. 
+Globalized world has led to return to traditionalism in lot of ways.  
+o Answers existential questions and fills the moral vacuum.  
+Civil Religion: 
+• 
+Robert bellahCivil religion a quasi religious loyalty binding individuals in a basically 
+secular societyeg communism, excessive nationalism etc pol events, birthdays, 
+martyrdays etc. 
+• 
+After French Revn Religion of supreme being was found which worshipped rev’n 
+Fundamentalism 
+• 
+One way of religious revival is religious fundamentalism  
+• 
+Concept popularised by Cartis Lewis. 
+• 
+American Famous Scopes Monkey Trial, 1925 in which John Scopes was barred from 
+teaching human evolution for being against religion. Ultimately he won the case.  
+• 
+Revived in form of islamist and sikh fundamentalism in the 70s and 80s. 
+• 
+It is interesting to see that funamenalists make full use of technology though despise 
+modernity 
+• 
+Macionis 
+o Conservative religious doctrine 
+o opposes intellectualism &amp; worldly accommodation 
+o in favour of restoring traditional other worldly religion 
+• 
+HunterDistinctive features of fundam’m 
+o Interpret sacred texts literally 
+o Reject religious pluralism 
+o Pursue personal experience of God’s presence spiritual revival 
+o Opposes secular humanism 
+o Endorse conservative political goals 
+
+227 
+• 
+TN Madan 
+o Affirmation of inspiration, final authority of scriptures 
+o Not original impulse rather a reaction 
+o Intolerance of dissent 
+o Cultural critique of modern societies 
+o Appeal to tradition but in a selective manner 
+o Capture of political power 
+o Charismatic leadership 
+• 
+Largely a response of globalisation and comparatively a new phenomenon. 
+• 
+Traditionalism Vs fundamentalism F- spills to oter domains like politics; element of 
+activism present , inward looking and self producing; appears to be traditionalistic but isn’t, 
+sharp boundary between pure inside and polluted outside 
+• 
+Eg: Iranian Rev’n of 78-79 led by Ayotollah Khomeini </div><div class="src-title">Source: LEVELUP (pp. 103–107)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+● 
+However, “when the theory of anomie is elaborated in the middle of Suicide, it is…in most 
+respects a microsociological theory” (Marks 1974:331). For Durkheim ([1897] 1951), 
+disturbed and interrupted group life produces unregulated individuals with “insatiable 
+appetites” and “fevered imaginations” (254) 
+● 
+Gibbs and Martib (1964) - no adequate operational definition of social integration. 
+Durkheim fails to consider the issues of reliability and validity. Durkheim refers to 
+healthy and diseased societies - clearly a value judgment for someone who proclaims 
+himself a value free sociologist (positivist). Durkheim's reference to suicidal forces or 
+suicidogenic currents contradicts the scientific and factual approach of positivisms since 
+these forces are unseen and unmeasurable. Because these suicidal forces cannot be seen 
+or measured the theory cannot be falsified - no evidence can disprove it(Hence 
+Pseudoscience). 
+● 
+J.D Douglas questioned the validity of the statistics involved. Suicide stats are nothing 
+more than social constructions which only tell us about decision of coroner to label 
+certain deaths as suicide. Also, instead of quantitiative and comparative approach to 
+study suicide, researcher should examine Qualitative information from individual case 
+studies of suicide. In different cultures, suicides have different meanings. For example, 
+In a modern industrial society, a businessman kills himself coz his business has 
+collapsed, it is different from the suicide by an Eskimo who kills himself for the benefit of 
+society at a time of food shortage. We need to categorize suicides according to the 
+meanings involved in it rather than as a reaction to the external stimuli of 
+Industrialization. 
+● 
+Atkinson argues coroners have common sense theory of suicide. If information about the 
+deceased fits the theory, they will categorize it as suicide(documentary method). For 
+example, coroners looks for suicide note to see if it was suicide, particular modes of dying 
+are more or less likely to be interpreted as suicide. Road deaths are rarely interpreted as 
+suicide, whereas drowning, hanging are more likely to be seen as such. 
+RELIGION AND SOCIETY 
+Book: Elementary forms of Religious Life (1912) 
+Old gods are dead, and new ones are not yet born-Durkheim 
+Religion, according to Durkheim, is not a matter of individual belief or a belief in supernatural, 
+rather it is a social experience and so must have a social basis (not spiritual basis). Basically, for 
+Durkheim, religious practices and beliefs should not be critically evaluated since they are playing 
+a function of binding together which is more important. 
+Religion: Unified beliefs and practices, related to sacred- anything forbidden and set apart, 
+centering round which people constitute a moral community called as Church. 
+Background 
+ 
+Durkheim believed that the essence of all world 
+religion could be found by studying its simplest 
+form, in the simplest society- Clan society. 
+Therefore, he studied Totemism practiced by the 
+Arunta tribe(Aboriginals) of Australia.  
+ 
+Totem is the clan’s emblem, usually an animal or 
+a plant. It symbolizes the clan’s origins, identity, 
+and beliefs. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Individuals were known by their clan’s totem (e.g. Cuckatoo clan members were 
+cockatoos). 
+ 
+Therefore, totems are collective representation of a society’s shared beliefs.  
+ 
+Since Totem is a collective representation of the values/beliefs/identity of the group, the 
+totem is Sacred to them.  (How things become Sacred? To know the answer, keep reading). 
+ 
+The collective rituals and ceremonies bring people together and generate collective 
+effervescence that transcends profane into sacred. 
+ 
+These Melanesians used the word Mana to describe the impersonal force contained in 
+sacred things. 
+ 
+When a group/society worships sacred, it is actually worshipping itself. This is 
+totemic principle. 
+Collective Effervescence: When group of believers meet together for a ritual, festive, special 
+occasion, it forms a state that is highly charged, excited, and sensational; a state where we feel 
+we are part of something bigger than ourselves.  
+ 
+This helps in binding members and reaffirming solidarity. For Durkheim, religious 
+experience is always social. 
+ 
+It means totems (material social fact) are the material representations of the 
+immaterial force (collective effervescence).  Religion, being a social fact, can be 
+explained only by another social fact. He applied a basic approach of causality to Social 
+facts.  
+Why did Durkheim choose to study the most elementary religion (totemism)? 
+ 
+Scientific principle suggests that to explain something complex, we need to understand 
+its basic form. 
+ 
+Elementary forms allows for analysis of ‘essential’ features. 
+ 
+The practices of Arunta clan were representative of the most primitive forms of religion. 
+ 
+Early development can be observed and the change can be traced over time(evolutionary 
+and comparative analysis) 
+He concluded that Society is the source of all religion, and hence religion is nothing but society 
+apotheosized or divinity (society’s worship).  
+So how does Society create religion? 
+He argued that all societies divide the world into two 
+categories:’ Sacred ‘and ‘the profane’ (anything which is 
+ordinary, commonplace etc). Things defined as sacred form 
+the essence of religion. By Sacred things one must not 
+understand simply those personal things which are called 
+gods or spirits; rather a rock, a tree, a spring, a pebble, a 
+pen, a piece of wood, a  house, or even ideals like liberty/ 
+equality can be sacred.  
+What makes these ordinary things Sacred? 
+● 
+There is nothing inherent quality of a pebble or a tree which makes them sacred, rather 
+it is just a representation of collective belief and power which these objects hold in the 
+eyes of groups/communities/tribes which make them sacred. For example, a Cross is 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+just a cross, but the collective belief and collective rituals of the people makes it 
+sacred. 
+Functions of Religion: 
+1) Cohesion: It provides social solidarity/social cohesion through collective gathering and 
+rituals. 
+2) Discipline: Rituals encourage individuals to behave sociably and not simply pursue their 
+own selfish course of action. 
+3) Euphoric: Rituals generate a highly charged atmosphere (collective effervescence) 
+which could repair their damaged bonds,and restore normalcy in public life. 
+4) Cognitive functions: Religion is also a source of intellectual or cognitive capacities- our 
+ability to reason and think conceptually. 
+Does sacred exist even in the modern societies? 
+ 
+Unlike Evolutionary scholars who believed that religious norms will break down and 
+individualism will be the norm, Durkheim held that sacred would exist as long as human 
+exist since it serves a public function by providing a sense of social solidarity. 
+ 
+Religion would inevitably revive itself in new forms. He believed our societies will once 
+again experience times of creative effervescence and new ideas will surge up’, new 
+festivals, new symbols, new gods. Religion would always remain essential to all societies, 
+because religion brings stability and order to a society. Therefore, religion is a 
+conservative force. 
+● 
+The sacred lies at the heart of all progressive movements. Just think of the civil rights, 
+feminist and gay liberation movements, all of which sacralized the liberal ideals of 
+human rights and moral equality. Social progress is impossible without a shared 
+conception of the sacred (Different social movements in history sacralized different kinds 
+of ideals like gender equality, environmentalism, fraternity, transparency, accountability). 
+Figure 2Environemtal movements sacralizing the ideals of sustainability conservation of natural resources, limit to needs etc---&gt; 
+Laws like Environment Protection Act (SF), 
+Figure 3Moral community formed around sacred ideals of women empowerment and women friendly workspace) It forced 
+companies and institutions to introspect, constitute Internal Complaint Committee (ICC) and follow the Sexual Harassment of 
+Women at Workplace 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Certainly, football is a collective ritual – the fans join together, chant 
+the same songs, tattoo the sacred signs of the collective onto their 
+bodies, applaud the players when they kiss the badge, and even, in 
+some inarticulate way, see the team as transcending death.  
+Why does a man have to invent a sacred symbol like a totem? It 
+becomes easier to visualize and direct feelings of awe toward a symbol 
+than towards such a complex thing as a clan/society. 
+In sum, Totemism is the symbolic representation of the collective conscience, which, in turn, is 
+derived from the society. We can argue that sacred and society are one and the same. This is a 
+fairly clear cut in primitive society, and it remains true today. 
+However, he cautioned effervescence can lead to barbarism, bloodshed and attacks on 
+‘scapegoats’ led by a demagogue (not a simple individual, but a group incarnate and personified. 
+Durkheim asserted that a lack of social solidarity within society would not only lead 
+individuals to experience anomie, but might also encourage them to engage in extremist 
+politics. Why? Because extremist politics would satiate their desperate desire to belong. 
+We find the sacred among 
+hate 
+groups, 
+terrorist 
+factions 
+and 
+revanchist 
+political 
+movements. 
+Nationalism in its many 
+guises always entails a 
+particular 
+conception 
+of 
+the sacred, be it ethnic 
+(Hindutva nationalism) or Civic (secular nationalism).  
+What is sacred to Hindus (cow) may be profane (ordinary-just a piece of flesh) for Muslims and 
+vice versa. Hence Differential sacred consciousness may as well promote conflict. E.g. 
+Communalism. Even the Charlie Hebdo attacks can be considered as a clash of sacred 
+narratives, for example. Muslim radicals see the cartoons of the Prophet as taboo, and to French 
+Republicans, the Republic is sacred, and any attack on free speech is taboo. 
+That way religion is not helping to promote order and stability. Increasing diversity has 
+fragmented collective conscience, so there is no longer a shared value system for religion to 
+reinforce. 
+How would we have solidarity in modern societies then? 
+Modern societies are heterogeneous in nature as it consists of multiple religions, ethnicities, and 
+races, the modern totems like The Constitution, National Flag, National Emblem and ideals 
+like equality of opportunity and universalism can achieve the same kind of solidarity 
+since it gives everyone an identity over and above their primordial identities. Durkheim's 
+writings reveal that he saw patriotism as the civil religion of modern society. 
+Robert Bellah: in his book ‘Civil Religion in America’ argues that in modern secular states, 
+people are really worshipped society in a clear way. His example was Americanism. American 
+society coalesce around America itself, with symbols like flag, national anthem, famous historical 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+figures which are seen as sacred to them. Bellah called this Civil religion. While this might 
+not fit everyone’s definition of religion, it performs the same functions that Durkheim identified 
+and promotes social cohesion, order, stability and prevents radical change, again acting as a 
+conservative force. However, America has seen a long-term movement away from a unified, 
+public form of religion towards private forms of religion. Religion has become a form of 
+individual experience and has nothing to do with collective act of worship/moral integration. It 
+is an inner feeling, it is a matter of personal understanding of God, and has nothing to do with 
+society worship. The USA hosts a multitude of religions (private religion), but also an 
+overarching ‘civil religion’:  
+CRITICISM OF RELIGION 
+● 
+Being a functionalist, he primarily looked at functions of religion, and failed to look at 
+dysfunctions (conflicts) caused by religion. E.g. Shia-sunni war and Hindu-muslim 
+communalism shows Religion not only unites, it divides as well. 
+● 
+Durkheim’s theory may apply better to a small-scale societies with a single religion. It is 
+very difficult to apply it to large scale communities where two or more religions are in 
+conflict with each other, as it does nothing to help promote order and social stability. 
+● 
+Peter Berger: argues that instead of universal religion, modern societies have seen new 
+world religions like sects and cults which address the immediate needs of the 
+individuals (not society as a whole). 
+● 
+Evans-Pritchard argued that among the Azande of central Africa, sacredness might be 
+situational. Shrines erected for the purpose of ancestor worship in the middle of a 
+compound might serve as a focus of ritual offerings on some occasions but on others, 
+might be a convenient place for resting spears. 
+● 
+Jack Goody noted that many societies have no words that translate as sacred or profane 
+and that ultimately, just like the distinction between natural and supernatural, it was 
+very much a product of European religious thought rather than a universal applicable 
+criterion. 
+Benzene</div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Religion & Society</div><div class="hchain"><div class="step">Sacred-Profane</div><span class="arr">→</span><div class="step">Totemism</div><span class="arr">→</span><div class="step">Collective Effervescence</div><span class="arr">→</span><div class="step">Protestant Ethic</div><span class="arr">→</span><div class="step">Secularization</div><span class="arr">→</span><div class="step">Fundamentalism</div></div></div>
+</div></div></body></html>

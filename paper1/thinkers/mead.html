@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>G.H. Mead – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">George Herbert Mead (1863–1931)</h1>
+<div class="rev-strip"><b>Core Formula:</b> Symbols → Gesture → Play Stage → Game Stage → Generalized Other → Self (I + Me)</div>
+
+<h2>1. Development of Self</h2>
+<div class="vflow"><div class="node neutral">Preparatory Stage (Imitation)</div><div class="arrow">▼</div><div class="node alt">Play Stage – takes role of SIGNIFICANT OTHER</div><div class="arrow">▼</div><div class="node alt">Game Stage – takes role of GENERALIZED OTHER</div><div class="arrow">▼</div><div class="node">Self emerges: I (spontaneous) + Me (socialised)</div></div>
+
+<h2>2. I vs Me</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>'I'</th><th>'Me'</th></tr><tr><td><b>Nature</b></td><td>Spontaneous, creative, unpredictable</td><td>Socialised, normative, expected</td></tr><tr><td><b>Source</b></td><td>Individual impulse & agency</td><td>Internalised attitudes of others</td></tr><tr><td><b>Function</b></td><td>Drives novelty & change</td><td>Ensures conformity & stability</td></tr></table></div>
+
+<h2>3. Concept Tree</h2>
+<div class="tree"><span class="root">G.H. MEAD</span><ul><li><span class="branch">Symbolic Interactionism</span><ul><li><span class="leaf">Meaning arises through social interaction</span></li><li><span class="leaf">Significant symbols (language, gestures)</span></li></ul></li><li><span class="branch">Self</span><ul><li><span class="leaf">'I' – active, creative response</span></li><li><span class="leaf">'Me' – internalised social expectations</span></li><li><span class="leaf">Self is a PROCESS, not a thing</span></li></ul></li><li><span class="branch">Stages of Development</span><ul><li><span class="leaf">Play Stage → role-taking (single other)</span></li><li><span class="leaf">Game Stage → organised group (multiple others)</span></li><li><span class="leaf">Generalized Other → community norms</span></li></ul></li></ul></div>
+
+<h2>4. Revision</h2>
+<div class="kw-row"><span class="kw">Symbolic Interactionism</span><span class="kw">Significant Symbol</span><span class="kw">Generalized Other</span><span class="kw">I and Me</span><span class="kw">Role-Taking</span><span class="kw">Play Stage</span><span class="kw">Game Stage</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: G.H. Mead</div>
+<div class="hchain"><div class="step">Gestures</div><span class="arr">→</span><div class="step">Significant Symbols</div><span class="arr">→</span><div class="step">Play Stage</div><span class="arr">→</span><div class="step">Game Stage</div><span class="arr">→</span><div class="step">Generalized Other</div><span class="arr">→</span><div class="step green">Self = I + Me</div></div>
+<b>Criticism:</b> Ignores macro-structures (class, state), neglects unconscious motives<br>
+<b>Indian Link:</b> Dalit consciousness = reframing 'Generalized Other' from Brahmanical to assertive identity
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 140–147)</div><div class="src-excerpt">140 
+GH MEAD 
+ARTICLE ON MEAD 
+Mead's Analysis of Self and Society  
+Dr. Ari Santas1 
+Mead begins with the idea of the human organism as existing in a social context.  We are beings with 
+a certain physical form in an environment that is both precarious and stable.2  We are in need of 
+food, shelter and other basic goods and need each other's help to secure them.  Our youth need a 
+particularly long period of nurture and care from both parents and community (Mead, MSS, 241) 
+before reaching (relative) independence.  The combination of our instinctive drives towards food, 
+sex, and parenting and the long period of maturation to adulthood conspire to create a human 
+environment that necessitates interaction and cooperation.  It is out of this context of cooperation 
+and mutual need that the self emerges.3 
+Drawing on the work of Darwin and Wundt on the concept of a gesture, Mead explains how 
+self-consciousness—the first stage in the development of the self—emerges out of the use of 
+significant symbols.  Human beings, since they are in need of one another and therefore must live 
+amongst each other, must learn to anticipate what each other is doing by reading gestures as signs 
+of more overt behavior to come.   We read each other's facial expressions and bodily movements as 
+signs of behavior to follow, so when someone clenches his teeth and balls his fists, we know to 
+expect trouble.  On the other hand, when someone approaches with open arms and a smile we 
+(ordinarily) expect friendly interaction.  Gestures, in short, are attitudes, that is, the beginnings of 
+acts.  After some experience with them, we can read them as signs of something more, and adjust 
+our conduct accordingly.   
+But the capacity to read signs does not give us self-consciousness. As Hume showed us more 
+than two centuries ago, any being capable of sentience is capable of associating images and reacting 
+accordingly (Hume, An Enquiry Concerning Human Understanding, IX). The key to self-conscious for 
+Mead is in the concept of significance.  All gestures have meaning insofar as they can be read as 
+signs of something to come, but gestures take on significance, become significant symbols, as the 
+gesturer comes to recognize that the symbol is being used for the very purpose of showing that 
+1 . Excerpted from Santas, Ari, “Institutional Consequences of Mead’s Institutional Theory of Self,” in Geller 
+and Bube, eds., Conversations with Pragmatism (Rodolpi, 2002). 
+2.  I use the phrase 'precarious and stable' in the Deweyan sense (Dewey, Experience and Nature, Chap. II.) 
+3.  Unlike some of the neo-pragmatists (e.g., Rorty, Contingency), who argue that "convention goes all the way 
+down," Mead grounds his idea of the socially constructed self in a biological/environmental context. 
+
+141 
+there is something to come.  That is, significant symbols are gestures consciously made.  The 
+question, of course, is how we come to do this.  The common assumption has been that there is a 
+pre-existing self that is self-aware and decides to use these gestures in this way (because it is in his 
+or her interest, presumably to do so); but this is clearly wrong.  There is no self-interested party 
+already there, looking for tools to secure a better future for him or herself.4  For Mead, self-
+consciousness emerges as we come to respond to our own gestures at the same time as those 
+around us.  One of the peculiarities of the verbal gesture is that we can hear it as others do.  The fact 
+that we can hear ourselves makes for the possibility of a common response from speaker and 
+listener (whether or not the gesture is made in a conscious manner).  A baby, for instance, can upset 
+itself at the sound of its own cry, hearing it, interpreting it as a sign of distress, and responding to it 
+as such (thus creating at the same time an escalation of the original problem!).  Initially, the mutual 
+response to the gesture is no doubt unconscious, but after it happens a few times, the gesturer and 
+the audience recognize the similarity of response and begin to identify the two responses as a 
+common response.  What results is a simultaneous internalization of other and externalization of 
+self. That is, we see their response as our response and our response as theirs. 
+Mead calls this initial act of self-awareness the first stage in the development of self and 
+characterizes it as "taking the attitude of the other."5  This stage marks our ability to see ourselves as 
+others do.  Having internalized the other, we are now in a position to adjust our behavior to 
+accommodate the anticipated response of the other.  By the same token, having externalized the 
+self, we can also see others as ourselves and anticipate their behavior by comparing it to our own.  
+The result is the emergence of internal dialogue and the beginning of mental life. 
+This much is achieved by any child spoken to on a regular basis.  The first stage of self, self-
+consciousness, is present in anyone (or anything) capable of linguistic behavior.  The next stage—the 
+one that appears to be lacking in so many of us today—is the stage of the unified self.  This stage of 
+self is not one that exists as all or nothing, but as more or less.  The problem for us is primarily one of 
+how to get more (though sometimes, perhaps, less!).  
+A self, inasmuch as it takes the attitude of the other, acts in anticipation of the response 
+from that other.  This response to anticipation of response makes for a self that is dialectical, one 
+4.  Barbara Herrnstein Smith's interest theory of meaning is guilty of this mistake (see Herrnstein Smith, On the 
+Margins of Discourse, Chap. IV). 
+5.  What is interesting about Mead's view is that unlike traditional theories of mind, this one asserts that there 
+is no awareness of 'self' without an awareness of 'other' (and vice versa), that the self is not some ontological 
+given; yet unlike a typical behaviorist--who also denies the giveness of self--Mead does not try to explain away 
+the phenomenon of self-consciousness by appeal to reductionist biologism. 
+
+142 
+that is both subjective (spontaneous) and objective (conventional).  Mead expresses this dialectical 
+character of the self in terms of 'I' and 'me.'  The 'me' corresponds to an internalized other which 
+makes demands on us (by virtue of our anticipations), and the 'I' is what responds to those demands.  
+The 'I' is spontaneous and the 'me' is conventional.  Since we interact with more than one other, this 
+dialectical character is multiply complex.  For every association to which we belong there is a set of 
+anticipated responses that we are responding to.  That is, there is a 'me' demanding responses from 
+an 'I' for every other with whom we interact.  The self, then, is not merely the interaction of an 'I' 
+and a 'me', but a nexus of interacting 'I's and 'me's operating more or less simultaneously.6   
+Notice that Mead's dialectical picture of self is unlike the accounts given by Aristotle and 
+Kant in at least two ways.  First, there is not merely a dual self, but a nexus of interactions of 'I's and 
+'me's.  This recognition of multiple sub-selves accounts for the complex character of human 
+personality in a way that a dual conception cannot.  Second, the relation between 'I' and 'me' is fully 
+dialectical, that is, the self is a third7 emerging out of this interaction.  Both Kant and Aristotle had 
+identified the "true self" with reason and had viewed the other half of our dualistic nature as 
+somehow extraneous or corrupting; Mead, on the other hand, picks no favorites, but simply 
+acknowledges the complexity of the human self. 
+This view of self as complex nexus of sub-selves inverts some of our old questions regarding 
+personality.  In the past we might have been tempted to ask how multiple-personality and 
+schizophrenia are possible; the better question given the foregoing analysis is whether and how 
+there can be unity at all!  Perhaps this is what David Hume had in mind when he turned his gaze 
+inward in search of a self and declared that all he could find was a bundle of perceptions.  All one 
+needs to do is reflect on the various directions her roles are pulling her if she wants to feel doubtful 
+about who she is. 
+For Mead, the answer to the question of unity lies in the concept of the "generalized other."  
+To the extent that the various activities in which we engage have a common goal, or, end-in-view, 
+we shall interpret our various responses to the various demands eliciting them as many responses to 
+the same basic demand.  To the extent that these common goals are missing, we are likely to look 
+6.  An ambiguity in Mead here is whether there is one 'I' and many 'me's or many sets of 'I's and 'me's.  
+Presumably he had in mind a single 'I,' but there doesn't seem to be a reason for excluding the other 
+possibility.  Although the resolution of this ambiguity may have some bearing on the issue of unity, answering 
+such a question is beyond the scope of this essay. 
+7.  I use the term 'third' here in the Peircean sense.  Peirce argues that there are three categories of being: 
+Firstness, an immediate, unanalyzable present, Secondness, a lawless struggle in experience with the objects of 
+perception, and Thirdness, a source of meaning and law which is irreducible to either of the previous 
+categories (see Peirce, "The Principles of Phenomenology"). 
+
+143 
+upon each other as objects of indifference, at best, mistrust, at the worst.  Mead uses the game of 
+baseball to illustrate.  Players are required to do many things during a game.  A short stop must 
+catch the ground ball heading towards her, anticipating the throw to the awaiting first baseman,8 or 
+to second base (if there's a runner at first), or elsewhere as the situation demands.  There are a 
+variety of responses to a single event of a ground-ball-hit-at-short, though the idea in each case is 
+the same--retire the side.  As a hitter, the same short stop is required to perform actions quite 
+different from the acts of fielding, but the overall call to response is the same—to win the game.  
+Similarly, the various roles played by the players have a common end-in-view, so that the various 
+demands of the teammates have become internalized as instances of a general demand to win the 
+game.  We might even go beyond the winning mentality and see even the demands of the umpires 
+and members of the other team as general demands for excellence in athleticism and spirit.  Or we 
+might, on the other hand, fall into the common trap of hyper-individualizing our behavior. "Show-
+boating" is a relatively benign example of this, accepting bribes is a malignant one. 
+The internalization of general demands is what Mead calls "taking the attitude of the 
+generalized other."  This attitude is the key to unifying the disparate modes of behavior of an 
+individual into a unified body of conduct and what makes for the second stage of self: an individual 
+with a self-concept, with personal identity, or, character. 
+Unified conduct creates unified selves.  As the demands of the others solidify into common 
+goals, we generalize the internalized others into a generalized other.  What makes this organization 
+of demands possible is an organization of associations, what Mead calls an institution.  For every 
+generalized other whose attitude we take, there is an organization of activity--an institution--that 
+makes this possible.  Just as there are various selves working together to form an institution, there 
+are (by virtue of the institution) various sub-selves "working together" to form a unified self. 
+Society, on this account, is not merely a collection of individuals, and not merely an 
+organization of individuals; it is an organization of organizations of organized attitudes.  There are 
+sub-selves which themselves make up selves, which make up institutions, which in turn make up 
+"super institutions," or, society at large.  Society, in its most complex form, is the interaction of all 
+these entities.  Interestingly, every entity in the process can be characterized both as a self and as a 
+society, but this is only because Mead has blurred the distinction between self and society. 
+Such an account explains why Mead saw institutions as personal sort of entities, 
+organizations that could be called organisms, and really a type of self.  But we must be careful.  
+Mead did not follow Hegel in making the organic whole more important than the individual.  
+8. The fact that the ball is sometimes dropped because the fielder is looking towards first base instead of the 
+ball is testimony to this anticipation. 
+
+144 
+Although our task here is to find how one might acquire more unity in the self we have to 
+acknowledge that too much unity can be just as pernicious as not enough (actually, more pernicious, 
+given our long history of organized atrocity).   
+Liberals, libertarians, and anarchists tend to be suspicious of institutions, and for good 
+reason.  Institutions have always tended to be static beings, putting more emphasis on convention 
+and conformity that anything else.  The result has been a brutal uniformity imposing itself on 
+individuality and difference.  Less official institutions such as gangs and cults are also capable of 
+exploiting our desire for stability and unity for inappropriate purposes.  But the tendency towards 
+complete uniformity is nothing more than what it is—a tendency.  Institutions can also be dynamic 
+inasmuch as they can allow for growth and change within their organization.  What we need is a 
+balance, in both our institutions and in our personhood, between too much unity and not enough.  A 
+dynamic structure which finds this balance is Dewey's and Mead's ideal of democracy.  
+
+145 
+GH Mead- Self and identity 
+George Herbert Mead occupies a special position among those who are today recognized beyond 
+dispute as the classical sociological theorists. By the time of his death he had not published a single 
+book, and was scarcely known outside the circle of his students and immediate colleagues. 
+Moreover, he had never actually taught in the sociology faculty: his life's work was in the fields of 
+philosophy and psychology, and his sociological influence was at first almost entirely limited to the 
+course on social psychology that he gave for decades in Chicago.After Mead's death, the school of 
+`symbolic interactionism' played a decisive role in assuring his influence in sociology.Mead's main 
+service is to have developed a pragmatist analysis of social interaction and individual self-reflection. 
+Drawing on the work of Darwin and Wundt on the concept of a gesture, Mead explains how self-
+consciousness—the first stage in the development of the self—emerges out of the use of significant 
+symbols.Human beings, since they are in need of one another and therefore must live amongst each 
+other, must learn to anticipate what each other is doing by reading gestures as signs of more overt 
+behavior to come..   We read each other's facial expressions and bodily movements as signs of 
+behavior to follow, so when someone clenches his teeth and balls his fists, we know to expect 
+trouble. 
+Mead speaks of an `I ' and a `me'. The `I ' refers in the traditional philosophical sense to the principle 
+of creativity and spontaneity, but in Mead it also refers biologically to man's instinctual make-up.The 
+`me' refers to my idea of how the other sees me or, at a more primal level, to my internalization of 
+what the other expects me to do or be. If I encounter several persons who are significant references 
+for me, I thus acquire several different `me's', which must be synthesized into a unitary self-image 
+for consistent behaviour to be possible. If this synthesization is successful, the `self ' comes into 
+being: that is, a unitary self-evaluation and action-orientation which allows interaction with more 
+and more communicative partners; and at the same time, a stable personality structure develops 
+which is certain of its needs.Mead's model is oriented to dialogue between instinctual impulses 
+and social expectations.The 'me' corresponds to an internalized other which makes demands on us 
+(by virtue of our anticipations), and the 'I' is what responds to those demands.  Both Kant and 
+Aristotle had identified the "true self" with reason and had viewed the other half of our dualistic 
+nature as somehow extraneous or corrupting; Mead, on the other hand, picks no favorites, but 
+simply acknowledges the complexity of the human self.In Mead's model, action is made up of four 
+stages: impulse, perception, manipulation and (need-satisfying) consummation. 
+
+146 
+Symbols: 
+In Mead’s view, human though, experience and conduct are essentially social. Human beings 
+interact in terms of symbols, the most important of which are contained in language.  
+Role Taking: 
+In order for interaction to proceed, each person involved must interpret the meanings and 
+intentions of others. This is made possible by the existence of common symbols, but actually 
+accomplished by means of a process that Mead terms as Role Taking.Role-taking is a process of 
+imaginatively occupying the position of another person and viewing the self and the situation from 
+that person's perspective 
+Self: 
+According to Mead, there are two stages of development- play stage and game stage. In play stage, 
+infants and young children first of all develop as social beings by imitating the actions of those 
+around them. For example, they may play being a doctor, parent or a nurse. In doing so they become 
+aware that there is a difference between themselves and the role that they are playing of what 
+Mead calls as ‘significant others’ 
+As they grow, Children enter game stage and imitation takes a form of role taking in more 
+complicate games/situations. Mead calls it ‘taking the role of other’ or landing into the shoes of 
+other and learning what it is to be like that. where anticipation of an individual partner's behaviour is 
+no longer enough and action must be guided by the conduct of all other participants. They become 
+aware of their relationship with others. In doing so they see themselves in terms of collective view 
+point of the other players.It is only at this stage that children develop a concept of self.Children 
+achieve an understanding of themselves as separate agents from ‘me’- by seeing themselves 
+through eyes of others. 
+We achieve self-awareness, according to mead when we learn to distinguish between the ‘I’ and the 
+‘Me’. The ‘I’ is the unsocialized infant, a bundle of spontaneous wants and desires. ‘Me’, as Mead 
+used it , is the social self. INDIVIDUALS DEVELOP SELF CONSCIOUSNESS BY COMING TO SEE 
+THEMSELVES AS OTHERS SEE THEM.  
+A further stage of child development, occurs when child is about 8-9 years old when he starts taking 
+part in organized games. It is at this period that they develop a sense of values and morals according 
+to which social life is conducted. The individual actor must orient himself by a goal that is valid for 
+
+147 
+all the other actors – agoal which Mead, with its psychical foundations in mind - calls the 
+`generalized other'. 
+In Mead’s view, the development of consciousness of SELF is an essential part of the process of 
+becoming human being. It provides the basis of thought and action and the foundation of human 
+society. In Mead’s view thinking is simply an ‘inner conversation’. Thus, unless individuals are aware 
+of the self, they will be unable to converse with themselves and thought would be impossible. By 
+becoming SELF CONSCIOUS, people can direct their own actions by thought and deliberation. This 
+provides the basis for cooperative action in society. Individuals will become aware of what is 
+expected of them will tend to modify their actions accordingly. The will be conscious of the general 
+attitudes of the community, and judge themselves in terms of generalized other.  
+The self is reflexive, meaning a person can perceive herself as both the individual doing the acting 
+as well as the object on which action occurs.MEAD’S VIEW OF SOCIAL INTERACTION SEES HUMANS 
+BOTH ACTIVELY CREATING THE SOCIAL ENVIRONMENT AND BEING SHAPED BY IT.Society, on this 
+account, is not merely a collection of individuals, and not merely an organization of individuals; it is 
+an organization of organizations of organized attitudes.  There are sub-selves which themselves 
+make up selves, which make up institutions, which in turn make up "super institutions," or, society 
+at large.  Society, in its most complex form, is the interaction of all these entities.   </div></div></div></body></html>

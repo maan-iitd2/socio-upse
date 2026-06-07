@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Robert K. Merton – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Robert K. Merton (1910–2003)</h1>
+<div class="rev-strip"><b>Core Formula:</b> Middle-Range Theories → Functional Alternatives → Manifest/Latent → Strain → Deviance</div>
+
+<h2>1. Manifest vs Latent Functions</h2>
+<div class="table-wrap"><table><tr><th></th><th>Manifest (Intended)</th><th>Latent (Unintended)</th></tr><tr><td><b>Education</b></td><td>Transmit knowledge & skills</td><td>Child-care, peer socialisation, marriage market</td></tr><tr><td><b>Rain Dance</b></td><td>Produce rain</td><td>Strengthen group identity & solidarity</td></tr><tr><td><b>Reservation</b></td><td>Uplift disadvantaged groups</td><td>Caste identity mobilisation, creamy layer debate</td></tr></table></div>
+
+<h2>2. Strain Theory – Deviance Typology</h2>
+<div class="table-wrap"><table><tr><th>Mode</th><th>Cultural Goals</th><th>Institutional Means</th><th>Example</th></tr><tr><td><b>Conformity</b></td><td>✓ Accept</td><td>✓ Accept</td><td>Law-abiding middle class</td></tr><tr><td><b>Innovation</b></td><td>✓ Accept</td><td>✗ Reject</td><td>White-collar crime, corruption</td></tr><tr><td><b>Ritualism</b></td><td>✗ Abandon</td><td>✓ Accept</td><td>Bureaucratic rule-following</td></tr><tr><td><b>Retreatism</b></td><td>✗ Reject</td><td>✗ Reject</td><td>Drug addicts, dropouts</td></tr><tr><td><b>Rebellion</b></td><td>↺ Replace</td><td>↺ Replace</td><td>Revolutionary movements</td></tr></table></div>
+
+<div class="vflow"><div class="node alt">Cultural Goal: Material Success ('American Dream')</div><div class="arrow">▼</div><div class="node neutral">Unequal Access to Legitimate Means</div><div class="arrow">▼</div><div class="node warn">STRAIN / ANOMIE</div><div class="arrow">▼</div><div class="node">5 Adaptive Responses</div></div>
+
+<h2>3. PYQ Keywords & Revision</h2>
+<div class="kw-row"><span class="kw">Middle-Range Theory</span><span class="kw">Manifest Function</span><span class="kw">Latent Function</span><span class="kw">Dysfunction</span><span class="kw">Strain Theory</span><span class="kw">Deviance</span><span class="kw">Reference Group</span><span class="kw">Anticipatory Socialisation</span><span class="kw">Relative Deprivation</span></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Robert K. Merton</div>
+<div class="hchain"><div class="step">Middle Range</div><span class="arr">→</span><div class="step">Manifest/Latent</div><span class="arr">→</span><div class="step">Dysfunction</div><span class="arr">→</span><div class="step red">Goals vs Means</div><span class="arr">→</span><div class="step red">Strain</div><span class="arr">→</span><div class="step">5 Adaptations</div></div>
+<b>Indian Link:</b> Sanskritization = Reference Group theory; Corruption = Innovation mode; Reservation debates
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 127–139)</div><div class="src-excerpt">Robert K Merton- Intro and m
+What Weber is to Marx, that 
+mentor Pritrim Sorokin and cri
+universality and functional indis
+understand specific delimited co
+functions, both, manifest and lat
+building, as Parsons and Marx d
+analysis of such functions and 
+maturity levels of natural scien
+building universal theories. 
+Middle Range theory 
+From left to right, the weight on
+Merton is important for having 
+grand theory and pure descriptio
+as groups, social mobility, or ro
+paradigms are necessary steps
+somewhere between Weber a
+hypothesis type. Hence, he calle
+framework and guide to resea
+deviance and theory of referenc
+Manifest and Latent function
+Merton analyses different po
+mathematical relation, an occu
+‘vital or organic processes which
+It is the last connotation that 
+sociologist, when you use the te
+or a cultural practice intensifies t
+From Anthropologists: A.R. Rad
+in social sciences. ‘The function o
+plays in the social life as a who
+Parsons
+Marx
+Weber
+ROBERT K MERTON 
+middle range theories 
+Merton is to Parsons. Merton studies Parsons
+iticizes his works which are based on Functio
+spensability. Merton, builds what he calls, midd
+oncepts in society which can have functions, dy
+tent. Hence, he thought that concern of sociolog
+did, but to understand the daily social problems 
+dysfunctions. He asserts that sociology is no
+nces and hence should take baby steps in that 
+ ‘theory formation’ reduces. 
+coined the phrase ‘theories of the middle range
+on, which cover certain delimited aspects of soc
+le conflict).According to Merton, tools of logica
+s in constructing such theories of the middle 
+and Positivists as he placed his theories betw
+ed it a middle range theory. According to Merton
+arch to study social phenomena in a systema
+e group are examples of MR theories.  
+ns 
+ssible meanings of functions. It can be a f
+pation, activities assigned to incumbent social 
+h contribute to the maintenance of the organism
+Merton is most interested in and studies in s
+erm ‘function’, it means you are referring to how
+the cohesiveness of the society. 
+dcliffe-Brown, the noted social anthropologist, u
+of any recurrent activity’, according to Radcliffe-
+ole and therefore the contribution it makes to 
+127 
+Merton
+Positivists
+s in detail under his 
+nal unity, functional 
+dle range theories to 
+ysfunctions and non-
+gy is not grand theory 
+through net balance 
+ot even close to the 
+direction instead of 
+e’ — middle between 
+ial phenomena (such 
+l classification called 
+range. Merton lies 
+ween Ideal type and 
+n, theory should be a 
+atic way. Theory of 
+festive gathering, a 
+status may refer to 
+m’ as used in science. 
+sociology. Thus as a 
+w a social institution 
+used this connotation 
+-Brown, ‘is the part it 
+the maintenance of 
+
+128 
+structural continuity’. According to Malinowski, another noted anthropologist, the function of social 
+or cultural items is the part they play within the integral system of culture by the manner in which 
+they are related to each other within the system. 
+Thus, Merton believes that (i) Society is not chaotic and made up of different parts of the social 
+structure- economic, political etc which are integrally related (ii) They have certain roles to play 
+which contribute to its continuity and maintenance of the inherent structure. 
+Merton says that the concept of function involves the standpoint of the observer, not necessarily 
+that of the participant. In other words, social function refers to observable objective consequences, 
+not subjective dispositions. A school child may think that he goes to school because he finds his 
+friends there; but the function of school is something else; it is to add to and aid in the growth of 
+knowledge that the society needs in order to sustain itself. Thus, functions are those observed 
+consequences, which make for the adaptation or adjustment of a given system. 
+But not everything helps to make for the adaptation of a system. Dysfunctions, according to Merton, 
+are those observed consequences, which lesson the adaptation or adjustment of the 
+system.Example, Modern India, intends to be mobile, democratic, participatory and egalitarian. In 
+such a society the institution of caste, far from having a function, has dysfunctions. Instead of 
+intensifying the democratic ideal, caste tends to lessen the degree of mobility, democratisation and 
+participation. That is why, castes may be classified as dysfunctional. 
+Merton argues that society is divided into groups and sub-groups and what is functional for a 
+particular group may be dysfunctional for others. Moreover, nothing is indispensable; there are 
+always functional alternatives and equivalents. 
+Manifest functions are visible, obvious, intended and recognised whereas latent functions are 
+unobvious but may be also functional/dysfunctional. For example, taking a page from Durkheim’s 
+analysis of punishment. Its manifest function is to prevent criminal from deviant behaviour in future 
+but the latent function would be intensification of faith of society in conscience collective. Similarly, 
+Hopi Rain Dance may not lead to rain but it will definitely promote solidarity among the Hopi 
+community.  
+Thus, Merton argues that opening doors of analyses to latent functions and dysfunctions, prevents 
+extremes of conservatism and radicalism and also brings out meaningfulness out of seemingly 
+irrational behaviour. Thus, a sociologist should not sway in the study of a single aspect but do a net 
+balance analysis of functions, dysfunctions and non-functions of a social practice. Thus new horizons 
+will begin to emerge, realms of sociology will expand and established morals will be challenged. 
+
+129 
+Postulates of functional analysis 
+Merton goes beyond the boundaries of traditional functionalism which considers functional unity, 
+universalism and indispensability and gives new insights on these postulates.  
+• 
+Functional unity: It is implicit in this postulate that social function has a certain kind ofunity 
+and all parts of the social system work together with a sufficientdegree of harmony or 
+internal consistency.But in a modern complexsociety, the postulate of functional unity, as 
+Merton argues, needs to beredefined. First, Merton doubts whether all societies are solidly 
+integratedand hence every culturally standardised practice or belief is functional forthe 
+society as a whole. Secondly, Merton wants the sociologists to rememberthat social usages 
+or beliefs may be functional for some groups anddysfunctional for others in the same 
+society.For example: Majority fundamentalism in religion can prove to be disastrous for 
+minority religion followers.As a result, the functionalists, says Merton, ought to specify 
+theunit for which the given social or cultural item is functional 
+• 
+Functional universalism:This postulate holds that all social or cultural forms have positive 
+functions. But Merton argues that an item a social belief or a cultural practice may have 
+dysfunctions also.And it may happen that a net balance of functional consequences 
+isnegative, not positive. For example Cricket may promote patriotism in Indo-Pak matches 
+but it may intrigue into space needed for development of other sports in India and stardom 
+of the cricketing world can actually pull the culture of sports down. Hence, both functions 
+and dysfunctions need to be studies before arriving at any conclusion. 
+• 
+Functional Indispensability: 
+Implicit in this postulate is the belief and Malinowski asserts it that whatever fulfils some 
+vital function, be it a custom, a cultural practice, is indispensablein that society. In other 
+words, all that persists in a society is indispensableand nothing, it seems, can be altered. 
+A functional analyst, Merton says, should assume that nothing, in fact, is indispensable. 
+There are functional alternatives, equivalents or substitutes.In other words, the same 
+function served by a given item, under changedcircumstances, may be fulfilled by another 
+item. For example, in modernsocieties where women too work outside the home, some 
+functions of thefamily such as, childcare can be performed by other institutions like 
+creches,daycare centres, and so on.Another example: Education system which is impersonal, 
+one sided and where student is a passive recipient, may get endorsement from its backers 
+for imbibing discipline and obedience in the students. But Paul Freire, in his master work 
+‘Pedagogy of the oppressed’ argues thatthere is an alternative form of education, dialogical 
+
+130 
+education, in which both the student and the teacher are equally active, which is more 
+creative and more humane. 
+Paradigm for functional analysis and Parson’s pattern variable versus Merton’s paradigm 
+According to Merton, tools of logical classification called paradigms are necessary steps in 
+constructing such theories of the middle range. The paradigm brings out into open the array of 
+assumptions, concepts and basic propositions employed in a sociological analysis. It reduces the 
+possibility of randomness and arbitrariness in sociological research.A paradigm for functional 
+analysis therefore helps to make clear how to conduct functional analysis, what to study, what to 
+emphasise upon and how to locate one’s analysis in the ideological struggle between conservatism 
+and radicalism. Merton says that something that is a regular practice can be included for functional 
+analysis but not idiosyncrasies or peculiarities of a single individual. Hence it has to be a regularised, 
+patterned and standardised social practice. 
+Parsons on the other hand treats theory in a very general and abstract manner. He favours a 
+rigorous logical method of classification of concepts in his formulation of “pattern variables” or 
+“types of orientations”. He develops a universal theory which explains all actions across time and 
+space. It places undue emphasis on functionality and integration of social actions which Merton 
+questions. 
+
+131 
+Robert K Merton and study of deviance 
+Norms are prescribed standards which guide and regulate behaviour. They are accepted by the 
+group and shared by group members. For this reason, it is only with reference to norms that we can 
+speak of, or define deviance. Deviance essentially refers to that behaviour which departs from some 
+norms or standard of behaviour. 
+It is not easy to define deviance because it is not easy to define norms which are different in 
+different societies. For example, prostitutionmay be viewed as well as defined by law as deviant 
+behaviour in India and USA. 
+Deviance can be interpreted only in the socio-cultural context in which it occurs. Deviance is not 
+absolute but relative to the social expectations, norms and rules of a particular society.Thus, 
+deviance can vary with time, culture and social position 
+Types of deviance: 
+Different scholars classify deviance under three categories: 
+1. 
+Cultural and Psychological Deviation: In cultural deviation one departs from the norms of a 
+culture, while the psychological deviant deviates from the norms in personality organisation, for 
+example, the psychotic and neurotic. 
+2. 
+Individual and Group Deviation: In individual deviation, the person deviates from the norms 
+of a sub-culture. For example, a boy belonging to an educated and respected family takes to drugs 
+and becomes a school dropout. In group deviation, the deviant sub-culture has norms which are 
+condemned by the conventional morality of the society, for example, a street-corner gang of 
+unemployed youth indulging in all sorts of unlawful activities. 
+3. Primary and Secondary Deviation Social Deviance: Primary deviance refers to the violation of 
+social norms committed by a person who is not labelled as a deviant, and who is basically a 
+conformist in his or her life. The deviant act is trivial or tolerated or concealed so that one is not 
+identified as a deviant. For instance, slipping an extra apple into the shopping bag without paying for 
+it etc. Secondary deviation is that which follows from one’s public identification as a deviant. One is 
+labelled as a deviant. The labelling process is often the point of no return in the development of 
+deviance. It leads to isolations, possible dismissal, ostracism and sometimes even imprisonment. 
+Theories of deviance: 
+Scientists have offered a variety of theories to explain deviance. Biological theories tend to focus on 
+hereditary, anatomical or physiological factors (mesomorph, ectomorph and endomorph). 
+Psychological explanations tend to discuss personality, movies, aggression, frustration, and other 
+
+132 
+subjective factors (eg, Sigmund Freud theory links deviance with super ego). Sociologists usually 
+emphasise socio-cultural factors. Some of these explanations have more empirical support than 
+others. 
+Sociological Theories of deviance: (i) Anomie theory (ii)Socio-cultural learning theory (iii) Labelling 
+theory and (iv) Conflict theory 
+(I) 
+Anomie theory: 
+Anomie refers to a social and cultural condition in which there is either conflict of norms or 
+ambivalent orientation towards norms. The credit for bringing out the implications of anomie for a 
+general theory of deviant behaviour goes to the American sociologist, Robert K. Merton (1968). He 
+aimed at showing how some social structures exert a definite pressure upon certain persons in the 
+society, to engage in non-conforming rather than conforming conduct. Merton attempted to specify 
+the social and cultural situations which generate varying ratesand types of deviant behaviours in 
+different social structures. 
+He identified two important elements of social and cultural structures:  
+(i) Culturally prescribed goals: These culturally prescribed goals are held out as legitimate objectives, 
+for all the members of the society. The members are supposed to strive for these objectives. 
+(ii) Actual structures: provide the accepted modes or ways of reaching these goals. They are 
+normatively controlled means to pursue the ends. It also depends upon what Merton calls, 
+Opportunity structure in society. As these opportunities are unequally distributed there is unequal 
+access to legal means to achieve goals. 
+Thus cultural goals are held out equally for all whereas institutional means to achieve them are 
+not equally available.This differential access to legitimate means and opportunities to achieve 
+goals results in strain, namely, a sense of frustration and injustice.Deviant behaviour can be seen 
+as a symptom of this strain.When people are unable to realise the culturally prescribed aspirations, 
+through socially structured avenues which are not equally available to them, they may adopt 
+alternative, illegitimate means to achieve them. 
+Thus Merton propounds that deviance is present in so called normal people and is a result of 
+mismatch between culturally prescribed goals and means.The term anomie, derived from Émile 
+Durkheim, for Merton means a discontinuity between cultural goals and the legitimate means 
+available for reaching them. Merton believes that all subscribe to the American Dream, but the 
+
+133 
+ways in which people go about obtaining the Dream are not the same because not everyone has the 
+same opportunities and advantages as the next person. 
+Merton's Paradigm of Deviant Behaviour
+Attitude 
+to 
+Goals 
+Attitude 
+to 
+Means 
+Modes 
+of 
+adaptation 
+accept
+accept
+Conformity
+accept
+reject
+Innovation
+reject
+accept
+Ritualism
+reject
+reject
+Retreatism
+reject/accept
+reject/accept
+Rebellion
+1. Conformists: attaining of societal goals by socially accepted means eg. IAS prep 
+2. Innovators: Innovators find and create their own way to go about obtaining what they want, and 
+a majority of the time, these new ways are considered to be socially unaccepted and deviant. Eg: 
+Kejriwal 
+3. Ritualists: Ritualists continue to subscribe to the means, but they have rejected the overall goal; 
+they are not viewed as deviant. 
+4. Retreatists: Retreaters want to find a way to escape from everything and therefore reject the 
+goals and the means and are seen as deviant.Eg: Taliban 
+5. Rebellions: Rebellion is a combination of rejection of societal goals and means and a substitution 
+of other goals and means. They are also seen as deviants.Eg: revolutionaries during British Raj. 
+Therefore, Merton developed a middle range theory to explain deviance present in various forms. 
+This theory would not be applicable in normless societies, but present where uniform norms and 
+values are present.  
+
+Criticism of this theory: 
+• 
+Different goals: Critics a
+shared by the entire soc
+aim for the same goals. 
+• 
+Different Responses: Th
+choose one response, w
+• 
+Serious Crimes: Some 
+behaviour of hippies in t
+• 
+Society’s reaction- Othe
+reactions in the develop
+(II) Socio-cultural Learning Theo
+(a) Sub-Culture or Cult
+culture”. 
+(b) The Differential As
+some people attracted 
+involvement’s are know
+criminals is a necessary c
+(III) Labelling Theory: 
+Labelling theory looks sp
+directs attention to the 
+Secondly, the role of tho
+variable in creating or le
+(IV) Conflict Theory: 
+argue that it wrongly assumes that a single syste
+ciety. The goals are different for different people
+he critics point out that it has also failed to expla
+while others choose a different one.  
+have been pointed out that certain types of
+the 1960s-have not been accommodated in his a
+er critics argue that Merton’s theory ignores the i
+pment of deviance 
+ories: 
+ture Transmission Theory: They simply mean 
+sociation Theory: Devised by Sutherland, to u
+to deviant behaviours while others are not. The
+wn as “differential association”. He did not belie
+condition for a person to become deviant. 
+pecifically at the consequences of labelling a pers
+fact that social deviance, as defined by social n
+ose involved in labelling a person as deviant, is it
+eading to deviance. 
+134 
+m of cultural goals is 
+e. Everyone does not 
+ain why some people 
+f deviance-rape, the 
+nalysis.  
+influence of society’s 
+“a culture within a 
+understand Why are 
+e variations in group 
+ve that contact with 
+son “deviant”.First, it 
+orms, is relative and 
+tself an independent 
+
+135 
+Conflict theory argues that most societies have many groups which have different, often 
+conflicting values. The strongest groups in a society have the power and authority to define 
+the values of weaker and subordinate groups as deviant. 
+Difference between Non-conformist and a deviant 
+First, unlike the criminal, the non-conformist announces his dissent. Secondly, the non-conformist is 
+not an opportunist. They challenge the legitimacy of the norms and expectations and reject them. 
+But the criminal does not have the courage to reject their legitimacy. He does not agree thattheft is 
+right and murder virtuous, he or she simply finds it expedient to violate the norms and evade them. 
+Thirdly, the non-conformists believe that they are gifted with a ‘higher morality’ and want to alter 
+the norms of the group accordingly. The criminal does not have, however, any such vision of 
+morality. 
+The fact that the non-conformist “tends to elicit some measure of respect” implies that the 
+membership group begins to become uncertain about itself, about its norms, and values. 
+
+136 
+Robert K Merton and study of Reference Group 
+Elaborated and substantiated it in his famous book (1949) Social Theory and Social Structure. 
+A person to lead a normal existence is not to live in isolation. He lives amidst relationships and 
+giveshisconsent to the expectations of the groups to which he belong. 
+Reference Group: 
+A reference group is one to which a person always refers in order to evaluate his achievements, his 
+role performance, his aspirations and ambitions. It is only a reference group that tells him whether 
+heisright or wrong, whether whatever he is doing;he is doing badly or well. These reference groups 
+can be (i) membership groups of which a person is part of or (ii) even non-membership groups. The 
+fact, therefore, is that not solely membership groups, even non-membership groups act like 
+reference groups. Human beings look at themselves not solely through the eyes of their group 
+members, but also through the eyes of those who belong to other groups. 
+Concept of Relative Deprivation 
+Merton’s understanding of relative deprivation is closely tied to his treatment of reference group 
+and reference group behaviour. Essentially, Merton speaks of relative deprivation while examining 
+the findings of The American Soldier, a work published in 1949.Happiness or deprivation are not 
+absolutes, they depend on the scale of measure as well as on the frame of reference.Merton gives 
+an example of a married soldier who is serving at a distant land. Now his unmarried associates in the 
+army are relatively free. They don’t have wives and children, so they are free from the responsibility 
+from which married soldiers cannot escape. In other words, married soldiers are deprived of the kind 
+of freedom that their unmarried associates are enjoying. Likewise, the married soldier feels deprived 
+when he compares himself with his civilian married friend.Because the civilian friend can live with 
+his wife and children and fulfil his responsibility. The married soldier therefore, feels deprived that 
+by virtue of being a soldier he cannot afford to enjoy the normal, day to day family life of a civilian. 
+Concept of group: 
+Merton speaks of three characteristics of a group and group memberships. 
+• 
+First, there is an objective criterion, viz., the frequency of interaction. In other words, the 
+sociological concept of a group refers to a number of people frequently interact with one 
+another. 
+• 
+A second criterion is that the interacting persons define themselves as members. In other 
+words, they feel that they have patterned expectations or forms of interaction, which are 
+morally binding on them and on other members. 
+
+137 
+• 
+The third criterion is that the persons in interaction are defined by others as ‘belonging to 
+the group’. These others include fellow members as well as non-members. 
+Nation, for example, is a collectivity, not a group, because all those who belong to a nation do not 
+interact with one another. Nation as a collectivitycontains groups and sub-groups within it. 
+Anticipatory Socialisation 
+Merton speaks of anticipatory socialisation in the context of non-membership reference groups. It is 
+like preparing oneself for the group to which an individual aspiresbut does not belong. It is like 
+adopting the values, life-styles of a non-membership reference group. For an individual, says 
+Merton, anticipatory socialisation ‘may serve the twin functions of aiding his rise into that group and 
+of easing his adjustment after he has become part of it’. 
+Marginal man: Anticipatory socialisation can be dysfunctional if it exists in a relatively closed 
+social structure. For example, if a village boy aspires to get into a privileged school. He goes for 
+anticipatory socialisation by trying to imitate the smartness of the students of that school. If the 
+system is open and he is able to get into that school that anticipatory socialisation will be helpful but 
+if the system is too closed and keeps him away from admission, he will become what Merton calls – 
+a marginal man. In a closed system, Merton observes, an individual is unlikely to choose non-
+membership group as a reference group.  
+Positive and Negative Reference Groups: 
+Reference groups, says Merton, are of two kinds. First, a positive reference group is one, which one 
+likes and takes seriously in order to shape one’s behaviour and evaluate one’s achievements and 
+performance. Secondly, there is also a negative reference group which one dislikes and rejects and 
+which, instead of providing norms to follow, provokes one to create counter-norms. 
+Merton and sociology of science: 
+Merton carried out extensive research into the sociology of science, developing the Merton Thesis 
+explaining some of the religious causes of the Scientific Revolution, and the Mertonian norms of 
+science, often referred to by the acronym "Cudos". This is a set of ideals that are dictated by what 
+Merton takes to be the goals and methods of science and are binding on scientists. They include: 
+• 
+Communalism – the common ownership of scientific discoveries, according to which 
+scientists give up intellectual property in exchange for recognition and esteem. 
+• 
+Universalism – according to which claims to truth are evaluated in terms of universal or 
+impersonal criteria, and not on the basis of race, class, gender, religion, or nationality; 
+• 
+Disinterestedness – according to which scientists are rewarded for acting in ways that 
+outwardly appear to be selfless; 
+
+138 
+• 
+Organized scepticism – all ideas must be tested and are subject to rigorous, structured 
+community scrutiny. 
+Merton introduced many relevant concepts to the sociology of science, including 'obliteration by 
+incorporation' (it occurs when at some stage in the development of a science, certain ideas become 
+so accepted and common-use that their contributors are no longer cited eg periodic table by 
+Mendeleev, Self-fulfilling prophecy by Merton).  
+Matthew Effect: New focus on the social organization of science led Merton to study the reward 
+system in science, priority disputes between scientists, and the way in which famous scientists often 
+receive disproportionate credit for their contributions, whereas lesser known scientists receive less 
+credit than their contributions actually merit. 
+Self-fulfilling prophecy: Merton's concept of the self-fulfilling prophecy stems from the Thomas 
+theorem, which states that "If men define situations as real, they are real in their consequences.’’ 
+Merton gives an example of this.There’s a bank which is functioning normally. Then one day, a large 
+number of customers come to the bank at once—the exact reason is never made clear. Customers, 
+seeing so many others at the bank, begin to worry. False rumours spread that something is wrong 
+with the bank and more customers rush to the bank to try to get some of their money out while they 
+still can. The number of customers at the bank increases, as does their annoyance and excitement, 
+which in turn fuels the false rumours of the bank's insolvency and upcoming bankruptcy, causing 
+more customers to come and try to withdraw their money. At the beginning of the day, the bank 
+was not insolvent. But the rumour of insolvency caused a sudden demand of withdrawal of too 
+many customers, which could not be answered, causing the bank to become insolvent and declare 
+bankruptcy. 
+Therefore, their behaviour is determined in part by their perception and the meaning they ascribe to 
+the situations they are in, rather than by the situations themselves. 
+Role model and reference individual: 
+The reference individual has often been described as a role-model. Yet, says Merton, there is a 
+difference. The concept of role-model can be thought of as more restricted in scope, denoting a 
+more limited identification with an individual in only one or a few selected roles. But the person who 
+identifies himself with a reference individual will seek to “approximate the behaviour and values of 
+that individual in his several roles”. 
+
+139 
+Merton and Parson’s critique 
+Common Elements 
+• 
+Both considered sociology to be a scientificdiscipline. 
+• 
+Both Parsons and Merton have followed a functional approach of analysisin their sociology 
+• 
+Both Parsons &amp; Merton have dealt with concepts of role, status,social 
+structure,socialsystem,group. 
+Differences: 
+• 
+Parsons has a universal and generalapproach to theory in sociology. His conceptual schemes 
+are more abstractand relatively free from the limitations of space and time. Merton, on 
+theother hand, takes a more modest view of sociological theory. 
+• 
+But functionalism as dealt with by Merton is located intime and space. It deals with empirical 
+reality. He places functionalism differently in complex societies that what is advocated by 
+Malinowski and Brown. Parsons concepts of functionalprerequisites such as “adaptation”, 
+“goal-orientation”, “integration” and“latency” are independent of time orplace. 
+• 
+Approaches the problem more cautiously emphasising the need forlimitations of empirical 
+verification of hypotheses.Parsons on the other hand treats theory in a very general and 
+abstractmanner. 
+Criticism: 
+• 
+over-dependence of functionalism on the assumption that a social system is based on 
+principles of agreement or consensus.It thus neglects aspects of dissent and conflict in the 
+social system. </div><div class="src-title">Source: LEVELUP (pp. 160–175)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+4. SOCIOLOGICAL THINKERS 
+Both Parsons and Merton considered sociology to be a scientific 
+discipline. But both of them had a different vision of sociology. 
+Although both Merton and Parsons are associated with Structural 
+functionalism, there are important differences between them. 
+Talcott Parsons 
+Robert Merton 
+While 
+Parsons 
+advocated 
+the 
+creation of Grand, overarching 
+theories  which  could  explain 
+each and every aspect of reality, 
+Merton favored more limited, middle range theories 
+(explained in the next section). 
+Parsons had never Read Marx (at 
+least, that’s what he claimed). 
+Merton had not only read Marx, but he was more 
+favorable toward Marxian theories. That’s why 
+Merton, unlike Parsons, talked about dysfunctions as 
+well. In fact, Merton can be seen as having pushed 
+structural functionalism more to the left politically. 
+Parsons focused 
+on 
+Manifest 
+functions only. 
+Unlike Parsons who focused on Manifest functions 
+only, Merton was more interested in uncovering latent 
+functions of social activities and institutions. 
+Traditional Functionalists had 
+generally restricted themselves 
+to the analysis of the society as a 
+whole. 
+But Merton made it clear that there must be levels of 
+functional analysis. It means analysis could also be 
+done on an organization, institutions, or a group. For 
+example, rather than seeing whether poverty is 
+functional for the society as a whole, we should ask 
+about functions and dysfunctions of poverty for political 
+elites, corporates, poor families, traditional Dalit 
+families, rich families etc. 
+Also he believed that any object that represents a 
+standardized item, can be subject to structural 
+functional analysis. E.g. Social roles, institutional 
+patterns,  social  processes,  norms,  social  structure, 
+devices for social control. 
+Parsons has a universal and 
+general approach to theory in 
+Sociology.    His    conceptual 
+schemes 
+are 
+free 
+from 
+the 
+limitations of time and space. 
+Merton, on the other hand, takes a more modest view 
+of sociological theory. Functionalism dealt by Merton 
+is located in time and space. It deals with empirical 
+reality 
+Parsons described social change 
+within the social system as well 
+as change of social systems. 
+Merton however, has given theory of social change 
+within the system and has largely ignored the changes 
+of social systems 
+LevelUP IAS
+Benzene
+Sociology Foundation (2023-24) 
+Handout #10 
+Batch - 3.0
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+MERTON’S REACTION TO STRUCTURAL FUNCTIONALISM 
+Structural functionalism had its origins in the work of two anthropologists: Malinowski and 
+Radcliffe-Brown. Both of these writers found that functionalism was a valuable method for 
+analyzing societies that were 'anthropologically strange' and used the method in their field work. 
+Malinowski, in his book Argonauts of the Western Pacific examined the people of Trobriand 
+Island. Radcliffe Brown undertook a study of The Andaman Islanders; again a Pacific people. 
+Both writers develop, in their work, the central themes of functionalism: namely functional unity; 
+universality and indispensability. They both claim that their field work exemplifies the nature of 
+functional analysis. However the nature of functional analysis remained unclear rather than 
+problematic until the careful analysis conducted by Merton in his paper 'Manifest and Latent 
+Functions' reprinted in Social Theory and Social Structure (1968). 
+Since 1980s, the popularity of Functionalism has waned as its limitations have become apparent. 
+Though it is not true of Merton, many functionalist thinkers focused on stability and social order, 
+minimizing social divisions based on class, race, caste, and gender. RK Merton criticized three 
+basic postulates of functional analysis as developed by anthropologists such as Malinowski 
+and Radcliffe Brown 
+Postulates of Functional analysis 
+Merton’s critique 
+Functional Unity: All parts of society as seen 
+to work together for the maintenance of 
+society as a whole as well as for individuals in 
+society 
+Merton says that parts of society should be 
+analysed 
+at 
+multiple 
+levels- 
+Social 
+institutions, groups, individuals. All are parts 
+of society. All may not be integrated to each 
+other. For example, there may be 
+ 
+conflict between institutions, 
+ 
+conflict between groups, 
+ 
+conflict between individuals, 
+ 
+conflict 
+between 
+institutions 
+and 
+groups 
+ 
+conflict 
+between 
+groups 
+and 
+individuals. 
+Institution 
+such 
+as 
+religion, 
+which 
+is 
+universally 
+integrative 
+in 
+simpler 
+tribal 
+societies, may cause disharmony in our own 
+society where there are many religions, which 
+often compete against one another. So religion 
+instead of being functional (integrative), may 
+become 
+dysfunctional 
+(disintegrative) 
+in 
+society. 
+Functional unity is a matter of degree. Its 
+extent must be determined by investigation 
+rather  than  simply  beginning  with  the 
+assumption. 
+Functional 
+Indispensability: 
+certain 
+institutions are indispensable to society and 
+no other structures and functions could work 
+quite as well as those currently found in 
+society. Here Merton has drawn the idea of 
+structural differentiation from Parsons. 
+It’s not clear whether Malinowski asserted 
+indispensability of the function or of the item 
+(belief, culture, custom, social institution) 
+fulfilling the function or both. 
+Items are not indispensable, but functions are 
+definitely indispensable. There are always 
+alternatives present. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+ 
+Some functions of the family such as, 
+childcare can be performed by other 
+institutions 
+like 
+creches, 
+daycare 
+centres, and so on. 
+ 
+Communism can provide a functional 
+alternative to religion. 
+ 
+Single 
+mothers, 
+fathers, 
+other 
+relatives, nannies, and day cares may 
+all provide functional alternative to the 
+mother in the Parsons model. 
+ 
+The need for stabilization of adult 
+personalities may be met in a variety 
+of 
+ways 
+– 
+friends, 
+room-mates, 
+associates,  professional counsellors, 
+same-sex couples, etc. 
+Functional 
+Universality: 
+Functional 
+universality states that every social and 
+cultural forms have positive functions 
+Not every structure, custom, idea, and belief 
+and so forth has positive functions. He argues 
+that the parts of society should be analyzed in 
+terms of their ‘effects’ or ‘consequences’ on 
+society. Since these effects can be functional, 
+dysfunctional 
+or 
+non-functional, 
+Merton 
+claims that the value judgement present in 
+the assumption that all parts of the system 
+are functional is therefore removed. 
+He said that some parts of modern society 
+may be functional to some groups and some 
+may be dysfunctional to others. 
+E.g. slavery – the existence of this institution 
+may have been functional for the slave 
+owners, their families, expanding their wealth, 
+and for economic expansion. But it was not 
+functional for the slaves and their families. 
+In Conclusion, Merton’s position was that all these functional postulates (1,2, and 3) rely on 
+non-empirical assertions based on abstract and theoretical systems. They are matters for 
+investigation and should not form prior assumptions. 
+ 
+At a minimum, it is the responsibility of the sociologist to empirically test each assertion.
+ 
+To help answer the question whether positive functions outweigh dysfunctions, or vice 
+versa, Merton developed the concept of
+ 
+To have net balance possible, Merton added the idea there must be
+analysis. Functionalists had restricted themselves to the analysis of the society as a 
+whole, but Merton made it clear that analysis could be done on an organization, 
+institution, or group. 
+In summary, Merton contributes to functional analysis by requiring the sociologist to focus on 
+the consequences of each type of social action, process, organization, or institution. By doing 
+this, the sociologist may be able to determine a function or dysfunction, and what are the 
+manifest and latent functions of the social process. At the same time, the functional nature of 
+those alternatives can be considered. Further, by asking who a social process may be functional 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+for, and considering alternative ways for social relationships to be conducted, Merton's modified 
+functionalism can allow for social conflict and different ends. 
+Society maintains equilibrium only when the members of society follow rules or norms. 
+ 
+Conformity: Acting or behaving in accordance with norms is called conformity.
+ 
+Deviance: Acting or behaving in violation of rules and regulations is deviance.
+Such conformity and Deviance are common to all societies. According to functionalists like 
+Durkheim, Parsons the deviance is common part of human existence, having both positive &amp; 
+negative consequences for social equilibrium/stability. 
+ 
+established correspondence between physiological traits 
+like hairstyle, forehead, size and shape of their tooth, types of nose and ears, and criminal 
+behavior. E.g. Cesare Lombroso in his book ‘Born Criminal’ describes some biological 
+traits unique to criminals.
+ 
+: Deviance is the result of a) Failures in psychological 
+development b)Inherent personality traits c) Mental illness
+ 
+Sociological theories: focus on social and physical environmental factors in their study 
+of criminal behavior. Chicago school developed the following theories:
+o 
+Social Disorganization theory:  focuses on conditions in the environment: 
+ 
+Deviant behavior is more likely in communities with deteriorated 
+neighborhood &amp; inadequate social control. 
+ 
+where social institutions like Family, schools, and justice system fail to 
+exert control over population. 
+o 
+Subculture theory: the ultimate outcome of social disorganization and cultural 
+deviance is the development of an independent, typically lower-class culture. 
+o 
+Differential association theory (Edwin Sutherland): Deviance is less a 
+personal choice and more a result of differential socialization process. 
+Criminal behavior is learned (not inherited) in the interaction process and 
+therefore, it is a result of exposure to deviant acts. Learning process for crime is 
+no different from the learning process for any other behavior. E.g. If an individual 
+has friends who are highly sexually active, he may view sexual activity as 
+acceptable and normal. 
+o 
+Howard S. Becker deviance is a matter of 
+interpretation. People react differently to the same act depending on the social 
+context and this influences the label that is placed on the act. What is deviance 
+in one context, may not be deviance in another context. For example, drinking 
+alcohol in a party is conformist behavior, but drinking alcohol in the middle of the 
+road is seen as deviant. Killing someone would be labeled as murder. However, in 
+a war, killing someone is normalized and may be labeled heroic. Also, there may 
+be no consensus over the application of the label because ‘one person’s terrorist 
+is another person’s freedom fighter’. Hence deviance is a phenomenon and not 
+something objective. 
+o 
+Marxist theory of Deviance: Whole capitalism is based on exploitation of 
+Working  class  by  the  ruling  class,  leading  to  ever  increasing  poverty  of 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+proletariats. Hence the class who could not afford basic necessities of life might 
+turn to crime to provide what their employers do not. Values of capitalism are, 
+potentially, criminogenic: to get as much money and wealth as possible, 
+irrespective of how that might harm other people. Marxists further question: who 
+the real criminals are? Employers paying poor wages or the workers trying to feed 
+his or her family? 
+o 
+Structural Functional theory of Deviance: Durkheim believed there is nothing 
+abnormal about deviance. In fact, it performs four essential functions: 
+ 
+It affirms cultural norms and values. 
+ 
+Responding to deviance promotes social unity (brings people together) 
+ 
+Responding to deviance clarifies moral boundaries. It helps to define the 
+limits of proper behavior. 
+ 
+Deviance encourages social change: Today’s deviance can become 
+tomorrow’s morality. 
+ 
+Durkheim explanation of deviance theory is perhaps oldest 
+sociological explanation as he related to suicide. He found that 
+suicide seems to be rooted in a condition termed anomie (i.e. lack 
+of regulation &amp; integration). 
+ 
+According to Durkheim, when social norms breakdown, people 
+become disoriented, and deviant behavior occurs. Individuals feel 
+little sense of discipline over their personal desires and acts. 
+In 1938, Merton published an article, ‘Social structure and Anomie’ in which he set forth 
+theoretical framework for explaining crime rates that differed from Chicago school criminologists. 
+After reviewing all the theories on deviance, Merton believed that society is set up in way 
+Social Structure-Strain-Anomie 
+Merton argued that the Social structure of USA encouraged individuals to pursue cultural goals 
+through legitimate opportunity: 
+ 
+Culturally  defined  goal  of  material  success:  acquisition  of
+ 
+Socially legitimate means to achieve the goals:
+The dominant cultural message was if you are ambitious, talented and work hard, then income 
+and wealth should be your rewards. However, the rewards of conformity are available to only 
+those who can pursue approved goals through approved means. 
+Unlike the culturally defined goals which are equally shared among members, the legitimate 
+means to achieve the goals are not fairly distributed. This creates strain (frustration &amp; 
+dissatisfaction) among members who feel the pressure to be materially successful but do not 
+have legitimate opportunity to achieve that success. This disjunction between socially 
+defined goals and ability to achieve the goals results into deviance. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+Do they feel the 
+strain that leads 
+to Anomie? 
+Mode 
+of 
+Adaptation 
+Cultural goals 
+Institutionalised 
+means 
+No 
+Conformity 
+Accept 
+Accept 
+Deviant Paths 
+Yes 
+Innovation 
+Accept 
+Reject 
+Ritualism 
+Reject 
+Accept 
+Retreatism 
+Reject 
+Reject 
+Rebellion 
+Reject/Replace 
+Reject/Replace 
+ 
+Conformity: The act of people’s acceptance of the goal and the approved means for being
+successful is called Conformity. 
+who pursue cultural goals 
+through socially approved means of education, talent, &amp; hard work. Conformity is the 
+only non-deviant adaptation to strain/anomie. E.g. Business executives, young 
+professionals, 
+ 
+Deviance: The act of disjunction between culturally defined goals and the socially 
+approved means is called Deviance. The inability to succeed in legitimate manner 
+may prompt the following forms of deviance:
+o 
+The 
+inability 
+to 
+succeed may prompt Ritualism. 
+Ritualists wouldn’t care much 
+about becoming rich, but they 
+would rigidly stick to the rules 
+(conventional means) in order to at 
+least 
+feel 
+respectable. 
+E.g. 
+Bureaucratic  
+personality 
+(someone who always adheres to 
+these rules regardless of the 
+situation), unmotivated teachers &amp; 
+workers in organisations. 
+ 
+Innovation 
+(often 
+seen 
+as 
+criminals): 
+The 
+inability 
+to 
+succeed may prompt Innovation. 
+Innovators are those who finally reject hard work &amp; education to obtain culturally 
+approved goals. Example: Drug dealers, embezzlers, con artists, robbers. Al 
+Capone was example who became rich through organized crime, LGBTs in India 
+do sex work and begging. Innovation is the most widespread and obvious type 
+of Deviant response. 
+ 
+The inability to succeed may prompt Retreatism. Retreatists are 
+those who reject both the cultural goals and the means to obtain it. They are the 
+drop outs of society who have resigned to their failure. E.g. Hippies, monks, 
+sadhus, drug addicts, drunkards, vagabonds, alcoholics, and psychotics. 
+ 
+Another response to failure could be Rebellion. Rebels reject both 
+success and the approved means and at the same time, they substitute a new set 
+of goals and means. They seek to advance a counterculture through deviant 
+means. E.g. creating their own currency, deliberately violating gun laws &amp; 
+threatening violent behavior against law enforcement officers. This group includes 
+terrorists and revolutionaries who can effect social change. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+Summary and Analysis 
+ 
+It is not so much the individual’s flaws that lead them to crime, but rather ‘anomie’ in 
+society – the combination of the pressure to be materially successful and the lack of 
+legitimate opportunity to achieve that success.
+ 
+In particular, it suggests a deeply felt relative deprivation among ‘lower working 
+class’ groups, which explains their over-representation in the prison population.
+Criticism 
+ 
+Not all working class individuals turn to crime, and so we need something else to explain 
+why some of them do and some of them do not. What makes the majority law-abiding 
+most of the time? Are there sociological explanations for some people choosing to 
+innovate while others retreat? Although Merton does not provide us with answers to 
+those questions, Sub-cultural theorists argued that deviant subcultures provide 
+rewards for individuals who commit crime.
+ 
+argues that delinquency is most common among lower-class youths 
+because they have the least opportunity to achieve conventional success. They seek 
+self-respect by forming delinquent subcultures by being malicious, intimidating others, 
+breaking school rules or the law and generally causing trouble. Being feared on the street 
+may not win many points with society as a whole, but it may satisfy a young person’s 
+desires to be “somebody” in the local neighbourhood. Strain theory only really 
+explains economic crime, it doesn’t really explain violent crime and crime for fun 
+(vandalism).
+ 
+Richard Cloward &amp; Lloyd Ohlin: Just as not everyone has equal access to legitimate 
+means of attaining wealth, we cannot assume that everyone has equal access to 
+illegitimate means either. Imagine you want to become a successful drug dealer. Where 
+would you begin? How would you gain trust? How will you prevent yourself from getting 
+caught? They argue that criminal behavior is learned like any other behavior &amp; not 
+everyone has same opportunity to learn criminal skills &amp; make criminal career. They have 
+incorporated differential association in their typology.
+Types of Subculture 
+Explanation 
+Criminal Subculture 
+Develops when working class males are exposed to 
+criminal network and role models, &amp; apprenticed into 
+crime as a legitimate career. 
+Conflict subculture 
+Retreatist subculture 
+Deviance takes this form when people cannot identify 
+any kind of opportunity, legal or illegal. E.g. armed 
+street gangs where violence is ignited by frustration 
+and a desire for respect. 
+“Double failures”- When deviants can’t make their way 
+through crime or violence, so retreat into drugs or 
+alcohol. 
+ 
+ 
+Edwin Sutherland: coined the term white collar crime to refer to crimes that people of 
+respectable and high social status commit in the course of their occupations.
+o 
+Corporate crime: executives violating laws to benefit their corporation, wire 
+fraud, commodities fraud, securities fraud, money laundering, and campaign 
+finance law violations. E.g. Sam Bankman Fried &amp; Elizabeth Holmes. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+o 
+White collar crime occur in government offices and corporate boardrooms. They 
+are crime in the suites as opposed to crime in the streets. Examples: 
+embezzlement, price fixing, manufacture of hazardous products, tax evasion, 
+business fraud, insider trading, bribery, antitrust violations. 
+ 
+Laurie Taylor: criticized Merton for not carrying his analysis fair enough: for failing to 
+consider who decides on the laws and the cultural goals and who benefits from them. In 
+Taylor’s analogy, the whole game may have been rigged by the powerful with rules that 
+guarantee their success: the laws of society. Everyone is socialized into believing the best 
+way to achieve that goal is to work extra hard for their bosses. This is not a value 
+consensus ensuring social solidarity, of the sort that functionalists describe, but rather 
+capitalist ideology or hegemony, serving the interests of the bourgeoisie at the expense of 
+the proletariat.
+ 
+Different goals: Critics argue that it wrongly assumes that a single system of cultural 
+goals is shared by the entire society. The goals may be different for different people. 
+Everyone does not necessarily aim for the same goals.
+Difference between Durkheim’s Anomie and Merton’s Anomie 
+DURKHEIM 
+MERTON 
+Anomie results from failure of society to 
+regulate material/economic expectations and 
+desires of individuals. 
+Anomie 
+does 
+not 
+result 
+simply 
+from 
+unregulated goals, but, from a dysjunction 
+between cultural goals &amp; legitimate means to 
+access them. 
+French society in the era of Durkheim was 
+more 
+traditional. 
+Ambitions 
+&amp; 
+high 
+aspirations were not normal &amp; condemned. 
+American society in era of Merton was more 
+modern. Ambitions were not only prescribed 
+but also encouraged. 
+Anomie situation can explain part of social 
+deviances. 
+Merton’s anomie theory can explain range of 
+deviances. 
+Anomie is a temporary stage, occurring when 
+there is a transition from one set of values to 
+another and there is lack of value consensus 
+during this transition. 
+Anomie 
+is 
+rooted 
+in 
+social 
+structure 
+(structural 
+strain 
+exists 
+so 
+long 
+as 
+dysjunction between goals &amp; means exist). 
+Higher classes are more exposed to anomie. 
+Anomie affects the people who don’t possess 
+adequate means (the lower social class). 
+Lower class is more affected by strain. 
+Durkheim paid attention to both acute &amp; 
+chronic anomie. 
+Acute anomie occurs in period of rapid social 
+change like economic crises and political 
+revolutions, when traditional norms are 
+suddenly disrupted. Durkheim gives special 
+emphasis 
+on 
+changes 
+&amp; 
+crisis 
+during 
+economic crisis. 
+Chronic anomie results due to presence of 
+doctrine of constant progress and regulation 
+on such desires. 
+Merton paid attention to only chronic anomie 
+&amp; eliminated anomie during sudden economic 
+changes. 
+It can readily be observed that Durkheim’s and Merton’s concepts of anomie are not identical, 
+as the former primarily relates to a society’s goals, whereas the latter emphasizes varying 
+opportunities of means. However, unlike Durkheim’s original notion, Merton’s reintroduction of 
+the anomie concept in modern sociology brought about a veritable avalanche of research and 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+theory, especially in the realm of the sociology of deviant behavior and crime in the post–World 
+War II era, with several hundreds of articles and books devoted to the subject until the 1970s. 
+You may read Harold Kelley, Muzafer Sherif, Stouffer and many other scholars on Reference 
+Group theory. But all of them are irrelevant and may kindly be ignored for your preparation. We 
+will directly start with what Merton has to speak on Reference Group theory. 
+Reference Group: A Reference group is a group we refer to in order to evaluate ourselves (our 
+standing, achievements and ambitions). 
+Reference Individual: Individuals do not select only reference groups, sometimes they select 
+reference individuals also. E.g. Sachin (not cricketers). RI described as role model. Biographers, 
+editors of ‘fan magazines’ and ‘gossip columnists’ encourage people to choose their reference 
+individuals. This is why editors don’t write just their professional life, they tend to write their 
+private life affairs and gossips as well. When one is chosen as reference individual, one tends to 
+accept everything he or she does. 
+In relation to a Reference group/individual, one feels Relative deprivation which is addressed 
+through Anticipatory socialization and the process continues. 
+perceived lack of resources required to maintain the quality of life/ 
+survival in the society; such as money, rights, food, political voice or status. 
+Anticipatory Socialization is a process through which one prepares oneself for a group that 
+individual aspires to be a part of. It is like adopting the values, life-styles of a non-membership 
+reference groups. 
+ 
+Anticipatory socialization is functional for the individual only within a relatively open 
+social structure providing for mobility, and will be dysfunctional for the individual 
+in a relatively closed social structure, where he would not find acceptance by the 
+group to which he aspires and would probably lose acceptance. E.g. If the system is 
+closed, a lower class boy would never get admission in Mayo college of Ajmer or Stephen’s 
+college of Delhi. And secondly, because of anticipatory socialization, imitation of the 
+values of a non-membership group, he would be disliked by the members of his own 
+group. He would be reduced into a ‘marginal man’. Hence Anticipatory socialization is 
+beneficial only within an open system, and dysfunctional in a relatively closed social 
+structure.
+ 
+Also, in a closed system, individual is unlikely to choose a non-membership group as a 
+reference group, and hence would feel less deprived. But in an open system in which 
+individual always compares his lot with relatively better off and privileged non- 
+membership reference groups, he remains perpetually unhappy and deprived. Quite 
+often, an individual is torn between the demands of a membership group to which he 
+belongs but with which he does not identify and the motivational dictates of a reference 
+group of which he is not a member. Social psychologists have termed this position as 
+marginality.
+Being a marginal man, he is subjected to role conflict within his group and relative deprivation 
+with respect to ref group. 
+Reference Groups are of multiple types: 
+ 
+Membership Group: a group that one belongs to is a reference group. E.g. Family: We
+often try to “live up to” the standards of our parents, siblings, and extended family 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+members and compare ourselves to them. If we don’t see ourselves as having the same 
+desirable qualities, we may adopt a negative self-image. 
+ 
+Non-Membership Group: a group that one does not belong to is a Non membership 
+group. E.g. Professionals. E.g. Classroom Toppers, fast runners on track, fitness freaks, 
+music band.
+ 
+Negative Reference Group: a group which one dislikes, rejects and which, instead of 
+providing norms to follow, provokes one to create counter-norms. For example, Colonisers 
+were negative reference group to many who hated the colonisers for their exploitation, 
+arrogance, and brutality. Instead of emulating their norms, they created counter-norms 
+in order to separate themselves from the colonisers.
+ 
+a group which one likes takes seriously to shape one’s 
+behavior and evaluate one’s achievements &amp; performance. Reference group influence 
+consumer choices, health &amp; fitness, career aspirations, academic performance, Political 
+beliefs, social status. For example,
+o 
+Career aspirations: 
+ 
+An individual working in a lower-paying job may compare themselves to a 
+reference group of colleagues who have higher paying positions. This may 
+motivate them to seek a promotion or additional educational to attain 
+higher income. 
+ 
+If you want to become a corporate executive, you might start to dress more 
+formally, try to improve your vocabulary, read the Wall street Journal, and 
+change your major to business or law. 
+ 
+If you want to become a rock musician, you might get elaborate tattoos 
+and body piercings, dress in ways your parents and even many of your 
+peers consider extreme, read Rolling stone, drop out of college, and hang 
+around clubs and rock groups. 
+o 
+Health &amp; Fitness: Someone aspiring to get in shape may look up to a group of 
+athletes or fitness influencers on social media as their reference group. They may 
+emulate their exercise routines and dietary habits to achieve their fitness goals. 
+o 
+Academic Performance: A student who aims to excel academically might 
+compare themselves to classmates who consistently receive high grades. This 
+comparison can motivate them to study harder and improve their performance. 
+o 
+Social Status: Consider a family that feels pressure to buy a large house or 
+luxurious car because their neighbors and friends have done so. In this case, 
+reference group’s lifestyle choices influence their decision. 
+o 
+Consumer choices: A consumer may choose to buy a particular brand of clothing, 
+not because they personally like it, but because their friends or a celebrity they 
+admire wear it. In this case, Reference group influence consumer choices. 
+o 
+Westernisation: imagine reaction of colonized to the colonial masters. Some 
+native got hypnotised by the success story of colonisers, they followed their 
+lifestyle, spoke their language, emulated their food habits. In other words, 
+colonisers, acted like positive reference group to some. 
+o 
+Changing Fashion: 
+ 
+Aspiration: Reference groups play a significant role in shaping people's 
+aspirations. In the realm of fashion, individuals often aspire to emulate 
+the styles and trends of their chosen reference groups, such as celebrities, 
+fashion icons, or peers. When these reference groups adopt new fashions 
+or styles, individuals may be motivated to do the same to fit in or to achieve 
+a similar status. 
+ 
+Conformity and Innovation: Merton's theory suggests that individuals 
+can react to societal norms and expectations in various ways. Some 
+conform to these norms by following established fashion trends, while 
+others innovate by adopting novel styles that deviate from the norm. As 
+fashion is influenced by various reference groups, both conforming to and 
+innovating within these groups can lead to changing fashion trends. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+ 
+Relative Deprivation: Merton's theory also introduces the concept of 
+relative deprivation, where individuals feel discontent when they perceive 
+a gap between their current status and the status of their chosen reference 
+group. In fashion, this can manifest as a desire to keep up with the latest 
+trends, leading to the constant change in fashion styles. 
+ 
+Selection of reference group among Membership groups: An individual may belong to 
+numerous groups: caste group, family, political group, religious organization. The 
+question is does the individual take all the groups seriously to shape his behavior or 
+evaluate his performance? Not all membership groups are equally important, only some 
+are chosen by him.
+ 
+Individual may choose a group for different reasons.
+o 
+For example, in making big decision of one’s life like Marriage, family is likely to 
+serve as reference group over College friends. It means that a Brahmin boy, 
+despite being a student of a modern institution, may prefer to marry a Brahmin 
+girl! 
+o 
+One may choose the Gandhians as your reference group because you feel that the 
+Gandhians are a dedicated lot and you accept their politico-economic ideals. But 
+that does not mean that you give your consent to everything that the Gandhians 
+do. You may not agree with their ‘conservative’ attitude towards life - 
+brahmacharya, vegetarianism etc. Regarding your life-style, food habit or sexual 
+morals, you may take the liberals as your reference group. 
+ 
+Oversimplification of Social Behavior: Critics argue that Merton's theory oversimplifies 
+the complexity of human social behavior by reducing it to a linear model of individuals 
+comparing themselves to reference groups. In reality, social identity and self-evaluation 
+are influenced by multiple factors, including personal experiences, cultural norms, and 
+individual differences.
+ 
+Limited Consideration of Cultural Variation: The theory may not sufficiently account for 
+the cultural and contextual differences in how people identify and choose their reference 
+groups. Cultural and societal norms can influence who serves as a reference group and 
+how individuals evaluate themselves in comparison.
+ 
+Lack of Predictive Power: Critics contend that Merton's theory lacks predictive power 
+because it does not offer concrete explanations or hypotheses about how and when 
+reference group comparisons will lead to particular outcomes. It is more descriptive than 
+predictive.
+ 
+Individualism and Neglect of Group Dynamics: Reference group theory often focuses on 
+individual-level processes and neglects the dynamics of reference groups themselves. It 
+only explains how an individual is influenced by a Reference Group, but it does not 
+explain how the Reference Group is influenced by his entry into the group.
+ 
+Ethnocentrism: Some argue that Merton's reference group theory has a Western, 
+individualistic bias that may not apply as well to non-Western cultures or collectivist 
+societies, where group identity and norms play a more prominent role in shaping self- 
+concept.
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+The last of Merton’s important contributions to functionalism was his distinction between 
+manifest and latent functions. 
+ 
+Manifest function: refers to conscious, intended and recognized consequences of 
+action/institution/social pattern contributing to the adjustment of the system.
+ 
+refers to the unintended and unrecognized consequences of any social 
+pattern. Peter Berger calls this debunking (to look beyond stated facts).
+We may use this contrast to explain Weber’s contribution to Sociology. For example, 
+Manifest function of Religion would be to give values like work hard and do not sit idle, and the 
+latent role would be development of capitalism. Remember! Weber himself agreed that 
+Capitalism is the unintended consequence of Religion. 
+Merton says that one should determine manifest &amp; Latent function through standpoint of the 
+observer, not necessarily that of the participant. In other words, social function refers to 
+observable objective consequences, not subjective dispositions. For example, the observable 
+objective function of marriage or family is not materialization of love between individuals but the 
+stabilization and continuation of society. Basically, Manifest &amp; Latent functions serve to 
+emphasize a contrast between “what is generally assumed to be going on” and “what the 
+sociologist reveals is going on”. 
+Unanticipated consequences: 
+Merton made it clear that unanticipated consequences and latent functions are not the same. 
+Type of Unanticipated consequence: 
+ 
+Latent function is one type of unanticipated consequence, one that is functional for the 
+designated system.
+ 
+Social Dysfunction:Not all the consequences of social patterns are functional to society.
+o 
+Social dysfunctions are consequences which may disrupt the operation of society 
+as a whole. 
+o 
+A second type of dysfunction is associated with the question "Functional or 
+dysfunctional for whom?" (Wallace and Wolf, p. 49). While social actions and 
+organizations may function well for some parts of society, they may function to 
+the disadvantage of others in society 
+ 
+Non-functional consequences: those which are neither functional nor dysfunctional for 
+the system.
+EXAMPLES OF MANIFEST &amp; LATENT FUNCTIONS 
+Social phenomenon 
+Manifest Function 
+Latent function 
+Dysfunction 
+Examination 
+tests your knowledge 
+and enable you to 
+work hard 
+Convinces 
+us 
+that 
+there are few good 
+students and many 
+bad ones. 
+Produces personality 
+cult among toppers. 
+Legitimises Hierarchy 
+reducing 
+conflict 
+making society retain 
+its 
+order  
+and 
+cohesiveness. 
+Suicide. 
+Hypercompetitiveness. 
+Rote learning. 
+Irrationality 
+of 
+rationality. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+Hides unemployment 
+Education 
+Provide employment 
+and skills to get jobs 
+Marriage 
+broker, 
+bringing 
+together 
+young 
+people 
+of 
+similar 
+social 
+backgrounds. 
+Limit unemployment 
+by keeping millions of 
+young people out of 
+the labor market. 
+Hidden curriculum 
+Produces 
+income 
+inequality, legitimates 
+inequality. 
+Family 
+Socialisation, 
+continuity of lineage, 
+and 
+regulation 
+of 
+sexual activity 
+Love 
+&amp; 
+Economic 
+support. 
+Domestic 
+violence, 
+divorce, unpaid work 
+Crime 
+difficult 
+to 
+explain 
+from 
+the 
+functionalist 
+perspective; it seems 
+to play little role in 
+maintaining 
+social 
+stability 
+Providing 
+examples 
+that demonstrate the 
+boundaries 
+of 
+acceptable 
+behavior 
+and the function of 
+these boundaries to 
+maintain 
+social 
+norms. 
+It disturbs social order 
+in society. 
+It 
+promotes 
+illegitimate 
+ways 
+of 
+obtaining 
+material 
+success. 
+Poverty 
+Difficult to explain 
+Provides cheap labor 
+to industrialists and 
+vote 
+bank 
+to 
+politicians. 
+Weakens capability of 
+individuals 
+to 
+experience mobility. 
+Colin Campbell argues Merton is vague about these terms. 
+ 
+Who decides what is manifest &amp; latent? E.g. What should be included in manifest 
+function of school. Can we also include teaching the children the difference between right 
+&amp; wrong, teaching them how to be punctual, disciplined, leader of future as Manifest or 
+should we keep it Latent?
+ 
+How to know whether what is called manifest functions are actual intentions of persons 
+engaged?
+ 
+What could be subject to Structural functional analysis? There are many institutions 
+which are not standardized and yet subject to the analysis by Merton. E.g. Hawthorne 
+experiment.
+ 
+There seems to be diverse meanings and ambiguity around Manifest-Latent. The 
+distinction is sometimes presented as
+ 
+contrast between conscious intention and actual consequence. 
+ 
+contrast between commonsensical knowledge and sociological understanding, 
+ 
+contrast between official and unofficial aims of organization, 
+ 
+contrast between surface meaning and underlying reality. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+MISCELLANEOUS CONCEPTS 
+Self Fulfilling Prophecy: 
+WI Thomas (Thomas theorem) once said: when you define something as real, it is real in 
+its consequences. E.g. If a teacher labels a student as bright and hardworking, that student 
+develops an intellectual/studious self-concept and tries to live up to the high expectation of the 
+teacher. In this attempt he/she gets high grades, and if a student is labeled as failure, he will 
+remain failure because he was never encouraged to perform well. This is Pygmalion effect (Self 
+Fulfilling Prophecy).  This is how inequality is 
+reproduced in education system. Studies show what 
+teachers believe, pupil achieve. Labeling is often 
+done on the basis of preconceived notions like 
+Class, gender, sexuality, caste, race etc. E.g. If 
+someone 
+is 
+white, 
+he 
+may 
+be 
+labeled 
+as 
+intellectually superior to the black by the teacher. 
+This led Merton to develop a concept called as Self- 
+Fulfilling 
+prophecy. 
+It 
+is 
+a 
+prediction 
+that 
+directly/indirectly causes itself to be true. e.g. Bank 
+run, stock market fluctuations, and Placebo effect. 
+Similarly, According to Stanley Cohen, media 
+attention may create a ‘self-fulfilling prophecy’ by 
+exaggerating the behavior it reports, which may 
+create ‘Moral Panics’ in society. E.g. Media’s 
+exaggeration of a local incident between Hindu 
+Muslim groups may lead to a larger moral panic in 
+society, namely Communalism. 9/11 attacks in New York, sparked moral panics about 
+‘terrorism’ leading to widespread Islamophobia. 
+Self-negating prophecy is the exact opposite of self-fulfilling prophecy. 
+Today, the idea of a self-fulfilling prophecy is commonly used by sociologists as an analytic lens 
+through which to study student performance, deviant or criminal behavior, and the impact of 
+racial stereotypes on targeted groups.Both Merton's definition of self-fulfilling prophecy and the 
+Thomas theorem reflect the fact that beliefs act as social forces. They have, even when false, the 
+power to shape our behavior in very real ways. 
+MATTHEW EFFECT: Comparative advantage: It is sometimes summarized by the adage "the 
+rich get richer and the poor get poorer". Rich gets richer due to comparative advantage that he 
+has over poor. The concept is applicable to matters of fame or status, but may also be applied 
+literally to cumulative advantage of economic capital. E.g. Kapoor family actors are popular 
+because they have comparative advantage that they belong to Kapoor family. A discovery is 
+credited to a professor even though it may have been discovered by his students. This is because 
+that professor has comparative advantage (is known and having degrees). Matthew effect also 
+explains reproduction of inequalities through education. 
+Theory offers a guideline to conduct research. In sociology multiple theories are developed. 
+Merton was opposed to both strict empiricism (sole attention to collection of data without any 
+attention to a theory) and abstract theorizing of scholars (like Parsons and Marx) who attempted 
+to construct a total theoretical system (Grand theories) covering all aspects of social life. He 
+wanted to study basic social problems in society like drug addiction, alcoholism, racism, 
+unintended consequences of purposive action, relative deprivation, gang formation, role-conflict, 
+and marginal man. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+The ‘middle range theory’ establishes a balance between strict empiricism and abstract 
+theorization. It shares some views with postmodernism, especially in its preference for mini 
+narratives over sweeping statements or grand theories made by classical social theorists- a period 
+dominated by what Merton calls as “total sociological systems” which provided an overarching 
+comprehensive explanation of society as a whole. 
+Steps in MRT 
+It starts with an empirical phenomenon (as opposed to a broad abstract entity like the social 
+system), collects data on it, and finally develops theory which can be verified by data. 
+There are 3 kinds of theories 
+ 
+Case theory (low-range theory): specific to individual cases. It explains behavior of a 
+client or an individual. 
+E.g. why do I fall asleep? Why did he commit crime? Why X consume drug? To explain 
+these questions, grand theories like Marxism, Feminism, and functionalism are irrelevant 
+and case theories are developed. 
+ 
+Middle range theory: explains set of behavior among a set of population. E.g. it explains 
+why unemployed males demonstrate domestic violence or why do girls achieve higher 
+education qualification than boys or how can poverty lead to crime. 
+These theories are testable, concrete, and avoid sweeping generalizations. E.g. In 
+a Reference Group theory, researcher collects data, draws a hypothesis from that data, 
+and form a theory around this data. RGT is formulated after collecting data. This data is 
+closely observed. A hypothesis Is developed around this data which helps to build a 
+theory. This is testable by applying the same to a different set of population. 
+ 
+Grand theory (Upper range theory): Focuses on why society is ordered the way it is. 
+How society functions and who benefits from the functioning? How society has 
+malfunctioned? These are answered by Functionalists and Marxists. It also explains 
+causes and cures for malfunctioning of society and the explanation is then generalized 
+across population. E.g. Marx’s Historical materialism, Parson’s Structural functionalism, 
+Freud’s Psychosexual development, Piaget’s theory of cognitive development, Durkheim’s 
+Anomie, Suicide and Weber’s Bureaucracy and Rationalization of society. All these are 
+non-testable, abstract, and not specific to a setting. 
+In Conclusion, Merton argued that true theory is one which integrates facts and hypothesis and 
+is developed on facts alone. Observe problem, generate theoretical hypothesis about the problem, 
+verify the theory by testing it against the data. Karl Marx never verified his data, hence it is not 
+a middle range theory. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060|
+ROLE  
+Group) 
+status set is a collection of 
+social statuses that an individual holds. A 
+person may have status of a daughter, 
+wife, mother, student, worker, church 
+member and a citizen. Some of them are 
+ascribed status and some are achieved 
+ones. 
+The fact that one occupies not a single 
+status, but a status-set makes one’s task 
+difficult. It is not always possible to 
+reconcile the demands of all the statuses 
+one is occupying. For instance, a politician, 
+because of his commitment to a larger 
+public cause may not do Justice to his 
+other statuses, the status of a husband or 
+the  status  of  a  father.  Therefore  if  for 
+instance, the politicians become your reference group, then you must know of the conflict 
+inherent in the status-set of a politician and the possible ways by which such conflict could be 
+resolved. 
+set of expectations conforming to the status the individual has. E.g. As a wife, you 
+have certain roles(domestic and marital), as a 
+professor, you have certain other roles (teaching, 
+administrator, and colleague). 
+When you are experiencing strain on 
+your role due to higher expectation or increasing 
+responsibility, it is role strain. E.g. Multiple exams 
+and study material. 
+If you are both a student and 
+employed, and your supervisor at work insists 
+that you work till late, this could interfere with 
+your ability to study for an exam that day. Hence 
+your role as a student and your role as an 
+employee are in conflict with each other. 
+Benzene</div></div></div></body></html>

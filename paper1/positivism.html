@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Positivism & Critique – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Positivism & Critique</h1>
+<div class="def-box"><div class="label">Definition</div>Positivism asserts that sensory experience and its logical treatment are the exclusive sources of all worthwhile information.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Comte</b></td><td>Positive philosophy, Law of Three Stages</td></tr><tr><td><b>Durkheim</b></td><td>Social facts as things, objectivity</td></tr><tr><td><b>Spencer</b></td><td>Evolutionary laws, organic analogy</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Objectivity</span><span class="kw">Methodological Monism</span><span class="kw">Induction</span><span class="kw">Value-Neutrality</span><span class="kw">Falsificationism</span><span class="kw">Paradigm Shift</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>Reification of social constructs</li><li>Ignores human meaning-making (Schutz)</li><li>Tool of technocratic control (Habermas)</li><li>Androcentric bias (Feminist critique)</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU1 (pp. 41–44)</div><div class="src-excerpt">Major theoretical strand
+• 
+Discussed later in resear
+Positivism and its critiqu
+ds of research methodology 
+rch methodologies. Also do Haralambos (Chpt 1 &amp;
+ue 
+41 
+&amp; 14) thoroughly 
+
+42 
+
+43 
+
+44 </div><div class="src-title">Source: LEVELUP (pp. 37–50)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+               b) Major Theoretical Strands of Research Methodology 
+Research methodology refers to approach &amp; methods to conduct research. The approach &amp; 
+methods vary according to the requirements of research question. Let us briefly mention the 
+major theoretical strands of research methodology: 
+(C) Positivism and its critique 
+AUGUSTE COMTE (1798-1857) 
+Origin: Positivism developed in reaction to negative force of Enlightenment. 
+Enlightenment was seen as a negative force by Comte since it had 
+disturbed the social order of the then European society. 
+Why did he develop Positivism?  
+Since he had firm belief in science, scientific method, he believed that just 
+like natural world is governed by a universal law, social world is also 
+invariably governed by a law. Positivism, he believed, can help him 
+study the social world in scientific fashion, find the laws governing society and predict 
+the social order and disorder in society. 
+What are the basic arguments of Positivism? 
+ 
+Positivism is based on the idea that it is possible and desirable to study the social world 
+in broadly the same way that natural scientists study the natural world. 
+ 
+The purpose of science is to discover objective knowledge, so the sociologists must be 
+personally objective. To avoid biases in data collection process, the scientists should not 
+participate in the behaviour being studied but merely observe it. 
+ 
+Social world consist of objective data/facts which can be collected, classified without 
+researcher’s own biases, structures governing patterned behavior of the individuals can 
+be observed, causal analysis, correlation, and Law of human behavior/generalization 
+can be developed. 
+For example,  
+ 
+Society as a whole develops through three stages (Law of 3 stages) 
+ 
+Higher the technological growth, higher the unemployment rate. 
+Theoretical 
+Strands of 
+Reseach 
+Methods
+Macro Sociology
+(Study of how 
+larger structures 
+govern actors)
+POSITIVISM
+(Society shapes 
+individuals).
+STRUCTURAL 
+APPAROCH
+1. MARXISM 
+2. FUNCTIONALISM
+Micro Sociology
+(Study focusing 
+on how actors 
+actively 
+construct their 
+world)
+NON-
+POSITIVISM/INTE
+RPRETATIVE 
+SOCIOLOGY
+(Individuals create 
+society as they act 
+and interact in 
+socially 
+meaningful ways)
+SOCAIL ACTION 
+APPROACH
+1.PHENOMENOLOGY
+2. SYMBOLIC 
+INTERACTIONISM( 
+MEAD and BLUMER)
+3. DRAMATURGY
+4. 
+ETHNOMETHODOLO
+GY
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+With increase in unemployment, crime rate increases. 
+ 
+With economic hardship, Suicide rate increases. 
+ 
+Degree of Religiosity is inversely proportional to economic security.  
+Comte believed Sociology can help us  
+ 
+understand these general laws of society governing the order of society &amp; behavior of 
+people in society 
+ 
+gain reliable/scientific knowledge of the social world. 
+ 
+Find patterns of social order and disorder through branches of social statics &amp; social 
+dynamics and  
+ 
+Accordingly, on the bases of a pattern, one can predict the forces that can disturb the 
+order, and once the prediction is done, 
+ 
+intervene and shape social life in progressive ways (Social engineering). 
+LAW OF THREE STAGES 
+It states that society as a whole develops through three mentally conceived stages. 
+ 
+How would Comte explain French Revolution? People rejected religious explanations 
+to governance and adopted a scientific form of governance called as Constitutional 
+monarchy.  
+ 
+He was more interested in making predictions of such revolutions possible. This is why 
+he wanted to understand the laws governing the society. 
+Social Statics: study of the 
+forces that maintain social 
+order. 
+The 
+Pre-French 
+Revolution society was in an 
+order 
+due 
+to 
+church, 
+monarchy 
+&amp; 
+patriarchy 
+Social statics deal with Laws 
+of co-existence: looks at 
+the 
+relationship 
+between 
+parts of society and how it 
+contributes to maintenance 
+of system. 
+Social Dynamics: Study of the 
+forces 
+that 
+lead 
+to 
+social 
+change/breakdown 
+of 
+order. 
+French revolution happened being 
+due to social, political, or economic 
+factors.  
+Social Dynamics deal with Laws of 
+succession or patterns of social 
+change. Such an evolution of 
+society 
+like 
+Old 
+Order(statics)change(dynamics)
+new order (New order) can be 
+explained through these laws that 
+govern the society. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Positivism argues that scientific method in the study of society should be concerned only 
+with observable entities that are known directly to experience.  
+Comte was confident that scientific knowledge could be used to improve human existence 
+so that society could run rationally, without religion or superstition getting in the way of progress.  
+What the Hell does he mean by this nonsense? 
+Let me give you few examples. If we understand how natural world runs, we can easily predict 
+natural hazards like cyclones, floods, and eventually save millions of lives. Similarly, he believed 
+we could predict social hazards like world war, revolutions, refugee crisis, exodus, rising 
+unemployment rate, poverty rate. Comte’s version of Sociology as a predictive science is the 
+one which can predict increasing poverty rate or unemployment in future, and on the bases 
+of this prediction, intervene and shape social life (Social welfare schemes, education, 
+financial inclusion, Jan Dhan Yojna, JAM Trinity) in progressive ways. 
+CENTRAL FEATURES OF POSITIVISM (V Important) 
+POSITIVISM rests on the principle that society is an orderly system &amp; there is an objective 
+reality out there. 
+ 
+Relationship between Society and individual: Positivists would argue that individual’s 
+behavior or lifestyle is guided by structures like caste, religion, sexuality, customs, rule 
+of law, and class position etc.  
+ 
+Unity of Method: Sociology is not different from natural sciences as far as utility of 
+Scientific method is concerned.  Using scientific orientation, the researcher carefully 
+observes behavior as a neutral observer, gathers empirical and quantitative data. 
+Positivists would just emphasize on the observable facts and exclude intentions, 
+meanings and purpose of an individual. 
+ 
+Focus of Social Research: Since individuals are just governed by external forces, a 
+pattern can be found in their behavior, their behavior can be objectively measured, 
+correlation and causal relationship can be produced &amp; law could be formulated. Human 
+behavior is observable, static, patterned, continuous and therefore generalizable. 
+Discovery of such laws of social world is the main task of positivism.  
+ 
+Social transformation: Scientific knowledge of society can be used for social 
+engineering (predict a social hazard and act accordingly). 
+CRITICISM OF POSITIVISM 
+ 
+Human behavior is too complex for sociologists to predict any individual’s actions 
+precisely. Astronomers calculate the movement of objects in skies with remarkable 
+precision, butt comets and planets are nonthinking objects. No two people react to any 
+event in exactly the same way. Sociologists must therefore be satisfied with showing that 
+categories of people typically act in one way or another. 
+ 
+Presence of researcher may affect the beahvior being studied: Astronomer’s gaze has 
+no effect on a distant comet. But most people react to being observed. Try staring at 
+someone for a few minutes and see for yourself. People being watched may become 
+anxious, angry or defensive. 
+ 
+Social patterns may vary; what is true in one time or place may not hold true in 
+another: the same laws of physics will apply tomorrow as today, and they hold true all 
+around the world. But there are no universal sociological laws for humans. 
+ 
+Sociologists cannot be 100 percent value-free when conducting research: Chemists 
+rarely get personally affected by what goes on in their test stubes. But sociologists live in 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+their test tubes, the society they study. Therefore, sociologists may find it difficult to 
+control their personal values that may distort their study. 
+Max Weber’s Interpretative approach (Non-positivist methodology): 
+ 
+Sociology should not model itself on the natural sciences. Science 
+as it used to study the natural world misses a vital part of the social 
+world: intentions &amp; reasons of the individuals.  
+ 
+As humans, we do not simply act; we act for a reason. We attach 
+meanings to our actions which is not easy to observe directly. 
+ 
+Different people in different situations understand or interpret the 
+social world in different ways. As a result, sociologists can only 
+describe reality from the viewpoint of those who create the reality. 
+ 
+Interpretative sociology is the study of meanings, reasons, or 
+motivations people attach to their social world.  
+ 
+The interpretative sociologist does not just observe what 
+people do but also tries to understand why they do it. The thoughts and feelings of 
+subjects- which scientists tend to dismiss because they are difficult to measure- are the 
+focus of the interpretative sociologist’s attention. 
+ 
+A sociologist can understand them only by putting himself into the shoes of the 
+actor who performed this action. Such an approach is called Verstehen in Sociology. 
+ 
+To Interpretive Sociology, every structure (marriage, family, Bureaucracy, religion, 
+capitalism, slavery etc.) is a product of action directed by certain meanings that 
+individuals attach to that action.  Weber acknowledged the existence of social 
+structures, but he held that these were created through the actions of individuals.  
+ 
+There cannot be monocausal explanations, objective facts, empirical observation or 
+theorization of internal meanings. Therefore, the positivist approach is unsuited to 
+individuals since it assumes individuals as atoms. 
+o 
+Positivists use terms like cause, law, or fact to convey the idea that human 
+behavior is governed by forces external to actors. Interpretivists, however, argue 
+that people are different from inanimate objects because they have consciousness- 
+the ability to think, reflect, act, rather than simply react, which makes people very 
+different from inanimate objects. This means that people cannot be studied in the 
+same way we study plants or rocks. The scientific study of living, thinking beings, 
+requires a more subtle approach, in which social behavior is described in terms 
+of the meanings and interpretations people give to behavior. 
+ 
+Imagine the response of early humans to fire caused by volcanoes or spontaneous 
+combustion. They simply did not react in a uniform manner to the experience of fire 
+(external stimuli). They attached a range of meanings to it and these meanings directed 
+their actions. Some saw fire as a means of warmth and used it to heat their dwellings; 
+some saw it as a means of defense and used it to ward off wild animals; some others used 
+it for cooking and for hardening the points of wooden spears. Humans do not just react 
+to fire; they act upon it in terms of the meanings they give to it. Hence, Sociologists 
+cannot simply observe action from the outside and impose an external logic upon it. They 
+must interpret the internal logic that directs the actions of the actor. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+CRITICAL THEORY (ADORNO &amp; HORKHEIMER): Dismisses science and positivism.  
+ 
+Positivism hold that reality is “out there” and 
+the researcher’s task is to study and document 
+this reality.  
+ 
+Critical Sociology rejected this idea that 
+society exists as a “natural” system with a 
+fixed order. To assume that society exists as a 
+natural system is to support status-quo and  
+to say that society cannot be changed. 
+ 
+Adorno 
+argues 
+that 
+Positivism 
+is 
+pro-
+establishment and maintains status-quo. Adorno argued that we need a social science 
+that could emancipate people &amp; empower them to question the establishment. 
+ 
+Rather than asking scientific questions like “how does society work?”, critical sociologists 
+ask moral and political questions like “should society exist in its present form?”. 
+Basically, the researcher does not try to be objective or limit his work to studying the 
+status-quo. 
+ 
+The primary goal of Critical theory is to emancipate people from social structures 
+which dominate and oppress them. However, Cultural Industry (media and art forms 
+like films, music, radio, magazines, advertisement) function to secure the continuing 
+ideological domination of capitalism. Newspapers, for example, can offer 
+opportunities for reasoned dialogue between private individuals, but if the press is 
+controlled by large corporations, such opportunities may diminish. Instead of asking 
+substantial questions and making government accountable (question on poverty, 
+unemployment, safety for women), people gossip about celebrities &amp; inculcate the desire 
+for false needs.  
+ 
+Cultural industry works to create false needs and exclude real needs and politically 
+oppositional ways of thinking and acting. We are transformed from critical, rational 
+agents into mindless consumers, and conformity replaces consciousness. This is the 
+darkness of the twentieth century which Adorno called as ‘dialectic of enlightenment’.  
+Heiddeger and John Dewey : said that science- in presenting its own ‘objective’ view of the 
+human experience- had trumped all other forms of knowing( i.e. psychological, religious, 
+philosophical), and therefore it has resulted in distorted view of reality. 
+Post-positivism: critiques and amends positivism. 
+Postpositivism is not a rejection of the scientific method, but rather a reformation of positivism 
+to meet the critiques of Positivism. It reintroduces the basic assumptions of positivism: the 
+possibility and desirability of objective truth, and the use of experimental methodology. However, 
+with certain amendments. 
+Important Scholars in PostPositivist tradition: Kuhn &amp; Popper 
+POSITIVISM 
+POST-POSITIVISM 
+(critiques 
+and 
+modifies 
+positivism) 
+POSITIVISM believed that social 
+world can be studied in an objective 
+&amp; reliable manner. 
+POST-POSITIVISM social world cannot be studied 
+in a fully objective way. Scientific knowledge is 
+tentative, provisional, and influenced by Social and 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+political 
+positioning, 
+culture, 
+gender, 
+perceptions or particulars of researcher would 
+influence what is observed &amp; concluded. Post-
+positivist pursue objectivity by recognizing the 
+possible effects of these biases.  
+Therefore, researchers must use multiple methods, 
+control their biases. This is referred to as 
+triangulation. 
+Quantitative method can help us 
+attain objectivity 
+Since complete objectivity cannot be attained, near 
+Objectivity can be pursued by using multiple 
+methods. This would help to ensure reliability of data 
+or findings. 
+Use verifiability approach. 
+Rejected Positivist approach of verifiability and 
+proposed falsifiability. 
+Focus on observable &amp; measurable 
+entities. 
+E.g. 
+Quantitative 
+description of development &amp; crime 
+rate can help us find correlation like 
+Development lowers crime rate 
+Post-positivists consider both quantitative and 
+qualitative methods to be valid approaches. E.g. 
+Researchers look into qualitative &amp; quantitative 
+aspects 
+of 
+development 
+and 
+crime 
+before 
+establishing correlation.   
+Scientific law to explain the social 
+world could be formulated.  
+There are multiple laws to explain the social world. 
+Until we have one dominant paradigm/law, social 
+world can’t be studied objectively.  
+Above arguments prove that Positivism itself is divided between use of Inductivism and 
+deductivism. 
+d) FACTS, VALUES AND OBJECTIVITY 
+Is it possible to attain objectivity(value-freedom) in Social Sciences?  
+Objectivity: refers to scientist’s personal neutrality in conducting research. It means that 
+researchers carefully hold to scientific procedures and do not let their own attitudes and beliefs 
+influence the results. Every Science is expected to be objective &amp; to produce unbiased knowledge 
+based on facts.  
+Role of objectivity in sociology 
+ 
+research produced is impartial, unbiased, not influenced by the personal opinions, 
+beliefs, or experiences of the researcher 
+ 
+To ensure that research is based on rigorous and systematic methods. 
+ 
+To impart reliability &amp; validity to research. 
+ 
+It helps in enhancing credibility of researcher &amp; research. 
+Reflexivity is the act of a researcher constantly reflecting on the extent to which they themselves 
+are impacting on their research and their findings. Some interpretivists and particularly 
+postmodernists note that the researcher is not able to be genuinely objective because they are 
+as much a part of the society being studied as the subjects of the research. 
+Early Positivists like Comte and Durkheim believed Sociology is based on facts and objectivity. 
+Marx also proclaimed his theory as objective and scientific when he argued that laws of 
+dialectics are driving the course of history, and structures like Mode of production determine 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+the relations of production and human behavior (Don’t worry! I will teach this Mode of production 
+thing later on). 
+Were they truly Objective?  
+ 
+Durkheim: On the one hand he proposed to treat Social facts as things, and on other 
+hand, Durkheim treated break down of norms as pathologies that could be cured by the 
+social physician. Pathologies were: anomie, inadequate DOL, and inequality in the 
+structure of work (wrong people in the wrong positions). Suggested reform for social 
+pathologies: occupational associations could fix the conflict between workers, managers, 
+and owners (to be discussed in Unit 4). 
+ 
+Marx: Marx research was value laden when he critiqued capitalism, discussed strength 
+of communism and termed it ideal society (to be discussed in Unit 4) 
+Problem of Objectivity in research: 
+ 
+Choice of topic: Weber believed complete objectivity was not possible, and values may 
+enter at the stage of topic selection itself. Marxists reveal their values when they focus 
+on inequalities in wealth, income, and stratification. Feminists reveal it when they focus 
+on women issues like domestic violence, rape. The selection directly reflects what aspects 
+of society are considered important by the researcher. Knowing that researchers select 
+topic that are value-relevant, Weber cautioned researchers to be Value-free in their 
+investigations. This detachment, for Weber, is a crucial element of science that sets 
+it apart from politics. Politicians are committed to particular outcomes, scientists 
+try to maintain open mind about results of their investigation. 
+ 
+Getting funded 
+ 
+Choosing techniques of research: When producing questionnaire or planning interview, 
+some questions have to be chosen and others excluded. These choices will be 
+influenced by theories and hypothesis researcher thinks credible. 
+ 
+Interpretation of data: Data do not speak for itself. Interpretation distorts the reality. 
+E.g. Development of cult and sects can be evidence for secularization or even against 
+secularization. Everything will then depend on standpoint of researcher. Feminists will 
+always find patriarchal oppression. Marxists will find class exploitation, critical gay 
+sociologists will find homophobia, and anti-racists will find new forms of racism.  
+ 
+Recording of data and selecting what finding to include in report. All these values 
+and considerations make it very hard for sociologist to remain objective. E.g. If Cavitas is 
+funding my research, I will have to match my research with them 
+Weber expected that people would select their research topics according to their personal beliefs 
+and interests. At the same time, he urged researchers to stay detached from their values. 
+ 
+Value relevance: very selection of research problem reflects the sociologists values. 
+Knowing very well that researchers select topics that are value-relevant, Weber urged 
+researchers to be value-free in their investigations. 
+ 
+Value neutrality: is a duty of sociologist to control their personal feelings and opinions 
+as they conduct their research, analyse the data, and publish the findings. The 
+detachment, for weber, is a cruial element of science that sets it apart from politics. 
+Gouldner in ‘Anti-Minotour: the myth of value-free Sociology” suggests facts and values 
+cannot be separated. Since Sociologists have values, they should be open about them so that 
+others can decide for themselves to what degree values have influenced the research. This is 
+called Reflexive Sociology. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Gunnar Myrdal objectivity is an illusion, and all research is guided by view-points, personal 
+preferences and ideological position of researcher.  
+H. Becker: It’s impossible to study anything without personal and political beliefs about it. E.g. 
+Marxism and Feminism as a theory is left wing. In his article’ Whose side are we on’, he argued 
+that to have values is inevitable and we may take sides in research, but question is whose side 
+do we take? Since all knowledge is political, it is impossible to be value free and therefore, the 
+task for the sociologist is simply to choose sides; to decide which interests sociological knowledge 
+should serve. Becker argues that Sociology should side with the disadvantaged. 
+New Right perspective: David Marsland suggests that sociology is not Value free, it is left wing 
+propaganda, and indoctrinates Marxism. Many Sociology textbooks ignore the central features 
+of capitalist economies concentrating on job dissatisfaction and alienation: Its treatment of work 
+is consistently negative, focusing almost entirely on its pathologies – alienation, exploitation and 
+inequality. It underestimates the high levels of job satisfaction which empirical research has 
+consistently identified. 
+Gomm argues that ‘the very idea of value free sociology is unsociological’ when the 
+sociologist attempts to divorce himself from his own values to be scientific, to become a 
+‘professional sociologist’ he is merely adopting another set of values (values of the 
+establishment). 
+Keep in mind that following the logic of science does not guarantee objective or absolute truth. 
+What science offers is an approach to knowledge that is self-correcting so that in the long run, 
+researchers stand a good chance of limiting their biases. Objectivity and truth lie not in any one 
+study but in the scientific process itself as it continues over time. 
+Since our subject matter is a conscious being and not an atom, we can’t replicate same 
+objectivity in sociology as is practiced in natural science. 
+To conclude, we can say that Sociology is the most scientific of all humanities, and most 
+humanistic of all sciences. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+(e) NON-POSITIVIST METHODOLOGIES 
+Includes critiques of positivism like non-positivism and anti-positivism. Anti-positivism includes 
+ 
+Phenomenology 
+ 
+Symbolic Interactionism 
+ 
+Dramaturgy 
+ 
+Ethnomethdology 
+ 
+Postmodernism. 
+Anti-positivism rejects positivism and argues that actors are not governed by structures or external 
+stimuli, rather social world is the making of actors who act upon structures by assigning it different 
+meanings in different contexts. We are not passive robots, rather we are conscious beings. 
+Positivism 
+Non-Positivism (Interpretivism) 
+On relationship between Society 
+and Individual:  
+Society shapes the individual, and 
+individuals are governed by social 
+laws. 
+For 
+example, 
+family, 
+religion, economy, caste, and race 
+are social 
+phenomenon which 
+regulate or control individuals 
+every day. 
+On relationship between Society and Individual: 
+Individuals do not react to external stimuli, rather 
+they act upon it.  
+They are conscious beings and attach meanings, 
+motives to their actions and to external stimuli. 
+Basically, all of us react differently to the external 
+stimuli. E.g. Some conform to family’s pressure, 
+others leave the family, some others break the family 
+and start live-in, some people do not even form a 
+family and stay single. 
+General focus of Social research : 
+the point of research is to uncover 
+the 
+laws 
+that 
+govern 
+human 
+behavior; just as scientists have 
+discovered the laws that govern 
+the physical world. 
+General focus of research: The point of research is 
+to understand the meanings, motives, and intentions 
+of the actor to know why actors act in a way they do. 
+This 
+is 
+known 
+as 
+Empathetic 
+understanding 
+(Verstehen) of the Social action. 
+On methods: Sociologists should 
+use similar method (scientific 
+method) 
+as 
+used 
+in 
+natural 
+sciences. 
+Prefers 
+Quantitative 
+methods 
+which allow for researcher to 
+remain 
+detached 
+from 
+the 
+respondents 
+On methods of research: Sociologists need to use 
+non-scientific methods to see the world through the 
+eyes of the actor doing the act. 
+Prefers Qualitative methods which allow for close 
+interaction with respondents. 
+Key terms: Objective, separation 
+between 
+knower 
+and 
+known, 
+scientific method, data collection 
+of 
+measurable 
+phenomenon, 
+statistics, causation, correlation, 
+and law of human behavior 
+Key terms: Value-neutral, interaction, involvement, 
+Empathetic understanding, Individual motives and 
+meanings, Verstehen etc. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+PHENOMENOLOGY:.  
+A Phenomenological study attempts to oppose structural theories &amp; understand 
+participants perspectives and views of social realities mainly because humans do not 
+experience objective reality. 
+ 
+It 
+argues 
+that 
+there 
+are 
+no 
+hard 
+facts/objectivity in the social world.   
+ 
+Indexicality: Meanings are fluid &amp; context 
+specific. We interpret the meaning differently 
+according to context. Without shared fixed 
+meaning, social order is at threat. 
+ 
+Typification of phenomenon: we classify 
+things into normal/abnormal, good/bad, 
+moral/immoral, legal/illegal etc according to 
+our cultures. 
+ 
+The process of categorization is subjective and depends on the opinions of the 
+observer. Even the official statistics are simply the product of opinions of those who 
+produce them. Hence this process can’t be objective in nature. 
+Ex#1: Centre in New IT rules 2021 made it mandatory for platforms such as WhatsApp &amp; 
+telegram to help in identifying “unlawful” messages. This term is subject to interpretations. What 
+seems unlawful may be expression of free speech. 
+Ex# 2: statistics on COVID 19 mortality rates, crime &amp; suicide tell us nothing more than the 
+decisions of officials to label certain cases as COVID 19 mortality rate, crime and suicide. 
+Decisions are based on common sense assumptions like suicide note and record of mental 
+illness. 
+Ex# 3: PLFS released data on unemployment: Unemployment has gone down from 4.8% in 2019-
+20 to 4.2% in 2020-21. 
+ 
+Therefore, it is impossible to produce factual data and to check and produce causal 
+explanations. The most that sociologist can do is to understand these meanings that 
+are assigned to the phenomenon 
+ 
+Stock of common-sense knowledge (Intersubjectivity): is our commonsense pool 
+(lifeworld). There would be few things whose meaning would be shared universally across 
+members of society. One may call A as crime, another may not call A as crime, but some 
+actions would be universally accepted as crime. E.g. Rape, robbery. 
+ 
+Schutz acknowledged that everyone has a unique biography and interprets and 
+experiences the world in a slightly different way, but the existence of stock of common-
+sense knowledge allows humans to believe that there are regular and ordered 
+patterns in the world when social order is nothing but an illusion.  
+ETHNOMETHODOLOGY 
+Harold Garfinkel tried to apply phenomenological ideas in carrying 
+out research to understand how social order is created by the 
+members of society. Ethnomethodology is an investigative 
+approach to understand how people make sense of everyday 
+social activities. 
+Basic Tenets of Ethnomethodology 
+ 
+Begins with assumption that everyday behavior rests on a number of assumptions.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+There are ‘rules’ of everyday interactions. These rules are socially constructed &amp; have no 
+strong logic or grounds.  
+o 
+There are rules regarding how close one can stand while talking. 
+o 
+There are rules regarding what clothes to wear on parties, interview, classroom, 
+and burial ground. 
+o 
+There are rules regarding tone &amp; volume of voice in conversation with friends &amp; 
+family.  
+ 
+Stock of knowledge: All of us share these rules of everyday interaction. We have 
+documents of these rules in our minds. This document helps in making sense of everyday 
+life.  
+ 
+Social order is made objective by repetitive performance &amp; observance of these rules by 
+individuals. Otherwise social order is muddled &amp; chaotic. 
+ 
+To describe how social order is illusion, Garfinkel conducted Breaching experiments. To 
+breach is to disrupt the social setting &amp; record the response of members to reveal the 
+desperate attempts of the members to restore the “normalcy” by themselves. 
+Example, 
+o 
+If you go to supermarket and start haggling over the price of goods (the way we 
+generally do in local markets), shopkeeper &amp; other customers would desperately 
+try to make sense of your action, somehow, by believing that you are illiterate or 
+ill. 
+o 
+If we go back to our homes and start acting as if we are lodgers, the victims of 
+these experiments (your parents) would find it difficult to index such actions in 
+the situation.  
+o 
+When a girl tries to be masculine or a boy acts feminine, somehow, we desperately 
+try to restore an order and ask them to be ‘normal’. It simply means actors are 
+constantly involved in making social order. 
+o 
+This approach demonstrates individuals desperate to make sense of society.  
+o 
+This approach can help us understand that our Gender, caste, language, rituals, 
+actions and behavior do not represent objective reality, but only social norms. 
+Why are we reading it? 
+ 
+It shows individuals are skilled members who construct and accomplish their own social 
+world rather than being shaped by it.  
+ 
+To show that actors are not really governed by external stimuli (as argued by Positivism). 
+Ethnomethodologists argue social world consists of nothing more than constructs, 
+interpretations, and accounts of its members. Social order is therefore an illusion(fiction) 
+created in one’s own mind using our common-sense procedures and culturally embedded 
+assumptions. Subject matter of Sociology, therefore, should be, to explain the methods 
+employed by members of society to construct their social world. Conventional Positivist 
+sociologists have failed to explain this. 
+SYMBOLIC INTERACTIONISM (Herbert Blumer and GH Mead) 
+SI Sociologists view society as individuals who make sense of the world through 
+interaction/communication.  
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Basic Tenets of Symbolic Interactionism 
+ 
+Human beings, unlike animals, are endowed with the capacity for thought. 
+ 
+Capacity for thought is shaped by Social Interaction 
+ 
+This Social interaction becomes possible with exchange of signs and symbols. 
+ 
+These symbols refer not to the intrinsic nature of objects and events but to the ways in 
+which people perceive them. Coffee-Morning, productivity, status, healthy. The 
+symbolic meaning of coffee overrides the facts regarding caffeine and cancer. 
+ 
+Meanings are created through language-both verbal and non-verbal. E.g. living-
+together is converted into marriage as a result of people interacting through certain 
+symbols (ring, rituals, ceremony, &amp; wedding card) which assign the meaning of marriage 
+on the living together status.  
+ 
+The meaning of the symbols is modified in the course of interaction. We assign 
+meaning to unfurling of national flag (patriotism) and burning the flag becomes contempt. 
+As socially accepted definitions change, our behavior changes.  
+ 
+Social life can only proceed if members of society largely share the meanings of symbols. 
+If this were not the case, meaningful communication would be impossible. Same symbol 
+can convey different meanings, even in the same setting. A wedding ring may symbolize 
+commitment and loss of freedom both at the same time.  
+ 
+Symbolic 
+interactionism, 
+therefore, 
+rejects 
+both 
+societal 
+and 
+biological 
+determinism (societal determinism means society governing behavior, biological 
+determinism means biological drives governing behavior). 
+DRAMATURGY (Erving Goffman) 
+We confront drama enacted by individuals in our everyday lives. Have 
+you observed some of these? 
+I might have spent several hours preparing a lecture, but I may want to 
+act as if I have always known the material, or You may joke around 
+with your friends in a club but manifest a straight face when you 
+confront your parents out of nowhere in the club…. We are actors, and 
+life itself is a dramatically enacted thing……😊 
+ 
+Goffman says humans are little devious, that we want to 
+guide and control how other people see us. Actor’s acts are 
+not governed by external stimuli, rather it is determined by the 
+actor himself. 
+ 
+If we imagine ourselves as directors observing what goes on the theatre of everyday life, 
+we are doing what Goffman called dramaturgical analysis, the study of social 
+interaction in terms of theatrical performance. 
+ 
+Theatre is broken down into two different regions of life: 
+o 
+The front stage: carefully crafted representation of the self to others—it is a 
+manipulation of the audience by the actor. 
+o 
+The back stage: where we go to practice the techniques of impression 
+management; the actor relaxes here, and the mask is dropped, and we get to be 
+our true authentic self. 
+ 
+We practice how to be social in the backstage.  
+ 
+Dramaturgical analysis offers fresh look at the concepts of status and role. 
+o 
+Status is like a part in a play 
+o 
+Role serves as a script., supplying dialogue and action for characters. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+ 
+Goffman described each individual’s performance as the presentation of self, a person’s 
+efforts to create specific impressions in the minds of others. This process is called 
+Impression management: tool to make ourselves look more appealing to other people 
+while we are on the front stage. 
+Example: 
+Let’s take the case of airline flight attendant who offers passengers a drink and a smile. Although 
+smile may convey real pleasure at serving the customer, Hochschild’s study points to a different 
+conclusion: the smile is an emotional script demanded by the airline as the right way to do the 
+job.Therefore, we see that the “presentation of self” described by Goffman can involve not just 
+the surface acting but also the deep acting of emotions. Basically we socially construct our 
+emotions as part of everyday reality, a process called emotion management. 
+Remember: Unlike structural theories (Positivism, Functionalism and Marxism), which 
+argue that actors are governed by external stimuli, action theories(MICRO SOCIOLOGY) 
+are bottom up; they see society as being created by its members and their meanings. 
+ANTHONY GIDDENS: He talks about Double hermeunetics. 
+Hermeunetics means Interpretation/Understanding. 
+ 
+A document records live event. This document becomes secondary source which might 
+as well be interpreted again by some researcher. That would be interpretation of someone 
+else’s interpretation. Unlike natural science, social sciences involve DH. For example, if 
+a woman bows down to her father by interpreting that elders must be respected, 
+sociologist might interpret the same action once again through feminist, or even a 
+functionalist perspective. In the whole process, objectivity is lost out in the double 
+interpretation.  
+CHEAT SHEET 
+Positivism 
+Interpretive theory 
+Symbolic 
+Interactionism 
+Phenomenology 
+Ethnomethodology 
+Dramaturgy 
+Scholars 
+Auguste Comte 
+Max Weber 
+Mead and 
+Blumer 
+Alfred Schutz and 
+Husserl 
+Harold Garfinkel 
+Erving Goffman 
+Subject 
+matter (1) 
+Study 
+of 
+Social 
+statics and Social 
+Dynamics 
+Study of Social action, 
+its 
+cause 
+and 
+consequence 
+Study 
+of 
+Interaction 
+between 
+Individuals 
+Study of phenomenon and 
+working of human mind. 
+Study of people’s method 
+to know how people are 
+engaged in making sense 
+of social life. 
+Study of presentation of 
+self 
+Major beliefs 
+(2) 
+Structures exist 
+and 
+individuals, 
+just like natural 
+matter, 
+simply 
+react to it. 
+Structures  exist, but 
+individuals act upon 
+those structures in 
+terms 
+of 
+the 
+meanings they give 
+to them. 
+To 
+answer 
+such 
+questions, 
+VERSTEHEN 
+approach 
+would 
+argue that we need to 
+Interpret 
+meanings 
+Reject existence 
+of structures. 
+Individuals 
+are 
+not reacting to 
+any 
+structure, 
+rather they act on 
+the 
+basis 
+of 
+meanings 
+they 
+give 
+to 
+objects 
+and events. 
+Meanings 
+arise 
+from the process 
+of interaction.  
+Reject 
+existence 
+of 
+structures. 
+Individuals actively create 
+their own meanings by 
+typification. 
+As 
+an 
+extension 
+of 
+Interactionism, 
+it 
+studies how do we assign 
+meaning 
+to 
+symbols 
+(signs, 
+gestures, 
+expressions, 
+language) 
+Reject Structures. 
+Individuals 
+actively 
+construct 
+their 
+social 
+world. 
+Members 
+impose 
+an 
+order on the events 
+where no order was 
+present. 
+This 
+was 
+shown 
+by: 
+Documentary method, 
+Accounting 
+practices, 
+Reject 
+structures. 
+Individuals are active 
+beings 
+who 
+have 
+knowledge about how to 
+act 
+in 
+a 
+situation 
+depending on the roles 
+they are performing. 
+Society is like a theatre. 
+It consists of actors who 
+perform their roles 
+Society 
+consists 
+of 
+Front stage, backstage 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+and motives of the 
+actors in the context 
+(West or east). 
+Meanings 
+create 
+actions, and actions 
+create structures E.g. 
+Rational Social action 
+of large number of 
+people in West led to 
+Capitalism, 
+Bureaucracy etc.  
+Role taking:  
+It simply means 
+Meanings are the 
+result 
+of 
+Interpretative 
+procedures 
+employed 
+by 
+actors 
+within 
+interaction 
+contexts.  
+Hence, we can 
+say meanings are 
+created, 
+modified, 
+developed 
+and 
+changed 
+within 
+interaction             
+situation. 
+and how do we typify 
+(good/bad etc.) 
+classifying the behavior of 
+juveniles 
+into 
+the 
+categories ‘delinquent’ and 
+‘non-delinquent’ 
+largely 
+depended 
+on 
+the 
+stereotype of the’ typical 
+delinquents’ held by the 
+officials. 
+Typifications help us to 
+communicate with each 
+other. 
+There is no real social 
+order. Social life appears 
+orderly 
+only 
+because 
+members 
+are 
+actively 
+engaged in making sense 
+of social life. 
+and 
+the 
+Victims 
+of 
+Breaching experiments. 
+and actors keep using 
+impression 
+management 
+to 
+present the best of their 
+selves. 
+Methodology 
+(3): 
+Theoretical 
+Strands 
+in 
+Research 
+Methodology 
+QUANTITATIVE 
+METHOD: 
+Positivist 
+Methodology 
+Natural 
+science 
+methods 
+are 
+applicable to the 
+study of human 
+behavior. 
+Human 
+behavior 
+could 
+be 
+objectively 
+observed 
+and 
+classified: YES 
+Statistical 
+analysis: YES 
+CORRELATION: 
+YES 
+CAUSATION: YES 
+MULTIVARIATE 
+ANALYSIS : YES  
+LAW OF HUMAN 
+BEHAVIOR: YES 
+QUALITATIVE 
+METHOD. 
+Interpretive/hermeu
+netical Methodology 
+Positivism 
+looks 
+at 
+structure as universal 
+&amp; 
+hermeunetical 
+approach 
+considers 
+structure as context, 
+history 
+and 
+culture 
+specific. 
+Can human behavior 
+be 
+objectively 
+observed? 
+NO.These 
+subjective states aren’t 
+observable 
+Statistical analysis : 
+no 
+CORRELATION: YES 
+CAUSATION: YES (he 
+wanted to explain how 
+social 
+action brings 
+structure, 
+and 
+how 
+social action in itself is 
+an effect of meanings 
+and 
+motives 
+of 
+individual. 
+Qualitative 
+method: 
+Interactionist 
+Methodology 
+Can 
+HB 
+be 
+objectively 
+measured? 
+No 
+(human 
+beings 
+act on the basis 
+of 
+symbols 
+which they use 
+in interactions)  
+Meanings 
+of 
+those 
+symbols 
+should 
+be 
+interpreted.  
+Meanings, 
+obviously, 
+can’t 
+be 
+objectively 
+measured. 
+Stats 
+analysis: 
+No way. 
+Correlation and 
+Causation: (Yes; 
+so 
+long 
+as 
+understanding of 
+meanings formed 
+part 
+of 
+those 
+explanations) 
+Qualitative method: 
+Pthnomethodological 
+method 
+Impossible 
+to 
+objectively measure and 
+classify the world. 
+Stereotypes(subjectivities) 
+and common sense enter 
+into typifications 
+Stats analysis: Statistics 
+are reflection of opinions of 
+those 
+who 
+created 
+it. 
+Hence not objective. Hence 
+all 
+crime 
+stats 
+are 
+subjective in nature and 
+depends on who produce 
+the 
+data. 
+Thus, 
+using 
+official stats to reach the 
+conclusions 
+that 
+being 
+working class causes a 
+person to commit crimes 
+would not be justified. 
+Right?  
+CAUSAL 
+explanation: 
+impossible to find causal 
+explanation. What we can 
+do at max is to see how we 
+define certain act as crime, 
+bad, 
+impure, 
+good, 
+beautiful etc. 
+Qualitative method 
+Study of people’s method 
+Qualitative method 
+Benzene</div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Positivism & Critique</div><div class="hchain"><div class="step">Objectivity</div><span class="arr">→</span><div class="step">Methodological Monism</div><span class="arr">→</span><div class="step">Induction</div><span class="arr">→</span><div class="step">Value-Neutrality</div><span class="arr">→</span><div class="step">Falsificationism</div><span class="arr">→</span><div class="step">Paradigm Shift</div></div></div>
+</div></div></body></html>

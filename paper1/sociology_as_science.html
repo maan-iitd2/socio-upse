@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Sociology as Science – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Sociology as Science</h1>
+<div class="def-box"><div class="label">Definition</div>Sociology as a scientific discipline involves systematic methods of empirical investigation, theoretical analysis, and logical evaluation to study social life, behaviour, and institutions.</div>
+
+<h2>1. The Great Debate: Is Sociology a Science?</h2>
+<div class="table-wrap"><table><tr><th>Dimension</th><th>Positivist (YES)</th><th>Anti-Positivist (NO)</th></tr><tr><td><b>Proponents</b></td><td>Comte, Durkheim, Spencer</td><td>Weber, Schutz, Garfinkel</td></tr><tr><td><b>Subject Matter</b></td><td>External social facts</td><td>Subjective meanings & interpretations</td></tr><tr><td><b>Method</b></td><td>Quantitative, statistical, experimental</td><td>Qualitative, verstehen, ethnography</td></tr><tr><td><b>Goal</b></td><td>Universal social laws</td><td>Interpretive understanding</td></tr><tr><td><b>Value Position</b></td><td>Value-neutrality possible</td><td>Value-freedom is an illusion</td></tr><tr><td><b>Model</b></td><td>Natural science model applicable</td><td>Unique human science needed</td></tr></table></div>
+
+<h2>2. Methodological Spectrum</h2>
+<div class="hchain"><div class="step">Positivism</div><span class="arr">→</span><div class="step">Neo-Positivism</div><span class="arr">→</span><div class="step">Critical Realism</div><span class="arr">→</span><div class="step green">Interpretivism</div><span class="arr">→</span><div class="step green">Phenomenology</div><span class="arr">→</span><div class="step green">Ethnomethodology</div></div>
+
+<h2>3. Key Thinker Positions</h2>
+<div class="tree"><span class="root">SOCIOLOGY AS SCIENCE</span><ul><li><span class="branch">FOR (Positivist)</span><ul><li><span class="leaf">Comte: 'Social Physics', Law of Three Stages</span></li><li><span class="leaf">Durkheim: Social Facts as 'things', objectivity</span></li><li><span class="leaf">Spencer: Evolutionary laws of society</span></li></ul></li><li><span class="branch">AGAINST (Interpretive)</span><ul><li><span class="leaf">Weber: Verstehen – combine causation + understanding</span></li><li><span class="leaf">Schutz: First-order (actor) vs Second-order (sociologist) constructs</span></li><li><span class="leaf">Garfinkel: Social order is ongoing accomplishment, not given fact</span></li></ul></li><li><span class="branch">PHILOSOPHY OF SCIENCE</span><ul><li><span class="leaf">Popper: Falsificationism – theories must be testable</span></li><li><span class="leaf">Kuhn: Paradigm shifts – science is not cumulative</span></li><li><span class="leaf">Feyerabend: Methodological anarchism – 'anything goes'</span></li></ul></li></ul></div>
+
+<h2>4. PYQ & Revision</h2>
+<div class="kw-row"><span class="kw">Objectivity</span><span class="kw">Falsification</span><span class="kw">Paradigm</span><span class="kw">Verstehen</span><span class="kw">Social Facts</span><span class="kw">Value-Neutrality</span><span class="kw">Hermeneutics</span><span class="kw">Ethnomethodology</span></div>
+<div class="pyq-box"><div class="label">UPSC PYQ Angles</div><ul><li><b>2020:</b> Is sociology a science? Give reasons.</li><li><b>2018:</b> Discuss major theoretical strands of research methodology.</li></ul></div>
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Sociology as Science</div>
+<div class="hchain"><div class="step">Comte/Durkheim</div><span class="arr">→</span><div class="step">Positivism</div><span class="arr">→</span><div class="step">vs</div><span class="arr">→</span><div class="step green">Weber</div><span class="arr">→</span><div class="step green">Verstehen</div></div>
++ Popper (Falsification) + Kuhn (Paradigms) → Modern sociology = interpretive science seeking causal explanation
+</div>
+<h2>Source Material References</h2><div class="src-title">Source: TUSHARANSHU1 (pp. 31–40)</div><div class="src-excerpt">31 
+TOPIC-02- SOCIOLOGY AS SCIENCE 
+Science, scientific method and critique 
+Nature of Sociology 
+The controversy of natural sciences versus social sciences has been going on for the past few 
+centuries. Social sciences have tried to stake a claim for being included as a scientific discipline. From 
+the beginning, Comte and other early sociologists made efforts to study sociology scientifically, as 
+any other natural science. Hence, it is important for a student of sociology to understand the nature 
+of sociology in order to conclude whether sociology is a science. 
+What is Science? 
+Science refers to logical, systematic methods by which knowledge is obtained and produced. 
+A science uses systematic methods of empirical investigation, the analysis of data, theoretical 
+thinking and the logical assessment of arguments to develop a body of knowledge about a particular 
+subject matter. 
+There are three goals of science: first, to explain why something happens; second, to make 
+generalizations and third, to predict or specify what will happened in the future in the light of the 
+available knowledge. The elements of science are as follows: 
+• 
+Use of scientific method 
+• 
+Reliability 
+• 
+Validity 
+• 
+Generalizations 
+• 
+Predictions 
+What is a Scientific Method? 
+Scientific method is a device for using specific rules to acquire knowledge, to test hypothesis and 
+analyse data to produce new explanations. Science produces objective and accurate information and 
+develops an understanding of the natural world. The logical, rational, efficient and effective way of 
+collecting, organizing and interpreting facts I called scientific method. It consists of a series of steps, 
+
+32 
+which a researcher follows while carrying out research. As long as these steps are followed, a study 
+is said to be scientific. These steps are follows: 
+1. Selecting a topic 
+↓ 
+2. Defining the problem 
+↓ 
+3. Reviewing the literature 
+↓ 
+4. Formulating the hypothesis 
+↓ 
+5. Choosing a research method or methodology 
+↓ 
+6. Collecting the data 
+↓ (Method) 
+↓ 
+↓ 
+↓ 
+↓ 
+↓ 
+↓ 
+Survey       Participant      Secondary      Documents       Unobtrusive       Experiment  
+sample        observation     analysis                                  measures 
+7. Analyzing the results 
+↓ 
+8. Sharing the results 
+Source: Henslin, James M. Sociology: A Down-to-Earth Approach, 1999. p. 21. 
+Description of the Scientific Method 
+• 
+Selecting a topic or researchable problem: Finding a problem that merits study and can be 
+investigated by the methods of science. 
+• 
+Defining a problem: Narrowing the topic and focusing on specific areas to choose a 
+problem. 
+• 
+Reviewing the literature: Surveying the existing data on the subject chosen. 
+• 
+Formulating a hypothesis: Arriving at a statement of what you expect to find according to 
+predictions from a theory. A hypothesis specifies the relationship between or among 
+variables or factors. 
+• 
+Choosing a research method: Selecting a method of data collection by using different tools 
+of research. 
+
+33 
+• 
+Collection of data: Collecting data using different methods such as experimentation, sample 
+survey, participant observation, interviews, analyzing the documents or examining the 
+existing records, or combining any of the above. 
+• 
+Analyzing the data: Using different techniques to analyze the data collected. 
+• 
+Sharing results: Writing the final report and to share the findings of the research. 
+What is Reliability? 
+Reliability refers to the consistency, accuracy and precision of a measurement procedure 
+within a study. Reliability results in stability, predictability and accuracy. When a scale or al test is 
+used repeatedly for measurement and gives the same results, then it is said to be reliable. 
+When sociologists enquire as to the reliability of data for a measurement procedure, they 
+are questioning whether the same results would be produced if the research procedure were to be 
+proceeded. Reliability has two principle forms: 
+• 
+Temporal reliability: When the same result is obtained when the measurement is repeated 
+at a later time. 
+• 
+Comparative reliability: When the same results are obtained when two different forms of a 
+test are used, the same test is applied by different researchers or the same test is applied to 
+two different samples. 
+If the result of a study using a particular test or a measurement is different each time, the 
+test conducted is said to have problem of reliability or poor reliability. 
+What is Validity? 
+Validity refers to correctly measuring the concept we intend to measure – measurement of 
+the concept or the study through acceptable means. It is the extent to which a test measures what 
+we actually wish to measure. A measure or a test is considered valid if it is thought to measure the 
+concept or property which it claims to measure. The more accurate the measurement, the more 
+reliable is the study. 
+There are broadly three categories of validity. They are as follows: 
+
+34 
+• 
+Criterion validity: This refers to the closeness of the fit between a measure and the reality it 
+is supposed to reflect. It relates to our ability to predict some outcome or estimate the 
+existence of some current condition. It reflects the success of measures used for some 
+empirical estimating purpose. The criterion should possess the qualities of relevance, 
+freedom from bias, reliability and availability. 
+• 
+Construct validity: This involves an assessment of whether or not a particular measure 
+relates to other variables in ways that would be predicted by the theory behind it. 
+• 
+Content validity: This validation is basically judgmental; each item in a measure must be 
+judged for its relevance to the property being measured. 
+What is Generalization? 
+Generalization is a process whereby general laws are extracted on the basis of a specific 
+study, that is, to go beyond individual cases or studies and make statements that apply to a 
+collectivity. Generalization is crucial to science because it places isolated studies in patterns that can 
+be easily understood. 
+What are Predictions? 
+Prediction is the process by which one can anticipate, guess or prophecies about the future 
+on the basis of the study. Prediction is based on valid laws relating to the cause effect relationship in 
+any subject. 
+Sociology as a Science 
+Sociology can be termed a science because it fulfills the basic requirements of objective and 
+rational knowledge of social reality. Sociologists apply science to their study in the same way that 
+natural scientists investigate the natural world. One has to understand the following points in order 
+to analyze whether sociology is a science. 
+• 
+Sociology employs the scientific method: Sociology is a science to the extent that it uses 
+scientific methods of study. In selecting topic, defining a problem, reviewing of the 
+
+35 
+literature, formulating a hypothesis, choosing a research method, collecting the data, 
+analyzing the results and sharing the results, sociology is as scientific as a science. 
+• 
+Sociological principles are veridical and reliable: The laws of sociology prove to be true and 
+can be easily verified. Sociological studies can to a large extent be reliable and valid. The 
+measurement of sociological variables can be reliable. 
+• 
+Sociologists can make generalizations: Generalization can be made on the basis of 
+microstudies. These generalizations hold good for the society as a whole. 
+• 
+Sociology can make predictions: On the basis of sociological studies, sociologists can 
+anticipate the future and make predictions concerning future events, occurrences, 
+relationships, incidents and so on. 
+• 
+Sociology if factual: Sociology makes a scientific study of facts and the general principles 
+involved in them. All sociological studies are factual. 
+• 
+Sociology is empirical: Sociological studies are based on evidence, observations and 
+explanations. All studies are measurable and are empirical stated. 
+• 
+Sociology is cumulative: Sociological theories are built upon one another, extending and 
+refining the older ones and producing new ones. 
+Robert Bierstedt in his book The Social Order mentioned the following characteristics of the 
+nature of sociology: 
+• 
+Sociology is a social science, not a natural science. 
+• 
+Sociology is a categorical or positive and not a normative science. 
+• 
+Sociology is a pure or theoretical science and not an applied science. 
+• 
+Sociology is an abstract science and not a concrete one. 
+• 
+Sociology is a generalizing science and not a particularizing science. 
+• 
+Sociology is both a rational and an empirical science. 
+Laboratory of Sociology is the Social World 
+Certain objections have been raised by the academic community to challenge the scientific 
+status of sociology. Some of these are as follows: 
+• 
+Problem of objectivity: The scientific status requires the researcher to take a detached, 
+impersonal and unprejudiced view of the phenomenon being studied, describing what is and 
+
+36 
+not what ought to be. Sociologists are accused of being subjective in their research, seeing 
+what they want to see, expect to see and are conditioned to see. Sociologists, like other 
+social scientists, allow their perceptions to be distorted by cultural and personal biases. 
+Objectivity attempts to undo such distortions – a task difficult to achieve while dealing with 
+human beings. It is claimed that an unbiased and objective study cannot be made in 
+sociology, that a value-free sociology is not possible. Because sociologists are part of the 
+social world they study, being value-free in conducting social research is difficult. 
+Sociologists claim that these biases and the subjectivity can be minimized by the practice of 
+new methods of scientific research. 
+• 
+Problem of accuracy and reliability: Since the entire world and its people are the subject of 
+sociological research, it is argued that such research cannot be totally accurate or reliable. 
+Responses differ from person to person, from place to place and from time to time. 
+Response of an individual may differ over a period of time or at different intervals. 
+Therefore, reliability and accuracy of sociological studies comes under scrutiny. 
+• 
+Problem of predictability: human behavior is too complex to allow sociologists to precisely 
+predict any individual’s action. Each individual in the society has his own individualistic 
+approach towards society, which is spontaneous and can be impulsive. This human character 
+or nature makes it difficult for sociologists to predict future responses. 
+• 
+Lack of laboratory research: Sociological studies have the problem of complete lack of 
+laboratory research. In the worlds of Gillin and Gillin, ‘…. the laboratory method is only one 
+general procedure of accurate observation’. Some of the characteristics of the laboratory 
+method are (i) control over conditions, (ii) facility of repeating experiment, (iii) objective 
+observation and (iv) apparatus. Since these conditions are not completely fulfilled in 
+sociology research, it cannot be totally scientific. 
+• 
+Problem of exactivity: Sociology cannot be called real science because firstly, its laws and 
+conclusions cannot be expressed in precise terms. Its findings are often limited in time and 
+space owing to the fact that social phenomenon is too vast, and human motivations too 
+complex. 
+• 
+Problem of terminology: Sociology also suffers from the exact and clear terminology in the 
+sense that the same words convey different meanings to different persons. it has not 
+developed an adequate set of scientific terms. 
+According to Giddens, ‘Sociology is a science in the sense that it involves systematic 
+methods of investigation and the evaluation of theories in the light of evidence and logical 
+
+argument’. But it cannot be m
+behavior is in fundamental ways
+Scientific method and critiqu
+moulded directly on the natural sciences, becau
+s different from studying the world of nature. 
+ue: 
+37 
+use studying human 
+
+38 
+
+Critique of scientific method
+s: 
+39 
+
+40 </div><div class="src-title">Source: LEVELUP (pp. 31–36)</div><div class="src-excerpt">Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Sociology Foundation 3.0 (2023-24) 
+Handout – 04 
+Unit 2 Sociology as Science 
+2. SOCIOLOGY AS SCIENCE 
+(a) Science, scientific method and critique. 
+Science is a body of knowledge different from religion and magic because it has 6 
+components: 
+1) TESTABLE: Since scientific knowledge is closely tied to empiricism, it is easily testable 
+and may even be falsified in the event of contradiction. That way, scientific 
+knowledge/theory is always provisional. Science advances not by proving theories true, 
+but by proving them false and revising them. 
+ 
+If we say all swans are white: it can be falsified if we find black swan.  
+ 
+Einstein’s theory of Relativity: Nothing travels faster than light. According to 
+current thinking in quantum theory, possibly subatomic particles travel faster 
+than light. This is subject to experimentation &amp; hence provisional and falsifiable. 
+ 
+Earth is 8000 years old. Can we falsify it? Carbon dating can help us to see if 
+anything is even older than this. 
+ 
+Basically, if a scientific theory can be proven wrong, it is strength of the 
+theory, not weakness. Of course, not all justified theories are falsifiable in 
+principle. But you need strong reasons for such infalsifiable beliefs. 
+2) EMPIRICAL : rejects circumstantial, testimonial and speculative evidence like religion 
+and magic. 
+3) CUMULATIVE: knowledge evolves and is built on previous knowledge/ theories. E.g. 
+Galileo performed experiment to establish Copernicus theory. 
+4) OBJECTIVE: Researcher should be detached and research should not involve values, 
+opinions, or biases of the researcher. 
+5) REPLICABILITY: If your study’s findings can’t be replicated (reproduced) by the other 
+scientists, it increases the odds that the original findings were simply due to chance. 
+6) THEORIES based on logic &amp; causal relationships.  
+Robert K Merton talks about norms governing scientific communities 
+(CUDOS) 
+ 
+Communalism: entail that the scientific results are the common 
+property of the entire scientific community. E.g. Darwin didn’t 
+patent his theory of evolution 
+ 
+Universalism: means that all scientists particulars (race, gender) 
+are irrelevant to their ideas.  
+ 
+Disinterestedness: means Scientists shouldn’t act for personal 
+gains, rather they should act for benefit of scientific community 
+and society. 
+ 
+Organized Skepticism: Means scientific claims must be exposed to critical scrutiny 
+before being accepted. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+The above 6 features + CUDOS forms the 7 important features of Science. 
+How do we acquire knowledge of the unobserved? 
+ 
+Inductive Reasoning 
+ 
+Deductive Reasonng 
+Inductive Reasoning 
+It was developed by Francis Bacon. It moves from specific to 
+general. It begins with specific observations or real examples 
+of events, trends, or social processes, and then progresses 
+analytically to develop generalizations and theories.  
+ 
+E.g. All observed Swans are white (specific statement). 
+Therefore, All Swans are white (General). 
+ 
+All tigers observed so far has been stripy. Therefore, all 
+tigers are stripy. 
+ 
+The sun has always risen in the east in the morning. 
+Therefore, sun will rise in the east tomorrow morning. 
+Basically, we are assuming future will be like past. 
+Hypothetico-deductive method: it is impossible to prove a scientific theory true by means 
+of induction, because no amount of evidence assures us that contrary evidence will not be found. 
+Karl Popper developed this method  
+ 
+hypothesis/theory 
+ 
+Collect data and perform experiment. 
+ 
+see if the results match those predicted by hypothesis. 
+If a theory makes a prediction, and the prediction is not borne out, then theory is proven false, 
+Einstein’s theory of relativity says nothing travels faster than speed of light. If we fail to 
+observe anything that travels faster than light, then theory is correct. But if we observe something 
+that travels faster than light, then theory fails.  
+Basically, what was explained in the last paragraph was that the scientific statement/theory 
+should be testable. If it is not testable, it can not be proven either right or wrong. 
+An example of how deductive reasoning is applied within sociology:  
+ 
+Hypothesis: Racism &amp; Patriarchy has impact on level of education among Blacks 
+&amp; women. 
+ 
+Next step would be data collection and experiment to see whether this hypothesis is 
+right or wrong. Experiment can be done through any method.  
+ 
+In this case, Interview of Professors accused of Racism can be done. 
+ 
+Professor’s responses (and lack of responses) were tracked (data collection) and the 
+researchers were able to prove their hypothesis true.  
+ 
+They concluded, based on their research, that racial and gender biases are barriers that 
+prevent equal access to graduate-level education across the U.S. 
+SCIENTIFIC METHOD 
+It is simply a logical approach to explore the world through experiments and observations rather 
+than through abstract/metaphysical reasoning.  
+Bacon should be acknowledged since he believed that knowledge could be gained only be 
+observation, data collection, and experimentation (empiricism). This was in opposition to 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+dogmatic teachings of church (since it considered religious teachings as true) based on biased 
+and subjective assumptions. 
+Scientific method consists of set of systematized steps acquire knowledge, analyze data, 
+and develop/test hypothesis to produce new explanations.  
+Basic postulates of Classical Scientific Method (driven by inductivism):  
+ 
+Observation/description: of a phenomenon or a group of phenomenon. E.g. 100 swans 
+were observed and all were white 
+ 
+Formulation of Hypothesis: to explain the phenomenon. E.g. By inductive reasoning, the 
+hypothesis ‘all swans are white’ is formulated. 
+ 
+Experimental tests: for testing hypothesis. E.g. Now if all the swans are found to be 
+white, then all swans are white. 
+ 
+Refutation or acceptance of hypothesis: If experiment support hypothesis, it is law of 
+nature. If experiment does not support hypothesis, then the hypothesis is nullified. 
+Problems of inductivism:  
+ 
+The basic issue is that we tend to make a universal claim based on finite number of 
+observations.  
+ 
+In Science, it is a belief that theories cannot be proved in absolute sense, but only disproved. 
+There is always a possibility that new finding may conflict with a long-standing theory.  
+ 
+Popper rejected classical inductivist views on scientific method, in favor of deductive 
+reasoning &amp; falsification.  
+ 
+We tend to ignore data that do not support hypothesis. 
+Steps of the Scientific method 
+1. Select a topic 
+2. define the research problem and Formulate a research question (In Natural Sciences, 
+the research question would be why did Apple fall, how does rainbow form, why does it 
+rain?  Similarly, In Social sciences, the research question could be Why do people 
+consume drugs, why do people commit rape, why do we have domestic violence in society, 
+what is the link between poverty and education?). Let us assume the question is:  Why do 
+dalits have low level of education? 
+3. Review the literature: It means that researcher would gather information by reading 
+other sources related to his/her research question (to check who all have conducted 
+research on the same topic before him, and what is the research gap. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+4. Formulate the hypothesis: Hypothesis is conjectural statement about the relationship 
+between these two variables. For example, ‘Poverty is the reason for low levels of 
+education’. Here, Poverty and education are two variables.  
+5. Perform experiment using different methods (Method could be survey, interview, case 
+study etc.) One may collect data through survey or even interview people about the 
+income group they belong to and their qualification. 
+6. Collect the data and test it against hypothesis (data collection should be based on 
+empiricism and objectivity; test the accuracy, reliability and validity of the data). E.g. 
+Data on number of poor people and the level of education attained by them. 
+7. Analyze the results in order to draw conclusions, generalizations, theories and results. 
+For example, people from A group having this much income has this much education, 
+similarly People from B group have this much education. Hence Poverty Deprives one 
+of education (I hope you guys got it now).  
+8. Publish the results: once a law is identified in human behavior, we can incorporate 
+it into social policy which will engineer the best results for society. 
+Scientific method needs to be objective, and there is no place for prejudice, personal values, 
+beliefs or emotions.  
+Critique of the scientific method/science/application of scientific method in Social 
+science :  
+The heuristic model of the scientific method and its practical application i.e. the gap between 
+the theory and practice of science is the source of such criticism. Social reality is very different, 
+and it is not possible to apply the classical scientific method without modification for its 
+study due to the following reasons: 
+ 
+Complexity of Social data: Since human behaviour is highly dynamic &amp; unpredictable, 
+it is difficult to generalise it in universal cause effect form. 
+ 
+Plurality of causes and Intermixture of effects: Not only do we have multiple causes 
+behind a phenomenon, sometimes it is difficult to differentiate between cause and effect 
+only. E.g. Why do we have poverty? Illiteracy, unemployment, poor identification of 
+beneficiaries, lack of welfare schemes (this shows multiple causes). Were these causes or 
+effect of poverty? 
+ 
+Difficulty in measurement &amp; quantification: Due to heterogenity of social data, it 
+cannot be quantitatively measured. E.g. You may calculate mass, gravity, current, but 
+can you quantity urbanization or nationalism? 
+ 
+Subjectivity of the researcher and objectivity of the research: since subject and 
+object of research are human beings only, the issue of researcher’s bias and objectivity 
+also arises. Bias may come at any stage like data collection, classification, or theorisation.  
+Therefore, to make the classical scientific method more amenable to the study of human 
+behaviour and society, objectivity is complemented with inter-subjectivity and interpretation, 
+and laboratory experiments replaced with other data collection methods like interview, 
+questionnaires, and field observation. 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Karl Popper  
+ 
+Scientific knowledge is always provisional/temporary. 
+ 
+It is easy to obtain confirmations, or verifications, for nearly 
+every theory--if we look for confirmations.  
+ 
+Classical scientific method is based on inductive 
+reasoning and verifiability approach, whereas Popper 
+proposed 
+deductive 
+reasoning 
+and 
+Falsifiability 
+approach.  
+ 
+Demarcation principle: What distinguishes science from 
+non-science is that scientific claims are falsifiable 
+(meaning they could be proven wrong). For example, 
+o 
+A statement like “All swans are white” can be proven 
+wrong by observing just a single black swan. 
+Therefore, the statement “All swans are white”, in this 
+case, is scientific. 
+o 
+Astrologer’s claim that positions &amp; movement of stars 
+can affect our personalities cannot be proven wrong/falsified. There is simply no 
+test available to reject this statement. 
+o 
+A famous psychologist Sigmund Freud divided human consciousness into three 
+levels of awareness: the conscious (ego), preconscious (superego), and 
+unconscious (id). The existence of these highly abstract notions cannot be 
+meaningfully tested: whatever is observed can be interpreted as evidence in its 
+favor. These are unfalsifiable claims. 
+ 
+Unconscious mind consist of all our unacceptable thoughts, memories, 
+sexual urges, phobias, suppressed feelings etc.  
+o 
+Marx &amp; Engels claimed  
+ 
+That fully developed capitalist society like Europe will experience 
+communist revolution and will turn egalitarian. This is falsifiable 
+statement. Class inequality in the European society is increasing which 
+means that Marxist claim is falsified. However, Marxism is still called 
+pseudo-scientific because some Marxist claim that revolution did not come 
+due to false consciousness of working class. Now this statement is not 
+falsifiable. 
+Paul Feyerabend: He is regarded as the worst enemy of scientific method.  
+ 
+The notion of universal scientific 
+method 
+is 
+unrealistic because there are multiple methods 
+followed by scientists (methodological pluralism).  
+ 
+They go by intuition, mystical ideas, dream experience, 
+they play hunches, create myths, use induction, use 
+conjectural approach. Scientists go by ‘anything goes’. 
+this 
+‘anything 
+goes’ 
+view 
+is 
+formally 
+known 
+as epistemological anarchism. 
+ 
+That way Science is just another ideology in society like religion or magic. Therefore, 
+the dominance of Science would be authoritarian and unjustified.  
+ 
+Therefore, demarcating science om pseudoscience is difficult since science go by just any 
+method. E.g. Kevin Durbar estimates that 30-40% of scientific discoveries were 
+serendipitous. Newton &amp; gravity, Nobel &amp; blasting gelatin, Louis Pasteur (chicken cholera 
+vaccine). 
+Benzene
+
+Office Complex 6, 3rd Floor, Old Rajinder Nagar New Delhi 110060| 
+Thomas Kuhn science is characterized by Revolution where one 
+dominant paradigm is replaced by another. It is called Paradigm 
+Shift -called as Scientific Revolution. 
+Science goes through 4 stagees: 
+ 
+Pre-Science: 
+characterised 
+by 
+lack 
+of 
+dominant 
+perspective. 
+ 
+Normal Science during this period scientists work within 
+the dominant paradigm without questioning it even in the 
+face of conflicting evidence. This shows how normal 
+science can be conservative. E.g. Student of physics wouldn’t find any reason to 
+entertain any other competing theory. 
+ 
+Scientific Crisis: characterised by arguments between those who adhere to old paradigm 
+and those who advocate the new one 
+ 
+Paradigm shift/Scientific Revolution: happens when old paradigm is discarded and 
+new one is accepted. 
+ 
+Aristotelian physics(material has innate capacity to go downwards) replaced by 
+Newtonian physics(material go downwards because of external force gravity) 
+which also got replaced by Einstein’s theory of relativity in the early 20th 
+century (gravity is not a force, it is a consequence of the warping or bending of 
+space and time) 
+ 
+Lamarckism’s mechanism for evolution replaced by Darwin’s theory of 
+natural selection. 
+Basically what is dominant paradigm/acceptable one is decided by scientific community. 
+Therefore, science is a social process. Similarly, Events like the introduction of high definition 
+TVs, or the acceptance of gay marriage, might be described as involving a paradigm shift.  
+A student of sociology is likely to be aware of multiple, competing, and even incommensurable 
+approaches like Marxist approach, Weberian Approach, Durkheimian Approach.  
+There is no single paradigm which is universally accepted, hence Kuhn calls Sociology pre-
+scientific. It may become Scientific when all sociologists agree upon a single perspective as 
+dominant paradigm.  
+Feminist critique of Scientific method:  
+ 
+Objectivity does not exist: Much of the knowledge produced is gendered knowledge. 
+There are androcentric and sexist biases in the practice of sciences, especially in biology 
+and psychology, which reaffirm sexist beliefs.  
+ 
+Sigmund Freud proposed Oedipus Complex- a desire among infant male child to sleep 
+with his mother and kill father. This is androcentric as it presents women as an object to 
+be claimed. Carl Jung corrected this and gave Electra Complex theory (opposite to 
+Oedipus complex). In The Descent of Man, Darwin argued that evolution made man 
+“superior” to woman. Spencer echoed Darwin’s sentiments that women must devote 
+their lives to reproduction for human race to flourish. Antoinette Brown Blackwell 
+became the first published feminist critique of Darwin, and called his claims unscientific. 
+Narrative of active sperm and passive egg obscures the causal role of the latter in 
+fertilization 
+Benzene</div></div></div></body></html>

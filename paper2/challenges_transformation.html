@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociology Notes">
+<title>Challenges of Transformation – UPSC Sociology</title><style>
+/* ── BASE ── */
+*{box-sizing:border-box}
+body{font-family:'Georgia',serif;line-height:1.55;color:#1e293b;background:#f8fafc;margin:0;padding:0}
+header{background:#0f172a;color:#f1f5f9;padding:.8rem 1.5rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #0f766e}
+header h1{font-family:system-ui,sans-serif;font-size:1.15rem;margin:0;letter-spacing:.02em}
+header a{color:#7dd3fc;text-decoration:none;font-weight:600;font-size:.85rem;padding:.25rem .5rem;border:1px solid #7dd3fc;border-radius:3px}
+header a:hover{background:#7dd3fc;color:#0f172a}
+.main-layout{display:flex;min-height:calc(100vh - 50px)}
+.sidebar{width:230px;background:#f1f5f9;border-right:1px solid #cbd5e1;padding:1.2rem;position:sticky;top:50px;height:calc(100vh - 50px);overflow-y:auto;font-size:.85rem}
+.sidebar h3{font-family:system-ui,sans-serif;font-size:.95rem;color:#334155;margin:0 0 .8rem}
+.sidebar ul{list-style:none;padding:0;margin:0}
+.sidebar li{margin-bottom:.4rem}
+.sidebar a{color:#0f766e;text-decoration:none}
+.sidebar a:hover{text-decoration:underline}
+.cc{flex:1;padding:2rem 2.5rem;max-width:920px;margin:0 auto;background:#fff}
+h1.title{font-family:system-ui,sans-serif;font-size:2rem;color:#0f172a;border-bottom:3px solid #0f766e;padding-bottom:.4rem;margin-top:0}
+h2{font-family:system-ui,sans-serif;font-size:1.35rem;color:#0f172a;margin-top:2.2rem;border-left:4px solid #0f766e;padding-left:.6rem}
+h3{font-family:system-ui,sans-serif;font-size:1.1rem;color:#0369a1;margin-top:1.4rem}
+
+/* ── TABLES ── */
+table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.88rem}
+th,td{border:1px solid #cbd5e1;padding:.55rem .65rem;text-align:left;vertical-align:top}
+th{background:#f1f5f9;font-weight:700;color:#0f172a;font-family:system-ui,sans-serif}
+tr:nth-child(even){background:#f8fafc}
+
+/* ── VERTICAL FLOW CHART ── */
+.vflow{display:flex;flex-direction:column;align-items:center;margin:1.5rem auto;max-width:500px}
+.vflow .node{background:#f0fdf4;border:2px solid #16a34a;border-radius:6px;padding:.5rem 1.2rem;text-align:center;font-weight:600;font-size:.9rem;min-width:260px;color:#15803d}
+.vflow .node.alt{background:#eff6ff;border-color:#2563eb;color:#1e40af}
+.vflow .node.warn{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.vflow .node.neutral{background:#f8fafc;border-color:#64748b;color:#334155}
+.vflow .arrow{font-size:1.4rem;color:#64748b;margin:.15rem 0;line-height:1}
+
+/* ── HORIZONTAL ARROW CHAIN ── */
+.hchain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;margin:1.2rem 0}
+.hchain .step{background:#eff6ff;border:1.5px solid #3b82f6;border-radius:5px;padding:.4rem .8rem;font-size:.82rem;font-weight:600;color:#1e40af;white-space:nowrap}
+.hchain .step.green{background:#f0fdf4;border-color:#16a34a;color:#15803d}
+.hchain .step.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.hchain .arr{font-size:1.1rem;color:#94a3b8;padding:0 .1rem}
+
+/* ── TREE / HIERARCHY ── */
+.tree{margin:1.2rem 0;font-size:.88rem;line-height:1.7}
+.tree ul{list-style:none;padding-left:1.4rem;margin:0;border-left:2px solid #cbd5e1}
+.tree>ul{border-left:none;padding-left:0}
+.tree li{position:relative;padding-left:.6rem;margin-bottom:.15rem}
+.tree li::before{content:'';position:absolute;left:-1.4rem;top:.7em;width:1.2rem;height:0;border-bottom:2px solid #cbd5e1}
+.tree>ul>li::before{display:none}
+.tree .root{font-weight:700;font-size:1rem;color:#0f172a;background:#f0fdf4;border:2px solid #16a34a;border-radius:5px;padding:.3rem .7rem;display:inline-block;margin-bottom:.4rem}
+.tree .branch{font-weight:600;color:#0369a1}
+.tree .leaf{color:#334155}
+
+/* ── CONCEPT CARDS / GRID ── */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{border:1.5px solid #e2e8f0;border-radius:6px;padding:1rem;background:#fff}
+.card .card-title{font-family:system-ui,sans-serif;font-weight:700;font-size:.95rem;color:#0f172a;margin-bottom:.5rem;border-bottom:2px solid #e2e8f0;padding-bottom:.3rem}
+.card ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.85rem}
+.card li{margin-bottom:.25rem}
+
+/* ── KEYWORD BLOCKS ── */
+.kw-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.kw{background:#e0e7ff;color:#3730a3;padding:.2rem .55rem;border-radius:3px;font-size:.78rem;font-weight:600;font-family:system-ui,sans-serif}
+.kw.green{background:#dcfce7;color:#166534}
+.kw.amber{background:#fef3c7;color:#92400e}
+.kw.red{background:#fee2e2;color:#991b1b}
+
+/* ── HIGHLIGHTED BOXES ── */
+.def-box{background:#f0fdf4;border-left:4px solid #16a34a;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.def-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#15803d;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.crit-box{background:#fef2f2;border-left:4px solid #dc2626;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.crit-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#b91c1c;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.pyq-box{background:#eff6ff;border-left:4px solid #2563eb;padding:1rem 1.2rem;margin:1rem 0;border-radius:0 5px 5px 0;font-size:.92rem}
+.pyq-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#1e40af;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.fw-box{background:#fefce8;border:1.5px solid #ca8a04;padding:1rem 1.2rem;margin:1rem 0;border-radius:5px;font-size:.88rem}
+.fw-box .label{font-family:system-ui,sans-serif;font-weight:700;color:#854d0e;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+
+/* ── REVISION STRIP ── */
+.rev-strip{background:#0f172a;color:#e2e8f0;padding:.8rem 1.2rem;border-radius:5px;margin:1.2rem 0;font-size:.85rem;font-family:system-ui,sans-serif;letter-spacing:.01em}
+.rev-strip b{color:#7dd3fc}
+
+/* ── RELATIONSHIP MAP ── */
+.rel-map{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.2rem 0}
+.rel-map .center-node{background:#0f766e;color:#fff;padding:.5rem 1rem;border-radius:20px;font-weight:700;font-size:.9rem}
+.rel-map .linked-node{background:#f0fdfa;border:1.5px solid #0f766e;padding:.35rem .8rem;border-radius:15px;font-size:.82rem;color:#0f766e;font-weight:600}
+
+/* ── 30-SECOND REVISION CARD ── */
+.rev30{border:2px solid #0f766e;border-radius:6px;padding:1.2rem;margin:1.2rem 0;background:#f0fdfa;page-break-inside:avoid}
+.rev30 .rev30-title{font-family:system-ui,sans-serif;font-weight:700;font-size:1rem;color:#0f766e;margin-bottom:.6rem;text-align:center;border-bottom:1px dashed #0f766e;padding-bottom:.3rem}
+
+/* ── SOURCE EXCERPT ── */
+.src-excerpt{background:#fafaf9;border:1px solid #d6d3d1;padding:1rem;margin:1.5rem 0;font-size:.8rem;font-family:Consolas,monospace;max-height:300px;overflow-y:auto;white-space:pre-wrap}
+.src-title{font-family:system-ui,sans-serif;font-weight:700;color:#78716c;font-size:.8rem;margin-bottom:.3rem}
+
+/* ── RESPONSIVE: ALL DEVICES ── */
+
+/* Large desktop (1440px+) */
+@media(min-width:1441px){
+ .cc{max-width:1000px;font-size:1rem}
+}
+
+/* Small laptop / narrow desktop (≤1100px) */
+@media(max-width:1100px){
+ .sidebar{width:200px;padding:.9rem;font-size:.8rem}
+ .cc{padding:1.5rem 1.8rem}
+}
+
+/* Tablet landscape & iPad landscape (≤1024px) */
+@media(max-width:1024px){
+ .sidebar{width:180px;padding:.8rem;font-size:.78rem}
+ .cc{padding:1.3rem 1.5rem;max-width:100%}
+ h1.title{font-size:1.75rem}
+ .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+
+/* Tablet portrait & iPad portrait (≤860px) */
+@media(max-width:860px){
+ /* Sidebar collapses → horizontal scrollable strip */
+ .main-layout{flex-direction:column}
+ .sidebar{width:100%;height:auto;position:relative;top:0;border-right:none;border-bottom:1px solid #cbd5e1;padding:.5rem .8rem;overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch}
+ .sidebar h3{display:inline;margin-right:.6rem;font-size:.85rem}
+ .sidebar ul{display:inline;padding:0}
+ .sidebar li{display:inline-block;margin-right:.5rem;margin-bottom:0}
+ .sidebar a{padding:.3rem .5rem;display:inline-block;min-height:44px;line-height:44px;font-size:.82rem}
+ .cc{padding:1.2rem 1rem}
+ h1.title{font-size:1.55rem}
+ h2{font-size:1.15rem}
+ h3{font-size:1rem}
+ /* Tables: horizontal scroll container */
+ .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;border:1px solid #e2e8f0;border-radius:4px}
+ table{min-width:540px;font-size:.82rem}
+ th,td{padding:.45rem .5rem}
+ /* Card grid: 2-col */
+ .card-grid{grid-template-columns:1fr 1fr}
+ /* Flowchart: full width */
+ .vflow{max-width:100%}
+ .vflow .node{min-width:180px;font-size:.85rem;padding:.4rem .7rem}
+ /* Arrow chains: allow wrapping */
+ .hchain{gap:.25rem}
+ .hchain .step{padding:.35rem .55rem;font-size:.78rem;white-space:normal}
+ /* Touch targets (Apple HIG: 44px minimum) */
+ header a{min-height:44px;display:inline-flex;align-items:center;padding:.4rem .7rem;font-size:.88rem}
+ .kw{padding:.3rem .55rem;font-size:.78rem;min-height:32px;display:inline-flex;align-items:center}
+ .rel-map .center-node,.rel-map .linked-node{min-height:44px;display:inline-flex;align-items:center}
+ /* Boxes */
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.8rem .9rem;font-size:.86rem}
+ .rev30{padding:.9rem}
+ .rev-strip{font-size:.82rem;padding:.7rem 1rem}
+ .src-excerpt{font-size:.75rem;max-height:220px}
+}
+
+/* Phablet / large phone (≤600px) */
+@media(max-width:600px){
+ header{padding:.6rem .8rem}
+ header h1{font-size:.95rem}
+ header a{font-size:.82rem;padding:.3rem .5rem}
+ .cc{padding:1rem .7rem}
+ h1.title{font-size:1.3rem}
+ h2{font-size:1.05rem;margin-top:1.5rem}
+ h3{font-size:.95rem}
+ body{font-size:.92rem;line-height:1.5}
+ .card-grid{grid-template-columns:1fr;gap:.7rem}
+ .card{padding:.8rem}
+ table{min-width:460px;font-size:.78rem}
+ th,td{padding:.4rem .45rem}
+ .vflow .node{min-width:auto;width:100%;font-size:.82rem}
+ .hchain{flex-direction:column;align-items:flex-start}
+ .hchain .arr{transform:rotate(90deg);display:block;text-align:center;width:100%}
+ .rel-map{gap:.35rem}
+ .rel-map .center-node{font-size:.82rem;padding:.4rem .7rem}
+ .rel-map .linked-node{font-size:.76rem;padding:.3rem .6rem}
+ .rev-strip{font-size:.78rem;padding:.6rem .8rem}
+ .kw{font-size:.72rem;padding:.25rem .45rem}
+ .def-box,.crit-box,.pyq-box,.fw-box{padding:.7rem .8rem;font-size:.84rem}
+ .rev30{padding:.8rem}
+ .src-excerpt{font-size:.7rem;max-height:180px}
+ /* Dashboard grid → single column */
+ div[style*="grid-template-columns"]{grid-template-columns:1fr!important}
+}
+
+/* Small phone (≤400px) */
+@media(max-width:400px){
+ header h1{font-size:.85rem;letter-spacing:0}
+ header a{font-size:.75rem;padding:.25rem .4rem}
+ .cc{padding:.8rem .5rem}
+ h1.title{font-size:1.15rem}
+ h2{font-size:.95rem}
+ body{font-size:.88rem}
+ .vflow .node{font-size:.78rem;padding:.35rem .5rem}
+ .hchain .step{font-size:.74rem;padding:.3rem .4rem}
+ table{min-width:380px;font-size:.74rem}
+ th,td{padding:.35rem .4rem}
+ .sidebar a{font-size:.78rem;min-height:40px;line-height:40px}
+}
+
+/* Tiny phone / narrow (≤360px) */
+@media(max-width:360px){
+ .cc{padding:.6rem .4rem}
+ h1.title{font-size:1.05rem}
+ .card{padding:.6rem}
+ .card .card-title{font-size:.85rem}
+ .card ul{font-size:.78rem}
+}
+
+/* ── PRINT ── */
+@media print{
+ body{background:#fff;color:#000;font-size:10.5pt}
+ header,.sidebar,.no-print{display:none!important}
+ .cc{box-shadow:none;padding:0;max-width:100%}
+ .page-break{page-break-before:always}
+ a{text-decoration:underline;color:#000}
+ h1,h2,h3{page-break-after:avoid}
+ tr,img,.def-box,.crit-box,.pyq-box,.vflow,.card,.rev30{page-break-inside:avoid}
+ .src-excerpt{max-height:none}
+}
+
+</style></head><body>
+<header class="no-print"><h1>UPSC Sociology Optional</h1><a href="../index.html">← Dashboard</a></header>
+<div class="main-layout"><div class="cc">
+<h1 class="title">Challenges of Transformation</h1>
+<div class="def-box"><div class="label">Definition</div>Challenges of social transformation refer to structural crises (poverty, violence, communalism, regionalism) accompanying modernisation.</div>
+
+<h2>Key Thinkers</h2>
+<div class="table-wrap"><table><tr><th>Thinker</th><th>Core Contribution</th></tr><tr><td><b>Sen & Dreze</b></td><td>India neglects 'social capability' – health/education</td></tr><tr><td><b>Srinivas</b></td><td>Modernisation → dowry expansion + caste conflicts</td></tr><tr><td><b>Paul Brass</b></td><td>Institutionalized Riot System (IRS)</td></tr></table></div>
+
+<h2>PYQ Keywords</h2>
+<div class="kw-row"><span class="kw">Poverty</span><span class="kw">Violence Against Women</span><span class="kw">Communalism</span><span class="kw">Regionalism</span><span class="kw">IRS</span><span class="kw">Capabilities Approach</span><span class="kw">Naxalism</span></div>
+
+<h2>Critical Evaluation</h2>
+<div class="crit-box"><div class="label">Critical Evaluation</div><ul><li>GDP-growth bias ignores ecological sustainability</li><li>Development displacement creates resource conflicts</li></ul></div>
+
+<h2>Source Material References</h2>
+<div class="src-title">Source: TUSHARANSHU2 (pp. 181–185)</div><div class="src-excerpt">181 
+Street vendors form a very large section of the urban informal sector in developing countries. In 
+India one estimate notes that around 2% of the total urban population is engaged in street vending 
+(GOI 2004). A lot of the goods sold by street vendors, such as clothes and hosiery, leather and 
+moulded plastic goods, household goods and some items of food, are manufactured in small scale 
+or home-based industries. While the formal sector shows a negative growth in employment, the 
+small-scale manufacturing sector shows a lot of buoyancy. 
+A study on street vendors, conducted in these cities, show that around 30% of the street vendors 
+in Ahmedabad and Mumbai and 50% in Kolkata were once engaged in the formal sector (Bhowmik 
+2000). A study conducted by SEWA in Ahmedabad shows that around half the retrenched textile 
+workers are now street vendors. 
+Child Labour in India 
+• 
+Child labour, a manifestation of poverty in the country has become a social problem in 
+India. 
+• 
+worst forms of child labor which includes Child Slavery, Child prostitution, Child Trafficking, 
+Child Soldiers. Official figure of child laborers world wide is 13 million. But the actual 
+number is much higher.Kenya,Somalia,Nigeria,Bangladesh,Pakistan,India. 
+• 
+India has dubious distinction of being the nation with largest number of child laborers in the 
+world. 
+• 
+They do not go to school; more than half of them are unable to learn the barest skills of 
+literacy. Poverty is one of the main reasons behind this phenomenon. 
+• 
+The unrelenting poverty forces the parents to push their young children in all forms of 
+hazardous occupations. In India the emergence of child labor is also because of 
+unsustainable systems of landholding in agricultural areas and caste system in the rural 
+areas. 
+• 
+the owners of some of the small-scale enterprises also prefer to employ child labour. For 
+them, child labour is cheap. It reduces the cost of production and maximise their profit. 
+• 
+Debt that binds them to their employer is incurred not by children themselves but by their 
+parent.  
+• 
+The arrangements between the parents and contracting agents are usually informal and 
+unwritten. The number of years required to pay off such a loan is indeterminate. The lower 
+castes such as Dalits and tribal make them vulnerable groups for exploitation. 
+• 
+Migration to cities- On arrival in overcrowded cities the disintegration of family units takes 
+place through alcoholism, unemployment or disillusionment of better life etc. The girls are 
+forced to work as sex -workers or beggars. number of girls end up working as domestic 
+workers on low wages . 
+• 
+Sometimes children are abandoned by their parents or sold to factory owners. Low wages 
+and low bargaining power.  
+• 
+Unorganized sector child labor is paid by piece-by-piece rates - even longer hours for very 
+low pay. 
+• 
+After RTE-2009, no child can work in wage based employment below the age of 14. 
+• 
+The Bonded Labour System Act of 1976 -Indian Constitution's directive of ending forced 
+labour. 
+• 
+There are laws governing the use of migrant labour and contract labour. 
+• 
+The Child Labour (Prohibition and Regulation law) of 1986 designates a child as a person 
+who has 
+
+182 
+• 
+completed their 14th year of age. In light of the Right of Children to Free and Compulsory 
+Education Act, 2009, the Bill seeks to prohibit employment of children below 14 years in all 
+occupations except where the child helps his family after school hours. 
+Child labour (prohibition and regulation amendment Bill ) 2012-new term adolescent-14 to 
+18- no hazardous industry work.The Protection of Children from Sexual Offences Act, 2012 
+Juvenile Delinquency: 
+Juvenile Delinquency has been defined as “some form of antisocial behaviour involving personal and 
+social disorganisation”. It is a form of conduct that goes against the norms and laws of society and 
+that tends to affect people adversely. Some think that delinquency is any act, course of conduct or 
+situation which might be brought before a court and adjudicated”. Therefore, delinquency involves a 
+pattern of behaviour which deviates from the normal and is forbidden. Factors: 
+ 
+Broken home, where children do not get love, warmth, affection and 
+security, 
+ 
+Bad housing and lack of space for recreation in homes and in 
+neighbourhood, 
+ 
+Poverty and neglect by parents, 
+ 
+Child working in vocations and places which are congenial to delinquency, 
+ 
+Undesirable companionship in school, work place and neighbourhood, and 
+ 
+Undesirable influence of cinema and literature and other mass media. 
+Corrective Measures: In the discussion of juvenile delinquency, age is an important factor. according 
+to the Juvenile Justice Act 1986, a boy who has not attained the age of 16 or a girl who has not 
+attained the age of 18 years is considered a juvenile in India. Juvenile courts have been formed to 
+treat juvenile cases in very informal and simple atmosphere. These courts are headed by full time 
+special magistrates, preferably women. There are Remand Homes where juvenile delinquents are 
+kept till the cases are decided, by the court. 
+Slums and deprivations in urban areas 
+• 
+The census defines a slum as “residential areas where dwellings are unfit for human 
+habitation” because they are dilapidated, cramped, poorly ventilated, unclean, or “any 
+combination of these factors which are detrimental to the safety and health” and covers 
+all 4,041 statutory towns. 
+• 
+Slum population accounts for a substantial share of urban population in all types of cities in 
+India.  
+• 
+An estimated 160 million people have moved to the cities in the last two decades, and 
+another 230 million are projected to move there within the next 20 years 
+• 
+17% of Urban india lives in slums 
+• 
+Slums-substandard housing-over crowding-lack of electrification-ventilation-sanitaion-
+roads-drinking water facilities- breeding ground for diseases-anti social elements-poverty-
+juvenile delinquency-gambling. 
+• 
+The National Institute of Urban Affairs, New Delhi, has recorded that the emergence of 
+slums is essentially the product of three forces: 
+a. Greater potential for employment, which attracts rural people; 
+b. incapacity to meet the rising demand for housing 
+
+183 
+c. The urban policy doesnt allow the poor to buy land. 
+In India’s financial capital Mumbai, which boasts some of the country’s most expensive real 
+estate, approximately eight to nine million people (or over 40% of its households)currently live 
+in slums 
+Over 65 million people live in slums, up from 52 million in 2001, but slum populations have 
+grown slower than the average urban population over the last decade. The average household 
+living in a slum is no larger than an average urban Indian household, with 4.7 family members. 
+The child sex ratio (0-6 years) of an average slum household is 922 girls for every 1,000 boys, 
+compared to 905 for urban India 
+The literacy rate in slums is now up to 77.7% but still lags behind the urban average. Both men 
+and women living in slums participate at a higher rate in the workforce than the urban 
+average, even though fewer have employment through the year. 
+For example, Dharavi, a large Mumbai slum with a population of over one million people living 
+on 1.7 square kilometres, has 5,000 businesses and 15,000 single room factories which produce 
+pottery and leather and also recycle a large portion of the waste generated in the city.  The total 
+output of the Dharavi, most of it part of the informal cash economy, was estimated at US$500-
+650 million in 2010 
+1. Unprecedented Scale. No country has or is facing the issue on the scale at which India is.  By 2017, 
+India is expected to have over 100 million people living in slums[10] and another 10 million migrants 
+moving to the cities each year.  India cannot afford to pause or be complacent on urban 
+development given the scale of this migration - in fact needs to play some ‘catch-up’ in scaling 
+infrastructure of its cities to match their populations. 
+2. Political Clout Cuts Both Ways. India’s slum-dwellers are fully enfranchised and actively vote for 
+national and local leaders who they feel will protect their interests.  Slum-dwellers’ today know they 
+represent a strong and highly influential vote and politicians know that delivering things of value to 
+this constituency plays an important part in their ability to win their vote. 
+3. No Control. Some other developing countries have more effective political tools to control urban 
+migration.  However, India’s democracy which assures the free movement of people throughout the 
+country prevents any such controls from being even remotely feasible. 
+Characteristics of Slums: 
+• 
+-Poorly designed housing on unauthorised land. 
+• 
+-Over-crowding and congestion. 
+• 
+-Lack of public utilities and facilities, such as, drainage, sanitation, water taps, electric light, 
+• 
+health centres, common latrines and public parks, etc 
+• 
+high incidence of deviant behaviour such as crime, juvenile delinquency, prostitution, drug 
+use,beggary, illegitimacy, illicit distilling of liquor, gambling and other social evils  
+• 
+It does not mean that all those residing in slums are necessarily associated with such deviant 
+behaviour. –slums- socially and physically provide greater opportunity for such deviant 
+behaviour. 
+• 
+Though the slum-dwellers are functionally integrated to the city life. These areas are looked 
+down upon and considered inferior. Such a reaction from - slums into social isolation, 
+detached  
+• 
+People living in slums are not always poor and marginalised. Looking at the growing cost of 
+urban land, some of the traders and land mafias encroach over the land in slums and rent 
+
+184 
+it out. They wait till the land gets authorised, which usually happens just before the 
+election. Therefore slum operates as a big source of profit for them. 
+• 
+People living in particular slum largely come from one area - they address each other in 
+primary kinship terms and follow traditional form of rituals. Thus slums - evolving - mini 
+cultural Centre. 
+• 
+Slums have a culture of their own, which Marshall Clinard has termed as ‘a way of life’. 
+• 
+MSA Rao advocate that slums are not the centres of cultural poverty rather they are 
+centres of cultural prosperity. People living in slums glorify, practice and promote their 
+culture. 
+• 
+MS Gore conceded that slums and urban growth are complementary to each other because 
+for the construction of roads, buildings migrant workers come from different pockets of 
+the country. They offer their service at a cheaper rate to the mainstream occupation. He 
+further said that slum provides emotional comfort to people and therefore slum is the 
+lifeline of urbanity, it's the sweet spot on the beautiful face of urban India. 
+• 
+Marxist sociologists point out that urban centres develop out of the sweat and blood of 
+poor people for which they do not get any benefit. They further consider that most of the 
+people living in slums are accused of crime, drug paddling and other kinds of criminal 
+activities. Slums are used as a source of cheap labour by the urban upper and middle class 
+and therefore growth of slum is talking about exploitation between haves and have-nots in 
+modern society. 
+• 
+GS Ghurye- in his book Sociology of slums slums are the other cultures that doesnt carry 
+commonalities with Sanskritik Hindu culture. Therefore protest movements coming out 
+from the slum is questioning to the unity and integrity of the Indian society.  
+• 
+In conclusion it can be said that slums is not a challenge to urban planners, rather it is an 
+area of sociological research that takes into consideration tha factors like-1. Slums and 
+social change 2. functions and dysfunctions of slums 3. slums and deviance 
+Delhi Slums Record show: Delhi - a swelling of its population from 2 Mn in 1947 to over 13 Mn 
+today 
+• 
+1500 shanty colonies in Delhi over 3 million people. 
+• 
+The average population density in a shanty town is 300,000 people per square kilometer. 
+• 
+An average dwelling houses 6-8 people, yet measures 6ft (2mt) 8ft (2.5mt). 
+• 
+The under-five mortality rate is 149 per 1000 live births. 
+• 
+1 water pump on average serves 1000 people. 
+• 
+Many slums have no facilities. Where latrines are provided, the average is 1 latrine per 27 
+households. 
+Strategies for transforming India’s slums: 
+Observations for experiences of other countries: 
+• 
+Firstly, slums are a logical response to urbanisation and the relative lack of opportunity 
+outside of major urban centres in predominantly poor countries. They are facilitated by the 
+right to migrate.  So, they are a structural phenomenon.   
+• 
+Secondly, slums become a system of living perpetuated by economics, politics and societal 
+factors.  Therefore, it makes sense to see them as a part of the system of a country and also 
+the global system of trade and distribution of wealth.   
+
+185 
+• 
+Thirdly, people accept and adapt to their circumstances without (external) triggers to 
+encourage them to do otherwise.  In this sense, slums are adaptive organisms.   
+• 
+Fourthly, slum dwellers can improve slum to a large extent if mobilised to do so.  Therefore, 
+they can also be developed - any organisational entity through application of techniques of 
+change management.   
+• 
+Finally, slum dwellers cannot transform their slum without the support of the environment 
+around them.  They lack critical human - financial resources to make a clean break from 
+situation. 
+Strategies: 
+• 
+Industrial Revolution and Continued Development. 
+• 
+Knowledge and Freedom Advantage 
+• 
+Slum Architecture 
+• 
+Sustainable Continuous Dynamic Infrastructure Provisioning 
+• 
+Rural Re-Visioning and Investment 
+Steps: Rent Control Act, 1948; Urban Land Ceiling and Regulation Act, 1976; Rajiv Awas Yojana- Get 
+money to build houses or flats getting built and allocated at cheaper rates. 
+Previous questions 
+1.   Write short note on Industrialisation and occupational diversification(95/20) 
+• 
+2.   Write short note on Social basis of trade unions (95/20) 
+• 
+3.   Discuss the salient features of urbanisation in India. What steps would you suggest to 
+tackle? The negative aspects of urbanisation? (95/60) 
+• 
+4.   Write short note on Social consequences of market economy(96/20) 
+• 
+5.   Write short note: Urban neighborhoods.                 (96/20) 
+• 
+6.   Write short note: Social profile of slums.                                (97/20) 
+• 
+7.   impact of market economy on the traditional rural economic structure    (98/60) 
+• 
+8.   Write short note: Social consequences of unplanned urban growth.             (98/20) 
+• 
+9.   privatization and how could it affect economic reforms in India?       (99/60) 
+• 
+10. Slums are scars on the social fabric. How can these scars be removed?            (99/60) 
+• 
+11. Write short note on Consequences of globalisation for India.     (00/20) 
+• 
+13. Write short note on Privatization and globalization.               (01/20) 
+• 
+14. how occupational diversification has affected the pattern of social stratification  
+• 
+16. Describe various aspects of urban environment in India and assess the impact of urban 
+development programmes on it.      (05/60) 
+• 
+18. Write short note on Programmes for urban development                         (07/20) 
+• 
+20. Social consequences of reforms like liberalization, privatization &amp; globalization.  (07/60) 
+• 
+21. Write short note on Informal sector in the urban economy in India (08/20) 
+• 
+22. impact of Globalization on structure and mobilization of the working class (08/60) 
+• 
+23. Write short note on Possibilities of slum reform. (09/20) 
+• 
+24. sociological impact of globalization on people working in the Informal sector(09/30) 
+• 
+25. Women in the I.T. sector.                                                                                           (10/20) 
+• 
+26. Evaluate the policy of SEZ and the nature of social response to it(10/30) 
+• 
+27. From a sociological perspective, -effects of the BPO industry on the youth. (10/30) </div>
+
+<div class="rev30"><div class="rev30-title">⚡ 30-Second Revision: Challenges of Transformation</div><div class="hchain"><div class="step">Poverty</div><span class="arr">→</span><div class="step">Violence Against Women</div><span class="arr">→</span><div class="step">Communalism</div><span class="arr">→</span><div class="step">Regionalism</div><span class="arr">→</span><div class="step">IRS</div><span class="arr">→</span><div class="step">Capabilities Approach</div></div></div>
+</div></div></body></html>
